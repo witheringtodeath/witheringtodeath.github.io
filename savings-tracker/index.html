@@ -1,18 +1,19 @@
 <!doctype html>
 <!--
-  Savings Tracker: Making UTM's Building Upgrades Last
-  Model and guide: Nicolas Vargas Gonzalez (witheringtodeath_), MScSM, University of Toronto Mississauga
-  Web version coded with Claude (Anthropic), ported from the NetLogo model Savings_Tracker.nlogo
+  UTM Building Savings Tracker: do the energy savings from re-tuning UTM's 12 buildings persist?
+  Model and guide: Nicolas Vargas Gonzalez (witheringtodeath_), MScSM, Institute for Management & Innovation,
+  University of Toronto Mississauga. Lawson Climate Institute, Campus as a Living Lab.
+  Web version coded with Claude (Anthropic), ported from the NetLogo model UTM_Savings_Tracker.nlogox
 -->
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Savings Tracker · Making UTM's Building Upgrades Last</title>
-<meta name="description" content="An agent-based model of twelve UTM buildings from 2024 to 2030: re-tuning cuts their energy use, drift and occupant overrides wear the savings down, and monitoring or consulting occupants keeps them. Runs in your browser.">
+<title>UTM Building Savings Tracker</title>
+<meta name="description" content="Do the energy savings from re-tuning UTM's 12 buildings persist? An agent-based model with weather-adjusted baselines (IPMVP Option C), an ASHRAE Guideline 14 gate, drift, occupant overrides and Facilities fixes. Runs in your browser.">
 <meta name="author" content="Nicolas Vargas Gonzalez (witheringtodeath_)">
-<meta property="og:title" content="Savings Tracker: Making UTM's Building Upgrades Last">
-<meta property="og:description" content="Watch twelve campus buildings keep, or lose, their energy savings from 2024 to 2030, and test what keeps them.">
+<meta property="og:title" content="UTM Building Savings Tracker">
+<meta property="og:description" content="Do the energy savings from re-tuning UTM's 12 buildings persist? Run the model and compare tracking scenarios.">
 <meta property="og:image" content="../assets/img/savings-tracker.webp">
 <meta name="theme-color" content="#07080f">
 <link rel="icon" href="../assets/savings-icon.svg" type="image/svg+xml">
@@ -303,6 +304,69 @@
   .toast.on { opacity: 1; transform: translate(-50%, 0); }
   @media (max-width: 560px) { .sim-bar { padding: 12px; } .b { padding: 0 12px; } .hud-season { display: none; } .ctrl { padding: 2px 16px 12px; } }
   @media (prefers-reduced-motion: reduce) { .switch::after, .meter i, .gauge-bar i { transition: none; } }
+
+  /* v2 additions */
+  .kpis { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  @media (max-width: 700px) { .kpis { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  .kpi { padding: 12px 14px 13px; }
+  .kpi-v { font-size: clamp(21px, 2.1vw, 27px); }
+  .kpi-v.sm { font-size: clamp(18px, 1.7vw, 22px); }
+  .charts { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  @media (max-width: 1060px) { .charts { grid-template-columns: minmax(0, 1fr); } }
+  .chart { height: 200px; }
+  .focus .chart { height: 190px; }
+  .focus-grid { grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr); }
+  @media (max-width: 1060px) { .focus-grid { grid-template-columns: minmax(0, 1fr); } }
+  .side-stack { display: grid; gap: 14px; align-content: start; min-width: 0; }
+  .blist table { min-width: 640px; }
+  .pilot { font: 600 10px var(--mono); letter-spacing: .06em; text-transform: uppercase; color: #ffd640; border: 1px solid rgba(255, 214, 64, .4); border-radius: 999px; padding: 1px 6px; margin-left: 8px; }
+  .trk-dot { display: inline-block; width: 8px; height: 8px; border-radius: 50%; border: 2px solid #5ab4ff; margin-right: 6px; vertical-align: -1px; }
+  .logp { display: flex; flex-direction: column; overflow: hidden; }
+  .log { height: 260px; flex: none; overflow: auto; overscroll-behavior: contain; padding: 10px 16px 14px; font: 500 12px/1.65 var(--mono); color: var(--ink-2); }
+  .log div { padding: 1px 0 1px 10px; border-left: 2px solid transparent; }
+  .log .rt { border-left-color: var(--leaf); } .log .ov { border-left-color: #ff5c6c; } .log .al { border-left-color: var(--s2); } .log .fx { border-left-color: var(--s1); } .log .an { border-left-color: var(--muted); color: var(--muted); }
+  .eq { gap: 6px; }
+  .eq > small { font: 600 10.5px var(--mono); letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+  .eq code { font-size: 13.5px; margin-right: 8px; }
+  .eq-meta { font-size: 12.5px; color: var(--muted); }
+  .gate { font: 600 11.5px var(--mono); padding: 1px 8px; border-radius: 999px; }
+  .gate.ok { color: #04170e; background: var(--leaf); }
+  .gate.bad { color: #fff; background: var(--critical); }
+  .opts { display: grid; gap: 4px; }
+  .opt-row { display: flex; align-items: center; gap: 10px; padding: 7px 10px; border-radius: 9px; border: 1px solid var(--line); background: var(--bg-2); font: 500 12.5px var(--mono); color: var(--ink-2); cursor: pointer; }
+  .opt-row:hover { border-color: var(--line-2); }
+  .opt-row input { accent-color: var(--leaf); margin: 0; }
+  .opt-row:has(input:checked) { border-color: var(--leaf); color: var(--ink); background: color-mix(in srgb, var(--leaf) 9%, var(--bg-2)); }
+  .run-extra { display: grid; gap: 8px; }
+  .b.wide { width: 100%; }
+  .byline .claude { display: grid; gap: 4px; }
+  .tl-marks em { position: absolute; top: 4px; width: 2px; height: 18px; margin-left: -1px; background: #5ab4ff; border-radius: 1px; }
+  .lab-chart-top { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px; align-items: start; }
+  .lab-grid { grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr); }
+  @media (max-width: 1100px) { .lab-grid { grid-template-columns: minmax(0, 1fr); } }
+  .lab-tablep { min-width: 0; }
+  .lab-tablep .blist table { min-width: 720px; }
+  .lab-tablep td .key { display: inline-block; vertical-align: middle; margin-right: 8px; }
+  .lab-tablep tr.best td { background: color-mix(in srgb, var(--leaf) 9%, transparent); }
+  .lab-tablep .range { width: 120px; --c: var(--s1); }
+  .lab-empty { padding: 36px 24px; color: var(--muted); }
+  .data-status { padding: 6px 18px 12px; margin-bottom: 14px; display: grid; }
+  .data-status > div { display: grid; grid-template-columns: 170px minmax(0, 1fr) auto; gap: 6px 14px; align-items: center; padding: 10px 0; border-bottom: 1px solid var(--line); }
+  .data-status span { font: 600 12.5px var(--mono); color: var(--ink); }
+  .data-status b { font-weight: 500; font-size: 13.5px; color: var(--ink-2); }
+  .data-status .hint { padding-top: 10px; }
+  @media (max-width: 700px) { .data-status > div { grid-template-columns: minmax(0, 1fr); } }
+  .editor table { min-width: 900px; }
+  .editor td.c { text-align: center; }
+  .editor input[type=checkbox] { width: 18px; height: 18px; accent-color: var(--leaf); }
+  .downloads { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 12px; margin-top: 14px; }
+  .dl-card { display: grid; gap: 3px; text-decoration: none; padding: 14px 16px; border-radius: 14px; border: 1px solid var(--line); background: var(--bg-2); transition: border-color .15s; }
+  .dl-card:hover { border-color: var(--leaf); }
+  .dl-card b { font-size: 14.5px; } .dl-card span { color: var(--muted); font-size: 12.5px; }
+  .dl-card[hidden] { display: none; }
+  .tip h4 small { font: 600 10px var(--mono); text-transform: uppercase; letter-spacing: .06em; }
+  .st-hero h1 { font-size: clamp(36px, 4.4vw, 62px); }
+  @media (max-width: 560px) { .hud-l { display: none; } .hud { padding: 6px 8px; justify-content: flex-end; } .chip { font-size: 10px; padding: 2px 7px; } }
 </style>
 </head>
 <body>
@@ -322,33 +386,33 @@
 <main>
   <section class="st-hero wrap-wide">
     <div>
-      <div class="eyebrow leaf">Savings Tracker · Agent-based model</div>
-      <h1>Making UTM's Building Upgrades <em>Last</em></h1>
-      <p class="lede">Re-tuning a building's controls cuts its energy use. Keeping that saving is the hard part: settings drift and people override them. Follow twelve UTM buildings from January 2024 to December 2030 and test what keeps the savings: monitoring the meters, consulting the occupants, or both.</p>
+      <div class="eyebrow leaf">UTM Building Savings Tracker · Agent-based model</div>
+      <h1>Do the energy savings from re-tuning UTM's 12 buildings <em>persist</em>?</h1>
+      <p class="lede">UTM is re-tuning the heating, cooling and ventilation controls in 12 buildings between 2026 and 2029. Most of the changes are settings, which are easy to undo. Run the campus month by month from 2022, with weather-adjusted baselines fitted like the Excel tracker's, and see what keeps the savings in place: tracking, Facilities fixes, or consulting the people inside.</p>
     </div>
     <div class="byline">
       <img src="../assets/savings-icon.svg" alt="" width="54" height="54">
-      <p>Model and guide by <b>Nicolas Vargas Gonzalez</b> (witheringtodeath_), MScSM, University of Toronto Mississauga.</p>
-      <div class="claude">Web version coded with Claude (Anthropic), ported from the NetLogo model.</div>
+      <p>Model and guide by <b>Nicolas Vargas Gonzalez</b> (witheringtodeath_), MScSM, Institute for Management &amp; Innovation, University of Toronto Mississauga.</p>
+      <div class="claude"><span>Lawson Climate Institute · Campus as a Living Lab</span><span>Web version coded with Claude (Anthropic), ported from the NetLogo model.</span></div>
     </div>
   </section>
 
   <section class="sim wrap-wide" id="model" aria-label="The model">
     <div class="panel sim-bar">
       <div class="runbtns">
-        <button class="b" id="setup" title="Setup (R)"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 8a5.5 5.5 0 1 0 1.7-4"/><path d="M2.5 2.5v3h3"/></svg>Setup</button>
-        <button class="b go" id="go" aria-pressed="false" title="Go (Space)"><svg viewBox="0 0 16 16" id="go-ico"><path d="M4.5 2.8v10.4L13 8z" fill="currentColor"/></svg><span>Go</span></button>
+        <button class="b" id="setup" title="setup (R)"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 8a5.5 5.5 0 1 0 1.7-4"/><path d="M2.5 2.5v3h3"/></svg>Setup</button>
+        <button class="b go" id="go" aria-pressed="false" title="go (Space)"><svg viewBox="0 0 16 16" id="go-ico"><path d="M4.5 2.8v10.4L13 8z" fill="currentColor"/></svg><span>Go</span></button>
         <button class="b" id="step1" title="1 month (→)">1 month</button>
         <button class="b" id="step12" title="1 year (Shift →)">1 year</button>
       </div>
       <div class="speed"><span class="seg-label">Speed</span>
         <div class="seg" id="speed" role="group" aria-label="Speed">
-          <button data-v="1" aria-pressed="false">1×</button><button data-v="3" aria-pressed="true">3×</button><button data-v="8" aria-pressed="false">8×</button><button data-v="30" aria-pressed="false">Max</button>
+          <button data-v="2" aria-pressed="false">1×</button><button data-v="6" aria-pressed="true">3×</button><button data-v="12" aria-pressed="false">6×</button><button data-v="40" aria-pressed="false">Max</button>
         </div>
       </div>
       <div class="timeline">
-        <div class="tl-head"><span class="tl-month mono" id="tl-month">Jan 2024</span><span class="tl-sub" id="tl-sub">Month 0 of 84 · press Go</span></div>
-        <div class="tl-track" id="tl" role="slider" tabindex="0" aria-label="Month" aria-valuemin="0" aria-valuemax="84" aria-valuenow="0">
+        <div class="tl-head"><span class="tl-month mono" id="tl-month">Jan 2022</span><span class="tl-sub" id="tl-sub">press Go</span></div>
+        <div class="tl-track" id="tl" role="slider" tabindex="0" aria-label="Month" aria-valuemin="0" aria-valuemax="216" aria-valuenow="0">
           <div class="tl-rail"><div class="tl-fill" id="tl-fill"></div></div>
           <div class="tl-years" id="tl-years"></div>
           <div class="tl-marks" id="tl-marks"></div>
@@ -359,102 +423,122 @@
 
     <div class="sim-grid">
       <div class="sim-main">
-      <div class="panel map-card">
-        <div class="map" id="map">
-          <canvas id="cv" role="img" aria-label="Campus map: twelve buildings coloured by how much of their saving they keep"></canvas>
-          <div class="hud">
-            <div class="hud-l"><span class="hud-month" id="hud-month">Jan 2024</span><span class="hud-season" id="hud-season">Winter</span></div>
-            <div class="hud-r">
-              <span class="chip" title="Heating degree-days this month"><svg viewBox="0 0 16 16" fill="none" stroke="#8fd3ff" stroke-width="1.6" stroke-linecap="round"><path d="M8 1.5v13M2.4 4.8l11.2 6.4M2.4 11.2l11.2-6.4"/></svg><span id="hud-hdd">680</span> HDD</span>
-              <span class="chip" title="Cooling degree-days this month"><svg viewBox="0 0 16 16" fill="none" stroke="#ffc46b" stroke-width="1.6" stroke-linecap="round"><circle cx="8" cy="8" r="3"/><path d="M8 1v1.8M8 13.2V15M1 8h1.8M13.2 8H15M3 3l1.3 1.3M11.7 11.7 13 13M3 13l1.3-1.3M11.7 4.3 13 3"/></svg><span id="hud-cdd">0</span> CDD</span>
+        <div class="panel map-card">
+          <div class="map" id="map">
+            <canvas id="cv" role="img" aria-label="Campus map: buildings coloured by how much of their saving they keep"></canvas>
+            <div class="hud">
+              <div class="hud-l"><span class="hud-month" id="hud-month">Jan 2022</span><span class="hud-season" id="hud-season">Winter</span></div>
+              <div class="hud-r">
+                <span class="chip" title="Heating degree-days this month (base 18 °C)"><svg viewBox="0 0 16 16" fill="none" stroke="#8fd3ff" stroke-width="1.6" stroke-linecap="round"><path d="M8 1.5v13M2.4 4.8l11.2 6.4M2.4 11.2l11.2-6.4"/></svg><span id="hud-hdd">680</span> HDD</span>
+                <span class="chip" title="Cooling degree-days this month (base 18 °C)"><svg viewBox="0 0 16 16" fill="none" stroke="#ffc46b" stroke-width="1.6" stroke-linecap="round"><circle cx="8" cy="8" r="3"/><path d="M8 1v1.8M8 13.2V15M1 8h1.8M13.2 8H15M3 3l1.3 1.3M11.7 11.7 13 13M3 13l1.3-1.3M11.7 4.3 13 3"/></svg><span id="hud-cdd">0</span> CDD</span>
+              </div>
             </div>
+            <div class="tip" id="tip" role="tooltip"></div>
           </div>
-          <div class="tip" id="tip" role="tooltip"></div>
+          <div class="legend" aria-label="Map key">
+            <span style="color:var(--waiting)"><i class="sw"></i>Not re-tuned yet</span>
+            <span style="color:var(--good)"><i class="sw"></i>Holding (80%+)</span>
+            <span style="color:var(--warning)"><i class="sw"></i>Slipping (50–80%)</span>
+            <span style="color:var(--critical)"><i class="sw"></i>Mostly lost</span>
+            <span><i class="sw" style="color:#5ab4ff;background:none"></i>Covered by the tracker</span>
+            <span><i class="sw" style="color:#ffd640;background:none;border-style:dashed"></i>Focus building</span>
+            <span>* Pilot</span>
+            <span><i class="dotp red"></i>Setting overridden</span>
+            <span><i class="trk"></i>Facilities fixing it</span>
+          </div>
         </div>
-        <div class="legend" aria-label="Map key">
-          <span style="color:var(--waiting)"><i class="sw"></i>Not re-tuned yet</span>
-          <span style="color:var(--good)"><i class="sw"></i>Keeps 80% or more</span>
-          <span style="color:var(--warning)"><i class="sw"></i>50 to 80%</span>
-          <span style="color:var(--critical)"><i class="sw"></i>Under 50%</span>
-          <span><i class="dotp"></i>Occupant</span>
-          <span><i class="dotp red"></i>Overrode the settings</span>
-          <span><i class="trk"></i>Repair crew</span>
-          <span>Fill level: share of the saving still there · % label: measured saving, last 3 months</span>
-        </div>
-      </div>
         <div class="kpis" aria-live="polite">
           <div class="panel kpi"><span class="kpi-l">Savings kept</span><span class="kpi-v" id="k-kept">–</span><span class="kpi-s" id="k-kept-s">of expected, last 12 months</span></div>
-          <div class="panel kpi"><span class="kpi-l">Carbon kept</span><span class="kpi-v" id="k-co2">0<small>t CO₂e/yr</small></span><span class="kpi-s">out of 250 t/yr with every saving kept</span></div>
-          <div class="panel kpi"><span class="kpi-l">Energy saved</span><span class="kpi-v" id="k-mwh">0<small>MWh</small></span><span class="kpi-s">baseline minus actual, last 12 months</span></div>
-          <div class="panel kpi"><span class="kpi-l">Re-tuned</span><span class="kpi-v" id="k-done">0<small>of 12</small></span><div class="meter"><i id="k-done-bar"></i></div></div>
-          <div class="panel kpi"><span class="kpi-l">Overrides</span><span class="kpi-v" id="k-ov">0</span><span class="kpi-s">occupants changed settings</span></div>
-          <div class="panel kpi"><span class="kpi-l">Fixes</span><span class="kpi-v" id="k-fx">0</span><span class="kpi-s" id="k-fx-s">repairs finished</span></div>
+          <div class="panel kpi"><span class="kpi-l">CO₂e saved</span><span class="kpi-v" id="k-co2">–</span><span class="kpi-s" id="k-co2-s">UTM estimate: 250 t a year</span></div>
+          <div class="panel kpi"><span class="kpi-l">Kept in year 1</span><span class="kpi-v" id="k-y1">–</span><span class="kpi-s">the window Save on Energy checks</span></div>
+          <div class="panel kpi"><span class="kpi-l">Kept in year 4</span><span class="kpi-v" id="k-y4">–</span><span class="kpi-s">where Bourassa et al. saw savings fall</span></div>
+          <div class="panel kpi"><span class="kpi-l">Re-tuned</span><span class="kpi-v" id="k-done">0</span><div class="meter"><i id="k-done-bar"></i></div></div>
+          <div class="panel kpi"><span class="kpi-l">Tracked</span><span class="kpi-v" id="k-trk">0</span><span class="kpi-s" id="k-trk-s"></span></div>
+          <div class="panel kpi"><span class="kpi-l">Pass the gate</span><span class="kpi-v" id="k-gate">0</span><span class="kpi-s">R² ≥ 0.75, CV(RMSE) ≤ 20%</span></div>
+          <div class="panel kpi"><span class="kpi-l">Month</span><span class="kpi-v sm" id="k-month">Jan 2022</span><span class="kpi-s">the month just simulated</span></div>
+          <div class="panel kpi"><span class="kpi-l">Overrides</span><span class="kpi-v" id="k-ov">0</span></div>
+          <div class="panel kpi"><span class="kpi-l">Tracker alerts</span><span class="kpi-v" id="k-al">0</span></div>
+          <div class="panel kpi"><span class="kpi-l">Fixes</span><span class="kpi-v" id="k-fx">0</span></div>
+          <div class="panel kpi"><span class="kpi-l">Months excluded</span><span class="kpi-v" id="k-an">0</span></div>
         </div>
       </div>
 
       <aside class="panel ctrl" aria-label="Settings">
-        <div class="grp">
-          <div class="grp-h">Strategy</div>
-          <div class="sw-row"><b id="lbl-mon">monitoring?</b><button class="switch" role="switch" aria-checked="false" aria-labelledby="lbl-mon" id="monitoring"></button><small>Facilities watch the meters and send a crew when measured savings fall below the alert level.</small></div>
-          <div class="sw-row"><b id="lbl-con">consult-occupants?</b><button class="switch" role="switch" aria-checked="false" aria-labelledby="lbl-con" id="consult"></button><small>Occupants are consulted, so overrides are 60% less likely.</small></div>
+        <div class="grp" id="g-tracker">
+          <div class="grp-h">Tracker and Facilities <button class="b small ghost" id="defaults" type="button">Defaults</button></div>
+          <div class="sl"><div class="sl-top"><label>tracking</label></div><div class="opts" id="tracking" role="radiogroup" aria-label="tracking"></div></div>
         </div>
-        <div class="grp" id="sliders">
-          <div class="grp-h">Settings <button class="b small ghost" id="defaults" type="button">Defaults</button></div>
-        </div>
-        <div class="grp">
-          <div class="grp-h">Run</div>
-          <div class="seed">
-            <label class="sr" for="seed">Random seed</label>
-            <input class="field" id="seed" inputmode="numeric" autocomplete="off" spellcheck="false" title="Random seed: the same seed and settings give the same seven years">
-            <button class="b small" id="dice" type="button" title="New seed" aria-label="New seed"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="2" y="2" width="12" height="12" rx="3"/><circle cx="5.5" cy="5.5" r=".9" fill="currentColor"/><circle cx="10.5" cy="10.5" r=".9" fill="currentColor"/><circle cx="8" cy="8" r=".9" fill="currentColor"/></svg></button>
-            <button class="b small" id="share" type="button" title="Copy a link to these settings and seed">Copy link</button>
-          </div>
-          <p class="hint">Same seed and settings, same seven years. Keys: <kbd>Space</kbd> go, <kbd>→</kbd> 1 month, <kbd>R</kbd> setup.</p>
-        </div>
+        <div class="grp" id="g-retune"><div class="grp-h">Re-tuning</div></div>
+        <div class="grp" id="g-occ"><div class="grp-h">Occupants</div></div>
+        <div class="grp" id="g-data"><div class="grp-h">Data and run</div></div>
       </aside>
+    </div>
+    <div hidden>
+      <div class="sl" id="seed-row">
+        <div class="sl-top"><label for="seed">random seed</label></div>
+        <div class="seed">
+          <input class="field" id="seed" inputmode="numeric" autocomplete="off" spellcheck="false" title="The same seed and settings give the same run">
+          <button class="b small" id="dice" type="button" title="New seed" aria-label="New seed"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="2" y="2" width="12" height="12" rx="3"/><circle cx="5.5" cy="5.5" r=".9" fill="currentColor"/><circle cx="10.5" cy="10.5" r=".9" fill="currentColor"/><circle cx="8" cy="8" r=".9" fill="currentColor"/></svg></button>
+          <button class="b small" id="share" type="button" title="Copy a link to these settings and seed">Copy link</button>
+        </div>
+      </div>
+      <div class="run-extra" id="run-extra">
+        <button class="b small wide" id="export" type="button"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3v9.5M6.2 9 10 12.8 13.8 9" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/><path d="M4 14.5v1.2A1.3 1.3 0 0 0 5.3 17h9.4a1.3 1.3 0 0 0 1.3-1.3v-1.2" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/></svg>export CSV for the tracker</button>
+        <p class="hint">Keys: <kbd>Space</kbd> go, <kbd>→</kbd> 1 month, <kbd>R</kbd> setup.</p>
+      </div>
     </div>
 
     <div class="charts">
-      <div class="panel chart-card"><h3>Savings kept (% of expected)</h3><p class="sub">Campus, last 12 months</p><div class="chart-legend"><span><i class="key" style="background:var(--s1)"></i>Measured</span><span style="color:var(--muted)"><i class="key dash"></i>Target</span></div><div class="chart" id="ch-kept"></div></div>
-      <div class="panel chart-card"><h3>Overrides and fixes (total)</h3><p class="sub">Campus, running total</p><div class="chart-legend"><span><i class="key" style="background:var(--s-red)"></i>Overrides</span><span><i class="key" style="background:var(--s1)"></i>Fixes</span></div><div class="chart" id="ch-of"></div></div>
+      <div class="panel chart-card"><h3>Savings kept (% of expected)</h3><p class="sub">Re-tuned buildings, last 12 months</p><div class="chart-legend"><span><i class="key" style="background:var(--s1)"></i>Measured</span><span style="color:var(--muted)"><i class="key dash"></i>Expected</span></div><div class="chart" id="ch-kept"></div></div>
+      <div class="panel chart-card"><h3>Campus CO₂e saved (t/yr)</h3><p class="sub">Re-tuned buildings, last 12 months</p><div class="chart-legend"><span><i class="key" style="background:var(--s3)"></i>Measured</span><span style="color:var(--muted)"><i class="key dash"></i>Expected</span><span style="color:var(--s2)"><i class="key dash"></i><span style="color:var(--ink-2)">UTM estimate</span></span></div><div class="chart" id="ch-co2"></div></div>
+      <div class="panel chart-card"><h3>Overrides, alerts and fixes (total)</h3><p class="sub">Campus, running total</p><div class="chart-legend"><span><i class="key" style="background:var(--s-red)"></i>Overrides</span><span><i class="key" style="background:var(--s2)"></i>Alerts</span><span><i class="key" style="background:var(--s1)"></i>Fixes</span></div><div class="chart" id="ch-of"></div></div>
     </div>
 
     <div class="focus-grid">
       <div class="panel focus" aria-live="polite">
         <div class="focus-top">
           <div class="focus-name" id="f-name">Maanjiwe</div>
-          <label class="sr" for="focus">focus</label>
-          <select class="field" id="focus" title="focus: the building shown in detail"></select>
+          <label class="sr" for="focus">focus building</label>
+          <select class="field" id="focus" title="focus building"></select>
         </div>
-        <div><span class="status-pill" id="f-status"><i></i><span>re-tuning in Mar 2026</span></span></div>
+        <div><span class="status-pill" id="f-status"><i></i><span id="f-status-t">–</span></span></div>
         <div class="gauge">
-          <div class="gauge-l"><span>Saving now <b id="f-saving">–</b></span><span>Target <b id="f-target">–</b></span></div>
+          <div class="gauge-l"><span>Saving now <b id="f-saving">–</b></span><span>Expected <b id="f-target">–</b></span></div>
           <div class="gauge-bar"><i id="f-gauge"></i><u id="f-gauge-t" style="left:0"></u></div>
         </div>
         <div class="facts">
           <div><span>Floor area</span><b id="f-area">–</b></div>
           <div><span>Energy factor</span><b id="f-factor">–</b></div>
           <div><span>Re-tune</span><b id="f-retune">–</b></div>
-          <div><span>Measured</span><b id="f-measured">–</b></div>
-          <div><span>Overrides</span><b id="f-ov">0</b></div>
-          <div><span>Fixes</span><b id="f-fx">0</b></div>
+          <div><span>Tracked</span><b id="f-trk">–</b></div>
+          <div><span>Kept, year 1</span><b id="f-y1">–</b></div>
+          <div><span>Kept, year 4</span><b id="f-y4">–</b></div>
         </div>
-        <div class="eq">
-          <code id="f-eq">Baseline: fitted when the building is re-tuned</code>
-          <small id="f-eq-s">IPMVP Option C: monthly use against degree-days, fitted on the meter data before re-tuning.</small>
+        <div class="eq"><small>Focus gas baseline (m³/month)</small><div id="f-gas-eq"></div></div>
+        <div class="eq"><small>Focus electricity baseline (kWh/month)</small><div id="f-el-eq"></div></div>
+        <div class="chart-wrap">
+          <div class="chart-head"><h3>Focus building: gas (thousand m³/month)</h3></div>
+          <div class="chart-legend"><span><i class="key" style="background:var(--s1)"></i>Actual</span><span><i class="key" style="background:var(--s2)"></i>Baseline</span><span><i class="key" style="background:rgba(51,140,237,.4);height:8px"></i>Being fixed</span></div>
+          <div class="chart" id="ch-gas"></div>
         </div>
         <div class="chart-wrap">
-          <div class="chart-head"><h3>Focus building: energy use (MWh/month)</h3><p class="sub" id="ch-energy-sub">Maanjiwe</p></div>
-          <div class="chart-legend"><span><i class="key" style="background:var(--s1)"></i>Actual</span><span><i class="key" style="background:var(--s2)"></i>Baseline</span><span style="color:var(--muted)"><i class="key dash" style="color:var(--s2)"></i>Baseline over its fit period</span><span><i class="key" style="background:rgba(51,140,237,.4);height:8px"></i>Being fixed</span></div>
-          <div class="chart" id="ch-energy"></div>
+          <div class="chart-head"><h3>Focus building: electricity (MWh/month)</h3></div>
+          <div class="chart-legend"><span><i class="key" style="background:var(--s1)"></i>Actual</span><span><i class="key" style="background:var(--s2)"></i>Baseline</span></div>
+          <div class="chart" id="ch-el"></div>
         </div>
       </div>
-      <div class="panel blist">
-        <table>
-          <caption class="sr">All buildings</caption>
-          <thead><tr><th>Building</th><th>Re-tune</th><th>Status</th><th class="n">Measured</th><th class="n">Overrides</th><th class="n">Fixes</th></tr></thead>
-          <tbody id="blist"></tbody>
-        </table>
+      <div class="side-stack">
+        <div class="panel blist">
+          <table>
+            <caption class="sr">All buildings</caption>
+            <thead><tr><th>Building</th><th>Re-tune</th><th>Status</th><th>Tracked</th><th class="n">Measured</th><th class="n">Overrides</th><th class="n">Alerts</th><th class="n">Fixes</th></tr></thead>
+            <tbody id="blist"></tbody>
+          </table>
+        </div>
+        <div class="panel logp">
+          <div class="grp-h" style="padding:14px 16px 8px;border-bottom:1px solid var(--line)">Log</div>
+          <div class="log" id="log" role="log" aria-live="off"></div>
+        </div>
       </div>
     </div>
   </section>
@@ -462,53 +546,74 @@
   <section class="sec wrap-wide" id="lab" aria-labelledby="lab-h">
     <div class="sec-head">
       <div>
-        <div class="eyebrow leaf">Strategy lab</div>
-        <h2 class="h2" id="lab-h">Same seven years, four strategies.</h2>
-        <p>Runs the whole model many times for each strategy, using your settings and building list. Every strategy gets the same seeds, so the weather and every building's luck are identical. Only the strategy changes.</p>
+        <div class="eyebrow leaf">Scenario lab</div>
+        <h2 class="h2" id="lab-h">Every tracking setting, with and without consulting occupants.</h2>
+        <p>Like the BehaviorSpace experiment <i>Tracking scenarios</i>: each combination runs several times with your other settings and buildings. Every combination gets the same seeds, so the weather and each building's luck are identical. Only the choices change.</p>
       </div>
       <div class="lab-ctrl" id="lab-ctrl">
         <span class="seg-label">Runs each</span>
-        <div class="seg" id="lab-n" role="group" aria-label="Runs per strategy">
-          <button data-v="20" aria-pressed="false">20</button><button data-v="50" aria-pressed="true">50</button><button data-v="200" aria-pressed="false">200</button>
-        </div>
+        <div class="seg" id="lab-n" role="group" aria-label="Runs per combination"><button data-v="10" aria-pressed="true">10</button><button data-v="30" aria-pressed="false">30</button><button data-v="100" aria-pressed="false">100</button></div>
         <button class="b go" id="lab-run"><svg viewBox="0 0 16 16"><path d="M4.5 2.8v10.4L13 8z" fill="currentColor"/></svg>Run the lab</button>
         <div class="progress"><i id="lab-prog"></i></div>
       </div>
     </div>
     <div class="lab-grid">
       <div class="panel lab-chart">
-        <h3 style="font:650 14.5px var(--sans);margin:0">Savings kept (% of expected), average of all runs</h3>
-        <p class="sub" id="lab-sub" style="font-size:12.5px;color:var(--muted);margin:2px 0 8px">Press Run the lab</p>
+        <div class="lab-chart-top">
+          <div><h3 style="font:650 14.5px var(--sans);margin:0">Savings kept (% of expected), average of the runs</h3><p class="sub" id="lab-sub" style="font-size:12.5px;color:var(--muted);margin:2px 0 8px">Press Run the lab</p></div>
+          <div class="seg" id="lab-con" role="group" aria-label="consult-occupants?"><button data-v="0" aria-pressed="true">Not consulting</button><button data-v="1" aria-pressed="false">Consulting</button></div>
+        </div>
         <div class="chart-legend" id="lab-legend"></div>
         <div class="chart" id="ch-lab"></div>
       </div>
-      <div class="lab-cards" id="lab-cards"><div class="panel lab-empty" style="grid-column:1/-1">Results for each strategy show here: savings kept in December 2030, the spread across runs, carbon kept, overrides and fixes.</div></div>
+      <div class="panel lab-tablep">
+        <div class="lab-empty" id="lab-empty">Results for each combination show here: savings kept at the end of the run, the spread across runs, CO₂e saved, kept in year 1 and year 4, overrides, alerts and fixes.</div>
+        <div class="blist" id="lab-table" hidden>
+          <table>
+            <thead><tr><th>tracking</th><th>Consult</th><th class="n">Kept</th><th>8 in 10 runs</th><th class="n">t/yr</th><th class="n">Year 1</th><th class="n">Year 4</th><th class="n">Overrides</th><th class="n">Alerts</th><th class="n">Fixes</th></tr></thead>
+            <tbody id="lab-rows"></tbody>
+          </table>
+        </div>
+      </div>
     </div>
   </section>
 
-  <section class="sec wrap-wide" id="buildings" aria-labelledby="bld-h">
+  <section class="sec wrap-wide" id="data" aria-labelledby="data-h">
     <div class="sec-head">
       <div>
-        <div class="eyebrow leaf">Building list</div>
-        <h2 class="h2" id="bld-h">Try your own buildings.</h2>
-        <p>Up to twelve buildings, placed on the map in rows of four. Each needs a floor area, a re-tune month and an energy factor (1.00 is a typical building, higher uses more). A building is never re-tuned before January 2025, so it always has a year of meter data for its baseline.</p>
+        <div class="eyebrow leaf">Data files</div>
+        <h2 class="h2" id="data-h">Buildings, weather and measured rates.</h2>
+        <p>The web version reads the same files as the NetLogo model, from this site's folder: <code>buildings.csv</code>, <code>weather.csv</code> and <code>measured-rates.csv</code>. Edit the list below or load your own files to try them here; nothing is uploaded.</p>
       </div>
+    </div>
+    <div class="panel data-status">
+      <div><span>buildings.csv</span><b id="d-b">–</b></div>
+      <div><span>weather.csv</span><b id="d-w">–</b><button class="b small" id="w-load" type="button">Load weather.csv</button></div>
+      <div><span>measured-rates.csv</span><b id="d-r">–</b><button class="b small" id="r-load" type="button">Load measured-rates.csv</button></div>
+      <p class="hint" id="d-scale"></p>
     </div>
     <div class="panel editor">
       <table>
-        <thead><tr><th>#</th><th>Name</th><th>Floor area (m²)</th><th>Re-tune month</th><th>Energy factor</th><th><span class="sr">Remove</span></th></tr></thead>
+        <thead><tr><th>#</th><th>name</th><th>area_m2</th><th>retune_month</th><th>energy_factor</th><th>pilot</th><th>gas_m3_per_year</th><th>elec_kwh_per_year</th><th><span class="sr">Remove</span></th></tr></thead>
         <tbody id="ed-rows"></tbody>
       </table>
       <div class="editor-foot">
         <div class="runbtns">
           <button class="b small" id="ed-add" type="button">Add building</button>
-          <button class="b small" id="ed-reset" type="button">Use the example list</button>
+          <button class="b small" id="ed-reset" type="button">Reset to buildings.csv</button>
           <button class="b small" id="ed-import" type="button">Import CSV</button>
-          <button class="b small" id="ed-export" type="button">Export CSV</button>
-          <input type="file" id="ed-file" accept=".csv,text/csv,text/plain" hidden>
+          <button class="b small" id="ed-export" type="button">Save as buildings.csv</button>
+          <input type="file" id="file-pick" accept=".csv,text/csv,text/plain" hidden>
         </div>
         <div class="runbtns"><span class="msg" id="ed-msg" role="status"></span><button class="b go" id="ed-apply" type="button">Apply and set up</button></div>
       </div>
+    </div>
+    <div class="downloads">
+      <a class="dl-card" data-file href="UTM_Savings_Tracker.nlogox" download hidden><b>NetLogo model</b><span>UTM_Savings_Tracker.nlogox · NetLogo 7</span></a>
+      <a class="dl-card" data-file href="Re-tuning_Savings_Tracker_v2.xlsx" download hidden><b>Excel tracker</b><span>Re-tuning_Savings_Tracker_v2.xlsx</span></a>
+      <a class="dl-card" data-file href="buildings.csv" download hidden><b>buildings.csv</b><span>Example list, to be confirmed with Facilities</span></a>
+      <a class="dl-card" data-file href="weather_TEMPLATE.csv" download hidden><b>weather_TEMPLATE.csv</b><span>Fill in and rename to weather.csv</span></a>
+      <a class="dl-card" data-file href="measured-rates.csv" download hidden><b>measured-rates.csv</b><span>Drift and override rates from the tracker</span></a>
     </div>
   </section>
 
@@ -518,7 +623,6 @@
         <div class="eyebrow leaf">Guide</div>
         <h2 class="h2" id="guide-h">How the model works.</h2>
       </div>
-      <a class="btn" id="nlogo-dl" href="Savings_Tracker.nlogo" download hidden><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3v9.5M6.2 9 10 12.8 13.8 9" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/><path d="M4 14.5v1.2A1.3 1.3 0 0 0 5.3 17h9.4a1.3 1.3 0 0 0 1.3-1.3v-1.2" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/></svg>Download the NetLogo model</a>
     </div>
     <div class="guide-grid">
       <nav class="panel toc" id="toc" aria-label="Guide sections" hidden></nav>
@@ -534,8 +638,8 @@
 
 <footer>
   <div class="wrap-wide" style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 24px">
-    <span>Model and guide by <b>Nicolas Vargas Gonzalez</b> (witheringtodeath_) · Web version coded with Claude (Anthropic)</span>
-    <span>An independent student project, not an official University of Toronto tool.</span>
+    <span>Model and guide by <b>Nicolas Vargas Gonzalez</b> (witheringtodeath_) · Lawson Climate Institute, Campus as a Living Lab · Web version coded with Claude (Anthropic)</span>
+    <span>A student project. Building data are placeholders until confirmed with Facilities.</span>
   </div>
 </footer>
 <div class="toast" id="toast" role="status"></div>

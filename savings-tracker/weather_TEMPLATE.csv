@@ -1,0 +1,4 @@
+# To use real weather, fill this in and rename it weather.csv (same folder as the model).
+# Monthly heating and cooling degree-days, base 18 C, from ECCC historical daily data, Toronto Pearson.
+# Months not listed use the approximate normals built into the model.
+month,HDD,CDD

@@ -4,7 +4,7 @@ Projects by witheringtodeath_.
 
 - **Song CSI**: a Mac app that finds the beat, the key and every chord in a song, writes out tabs for guitar, bass, piano and drums, and splits it into every instrument so you can play along. See `song-csi/`.
 - **MScSM Co-op Radar**: a board of paid sustainability internships and co-ops in the GTA and remote in Canada, for the May–August 2027 work term. See `coop-radar/`.
-- **Savings Tracker** (Making UTM's Building Upgrades Last): an agent-based model of how campus buildings keep, or lose, their energy savings after re-tuning, ported from NetLogo to run in the browser. See `savings-tracker/`. Model and guide by Nicolas Vargas Gonzalez; web version coded with Claude (Anthropic).
+- **UTM Building Savings Tracker**: do the energy savings from re-tuning UTM's 12 buildings persist? The NetLogo model, ported to run in the browser, with the Excel tracker and data files to download. See `savings-tracker/`. Model and guide by Nicolas Vargas Gonzalez (Lawson Climate Institute, Campus as a Living Lab); web version coded with Claude (Anthropic).
 
 Song CSI is an independent project and isn't affiliated with CBS or the CSI television series.
 
@@ -32,7 +32,7 @@ The Download buttons work out the repository from the address. If you publish un
 
 - **New Song CSI version:** create a new release and attach the new `Song-CSI-mac-arm64.zip`. Also update the version line in `song-csi/index.html`.
 - **New Co-op Radar list:** replace `coop-radar/index.html` with a new snapshot of the board.
-- **Savings Tracker guide:** the page reads the guide from the Info tab of `savings-tracker/Savings_Tracker.nlogo`. Upload your model file there; edit the Info tab in NetLogo and upload it again to update the guide.
+- **Savings Tracker:** the page reads its guide from the Info tab of `savings-tracker/UTM_Savings_Tracker.nlogox`, and reads `buildings.csv`, `weather.csv` and `measured-rates.csv` from the same folder, like the NetLogo model. To update, upload the new files to `savings-tracker/`.
 
 ### If a Mac says the app is damaged
 

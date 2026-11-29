@@ -1,24 +1,25 @@
 /*!
- * Savings Tracker: Making UTM's Building Upgrades Last
+ * UTM Building Savings Tracker: do the energy savings from re-tuning UTM's 12 buildings persist?
  * ------------------------------------------------------------------
- * Model and guide: Nicolas Vargas Gonzalez (witheringtodeath_), MScSM,
- * University of Toronto Mississauga.
+ * Model and guide: Nicolas Vargas Gonzalez (witheringtodeath_), MScSM, Institute for
+ * Management & Innovation, University of Toronto Mississauga. Lawson Climate Institute,
+ * Campus as a Living Lab.
  * Web version coded with Claude (Anthropic).
  *
- * The interface: campus map, controls, monitors, plots, strategy lab, building
- * list editor, and the guide, which is read word for word from the Info tab of
- * Savings_Tracker.nlogo when that file sits next to this page.
- * The model itself lives in model.js.
+ * The interface: campus map, controls, monitors, plots, log, scenario lab, data files and
+ * the guide, which is read word for word from the Info tab of UTM_Savings_Tracker.nlogox.
+ * Like the NetLogo model, it reads buildings.csv, weather.csv and measured-rates.csv when
+ * they sit next to this page. The model itself lives in model.js.
  */
 (function () {
   'use strict';
   var S = window.SavingsModel;
-  var END = S.END_TICK, W0 = S.WORLD;
+  var W0 = S.WORLD;
   var $ = function (id) { return document.getElementById(id); };
   var reduceMotion = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
   var COL = { waiting: '#5b6378', good: '#0aac23', warning: '#fbb315', critical: '#dc3c3d',
     s1: '#338ced', s2: '#e76624', s3: '#00a888', s4: '#d28e05', red: '#eb6263', truck: '#034694', ink: '#eef0f8', muted: '#7a839b', line: '#222838' };
-  var STATUS_TEXT = { waiting: 'Waiting', good: 'Holding', warning: 'Slipping', critical: 'Mostly lost', fixing: 'Being fixed' };
+  var STATUS_TEXT = { waiting: 'Not re-tuned yet', good: 'Holding', warning: 'Slipping', critical: 'Mostly lost', fixing: 'Being fixed' };
 
   function store(k, v) { try { if (v === undefined) return localStorage.getItem(k); if (v === null) localStorage.removeItem(k); else localStorage.setItem(k, v); } catch (e) { return null; } }
   function clamp(v, a, b) { return Math.max(a, Math.min(b, v)); }
@@ -27,32 +28,43 @@
   function pct(v, d) { return v == null || !isFinite(v) ? '–' : (v * 100).toFixed(d || 0) + '%'; }
   function esc(s) { return String(s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
   function randomSeed() { return (Math.random() * 1e9) >>> 0; }
-  function toast(msg) { var t = $('toast'); t.textContent = msg; t.classList.add('on'); clearTimeout(toast.h); toast.h = setTimeout(function () { t.classList.remove('on'); }, 1800); }
+  function toast(msg) { var t = $('toast'); t.textContent = msg; t.classList.add('on'); clearTimeout(toast.h); toast.h = setTimeout(function () { t.classList.remove('on'); }, 2000); }
+  function retuneText(b) { return b.retuneTick >= 1000000 ? 'no date' : S.monthLabel(b.retuneTick); }
+  function download(name, text) {
+    var a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([text], { type: 'text/csv' })); a.download = name;
+    document.body.appendChild(a); a.click(); setTimeout(function () { URL.revokeObjectURL(a.href); a.remove(); }, 800);
+  }
 
-  // ---- settings ----------------------------------------------------------
+  // ---- settings, named as on the NetLogo interface ------------------------------------
   var SLIDERS = [
-    { key: 'alertLevel', name: 'alert-level', min: 30, max: 90, step: 5, fmt: function (v) { return v + '%'; }, hint: 'Crew goes out below this share of the target.', more: 'With monitoring on, a crew goes out when measured savings over the last 3 months fall below this share of the target.' },
-    { key: 'responseTime', name: 'response-time', min: 1, max: 12, step: 1, fmt: function (v) { return v + (v === 1 ? ' month' : ' months'); }, hint: 'From the alert until the fix is done.', more: 'Months from the alert until the fix is done and the saving is back to target.' },
-    { key: 'expectedSaving', name: 'expected-saving', min: 5, max: 30, step: 1, fmt: function (v) { return v + '%'; }, hint: 'Each building gets 70 to 130% of it.', more: 'What a re-tune is expected to save. Each building gets 70 to 130% of it. Applies to buildings re-tuned after you change it.' },
-    { key: 'driftRate', name: 'drift-rate', min: 0, max: 2, step: 0.1, fmt: function (v) { return v.toFixed(1) + '%/month'; }, hint: 'Saving lost to drift, every month.', more: 'Share of the saving lost to settings drifting, every month.' },
-    { key: 'overrideRate', name: 'override-rate', min: 0, max: 15, step: 0.5, fmt: function (v) { return v.toFixed(1) + '%'; }, hint: 'Override chance in a cold month.', more: 'Chance of an override in a cold month (600 HDD) at a 16% saving. Harsher weather and bigger savings make overrides more likely.' }
+    { key: 'alertLevel', grp: 'g-tracker', name: 'alert-level', min: 30, max: 90, step: 5, fmt: function (v) { return v + '% of expected'; }, hint: 'A tracked building raises an alert below this.', more: 'If a tracked building\'s measured saving over the last three months falls below this share of what was expected, Facilities is alerted.' },
+    { key: 'responseTime', grp: 'g-tracker', name: 'response-time', min: 1, max: 12, step: 1, fmt: function (v) { return v + (v === 1 ? ' month' : ' months'); }, hint: 'From the alert until settings are restored.', more: 'Months from the tracker alert until Facilities restores the re-tuned settings.' },
+    { key: 'expectedSaving', grp: 'g-retune', name: 'expected-saving', min: 5, max: 30, step: 1, fmt: function (v) { return v + '%'; }, hint: 'Each building gets 70 to 130% of it.', more: 'What a re-tune is expected to save. Each building gets 70 to 130% of it, set when it is re-tuned.' },
+    { key: 'driftRate', grp: 'g-retune', name: 'drift-rate', min: 0, max: 2, step: 0.05, fmt: function (v) { return v.toFixed(2) + '%/month'; }, hint: 'Saving lost to drift, every month.', more: 'Savings shrink a little every month.' },
+    { key: 'overrideRate', grp: 'g-occ', name: 'override-rate', min: 0, max: 15, step: 0.5, fmt: function (v) { return v.toFixed(1) + '%'; }, hint: 'Override chance in a cold month at a 16% saving.', more: 'In cold or hot months, and when savings are deep, occupants may get a setting overridden. Each override removes 20% of the remaining saving.' },
+    { key: 'endYear', grp: 'g-data', name: 'end-year', min: 2030, max: 2040, step: 1, setup: true, fmt: function (v) { return String(v); }, hint: 'Press Setup after changing.', more: 'The run goes from January 2022 to December of this year.' }
+  ];
+  var SWITCHES = [
+    { key: 'consult', grp: 'g-occ', name: 'consult-occupants?', hint: 'Overrides 60% less likely.' },
+    { key: 'useMeasuredRates', grp: 'g-data', name: 'use-measured-rates?', setup: true, hint: 'Rates from measured-rates.csv. Setup after changing.' },
+    { key: 'scaleToUtm', grp: 'g-data', name: 'scale-to-utm-estimate?', setup: true, hint: '16% everywhere ≈ 250 t CO2e a year. Setup after changing.' }
   ];
   var params = Object.assign({}, S.DEFAULT_PARAMS);
-  var buildings = loadBuildings();
+  var data = { weather: null, rates: null };
+  var src = { buildings: 'the example list built into the model', weather: 'not found: approximate Pearson normals', rates: 'not found' };
+  var folderBuildings = null;      // buildings.csv next to this page
+  var buildings = null;            // the list in use
   var seedTyped = false;
 
-  function loadBuildings() {
-    var raw = store('st.buildings');
-    if (raw) { try { var b = JSON.parse(raw); if (Array.isArray(b) && b.length && validList(b).ok) return b; } catch (e) {} }
-    return S.DEFAULT_BUILDINGS.map(function (b) { return Object.assign({}, b); });
+  function baseList() { return (folderBuildings || S.DEFAULT_BUILDINGS).map(function (b) { return Object.assign({}, b); }); }
+  function sameList(a, b) {
+    return a.length === b.length && a.every(function (x, i) { var y = b[i]; return x.name === y.name && +x.area === +y.area && String(x.retune) === String(y.retune) && +x.factor === +y.factor && !!x.pilot === !!y.pilot && (+x.gas || 0) === (+y.gas || 0) && (+x.elec || 0) === (+y.elec || 0); });
   }
-  function isDefaultList(list) {
-    var d = S.DEFAULT_BUILDINGS;
-    return list.length === d.length && list.every(function (b, i) { return b.name === d[i].name && +b.area === d[i].area && b.retune === d[i].retune && +b.factor === d[i].factor; });
-  }
+  function savedList() { var raw = store('st2.buildings'); if (!raw) return null; try { var b = JSON.parse(raw); return Array.isArray(b) && b.length && validList(b).ok ? b : null; } catch (e) { return null; } }
 
   // settings and seed travel in the address, so a link reproduces a run
-  var HASH = { mon: 'monitoring', con: 'consult', al: 'alertLevel', rt: 'responseTime', es: 'expectedSaving', dr: 'driftRate', or: 'overrideRate' };
+  var HASH = { tr: 'tracking', con: 'consult', al: 'alertLevel', rt: 'responseTime', es: 'expectedSaving', dr: 'driftRate', or: 'overrideRate', mr: 'useMeasuredRates', sc: 'scaleToUtm', ey: 'endYear' };
+  var hashList = null;
   function readHash() {
     var h = location.hash.replace(/^#/, ''), out = {};
     if (!h || h.indexOf('=') < 0) return null;
@@ -60,27 +72,29 @@
     Object.keys(HASH).forEach(function (k) {
       if (!(k in out)) return;
       var key = HASH[k];
-      if (key === 'monitoring' || key === 'consult') params[key] = out[k] === '1';
+      if (key === 'tracking') { var ti = +out[k]; if (S.TRACKING[ti]) params.tracking = S.TRACKING[ti]; }
+      else if (typeof S.DEFAULT_PARAMS[key] === 'boolean') params[key] = out[k] === '1';
       else { var sd = SLIDERS.filter(function (s) { return s.key === key; })[0], v = parseFloat(out[k]); if (sd && isFinite(v)) params[key] = clamp(v, sd.min, sd.max); }
     });
     if (out.b) {
-      var list = out.b.split(';').map(function (r) { var f = r.split(','); return { name: f[0], area: +f[1], retune: f[2], factor: +f[3] }; });
-      if (validList(list).ok) buildings = list;
+      var list = out.b.split(';').map(function (r) { var f = r.split(','); return { name: f[0], area: +f[1], retune: f[2], factor: +f[3], pilot: f[4] === '1', gas: +f[5] || 0, elec: +f[6] || 0 }; });
+      if (validList(list).ok) hashList = list;
     }
     if (out.s && /^\d+$/.test(out.s)) { seedTyped = true; return +out.s >>> 0; }
     return null;
   }
   function linkFor(seed) {
     var parts = ['s=' + seed];
-    Object.keys(HASH).forEach(function (k) { var v = params[HASH[k]]; parts.push(k + '=' + (typeof v === 'boolean' ? (v ? 1 : 0) : v)); });
-    if (!isDefaultList(buildings)) parts.push('b=' + encodeURIComponent(buildings.map(function (b) { return [b.name.replace(/[,;]/g, ' '), b.area, b.retune, b.factor].join(','); }).join(';')));
+    Object.keys(HASH).forEach(function (k) { var v = params[HASH[k]]; parts.push(k + '=' + (k === 'tr' ? S.TRACKING.indexOf(v) : typeof v === 'boolean' ? (v ? 1 : 0) : v)); });
+    if (!sameList(buildings, baseList())) parts.push('b=' + encodeURIComponent(buildings.map(function (b) { return [String(b.name).replace(/[,;]/g, ' '), b.area, b.retune, b.factor, b.pilot ? 1 : 0, b.gas || 0, b.elec || 0].join(','); }).join(';')));
     return location.href.split('#')[0] + '#' + parts.join('&');
   }
 
-  // ---- model ---------------------------------------------------------------
-  var model = null, playing = false, speed = 3, acc = 0, uiDirty = true;
-  var focus = 0;
+  // ---- model ----------------------------------------------------------------------------
+  var model = null, playing = false, speed = 6, acc = 0, uiDirty = true, focus = 0, logShown = 0;
+  function xDomain() { return [S.START_YEAR, (model ? model.endYear : params.endYear) + 1]; }
 
+  function newModel(seed) { var m = new S.Model(buildings, params, seed, data); m.params = params; return m; } // sliders act live, as in NetLogo
   function setup(seed) {
     pause();
     if (seed == null) {
@@ -88,17 +102,17 @@
       seed = seedTyped && isFinite(typed) ? typed >>> 0 : randomSeed();
     }
     $('seed').value = seed;
-    model = new S.Model(buildings, params, seed);
-    model.params = params;  // sliders and switches act live, as in NetLogo
+    model = newModel(seed);
     focus = clamp(focus, 0, model.buildings.length - 1);
     view.reset();
     buildFocusSelect();
     buildTimelineMarks();
-    acc = 0;
-    uiDirty = true;
+    $('log').innerHTML = ''; logShown = 0;
+    acc = 0; uiDirty = true;
+    renderDataStatus();
   }
   function stepOnce(silent) {
-    if (!model || model.ticks >= END) return false;
+    if (!model || model.ticks >= model.maxTicks) return false;
     model.step();
     if (!silent) view.onEvents(model.events);
     view.monthTick();
@@ -107,9 +121,8 @@
   }
   function stepN(n) { pause(); for (var i = 0; i < n; i++) if (!stepOnce(false)) break; }
   function play() {
-    if (!model) setup();
-    if (model.ticks >= END) setup();
-    playing = true; acc = 0.999; // first month happens straight away
+    if (!model || model.ticks >= model.maxTicks) setup();
+    playing = true; acc = 0.999;
     $('go').setAttribute('aria-pressed', 'true');
     $('go').querySelector('span').textContent = 'Pause';
     $('go-ico').innerHTML = '<path d="M4 2.8h3v10.4H4zM9 2.8h3v10.4H9z" fill="currentColor"/>';
@@ -118,20 +131,16 @@
     playing = false;
     var g = $('go');
     g.setAttribute('aria-pressed', 'false');
-    g.querySelector('span').textContent = model && model.ticks >= END ? 'Run again' : 'Go';
+    g.querySelector('span').textContent = model && model.ticks >= model.maxTicks ? 'Run again' : 'Go';
     $('go-ico').innerHTML = '<path d="M4.5 2.8v10.4L13 8z" fill="currentColor"/>';
   }
-  // jump to a month: forward runs ahead, back replays from January 2024 with the same seed
+  // jump to a month: forward runs ahead, back replays from January 2022 with the same seed
   function seekTo(t) {
-    t = clamp(Math.round(t), 0, END);
     if (!model) setup();
+    t = clamp(Math.round(t), 0, model.maxTicks);
     if (t === model.ticks) return;
     pause();
-    if (t < model.ticks) {
-      var seed = model.seed;
-      model = new S.Model(buildings, params, seed); model.params = params;
-      view.reset(true);
-    }
+    if (t < model.ticks) { model = newModel(model.seed); view.reset(true); $('log').innerHTML = ''; logShown = 0; }
     while (model.ticks < t) stepOnce(true);
     view.syncFromModel();
     uiDirty = true;
@@ -353,10 +362,12 @@
         if (b.fixing) { ctx.setLineDash([s * 0.8, s * 0.5]); ctx.lineDashOffset = -time * s * 3; ctx.strokeStyle = '#5aa2ff'; }
         rr(x0 + 0.5, y0 + 0.5, bw - 1, bh - 1, rad); ctx.stroke();
         ctx.restore();
-        // focus brackets
+        // blue outline: covered by the tracker
+        if (b.tracked) { ctx.save(); ctx.shadowColor = 'rgba(90,180,255,.8)'; ctx.shadowBlur = s; ctx.strokeStyle = '#5ab4ff'; ctx.lineWidth = 2; rr(x0 - s * 0.35, y0 - s * 0.35, bw + s * 0.7, bh + s * 0.7, rad + 3); ctx.stroke(); ctx.restore(); }
+        // focus brackets (yellow, as in NetLogo)
         if (i === focus) {
-          var p = s * 0.7, L = Math.max(6, s * 1.6), X1 = x0 - p, Y1 = y0 - p, X2 = x0 + bw + p, Y2 = y0 + bh + p;
-          ctx.strokeStyle = '#ffffff'; ctx.lineWidth = 2; ctx.lineCap = 'round'; ctx.beginPath();
+          var p = s * 0.95, L = Math.max(6, s * 1.6), X1 = x0 - p, Y1 = y0 - p, X2 = x0 + bw + p, Y2 = y0 + bh + p;
+          ctx.strokeStyle = '#ffd640'; ctx.lineWidth = 2.2; ctx.lineCap = 'round'; ctx.beginPath();
           ctx.moveTo(X1, Y1 + L); ctx.lineTo(X1, Y1); ctx.lineTo(X1 + L, Y1);
           ctx.moveTo(X2 - L, Y1); ctx.lineTo(X2, Y1); ctx.lineTo(X2, Y1 + L);
           ctx.moveTo(X2, Y2 - L); ctx.lineTo(X2, Y2); ctx.lineTo(X2 - L, Y2);
@@ -365,7 +376,7 @@
         }
         // repair progress ring
         if (b.fixing && b.fixTotal) {
-          var pr = 1 - b.timer / b.fixTotal, rx = x0 + bw, ry = y0, R = Math.max(5, s * 0.9);
+          var pr = 1 - b.fixTimer / b.fixTotal, rx = x0 + bw, ry = y0, R = Math.max(5, s * 0.9);
           ctx.fillStyle = '#07080f'; ctx.beginPath(); ctx.arc(rx, ry, R + 2, 0, Math.PI * 2); ctx.fill();
           ctx.strokeStyle = 'rgba(255,255,255,.15)'; ctx.lineWidth = 2; ctx.beginPath(); ctx.arc(rx, ry, R, 0, Math.PI * 2); ctx.stroke();
           ctx.strokeStyle = '#5aa2ff'; ctx.beginPath(); ctx.arc(rx, ry, R, -Math.PI / 2, -Math.PI / 2 + Math.PI * 2 * Math.max(0.04, pr)); ctx.stroke();
@@ -404,10 +415,10 @@
           return;
         }
         ctx.font = '650 ' + fs + 'px -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif';
-        var nw = ctx.measureText(b.name).width + 12, nh = fs + 6, ny = y0 - fs * 0.85;
+        var nw = ctx.measureText(b.name + (b.pilot ? '*' : '')).width + 12, nh = fs + 6, ny = y0 - fs * 0.85;
         ctx.fillStyle = 'rgba(7,9,16,.62)'; rr(cxp - nw / 2, ny - nh / 2, nw, nh, 6); ctx.fill();
-        ctx.fillStyle = '#eef0f8'; ctx.fillText(b.name, cxp, ny + 0.5);
-        var tag = b.retuned ? (b.recent.length ? Math.round(100 * S.mean(b.recent)) + '%' : 'new') : S.monthLabel(b.retuneTick);
+        ctx.fillStyle = '#eef0f8'; ctx.fillText(b.name + (b.pilot ? '*' : ''), cxp, ny + 0.5);
+        var tag = b.retuned ? (b.recent.length ? Math.round(100 * S.mean(b.recent)) + '%' : 'new') : retuneText(b);
         ctx.font = '600 ' + (fs - 1) + 'px "Geist Mono", ui-monospace, monospace';
         var tw = ctx.measureText(tag).width + 12, th = fs + 6;
         ctx.fillStyle = b.retuned ? 'rgba(7,8,15,.72)' : 'rgba(7,8,15,.5)'; rr(cxp - tw / 2, cyp - th / 2, tw, th, th / 2); ctx.fill();
@@ -456,10 +467,10 @@
     function showTip(i, ev) {
       if (i < 0) { tip.classList.remove('on'); return; }
       var b = model.buildings[i], st = b.fixing ? 'fixing' : model.status(b), c = COL[st === 'fixing' ? 's1' : st];
-      tip.innerHTML = '<h4><span class="num">' + (i + 1) + '</span>' + esc(b.name) + '</h4><dl>' +
+      tip.innerHTML = '<h4><span class="num">' + (i + 1) + '</span>' + esc(b.name) + (b.pilot ? ' <small class="muted">pilot</small>' : '') + '</h4><dl>' +
         '<dt>Status</dt><dd style="color:' + c + '">' + STATUS_TEXT[st] + '</dd>' +
         (b.retuned ? '<dt>Saving now</dt><dd>' + pct(b.saving, 1) + '</dd><dt>Target</dt><dd>' + pct(b.target, 1) + '</dd><dt>Measured, 3 months</dt><dd>' + (b.recent.length ? pct(S.mean(b.recent)) : '–') + '</dd>'
-          : '<dt>Re-tune</dt><dd>' + S.monthLabel(b.retuneTick) + '</dd>') +
+          : '<dt>Re-tune</dt><dd>' + retuneText(b) + '</dd>') + '<dt>Tracker</dt><dd>' + (b.tracked ? 'tracked' : 'not tracked') + '</dd>' +
         '<dt>Overrides</dt><dd>' + b.overrides + '</dd><dt>Fixes</dt><dd>' + b.fixes + '</dd></dl>';
       var r = box.getBoundingClientRect(), x = ev.clientX - r.left, y = ev.clientY - r.top;
       tip.classList.add('on');
@@ -475,7 +486,6 @@
 
     return { reset: reset, syncFromModel: syncFromModel, onEvents: onEvents, monthTick: monthTick, update: update, draw: draw, invalidate: function () { needs = true; }, refreshTip: function () { if (hover >= 0) needs = true; } };
   })();
-
   // ---- charts ----------------------------------------------------------------
   function niceStep(span, n) { var raw = span / n, p = Math.pow(10, Math.floor(Math.log10(raw))), f = raw / p; return (f <= 1 ? 1 : f <= 2 ? 2 : f <= 2.5 ? 2.5 : f <= 5 ? 5 : 10) * p; }
   function LineChart(el, cfg) {
@@ -486,7 +496,7 @@
       var w = el.clientWidth, h = el.clientHeight;
       if (!w || !h) return;
       var ml = 40, mr = cfg.endLabels ? 44 : 12, mt = 8, mb = 22, iw = w - ml - mr, ih = h - mt - mb;
-      var x0 = 2024, x1 = 2031, ys = [];
+      var dom = xDomain(), x0 = dom[0], x1 = dom[1], ys = [];
       data.series.forEach(function (s) { s.points.forEach(function (p) { if (p.y != null && isFinite(p.y)) ys.push(p.y); }); });
       (data.refs || []).forEach(function (r) { ys.push(r.y); });
       var lo = cfg.yMin != null ? Math.min(cfg.yMin, ys.length ? Math.min.apply(null, ys) : cfg.yMin) : Math.min.apply(null, ys.concat([0]));
@@ -500,8 +510,8 @@
       for (var v = lo; v <= hi + step / 2; v += step) o.push('<line x1="' + ml + '" x2="' + (ml + iw) + '" y1="' + Y(v).toFixed(1) + '" y2="' + Y(v).toFixed(1) + '"/>');
       o.push('</g><g class="ax">');
       for (var v2 = lo; v2 <= hi + step / 2; v2 += step) o.push('<text x="' + (ml - 8) + '" y="' + (Y(v2) + 3.5).toFixed(1) + '" text-anchor="end">' + (cfg.yFmt ? cfg.yFmt(v2) : v2) + '</text>');
-      var narrow = iw < 300;
-      for (var yr = 2024; yr <= 2031; yr++) o.push('<text x="' + X(yr).toFixed(1) + '" y="' + (h - 5) + '" text-anchor="middle">' + (narrow ? "'" + String(yr).slice(2) : yr) + '</text>');
+      var per = iw / (x1 - x0), every = per >= 44 ? 1 : per >= 22 ? 2 : per >= 12 ? 4 : 5, short = per < 34 * every;
+      for (var yr = x0; yr <= x1; yr++) if ((yr - x0) % every === 0) o.push('<text x="' + X(yr).toFixed(1) + '" y="' + (h - 5) + '" text-anchor="middle">' + (short ? "'" + String(yr).slice(2) : yr) + '</text>');
       o.push('</g>');
       (data.bands || []).forEach(function (b) { o.push('<rect x="' + X(b.x0).toFixed(1) + '" y="' + mt + '" width="' + Math.max(2, X(b.x1) - X(b.x0)).toFixed(1) + '" height="' + ih + '" fill="' + b.color + '"/>'); });
       (data.markers || []).forEach(function (m) { o.push('<line x1="' + X(m.x).toFixed(1) + '" x2="' + X(m.x).toFixed(1) + '" y1="' + mt + '" y2="' + (mt + ih) + '" stroke="#7a839b" stroke-dasharray="2 3"/><text x="' + (X(m.x) + 5).toFixed(1) + '" y="' + (mt + 11) + '" fill="#b9c0d4" style="font:500 10.5px var(--mono)">' + esc(m.label) + '</text>'); });
@@ -545,7 +555,7 @@
         rows.push('<div><i class="key" style="background:' + s.color + '"></i><span>' + esc(s.name) + '</span><span>' + (cfg.tipFmt || cfg.yFmt || String)(p.y) + '</span></div>');
       });
       g.innerHTML = '<line x1="' + sc.X(snapX) + '" x2="' + sc.X(snapX) + '" y1="' + sc.mt + '" y2="' + (sc.mt + sc.ih) + '" stroke="#b9c0d4" stroke-opacity=".5"/>' + dots;
-      var t = Math.round((snapX - 2024) * 12);
+      var t = Math.round((snapX - S.START_YEAR) * 12);
       tip.innerHTML = '<b>' + S.monthLabel(t) + '</b>' + rows.join('') + (cfg.tipExtra ? cfg.tipExtra(t) : '');
       tip.classList.add('on');
       var pw = el.parentNode.clientWidth, tw = tip.offsetWidth, px = sc.X(snapX) + el.offsetLeft;
@@ -558,42 +568,55 @@
     return { render: render };
   }
 
-  var chKept = LineChart($('ch-kept'), { yMin: 0, yMinMax: 110, yFmt: function (v) { return Math.round(v) + '%'; }, tipFmt: function (v) { return v.toFixed(1) + '%'; }, endLabels: true });
-  var chEnergy = LineChart($('ch-energy'), { yMin: 0, yFmt: function (v) { return fmtInt(v); }, tipFmt: function (v) { return v.toFixed(1); } });
+  var pctFmt = function (v) { return Math.round(v) + '%'; }, pct1 = function (v) { return v.toFixed(1) + '%'; };
+  var chKept = LineChart($('ch-kept'), { yMin: 0, yMinMax: 110, yFmt: pctFmt, tipFmt: pct1, endLabels: true });
+  var chCo2 = LineChart($('ch-co2'), { yMin: 0, yMinMax: 260, yFmt: function (v) { return fmtInt(v); }, tipFmt: function (v) { return Math.round(v) + ' t'; }, endLabels: true });
   var chOF = LineChart($('ch-of'), { yMin: 0, yMinMax: 5, yFmt: function (v) { return fmtInt(v); }, endLabels: true });
-  var chLab = LineChart($('ch-lab'), { yMin: 0, yMinMax: 110, yFmt: function (v) { return Math.round(v) + '%'; }, tipFmt: function (v) { return v.toFixed(1) + '%'; }, endLabels: true });
+  var chGas = LineChart($('ch-gas'), { yMin: 0, yFmt: function (v) { return v < 10 ? v.toFixed(1) : fmtInt(v); }, tipFmt: function (v) { return v.toFixed(2); } });
+  var chEl = LineChart($('ch-el'), { yMin: 0, yFmt: function (v) { return fmtInt(v); }, tipFmt: function (v) { return v.toFixed(1); } });
+  var chLab = LineChart($('ch-lab'), { yMin: 0, yMinMax: 110, yFmt: pctFmt, tipFmt: pct1, endLabels: true });
 
-  // ---- monitors, plots and panels ---------------------------------------------
+  // ---- monitors, plots and panels ---------------------------------------------------------
+  function setText(id, v) { var e = $(id); if (e.textContent !== String(v)) e.textContent = v; }
   function renderUI() {
     if (!model) return;
-    var m = model, t = m.ticks, label = m.monthText();
-    $('tl-month').textContent = label; $('hud-month').textContent = label;
-    $('tl-sub').textContent = t >= END ? 'Finished · Setup for a new run' : t === 0 ? 'Month 0 of ' + END + ' · press Go' : 'Month ' + t + ' of ' + END;
+    var m = model, t = m.ticks, END = m.maxTicks, label = m.dateLabel(), any = m.retunedCount() > 0, n = m.buildings.length;
+    setText('tl-month', label); setText('hud-month', label); setText('k-month', label);
+    setText('tl-sub', t >= END ? 'Finished · Setup for a new run' : t === 0 ? 'Month 0 of ' + END + ' · press Go' : 'Month ' + t + ' of ' + END);
     var h = m.history.length ? m.history[m.history.length - 1] : { hdd: m.hdd, cdd: m.cdd };
-    $('hud-hdd').textContent = Math.round(h.hdd); $('hud-cdd').textContent = Math.round(h.cdd);
+    setText('hud-hdd', Math.round(h.hdd)); setText('hud-cdd', Math.round(h.cdd));
     var mo = t === 0 ? 0 : (t - 1) % 12;
-    $('hud-season').textContent = ['Winter', 'Winter', 'Spring', 'Spring', 'Spring', 'Summer', 'Summer', 'Summer', 'Autumn', 'Autumn', 'Autumn', 'Winter'][mo];
-    $('k-done').innerHTML = m.done + '<small>of ' + m.buildings.length + '</small>';
-    $('k-done-bar').style.width = (100 * m.done / m.buildings.length) + '%';
-    $('k-kept').textContent = m.kept == null ? '–' : Math.round(m.kept) + '%';
-    $('k-kept-s').innerHTML = m.kept == null ? 'of expected, last 12 months' : statusIcon(m.kept >= 80 ? 'good' : m.kept >= 50 ? 'warning' : 'critical') + 'of expected, last 12 months';
-    $('k-co2').innerHTML = Math.round(m.tKept) + '<small>t CO₂e/yr</small>';
-    $('k-mwh').innerHTML = (m.delivered ? fmtInt(m.delivered / 1000) : '0') + '<small>MWh</small>';
-    $('k-ov').textContent = m.totalOverrides; $('k-fx').textContent = m.totalFixes;
-    $('k-fx-s').textContent = params.monitoring ? 'repairs finished' : 'monitoring is off';
+    setText('hud-season', ['Winter', 'Winter', 'Spring', 'Spring', 'Spring', 'Summer', 'Summer', 'Summer', 'Autumn', 'Autumn', 'Autumn', 'Winter'][mo]);
+    // monitors, as on the NetLogo interface
+    $('k-kept').textContent = any ? S.prec(m.keptPct, 1) + '%' : '–';
+    $('k-kept-s').innerHTML = any && m.history.some(function (x) { return x.kept != null; }) ? statusIcon(m.keptPct >= 80 ? 'good' : m.keptPct >= 50 ? 'warning' : 'critical') + 'of expected, last 12 months' : 'of expected, last 12 months';
+    $('k-co2').innerHTML = (any ? Math.round(m.tKept) : '–') + '<small>t CO₂e/yr</small>';
+    setText('k-co2-s', any ? 'expected ' + Math.round(m.tExpected) + ' · UTM estimate 250' : 'UTM estimate: 250 t a year');
+    var y1 = m.keptYear1(), y4 = m.keptYear4();
+    $('k-y1').textContent = y1 == null ? '–' : y1 + '%'; $('k-y4').textContent = y4 == null ? '–' : y4 + '%';
+    $('k-done').innerHTML = m.retunedCount() + '<small>of ' + n + '</small>'; $('k-done-bar').style.width = (100 * m.retunedCount() / n) + '%';
+    $('k-trk').innerHTML = m.trackedCount() + '<small>of ' + n + '</small>';
+    setText('k-trk-s', t < m.trackingStart ? 'tracking starts Apr 2027' : params.tracking);
+    $('k-gate').innerHTML = m.gateCount() + '<small>of ' + m.retunedCount() + '</small>';
+    setText('k-ov', m.totalOverrides); setText('k-al', m.totalAlerts); setText('k-fx', m.totalFixes); setText('k-an', m.totalAnomalies);
     // timeline
     var f = 100 * t / END;
     $('tl-fill').style.width = f + '%'; $('tl-knob').style.left = f + '%';
-    $('tl').setAttribute('aria-valuenow', t); $('tl').setAttribute('aria-valuetext', label);
+    $('tl').setAttribute('aria-valuemax', END); $('tl').setAttribute('aria-valuenow', t); $('tl').setAttribute('aria-valuetext', label);
     Array.prototype.forEach.call($('tl-marks').children, function (el, i) { var b = m.buildings[i]; if (b) el.classList.toggle('on', b.retuned); });
     // plots
     var H = m.history;
     chKept.render({ series: [{ name: 'Measured', color: COL.s1, points: H.map(function (p) { return { x: p.x, y: p.kept }; }) }], refs: [{ y: 100 }] });
+    chCo2.render({ series: [
+      { name: 'Measured', color: COL.s3, points: H.map(function (p) { return { x: p.x, y: p.tKept }; }) },
+      { name: 'Expected', color: COL.muted, dash: '5 4', width: 1.6, points: H.map(function (p) { return { x: p.x, y: p.tExpected }; }) }], refs: [{ y: 250, color: COL.s2 }] });
     chOF.render({ series: [
       { name: 'Overrides', color: COL.red, step: true, points: H.map(function (p) { return { x: p.x, y: p.overrides }; }) },
+      { name: 'Alerts', color: COL.s2, step: true, points: H.map(function (p) { return { x: p.x, y: p.alerts }; }) },
       { name: 'Fixes', color: COL.s1, step: true, points: H.map(function (p) { return { x: p.x, y: p.fixes }; }) }] });
     renderFocus();
     renderList();
+    renderLog();
     $('go').querySelector('span').textContent = playing ? 'Pause' : (t >= END ? 'Run again' : 'Go');
   }
   function statusIcon(st) {
@@ -602,106 +625,113 @@
     if (st === 'warning') return '<svg class="st-ico" viewBox="0 0 16 16"><path d="M8 1.5 15 14H1z" fill="' + c + '"/><path d="M8 6v3.6M8 11.6v.1" stroke="#07080f" stroke-width="1.8" stroke-linecap="round"/></svg>';
     return '<svg class="st-ico" viewBox="0 0 16 16"><circle cx="8" cy="8" r="7" fill="' + c + '"/><path d="M5.5 5.5l5 5M10.5 5.5l-5 5" stroke="#07080f" stroke-width="1.8" stroke-linecap="round"/></svg>';
   }
+  function eqHtml(f, ok, unit, driver) {
+    if (!f) return '<span class="muted">fitted at re-tuning</span>';
+    return '<code>' + fmtInt(f.a) + ' + ' + S.prec(f.b, 1) + ' × ' + driver + '</code><span class="eq-meta">R² ' + S.prec(f.r2, 2) + ' · CV(RMSE) ' + S.prec(f.cv, 1) + '% · ' + f.n + ' months ·</span> <span class="gate ' + (ok ? 'ok' : 'bad') + '">' + (ok ? 'passes' : 'FAILS the gate') + '</span>';
+  }
   function renderFocus() {
     var b = model.buildings[focus]; if (!b) return;
     var st = b.fixing ? 'fixing' : model.status(b), c = st === 'fixing' ? '#5aa2ff' : COL[st];
-    $('f-name').textContent = b.name;
-    $('focus').value = String(focus);
-    var pill = $('f-status'); pill.style.setProperty('--c', c); pill.querySelector('span').textContent = model.focusStatus(b);
-    $('f-saving').textContent = b.retuned ? pct(b.saving, 1) : '–';
-    $('f-target').textContent = b.retuned ? pct(b.target, 1) : '–';
+    setText('f-name', b.name + (b.pilot ? ' (pilot)' : ''));
+    if ($('focus').value !== String(focus)) $('focus').value = String(focus);
+    var pill = $('f-status'); pill.style.setProperty('--c', c); setText('f-status-t', model.focusStatus(b));
+    setText('f-saving', b.retuned ? pct(b.saving, 1) : '–'); setText('f-target', b.retuned ? pct(b.target, 1) : '–');
     var range = Math.max(params.expectedSaving * 1.3, 1) / 100;
     var gi = $('f-gauge'); gi.style.width = (b.retuned ? clamp(b.saving / range, 0, 1) * 100 : 0) + '%'; gi.style.setProperty('--c', c);
     $('f-gauge-t').style.left = (b.retuned ? clamp(b.target / range, 0, 1) * 100 : 0) + '%'; $('f-gauge-t').style.opacity = b.retuned ? 1 : 0;
-    $('f-area').textContent = fmtInt(b.area) + ' m²';
-    $('f-factor').textContent = b.factor.toFixed(2);
-    $('f-retune').textContent = S.monthLabel(b.retuneTick);
-    $('f-measured').textContent = b.recent.length ? pct(S.mean(b.recent)) : '–';
-    $('f-ov').textContent = b.overrides; $('f-fx').textContent = b.fixes;
-    if (b.retuned) {
-      $('f-eq').textContent = 'E = ' + fmtInt(b.baseA) + ' + ' + b.baseB.toFixed(1) + ' × DD   kWh/month';
-      $('f-eq-s').textContent = b.fit ? 'Fitted on ' + b.fit.n + ' months before re-tuning · R² ' + b.fit.r2.toFixed(3) + ' · CV(RMSE) ' + (b.fit.cvrmse * 100).toFixed(1) + '%. Savings = baseline − actual.'
-        : 'Engineering estimate: fewer than 6 months of meter data.';
-    } else {
-      $('f-eq').textContent = 'Baseline: fitted when the building is re-tuned';
-      $('f-eq-s').textContent = 'IPMVP Option C: monthly use against degree-days, fitted on the ' + b.histDD.length + ' month' + (b.histDD.length === 1 ? '' : 's') + ' of meter data so far.';
-    }
-    // energy plot
-    $('ch-energy-sub').textContent = b.name + (b.retuned ? ' · re-tuned ' + S.monthLabel(b.retuneTick) : ' · re-tune ' + S.monthLabel(b.retuneTick));
-    var act = [], fit = [], base = [], bands = [], open = null;
+    setText('f-area', fmtInt(b.area) + ' m²'); setText('f-factor', b.factor.toFixed(2)); setText('f-retune', retuneText(b));
+    setText('f-trk', b.tracked ? 'yes' : 'no'); setText('f-y1', b.keptM12 == null ? '–' : S.prec(b.keptM12, 1) + '%'); setText('f-y4', b.keptM48 == null ? '–' : S.prec(b.keptM48, 1) + '%');
+    $('f-gas-eq').innerHTML = eqHtml(b.gas, b.gasOk, 'm³', 'HDD');
+    $('f-el-eq').innerHTML = eqHtml(b.el, b.elOk, 'kWh', 'CDD');
+    // focus plots: actual against the baseline, as in NetLogo
+    var gas = [], gasB = [], el = [], elB = [], bands = [], open = null;
     b.series.forEach(function (p) {
       var x = S.START_YEAR + p.t / 12;
-      act.push({ x: x, y: p.actual / 1000 });
-      if (b.retuned) {
-        if (p.pred == null) fit.push({ x: x, y: (b.baseA + b.baseB * p.dd) / 1000 });
-        else { if (!base.length && fit.length) base.push(fit[fit.length - 1]); base.push({ x: x, y: p.pred / 1000 }); }
-      }
+      gas.push({ x: x, y: p.gas / 1000 }); el.push({ x: x, y: p.elec / 1000 });
+      gasB.push({ x: x, y: p.gasPred > 0 ? p.gasPred / 1000 : null }); elB.push({ x: x, y: p.elecPred > 0 ? p.elecPred / 1000 : null });
     });
-    b.log.forEach(function (e) {
+    b.marks.forEach(function (e) {
       var x = S.START_YEAR + e.t / 12;
       if (e.type === 'alert') open = x;
       if (e.type === 'fixed' && open != null) { bands.push({ x0: open, x1: x, color: 'rgba(51,140,237,.16)' }); open = null; }
     });
     if (open != null) bands.push({ x0: open, x1: S.START_YEAR + (model.ticks - 1) / 12, color: 'rgba(51,140,237,.16)' });
-    chEnergy.render({
-      series: [
-        { name: 'Baseline (fit period)', color: COL.s2, dash: '4 4', width: 1.6, end: false, points: fit },
-        { name: 'Baseline', color: COL.s2, points: base },
-        { name: 'Actual', color: COL.s1, points: act }],
-      bands: bands,
-      markers: b.retuned ? [{ x: S.START_YEAR + b.retuneTick / 12, label: 're-tuned' }] : []
-    });
+    var mk = b.retuned ? [{ x: S.START_YEAR + b.retuneTick / 12, label: 're-tuned' }] : [];
+    chGas.render({ series: [{ name: 'Actual', color: COL.s1, points: gas }, { name: 'Baseline', color: COL.s2, points: gasB }], bands: bands, markers: mk });
+    chEl.render({ series: [{ name: 'Actual', color: COL.s1, points: el }, { name: 'Baseline', color: COL.s2, points: elB }], bands: bands, markers: mk });
   }
   function buildFocusSelect() {
     var sel = $('focus');
-    sel.innerHTML = model.buildings.map(function (b, i) { return '<option value="' + i + '">' + (i + 1) + ' · ' + esc(b.name) + '</option>'; }).join('');
+    sel.innerHTML = model.buildings.map(function (b, i) { return '<option value="' + i + '">' + (i + 1) + ' · ' + esc(b.name) + (b.pilot ? '*' : '') + '</option>'; }).join('');
     sel.value = String(focus);
   }
   function setFocus(i) { focus = clamp(i, 0, model.buildings.length - 1); view.invalidate(); uiDirty = true; }
   function renderList() {
-    var rows = model.buildings.map(function (b, i) {
+    $('blist').innerHTML = model.buildings.map(function (b, i) {
       var st = b.fixing ? 'fixing' : model.status(b), c = st === 'fixing' ? '#5aa2ff' : COL[st], r = b.retuned && b.target ? clamp(b.saving / b.target, 0, 1) : 0;
-      return '<tr data-i="' + i + '" class="' + (i === focus ? 'sel' : '') + '"><td><span class="num">' + (i + 1) + '</span>' + esc(b.name) + '</td><td class="mono">' + S.monthLabel(b.retuneTick) + '</td>' +
+      return '<tr data-i="' + i + '" class="' + (i === focus ? 'sel' : '') + '"><td><span class="num">' + (i + 1) + '</span>' + esc(b.name) + (b.pilot ? '<span class="pilot" title="Pilot building">pilot</span>' : '') + '</td><td class="mono">' + retuneText(b) + '</td>' +
         '<td><span class="st" style="--c:' + c + '"><i></i>' + STATUS_TEXT[st] + '</span>' + (b.retuned ? '<span class="bar-mini" style="--c:' + c + '" title="' + Math.round(r * 100) + '% of its saving left"><i style="width:' + (r * 100).toFixed(0) + '%"></i></span>' : '') + '</td>' +
-        '<td class="n">' + (b.recent.length ? pct(S.mean(b.recent)) : '–') + '</td><td class="n">' + b.overrides + '</td><td class="n">' + b.fixes + '</td></tr>';
-    });
-    $('blist').innerHTML = rows.join('');
+        '<td>' + (b.tracked ? '<span class="trk-dot" title="Covered by the tracker"></span>yes' : '<span class="muted">no</span>') + '</td>' +
+        '<td class="n">' + (b.recent.length ? pct(S.mean(b.recent)) : '–') + '</td><td class="n">' + b.overrides + '</td><td class="n">' + b.alerts + '</td><td class="n">' + b.fixes + '</td></tr>';
+    }).join('');
+  }
+  function renderLog() {
+    var L = model.log, box = $('log');
+    if (logShown > L.length) { box.innerHTML = ''; logShown = 0; }
+    if (logShown === L.length) return;
+    var frag = '';
+    for (var i = logShown; i < L.length; i++) {
+      var tx = L[i].text, cls = /tracker alert/.test(tx) ? 'al' : /overridden/.test(tx) ? 'ov' : /restored/.test(tx) ? 'fx' : /re-tuned/.test(tx) ? 'rt' : /anomaly/.test(tx) ? 'an' : '';
+      frag += '<div class="' + cls + '">' + esc(tx) + '</div>';
+    }
+    box.insertAdjacentHTML('beforeend', frag); logShown = L.length;
+    box.scrollTop = box.scrollHeight;
   }
   $('blist').addEventListener('click', function (ev) { var tr = ev.target.closest('tr[data-i]'); if (tr) setFocus(+tr.getAttribute('data-i')); });
   $('focus').addEventListener('change', function () { setFocus(+this.value); });
 
   function buildTimelineMarks() {
-    var yrs = '';
-    for (var y = 2024; y <= 2031; y++) { var p = 100 * (y - 2024) * 12 / END; yrs += '<i style="left:' + p + '%"></i>' + (y < 2031 ? '<span style="left:' + (p + 100 * 6 / END) + '%">' + y + '</span>' : ''); }
+    var END = model.maxTicks, y0 = S.START_YEAR, y1 = model.endYear + 1, yrs = '', every = (y1 - y0) > 12 ? 2 : 1;
+    for (var y = y0; y <= y1; y++) { var p = 100 * (y - y0) * 12 / END; yrs += '<i style="left:' + p + '%"></i>' + (y < y1 && (y - y0) % every === 0 ? '<span style="left:' + (p + 100 * 6 * every / END) + '%">' + y + '</span>' : ''); }
     $('tl-years').innerHTML = yrs;
-    $('tl-marks').innerHTML = model.buildings.map(function (b) { return '<b style="left:' + (100 * (b.retuneTick + 0.5) / END) + '%" title="' + esc(b.name) + ' re-tune, ' + S.monthLabel(b.retuneTick) + '"></b>'; }).join('');
+    $('tl-marks').innerHTML = model.buildings.map(function (b) { return b.retuneTick < END ? '<b style="left:' + (100 * (b.retuneTick + 0.5) / END) + '%" title="' + esc(b.name) + ' re-tune, ' + S.monthLabel(b.retuneTick) + '"></b>' : '<b hidden></b>'; }).join('') +
+      '<em style="left:' + (100 * model.trackingStart / END) + '%" title="Tracking starts, April 2027"></em>';
   }
   (function timelineInput() {
     var tl = $('tl'), drag = false;
-    function at(ev) { var r = tl.getBoundingClientRect(); return clamp((ev.clientX - r.left) / r.width, 0, 1) * END; }
+    function at(ev) { var r = tl.getBoundingClientRect(); return clamp((ev.clientX - r.left) / r.width, 0, 1) * model.maxTicks; }
     tl.addEventListener('pointerdown', function (ev) { drag = true; tl.setPointerCapture(ev.pointerId); seekTo(at(ev)); });
     tl.addEventListener('pointermove', function (ev) { if (drag) seekTo(at(ev)); });
     tl.addEventListener('pointerup', function () { drag = false; });
     tl.addEventListener('keydown', function (ev) {
       var t = model.ticks;
       if (ev.key === 'ArrowRight' || ev.key === 'ArrowUp') t += ev.shiftKey ? 12 : 1; else if (ev.key === 'ArrowLeft' || ev.key === 'ArrowDown') t -= ev.shiftKey ? 12 : 1;
-      else if (ev.key === 'Home') t = 0; else if (ev.key === 'End') t = END; else return;
+      else if (ev.key === 'Home') t = 0; else if (ev.key === 'End') t = model.maxTicks; else return;
       ev.preventDefault(); ev.stopPropagation(); seekTo(t);
     });
-    tl.title = 'Jump to a month. Going back replays the run from January 2024 with the same seed and the current settings.';
+    tl.title = 'Jump to a month. Going back replays the run from January 2022 with the same seed and the current settings.';
   })();
 
-  // ---- controls ----------------------------------------------------------------
-  (function buildSliders() {
-    var host = $('sliders');
+  // ---- controls -------------------------------------------------------------------------------
+  (function buildControls() {
+    $('tracking').innerHTML = S.TRACKING.map(function (t, i) { return '<label class="opt-row"><input type="radio" name="tracking" value="' + i + '"><span>' + t + '</span></label>'; }).join('');
+    $('tracking').addEventListener('change', function (ev) { params.tracking = S.TRACKING[+ev.target.value]; saveHash(); uiDirty = true; });
+    SWITCHES.forEach(function (d) {
+      var row = document.createElement('div'); row.className = 'sw-row';
+      row.innerHTML = '<b id="lbl-' + d.key + '">' + d.name + '</b><button class="switch" role="switch" aria-checked="false" aria-labelledby="lbl-' + d.key + '" id="sw-' + d.key + '"></button><small>' + d.hint + '</small>';
+      $(d.grp).appendChild(row);
+      row.querySelector('button').addEventListener('click', function () { params[d.key] = !params[d.key]; syncControls(); saveHash(); uiDirty = true; if (d.setup) toast('Press Setup to use this'); });
+    });
     SLIDERS.forEach(function (d) {
       var wrap = document.createElement('div'); wrap.className = 'sl'; wrap.title = d.more;
       wrap.innerHTML = '<div class="sl-top"><label for="sl-' + d.key + '">' + d.name + '</label><output id="out-' + d.key + '" for="sl-' + d.key + '"></output></div>' +
         '<input type="range" id="sl-' + d.key + '" min="' + d.min + '" max="' + d.max + '" step="' + d.step + '"><small>' + d.hint + '</small>';
-      host.appendChild(wrap);
+      $(d.grp).appendChild(wrap);
       var input = wrap.querySelector('input');
       input.addEventListener('input', function () { params[d.key] = parseFloat(input.value); syncControls(); saveHash(); uiDirty = true; });
+      if (d.setup) input.addEventListener('change', function () { toast('Press Setup to use the new end-year'); });
     });
+    var seedRow = $('seed-row'); $('g-data').appendChild(seedRow); $('g-data').appendChild($('run-extra'));
   })();
   function syncControls() {
     SLIDERS.forEach(function (d) {
@@ -710,12 +740,9 @@
       input.style.setProperty('--p', (100 * (v - d.min) / (d.max - d.min)) + '%');
       $('out-' + d.key).textContent = d.fmt(v);
     });
-    $('monitoring').setAttribute('aria-checked', params.monitoring ? 'true' : 'false');
-    $('consult').setAttribute('aria-checked', params.consult ? 'true' : 'false');
+    SWITCHES.forEach(function (d) { $('sw-' + d.key).setAttribute('aria-checked', params[d.key] ? 'true' : 'false'); });
+    var r = document.querySelector('#tracking input[value="' + S.TRACKING.indexOf(params.tracking) + '"]'); if (r) r.checked = true;
   }
-  ['monitoring', 'consult'].forEach(function (k) {
-    $(k).addEventListener('click', function () { params[k] = !params[k]; syncControls(); saveHash(); uiDirty = true; });
-  });
   $('defaults').addEventListener('click', function () { Object.assign(params, S.DEFAULT_PARAMS); syncControls(); saveHash(); uiDirty = true; toast('Settings back to the model defaults'); });
   function saveHash() { if (model) try { history.replaceState(null, '', linkFor(model.seed)); } catch (e) {} }
 
@@ -738,6 +765,12 @@
     if (navigator.clipboard) navigator.clipboard.writeText(url).then(function () { toast('Link copied: same seed and settings'); }, function () { toast('Copy the address bar to share this run'); });
     else toast('Copy the address bar to share this run');
   });
+  $('export').addEventListener('click', function () {
+    var ex = model.exportTracker();
+    download('model_tracker_output.csv', ex.output);
+    setTimeout(function () { download('model_baselines.csv', ex.baselines); }, 400);
+    model.logLine('Exported model_tracker_output.csv and model_baselines.csv.'); uiDirty = true;
+  });
   document.addEventListener('keydown', function (ev) {
     var tag = (ev.target.tagName || '').toLowerCase();
     if (ev.metaKey || ev.ctrlKey || ev.altKey || /input|select|textarea|button/.test(tag) || ev.target.isContentEditable) return;
@@ -746,131 +779,140 @@
     else if (ev.key === 'r' || ev.key === 'R') { setup(); saveHash(); }
   });
 
-  // ---- strategy lab --------------------------------------------------------------
-  var labN = 50;
-  $('lab-n').addEventListener('click', function (ev) {
-    var b = ev.target.closest('button'); if (!b) return;
-    labN = +b.getAttribute('data-v');
-    Array.prototype.forEach.call(this.children, function (x) { x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); });
-  });
+  // ---- scenario lab: the BehaviorSpace experiment "Tracking scenarios" -------------------------
+  var labN = 10, labRes = null, labConsult = false;
+  function segPick(el, cb) {
+    el.addEventListener('click', function (ev) {
+      var b = ev.target.closest('button'); if (!b) return;
+      Array.prototype.forEach.call(el.children, function (x) { x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); });
+      cb(b.getAttribute('data-v'));
+    });
+  }
+  segPick($('lab-n'), function (v) { labN = +v; });
+  segPick($('lab-con'), function (v) { labConsult = v === '1'; if (labRes) showLab(); });
   var LAB_COL = [COL.s1, COL.s2, COL.s3, COL.s4];
   $('lab-run').addEventListener('click', function () {
     var btn = this, ctrl = $('lab-ctrl');
-    btn.disabled = true; ctrl.classList.add('busy'); $('lab-prog').style.width = '0%';
+    btn.disabled = true; ctrl.classList.add('busy'); $('lab-prog').style.width = '30%';
     var base = model ? model.seed : randomSeed(), seeds = [];
     for (var i = 1; i <= labN; i++) seeds.push(S.mix(base, 1000 + i));
-    // a full lab run takes well under a second; let the button repaint first
     requestAnimationFrame(function () {
       setTimeout(function () {
-        var res = S.runStrategies(buildings, params, seeds);
+        labRes = S.runScenarios(buildings, params, seeds, data); labRes.base = base; labRes.endYear = params.endYear;
         $('lab-prog').style.width = '100%';
-        setTimeout(function () { showLab(res, base); btn.disabled = false; ctrl.classList.remove('busy'); }, 120);
+        setTimeout(function () { showLab(); btn.disabled = false; ctrl.classList.remove('busy'); }, 120);
       }, 30);
     });
   });
-  function showLab(res, base) {
-    $('lab-sub').textContent = res[0].runs + ' runs per strategy, seeds from run ' + base + ' · alert-level ' + params.alertLevel + '%, response-time ' + params.responseTime + ', expected-saving ' + params.expectedSaving + '%, drift-rate ' + params.driftRate.toFixed(1) + ', override-rate ' + params.overrideRate.toFixed(1);
-    $('lab-legend').innerHTML = res.map(function (r, i) { return '<span><i class="key" style="background:' + LAB_COL[i] + '"></i>' + r.name + '</span>'; }).join('') + '<span style="color:var(--muted)"><i class="key dash"></i>Target</span>';
-    chLab.render({ series: res.map(function (r, i) { return { name: r.name, color: LAB_COL[i], points: r.curve }; }), refs: [{ y: 100 }] });
+  function showLab() {
+    var res = labRes, P = params;
+    $('lab-sub').textContent = res[0].runs + ' runs of each combination, ' + S.START_YEAR + ' to ' + res.endYear + ' · alert-level ' + P.alertLevel + '%, response-time ' + P.responseTime + ', expected-saving ' + P.expectedSaving + '%, drift-rate ' + P.driftRate.toFixed(2) + ', override-rate ' + P.overrideRate.toFixed(1);
+    var shown = res.filter(function (r) { return r.consult === labConsult; });
+    $('lab-legend').innerHTML = shown.map(function (r, i) { return '<span><i class="key" style="background:' + LAB_COL[i] + '"></i>' + r.tracking + '</span>'; }).join('') + '<span style="color:var(--muted)"><i class="key dash"></i>Expected</span>';
+    chLab.render({ series: shown.map(function (r, i) { return { name: r.tracking, color: LAB_COL[i], points: r.curve }; }), refs: [{ y: 100 }] });
     var best = res.reduce(function (a, r) { return r.kept > a.kept ? r : a; }, res[0]);
-    var lo = 0, hi = Math.max(110, Math.ceil(Math.max.apply(null, res.map(function (r) { return r.max; })) / 10) * 10);
-    $('lab-cards').innerHTML = res.map(function (r, i) {
-      var L = function (v) { return (100 * (v - lo) / (hi - lo)).toFixed(1) + '%'; };
-      return '<div class="panel lab-card" style="--c:' + LAB_COL[i] + '"><h4>' + r.name + (r === best ? '<span class="best">Keeps most</span>' : '') + '</h4>' +
-        '<div class="lab-big">' + r.kept.toFixed(1) + '<small>% kept, Dec 2030</small></div>' +
-        '<div class="range" title="Middle 80% of runs: ' + r.p10.toFixed(0) + ' to ' + r.p90.toFixed(0) + '%"><div class="rail"></div><div class="span" style="left:' + L(r.p10) + ';width:calc(' + L(r.p90) + ' - ' + L(r.p10) + ')"></div><div class="m" style="left:' + L(r.kept) + '"></div></div>' +
-        '<div class="hint">8 in 10 runs keep between ' + r.p10.toFixed(0) + ' and ' + r.p90.toFixed(0) + '%</div>' +
-        '<div class="lab-stats"><div><b>' + r.tKept.toFixed(0) + '</b>t CO2e/yr kept</div><div><b>' + r.overrides.toFixed(1) + '</b>overrides</div><div><b>' + r.fixes.toFixed(1) + '</b>fixes</div></div></div>';
+    var hi = Math.max(110, Math.ceil(Math.max.apply(null, res.map(function (r) { return r.max; })) / 10) * 10), L = function (v) { return (100 * v / hi).toFixed(1) + '%'; };
+    var f1 = function (v) { return v == null ? '–' : v.toFixed(1); };
+    $('lab-rows').innerHTML = res.map(function (r) {
+      var ti = S.TRACKING.indexOf(r.tracking);
+      return '<tr class="' + (r === best ? 'best' : '') + '"><td><i class="key" style="background:' + LAB_COL[ti] + '"></i>' + r.tracking + '</td><td>' + (r.consult ? 'yes' : 'no') + '</td>' +
+        '<td class="n"><b>' + r.kept.toFixed(1) + '%</b></td><td><div class="range" style="--c:' + LAB_COL[ti] + '" title="8 in 10 runs: ' + r.p10.toFixed(0) + ' to ' + r.p90.toFixed(0) + '%"><div class="rail"></div><div class="span" style="left:' + L(r.p10) + ';width:calc(' + L(r.p90) + ' - ' + L(r.p10) + ')"></div><div class="m" style="left:' + L(r.kept) + '"></div></div></td>' +
+        '<td class="n">' + Math.round(r.tKept) + '</td><td class="n">' + f1(r.year1) + '</td><td class="n">' + f1(r.year4) + '</td><td class="n">' + f1(r.overrides) + '</td><td class="n">' + f1(r.alerts) + '</td><td class="n">' + f1(r.fixes) + '</td></tr>';
     }).join('');
+    $('lab-table').hidden = false; $('lab-empty').hidden = true;
   }
 
-  // ---- building list editor --------------------------------------------------------
-  var draft = buildings.map(function (b) { return Object.assign({}, b); });
+  // ---- data files: buildings.csv, weather.csv, measured-rates.csv --------------------------------
+  var draft = [];
   function validRow(b) {
     var e = {};
     if (!String(b.name || '').trim()) e.name = 1;
     if (!(+b.area > 0)) e.area = 1;
-    var pm = S.parseMonth(b.retune); if (!pm || pm.y < 2024 || pm.y > 2030) e.retune = 1;
+    if (String(b.retune || '').trim() && !S.parseMonth(b.retune)) e.retune = 1;
     if (!(+b.factor > 0)) e.factor = 1;
+    if (b.gas !== '' && b.gas != null && !(+b.gas >= 0)) e.gas = 1;
+    if (b.elec !== '' && b.elec != null && !(+b.elec >= 0)) e.elec = 1;
     return e;
   }
   function validList(list) {
     if (!list.length) return { ok: false, msg: 'Add at least one building.' };
-    if (list.length > 12) return { ok: false, msg: 'The map fits twelve buildings.' };
+    if (list.length > 12) return { ok: false, msg: 'The model uses up to 12 buildings.' };
     var bad = list.filter(function (b) { return Object.keys(validRow(b)).length; }).length;
-    return bad ? { ok: false, msg: bad + (bad === 1 ? ' row needs' : ' rows need') + ' fixing: a name, an area above 0, a month from 2024-01 to 2030-12, and a factor above 0.' } : { ok: true };
+    return bad ? { ok: false, msg: bad + (bad === 1 ? ' row needs' : ' rows need') + ' fixing: a name, an area and factor above 0, and a month as YYYY-MM (or blank for not scheduled).' } : { ok: true };
   }
+  function normMonth(s) { var p = S.parseMonth(s); return p ? p.y + '-' + String(p.m).padStart(2, '0') : String(s || '').trim(); }
   function renderEditor() {
     $('ed-rows').innerHTML = draft.map(function (b, i) {
-      var e = validRow(b);
-      return '<tr data-i="' + i + '"><td>' + (i + 1) + '</td>' +
-        '<td><input class="field' + (e.name ? ' bad' : '') + '" data-k="name" value="' + esc(b.name) + '" aria-label="Name"></td>' +
-        '<td><input class="field' + (e.area ? ' bad' : '') + '" data-k="area" inputmode="numeric" value="' + esc(b.area) + '" aria-label="Floor area in square metres"></td>' +
-        '<td><input class="field' + (e.retune ? ' bad' : '') + '" data-k="retune" type="month" min="2024-01" max="2030-12" value="' + esc(normMonth(b.retune)) + '" aria-label="Re-tune month"></td>' +
-        '<td><input class="field' + (e.factor ? ' bad' : '') + '" data-k="factor" inputmode="decimal" value="' + esc(b.factor) + '" aria-label="Energy factor"></td>' +
+      var e = validRow(b), cell = function (k, extra, label) { return '<td><input class="field' + (e[k] ? ' bad' : '') + '" data-k="' + k + '" ' + extra + ' value="' + esc(b[k] == null || (k === 'gas' || k === 'elec') && !+b[k] ? '' : b[k]) + '" aria-label="' + label + '"></td>'; };
+      return '<tr data-i="' + i + '"><td>' + (i + 1) + '</td>' + cell('name', '', 'Name') + cell('area', 'inputmode="numeric"', 'Floor area, m²') +
+        cell('retune', 'placeholder="YYYY-MM"', 'Re-tune month') + cell('factor', 'inputmode="decimal"', 'Energy factor') +
+        '<td class="c"><input type="checkbox" data-k="pilot"' + (b.pilot ? ' checked' : '') + ' aria-label="Pilot"></td>' +
+        cell('gas', 'inputmode="numeric" placeholder="estimate"', 'Gas, m³ a year') + cell('elec', 'inputmode="numeric" placeholder="estimate"', 'Electricity, kWh a year') +
         '<td><button class="x" data-del="' + i + '" type="button" aria-label="Remove ' + esc(b.name) + '"><svg width="14" height="14" viewBox="0 0 14 14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M3 3l8 8M11 3l-8 8"/></svg></button></td></tr>';
     }).join('');
     $('ed-add').disabled = draft.length >= 12;
+    edStatus();
+  }
+  function edStatus() {
     var v = validList(draft), msg = $('ed-msg');
     msg.className = 'msg' + (v.ok ? '' : ' bad');
-    msg.textContent = v.ok ? (sameList(draft, buildings) ? draft.length + ' buildings in the model' : 'Unsaved changes') : v.msg;
+    msg.textContent = v.ok ? (sameList(cleanList(draft), buildings) ? draft.length + ' buildings in the model' : 'Unsaved changes') : v.msg;
     $('ed-apply').disabled = !v.ok;
   }
-  function normMonth(s) { var p = S.parseMonth(s); return p ? p.y + '-' + String(p.m).padStart(2, '0') : String(s || ''); }
-  function sameList(a, b) { return a.length === b.length && a.every(function (x, i) { return x.name === b[i].name && +x.area === +b[i].area && normMonth(x.retune) === normMonth(b[i].retune) && +x.factor === +b[i].factor; }); }
+  function cleanList(list) { return list.map(function (b) { return { name: String(b.name).trim(), area: +b.area, retune: normMonth(b.retune), factor: +b.factor, pilot: !!b.pilot, gas: +b.gas || 0, elec: +b.elec || 0 }; }); }
   $('ed-rows').addEventListener('input', function (ev) {
     var inp = ev.target, tr = inp.closest('tr'); if (!tr || !inp.dataset.k) return;
     var i = +tr.getAttribute('data-i'), k = inp.dataset.k;
-    draft[i][k] = k === 'area' || k === 'factor' ? inp.value.replace(',', '.') : inp.value;
-    var e = validRow(draft[i]); inp.classList.toggle('bad', !!e[k]);
-    var v = validList(draft), msg = $('ed-msg');
-    msg.className = 'msg' + (v.ok ? '' : ' bad'); msg.textContent = v.ok ? (sameList(draft, buildings) ? draft.length + ' buildings in the model' : 'Unsaved changes') : v.msg;
-    $('ed-apply').disabled = !v.ok;
+    draft[i][k] = k === 'pilot' ? inp.checked : /area|factor|gas|elec/.test(k) ? inp.value.replace(',', '.') : inp.value;
+    if (k !== 'pilot') inp.classList.toggle('bad', !!validRow(draft[i])[k]);
+    edStatus();
   });
+  $('ed-rows').addEventListener('change', function (ev) { if (ev.target.type === 'checkbox') { var i = +ev.target.closest('tr').getAttribute('data-i'); draft[i].pilot = ev.target.checked; edStatus(); } });
   $('ed-rows').addEventListener('click', function (ev) { var b = ev.target.closest('[data-del]'); if (b) { draft.splice(+b.getAttribute('data-del'), 1); renderEditor(); } });
-  $('ed-add').addEventListener('click', function () { if (draft.length < 12) { draft.push({ name: 'New building', area: 8000, retune: '2029-09', factor: 1 }); renderEditor(); } });
-  $('ed-reset').addEventListener('click', function () { draft = S.DEFAULT_BUILDINGS.map(function (b) { return Object.assign({}, b); }); renderEditor(); });
+  $('ed-add').addEventListener('click', function () { if (draft.length < 12) { draft.push({ name: 'New building', area: 8000, retune: '2029-09', factor: 1, pilot: false, gas: '', elec: '' }); renderEditor(); } });
+  $('ed-reset').addEventListener('click', function () { draft = baseList(); renderEditor(); });
   $('ed-apply').addEventListener('click', function () {
-    var v = validList(draft); if (!v.ok) return;
-    buildings = draft.map(function (b) { return { name: String(b.name).trim(), area: +b.area, retune: normMonth(b.retune), factor: +b.factor }; });
-    draft = buildings.map(function (b) { return Object.assign({}, b); });
-    if (isDefaultList(buildings)) store('st.buildings', null); else store('st.buildings', JSON.stringify(buildings));
+    if (!validList(draft).ok) return;
+    buildings = cleanList(draft);
+    if (sameList(buildings, baseList())) store('st2.buildings', null); else store('st2.buildings', JSON.stringify(buildings));
+    src.buildings = sameList(buildings, baseList()) ? (folderBuildings ? 'buildings.csv on this site' : 'the example list built into the model') : 'your edited list (saved in this browser)';
     focus = 0; setup(); saveHash(); renderEditor();
     var msg = $('ed-msg'); msg.className = 'msg ok'; msg.textContent = 'Applied. The model is set up with ' + buildings.length + ' buildings.';
     $('model').scrollIntoView({ behavior: reduceMotion ? 'auto' : 'smooth', block: 'start' });
   });
-  $('ed-export').addEventListener('click', function () {
-    var csv = 'name,area_m2,retune_month,energy_factor\n' + draft.map(function (b) { return ['"' + String(b.name).replace(/"/g, '""') + '"', b.area, normMonth(b.retune), (+b.factor).toFixed(2)].join(','); }).join('\n') + '\n';
-    var a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([csv], { type: 'text/csv' })); a.download = 'savings-tracker-buildings.csv';
-    document.body.appendChild(a); a.click(); setTimeout(function () { URL.revokeObjectURL(a.href); a.remove(); }, 500);
+  $('ed-export').addEventListener('click', function () { download('buildings.csv', '# UTM re-tuning buildings, saved from the web version of the Savings Tracker.\n' + S.buildingsCsv(cleanList(draft))); });
+  function pickFile(cb) {
+    var inp = $('file-pick');
+    inp.onchange = function () { var f = inp.files && inp.files[0]; if (!f) return; var rd = new FileReader(); rd.onload = function () { cb(String(rd.result), f.name); }; rd.readAsText(f); inp.value = ''; };
+    inp.click();
+  }
+  $('ed-import').addEventListener('click', function () {
+    pickFile(function (text) {
+      var list = S.parseBuildings(text);
+      if (!list.length) { var m = $('ed-msg'); m.className = 'msg bad'; m.textContent = 'No buildings found. Columns: name, area_m2, retune_month, energy_factor, pilot, gas_m3_per_year, elec_kwh_per_year.'; return; }
+      draft = list; renderEditor();
+    });
   });
-  $('ed-import').addEventListener('click', function () { $('ed-file').click(); });
-  $('ed-file').addEventListener('change', function () {
-    var f = this.files && this.files[0]; if (!f) return;
-    var rd = new FileReader();
-    rd.onload = function () {
-      var rows = parseCSV(String(rd.result)).filter(function (r) { return r.length >= 4 && r.some(function (c) { return c.trim(); }); });
-      if (rows.length && !(parseFloat(rows[0][1]) > 0)) rows.shift(); // header
-      if (!rows.length) { var m = $('ed-msg'); m.className = 'msg bad'; m.textContent = 'No rows found. Use four columns: name, area, re-tune month (YYYY-MM), factor.'; return; }
-      draft = rows.slice(0, 12).map(function (r) { return { name: r[0].trim(), area: parseFloat(r[1]), retune: normMonth(r[2].trim()), factor: parseFloat(String(r[3]).replace(',', '.')) }; });
-      renderEditor();
-      if (rows.length > 12) { var m2 = $('ed-msg'); m2.className = 'msg bad'; m2.textContent = 'Kept the first 12 of ' + rows.length + ' rows.'; }
-    };
-    rd.readAsText(f); this.value = '';
+  $('w-load').addEventListener('click', function () {
+    pickFile(function (text, name) {
+      var w = S.parseWeather(text), n = Object.keys(w).length;
+      if (!n) { toast('No months found in ' + name); return; }
+      data.weather = w; src.weather = name + ' (' + n + ' months, loaded in this browser)'; setup(); saveHash(); toast('Weather loaded: ' + n + ' months');
+    });
   });
-  function parseCSV(text) {
-    var sep = text.indexOf('\t') >= 0 && text.indexOf(',') < 0 ? '\t' : text.split('\n')[0].indexOf(';') >= 0 && text.indexOf(',') < 0 ? ';' : ',';
-    var rows = [], row = [], cell = '', q = false;
-    for (var i = 0; i < text.length; i++) {
-      var c = text[i];
-      if (q) { if (c === '"') { if (text[i + 1] === '"') { cell += '"'; i++; } else q = false; } else cell += c; }
-      else if (c === '"') q = true;
-      else if (c === sep) { row.push(cell); cell = ''; }
-      else if (c === '\n' || c === '\r') { if (c === '\r' && text[i + 1] === '\n') i++; row.push(cell); rows.push(row); row = []; cell = ''; }
-      else cell += c;
-    }
-    if (cell || row.length) { row.push(cell); rows.push(row); }
-    return rows;
+  $('r-load').addEventListener('click', function () {
+    pickFile(function (text, name) {
+      var r = S.parseRates(text), n = Object.keys(r).length;
+      if (!n) { toast('No rates found in ' + name + '. Remove the # from a line to use it.'); return; }
+      data.rates = r; src.rates = name + ' (' + n + ' buildings, loaded in this browser)';
+      if (!params.useMeasuredRates) { params.useMeasuredRates = true; syncControls(); }
+      setup(); saveHash(); toast('Measured rates loaded for ' + n + ' buildings');
+    });
+  });
+  function renderDataStatus() {
+    setText('d-b', src.buildings); setText('d-w', src.weather);
+    setText('d-r', src.rates + (params.useMeasuredRates ? '' : ' · used only when use-measured-rates? is on'));
+    setText('d-scale', model && model.energyScale !== 1 ? 'Placeholder energy use is scaled by ' + S.prec(model.energyScale, 2) + ' so that a 16% saving in every building comes to about 250 t CO2e a year.' : 'Energy use is not scaled.');
   }
 
   // ---- the guide, read word for word from the model file ------------------------------
@@ -931,37 +973,64 @@
     }
     return out.join('\n');
   }
-  function loadGuide() {
+  function showGuide(info) {
     var body = $('guide-body');
-    fetch('Savings_Tracker.nlogo', { cache: 'no-cache' }).then(function (r) { if (!r.ok) throw new Error(r.status); return r.text(); }).then(function (text) {
-      var parts = text.split('@#$#@#$#@'), info = (parts[2] || '').trim();
-      if (!info) throw new Error('no info');
-      body.innerHTML = markdown(info);
-      $('nlogo-dl').hidden = false;
-      var heads = body.querySelectorAll('h1, h2'), toc = $('toc');
-      if (heads.length > 1) {
-        toc.innerHTML = Array.prototype.map.call(heads, function (h) { return '<a href="#' + h.id + '">' + esc(h.textContent) + '</a>'; }).join('');
-        toc.hidden = false;
-        if ('IntersectionObserver' in window) {
-          var links = toc.querySelectorAll('a'), io = new IntersectionObserver(function (es) {
-            es.forEach(function (e) { if (e.isIntersecting) Array.prototype.forEach.call(links, function (a) { a.classList.toggle('on', a.getAttribute('href') === '#' + e.target.id); }); });
-          }, { rootMargin: '-80px 0px -65% 0px' });
-          Array.prototype.forEach.call(heads, function (h) { io.observe(h); });
-        }
+    body.innerHTML = markdown(info);
+    var heads = body.querySelectorAll('h1, h2'), toc = $('toc');
+    if (heads.length > 1) {
+      toc.innerHTML = Array.prototype.map.call(heads, function (h) { return '<a href="#' + h.id + '">' + esc(h.textContent) + '</a>'; }).join('');
+      toc.hidden = false;
+      if ('IntersectionObserver' in window) {
+        var links = toc.querySelectorAll('a'), io = new IntersectionObserver(function (es) {
+          es.forEach(function (e) { if (e.isIntersecting) Array.prototype.forEach.call(links, function (a) { a.classList.toggle('on', a.getAttribute('href') === '#' + e.target.id); }); });
+        }, { rootMargin: '-80px 0px -65% 0px' });
+        Array.prototype.forEach.call(heads, function (h) { io.observe(h); });
       }
+    }
+  }
+  function getText(url) { return fetch(url, { cache: 'no-cache' }).then(function (r) { if (!r.ok) throw new Error(r.status); return r.text(); }); }
+  function loadGuide() {
+    getText('UTM_Savings_Tracker.nlogox').then(function (xml) {
+      var doc = new DOMParser().parseFromString(xml, 'application/xml'), info = doc.querySelector('info');
+      if (!info || !info.textContent.trim()) throw new Error('no info');
+      showGuide(info.textContent.trim());
     }).catch(function () {
-      body.innerHTML = '<div class="guide-missing"><b>The guide is read straight from the model file.</b><br>Put <code>Savings_Tracker.nlogo</code> in this page\'s folder (<code>savings-tracker/</code>) and its Info tab shows here, word for word, with a download button for the model.</div>';
+      return getText('Savings_Tracker.nlogo').then(function (text) {
+        var info = (text.split('@#$#@#$#@')[2] || '').trim(); if (!info) throw new Error('no info'); showGuide(info);
+      });
+    }).catch(function () {
+      $('guide-body').innerHTML = '<div class="guide-missing"><b>The guide is read straight from the model file.</b><br>Put <code>UTM_Savings_Tracker.nlogox</code> in this page\'s folder (<code>savings-tracker/</code>) and its Info tab shows here, word for word.</div>';
+    });
+    // downloads: show each file that is on the site
+    Array.prototype.forEach.call(document.querySelectorAll('[data-file]'), function (a) {
+      fetch(a.getAttribute('href'), { method: 'HEAD', cache: 'no-cache' }).then(function (r) { if (r.ok) a.hidden = false; }).catch(function () {});
+    });
+  }
+  function loadFolderData() {
+    var opt = function (u) { return getText(u).catch(function () { return null; }); };
+    Promise.all([opt('buildings.csv'), opt('weather.csv'), opt('measured-rates.csv')]).then(function (r) {
+      if (r[0]) { var list = S.parseBuildings(r[0]); if (list.length) folderBuildings = list; }
+      if (!hashList && !savedList()) { buildings = baseList(); src.buildings = folderBuildings ? 'buildings.csv on this site (' + buildings.length + ' buildings)' : src.buildings; }
+      if (r[1]) { var w = S.parseWeather(r[1]), nw = Object.keys(w).length; if (nw) { data.weather = w; src.weather = 'weather.csv on this site (' + nw + ' months, normals for the rest)'; } }
+      if (r[2]) { var rt = S.parseRates(r[2]), nr = Object.keys(rt).length; if (nr) { data.rates = rt; src.rates = 'measured-rates.csv on this site (' + nr + ' buildings)'; } else src.rates = 'measured-rates.csv on this site has no rates yet'; }
+      if (model && model.ticks === 0 && !playing) setup(model.seed);
+      draft = buildings.map(function (b) { return Object.assign({}, b); });
+      renderEditor(); renderDataStatus();
     });
   }
 
-  // ---- start ------------------------------------------------------------------------
+  // ---- start --------------------------------------------------------------------------------
   var startSeed = readHash();
-  var sp = +store('st.speed'); if ([1, 3, 8, 30].indexOf(sp) >= 0) { speed = sp; Array.prototype.forEach.call($('speed').children, function (x) { x.setAttribute('aria-pressed', +x.getAttribute('data-v') === sp ? 'true' : 'false'); }); }
+  var sp = +store('st.speed'); if ([2, 6, 12, 40].indexOf(sp) >= 0) { speed = sp; Array.prototype.forEach.call($('speed').children, function (x) { x.setAttribute('aria-pressed', +x.getAttribute('data-v') === sp ? 'true' : 'false'); }); }
+  var saved = savedList();
+  buildings = hashList || saved || baseList();
+  if (hashList) src.buildings = 'the list in this link'; else if (saved) src.buildings = 'your edited list (saved in this browser)';
   draft = buildings.map(function (b) { return Object.assign({}, b); });
   syncControls();
   setup(startSeed);
   renderEditor();
   loadGuide();
+  loadFolderData();
 
   var last = 0;
   function frame(ts) {
@@ -969,7 +1038,7 @@
     if (playing) {
       acc += dt * speed;
       var n = 0;
-      while (acc >= 1 && n < 6) { stepOnce(false); acc -= 1; n++; if (model.ticks >= END) { acc = 0; pause(); break; } }
+      while (acc >= 1 && n < 8) { stepOnce(false); acc -= 1; n++; if (model.ticks >= model.maxTicks) { acc = 0; pause(); break; } }
     }
     view.update(dt, acc);
     if (uiDirty) { uiDirty = false; renderUI(); }

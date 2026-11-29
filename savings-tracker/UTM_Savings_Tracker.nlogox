@@ -1,0 +1,1168 @@
+<?xml version="1.0" encoding="utf-8"?>
+<model version="NetLogo 7.0.4" snapToGrid="true">
+  <code><![CDATA[;; ==================================================================
+;;  UTM BUILDING SAVINGS TRACKER
+;;  Do the energy savings from re-tuning UTM's 12 buildings persist?
+;;
+;;  Nicolas Vargas Gonzalez, MScSM, Institute for Management &
+;;  Innovation, University of Toronto Mississauga
+;;  Lawson Climate Institute, Campus as a Living Lab
+;; ==================================================================
+;;
+;;  One tick = one month, from January 2022 (as in the Excel tracker, which
+;;  leaves out the COVID years 2020-2021) to December of end-year.
+;;  Before a building is re-tuned, its metered gas and electricity
+;;  build a weather-adjusted baseline (IPMVP Option C), fitted the same
+;;  way as the Excel tracker: gas against heating degree-days and
+;;  electricity against cooling degree-days, with INTERCEPT, SLOPE and
+;;  RSQ. A baseline must pass the accuracy check (ASHRAE Guideline 14)
+;;  before the building can be tracked. After re-tuning, savings drift
+;;  and drop when occupants get settings overridden. Facilities can
+;;  only act on buildings the tracker covers.
+
+breed [ bldgs bldg ]
+breed [ people person ]
+breed [ trucks truck ]
+breed [ tags tag ]
+
+globals [
+  hdd cdd                   ; this month's heating / cooling degree-days (base 18 C)
+  year-swing                ; some years are colder or milder than others
+  weather-data              ; one entry per month: [hdd cdd] from weather.csv, or false
+  weather-source
+  rates-source
+  ef-gas                    ; kg CO2e per m3 of natural gas
+  energy-scale              ; placeholder energy scaled to UTM's 250 t estimate (1 = not scaled)
+  max-ticks
+  tracking-start            ; April 2027: baselines pass the gate and monthly tracking starts
+  all-start                 ; January 2028: tracker extended to every re-tuned building
+  total-overrides
+  total-alerts
+  total-fixes
+  total-anomalies
+  kept-pct                  ; % of expected CO2e savings delivered over the last 12 months
+  t-kept                    ; t CO2e a year being saved (measured), all re-tuned buildings
+  t-expected                ; t CO2e a year expected from the same buildings
+  date-tag
+  initialized?
+]
+
+bldgs-own [
+  idx bname area efactor pilot?
+  gas-annual elec-annual        ; optional annual totals from buildings.csv (0 = estimate from area)
+  g0 g1 e0 e1                   ; true use: gas = g0 + g1 * HDD (m3), electricity = e0 + e1 * CDD (kWh)
+  my-drift my-override          ; measured rates from measured-rates.csv (-1 = use the slider)
+  retune-tick retuned? target saving
+  b-hdd b-cdd b-gas b-elec      ; baseline-period months
+  gas-a gas-b gas-r2 gas-cv gas-n gas-ok?
+  el-a el-b el-r2 el-cv el-n el-ok?
+  pred-co2 act-co2 exp-co2      ; reporting months, kg CO2e: baseline, actual, expected saving
+  recent                        ; last 3 measured savings (fractions)
+  kept-m12 kept-m48             ; % of expected kept in months 1-12 and 37-48 after re-tuning (false = not yet)
+  last-gas last-gas-pred last-elec last-elec-pred
+  tracked? fixing? fix-timer
+  overrides-here fixes-here
+  override-now? fix-now?
+  records                       ; one row per month for the CSV export
+  cx cy hw hh
+  foot edge                     ; footprint patches and their outline
+  name-tag
+]
+
+people-own [ home-b mood-timer ]
+trucks-own [ job ]
+patches-own [ road? ]
+
+;; ------------------------------------------------------------------
+;;  SETUP
+;; ------------------------------------------------------------------
+
+to startup
+  setup
+end
+
+to setup
+  clear-all
+  set initialized? true
+  set ef-gas 1.93
+  set max-ticks (end-year - start-year + 1) * 12
+  set tracking-start month-number "2027-04"
+  set all-start month-number "2028-01"
+  draw-campus
+  load-weather
+  load-buildings
+  set-energy-coefficients
+  load-measured-rates
+  place-buildings
+  make-banner
+  plant-trees
+  reset-ticks
+  set year-swing 1
+  set-weather
+  update-campus-numbers
+  update-visuals
+  setup-plot-ranges
+  log-line (word "Setup: " count bldgs " buildings (" count bldgs with [ pilot? ] " pilot). Weather: "
+                 weather-source ". Rates: " rates-source ".")
+  if energy-scale != 1 [
+    log-line (word "Placeholder energy use scaled by " precision energy-scale 2
+                   " so that a 16% saving in every building comes to about 250 t CO2e a year.")
+  ]
+end
+
+to draw-campus
+  ask patches [
+    let g random 7
+    set road? false
+    set pcolor (list (48 + g) (94 + g) (60 + g))             ; lawn
+    if pycor >= 21 [ set pcolor [30 40 58] ]                 ; banner
+    if pycor < 21 and (abs pxcor = 20 or pxcor = 0 or pycor = 6 or pycor = -8) [
+      set road? true
+      set pcolor [88 92 98]                                  ; campus roads
+    ]
+    if pycor < 21 and (pxcor = 0 or pycor = -8) [ set pcolor [98 102 108] ]
+  ]
+end
+
+to make-banner
+  create-tags 1 [
+    set shape "blank" set size 0.1 setxy -18 22.5
+    set label "UTM  |  BUILDING SAVINGS TRACKER" set label-color [200 210 225]
+  ]
+  create-tags 1 [
+    set shape "blank" set size 0.1 setxy 36 22.5
+    set label-color white
+    set date-tag self
+  ]
+end
+
+;; weather.csv (optional): month (YYYY-MM), HDD, CDD, e.g. from ECCC daily data for Toronto Pearson
+to load-weather
+  set weather-data n-values max-ticks [ false ]
+  set weather-source "approximate Pearson normals"
+  if file-exists? "weather.csv" [
+    let n 0
+    file-open "weather.csv"
+    while [ not file-at-end? ] [
+      let line clean file-read-line
+      let f map [ x -> clean x ] split-csv line
+      if length line > 0 and first line != "#" and length f >= 3 and length item 0 f >= 6 and numeric? item 0 f and numeric? item 1 f and numeric? item 2 f [
+        let t month-number item 0 f
+        if t >= 0 and t < max-ticks [
+          set weather-data replace-item t weather-data (list read-number item 1 f read-number item 2 f)
+          set n n + 1
+        ]
+      ]
+    ]
+    file-close
+    if n > 0 [ set weather-source (word "weather.csv (" n " months, normals for the rest)") ]
+  ]
+end
+
+;; buildings.csv: name, area_m2, retune_month (YYYY-MM), energy_factor,
+;; pilot (yes/no), gas_m3_per_year, elec_kwh_per_year (the last three optional)
+to load-buildings
+  let rows []
+  ifelse file-exists? "buildings.csv" [
+    file-open "buildings.csv"
+    while [ not file-at-end? ] [
+      let line clean file-read-line
+      if length line > 0 and first line != "#" [
+        let f map [ x -> clean x ] split-csv line
+        if length f >= 4 and numeric? item 1 f [ set rows lput f rows ]
+      ]
+    ]
+    file-close
+  ] [
+    set rows default-buildings
+  ]
+  if length rows > 12 [ set rows sublist rows 0 12 ]
+  let i 0
+  foreach rows [ f ->
+    create-bldgs 1 [
+      set idx i + 1
+      set bname item 0 f
+      set area read-number item 1 f
+      set retune-tick ifelse-value (valid-month? item 2 f) [ month-index item 2 f ] [ 1000000 ]   ; blank = not scheduled
+      set efactor read-number item 3 f
+      set pilot? (length f >= 5) and (member? item 4 f [ "yes" "Yes" "YES" "y" "Y" "pilot" "Pilot" "true" "TRUE" "1" ])
+      set gas-annual ifelse-value (length f >= 6) [ read-number item 5 f ] [ 0 ]
+      set elec-annual ifelse-value (length f >= 7) [ read-number item 6 f ] [ 0 ]
+      set hidden? true
+    ]
+    set i i + 1
+  ]
+  ;; if no pilot is marked, the first two buildings to be re-tuned are the pilots
+  if not any? bldgs with [ pilot? ] [
+    ask min-n-of (min list 2 count bldgs) bldgs [ retune-tick ] [ set pilot? true ]
+  ]
+end
+
+;; Example list, used only if buildings.csv is missing
+to-report default-buildings
+  report [
+    [ "Maanjiwe"       "20500" "2026-03" "1.00" "yes" ]
+    [ "IB"             "13000" "2026-06" "0.90" "yes" ]
+    [ "Deerfield"      "10440" "2026-09" "1.00" "no" ]
+    [ "Library"        "10080" "2027-01" "0.85" "no" ]
+    [ "Innovation"     "6300"  "2027-04" "0.95" "no" ]
+    [ "Kaneff"         "3000"  "2027-07" "1.10" "no" ]
+    [ "RAWC"           "6780"  "2027-10" "1.30" "no" ]
+    [ "Health Sci"     "5960"  "2028-01" "1.20" "no" ]
+    [ "Davis"          "20000" "2028-04" "1.15" "no" ]
+    [ "CCT"            "9000"  "2028-08" "1.00" "no" ]
+    [ "HMALC"          "10000" "2029-01" "0.90" "no" ]
+    [ "Oscar Peterson" "8000"  "2029-06" "0.80" "no" ]
+  ]
+end
+
+;; Placeholder intensities per m2 before scaling: gas 0.15 m3/month + 0.0028 m3 per HDD
+;; (about 12 m3/m2 a year), electricity 9 kWh/month + 0.035 kWh per CDD (about 120 kWh/m2 a year).
+;; With these, gas is about three quarters of the buildings' emissions.
+to set-energy-coefficients
+  let ah sum hdd-normals
+  let ac sum cdd-normals
+  ask bldgs [
+    ifelse gas-annual > 0
+      [ let k gas-annual / (12 * 0.15 + 0.0028 * ah)  set g0 0.15 * k  set g1 0.0028 * k ]
+      [ set g0 area * efactor * 0.15  set g1 area * efactor * 0.0028 ]
+    ifelse elec-annual > 0
+      [ let k elec-annual / (12 * 9 + 0.035 * ac)  set e0 9 * k  set e1 0.035 * k ]
+      [ set e0 area * efactor * 9  set e1 area * efactor * 0.035 ]
+  ]
+  set energy-scale 1
+  ;; buildings without meter totals take the average intensity of those with them
+  let real-gas bldgs with [ gas-annual > 0 and area * efactor > 0 ]
+  if any? real-gas [
+    let rg mean [ gas-annual / (area * efactor * (12 * 0.15 + 0.0028 * ah)) ] of real-gas
+    ask bldgs with [ gas-annual <= 0 ] [ set g0 g0 * rg  set g1 g1 * rg ]
+  ]
+  let real-el bldgs with [ elec-annual > 0 and area * efactor > 0 ]
+  if any? real-el [
+    let re mean [ elec-annual / (area * efactor * (12 * 9 + 0.035 * ac)) ] of real-el
+    ask bldgs with [ elec-annual <= 0 ] [ set e0 e0 * re  set e1 e1 * re ]
+  ]
+  ;; until real meter totals are in buildings.csv, scale the placeholders to UTM's estimate
+  if scale-to-utm-estimate? and not any? bldgs with [ gas-annual > 0 or elec-annual > 0 ] [
+    let t-ref sum [ 0.16 * ((12 * g0 + g1 * ah) * ef-gas / 1000 + (12 * e0 + e1 * ac) * 73 / 1000000) ] of bldgs
+    if t-ref > 0 [
+      set energy-scale 250 / t-ref
+      ask bldgs [
+        set g0 g0 * energy-scale  set g1 g1 * energy-scale
+        set e0 e0 * energy-scale  set e1 e1 * energy-scale
+      ]
+    ]
+  ]
+end
+
+;; measured-rates.csv (optional): building, drift_pct_per_month, overrides_per_year
+;; Use the rates measured with the tracker (project months Sep-Oct 2027).
+to load-measured-rates
+  ask bldgs [ set my-drift -1 set my-override -1 ]
+  set rates-source "sliders"
+  if use-measured-rates? [
+    ifelse file-exists? "measured-rates.csv" [
+      let n 0
+      file-open "measured-rates.csv"
+      while [ not file-at-end? ] [
+        let line clean file-read-line
+        let f map [ x -> clean x ] split-csv line
+        if length line > 0 and first line != "#" and length f >= 2 and numeric? item 1 f [
+          let b one-of bldgs with [ bname = item 0 f ]
+          if b != nobody [
+            ask b [
+              set my-drift read-number item 1 f
+              if length f >= 3 and numeric? item 2 f [ set my-override overrides-to-rate read-number item 2 f ]
+            ]
+            set n n + 1
+          ]
+        ]
+      ]
+      file-close
+      set rates-source (word "measured-rates.csv for " n " buildings, sliders for the rest")
+    ] [
+      set rates-source "sliders (measured-rates.csv not found)"
+    ]
+  ]
+end
+
+;; overrides a year (normal weather, 16% saving) -> the override-rate used below
+to-report overrides-to-rate [ per-year ]
+  let wl sum (map [ [ h c ] -> h / 600 + c / 100 ] hdd-normals cdd-normals)
+  report 100 * per-year / wl
+end
+
+to place-buildings
+  let xs [ -30 -10 10 30 ]
+  let ys [ 14 -1 -16 ]
+  ask bldgs [
+    set cx item ((idx - 1) mod 4) xs
+    set cy item floor ((idx - 1) / 4) ys
+    set hw max list 3 min list 7 round (sqrt area / 20)
+    set hh max list 2 round (hw * 0.6)
+    setxy cx cy
+    set foot patches with [ abs (pxcor - [cx] of myself) <= [hw] of myself and
+                            abs (pycor - [cy] of myself) <= [hh] of myself ]
+    set edge foot with [ abs (pxcor - [cx] of myself) = [hw] of myself or
+                         abs (pycor - [cy] of myself) = [hh] of myself ]
+    set retuned? false
+    set target 0 set saving 0
+    set b-hdd [] set b-cdd [] set b-gas [] set b-elec []
+    set pred-co2 [] set act-co2 [] set exp-co2 [] set recent [] set records []
+    set gas-ok? false set el-ok? false
+    set kept-m12 false set kept-m48 false
+    set last-gas 0 set last-gas-pred 0 set last-elec 0 set last-elec-pred 0
+    set tracked? false set fixing? false set fix-timer 0
+    set overrides-here 0 set fixes-here 0
+    set override-now? false set fix-now? false
+    let me-b self
+    hatch-tags 1 [
+      set shape "blank" set size 0.1
+      setxy ([cx] of me-b + 0.5 + length [bname] of me-b / 3) ([cy] of me-b - [hh] of me-b - 2)
+      set hidden? false
+      set label [bname] of me-b set label-color [230 235 240]
+      ask me-b [ set name-tag myself ]
+    ]
+    hatch-people max list 2 min list 7 round (area / 3000) [
+      set home-b me-b
+      set hidden? false
+      set shape "person" set size 1.4 set color [235 238 242]
+      set mood-timer 0
+      setxy ([cx] of me-b + (random-float 2 - 1) * ([hw] of me-b - 1))
+            ([cy] of me-b + (random-float 2 - 1) * ([hh] of me-b - 1))
+    ]
+  ]
+end
+
+to plant-trees
+  let spots patches with [ pycor < 20 and pycor > -24 and abs pxcor < 40 and
+                           not any? (patch-set self neighbors) with [ road? ] and
+                           not any? bldgs with [ abs (xcor - [pxcor] of myself) <= hw + 3 and
+                                                 abs (ycor - [pycor] of myself) <= hh + 4 ] ]
+  ask n-of min list 40 count spots spots [
+    sprout 1 [
+      set breed tags
+      set shape "tree" set size 2 + random-float 1
+      set color one-of [ [34 110 60] [44 124 66] [30 96 54] ]
+    ]
+  ]
+end
+
+;; ------------------------------------------------------------------
+;;  GO
+;; ------------------------------------------------------------------
+
+to go
+  if initialized? != true [ setup ]
+  if ticks >= max-ticks [ stop ]
+  if ticks mod 12 = 0 [ set year-swing 1 + random-normal 0 0.08 ]
+  set-weather
+  ask bldgs [ run-month ]
+  update-campus-numbers
+  update-people
+  update-visuals
+  do-plots
+  tick
+  if ticks = max-ticks [ final-summary ]
+end
+
+to go-one-year
+  repeat 12 [ if ticks < max-ticks [ go ] ]
+end
+
+to set-weather
+  let w ifelse-value (ticks < length weather-data) [ item ticks weather-data ] [ false ]
+  ifelse is-list? w [
+    set hdd item 0 w
+    set cdd item 1 w
+  ] [
+    let m ticks mod 12
+    set hdd max list 0 (item m hdd-normals * year-swing * (1 + random-normal 0 0.06))
+    set cdd max list 0 (item m cdd-normals * (2 - year-swing) * (1 + random-normal 0 0.10))
+  ]
+end
+
+;; Approximate monthly degree-day normals, Toronto Pearson, base 18 C
+to-report hdd-normals
+  report [ 680 600 520 330 160 40 5 10 80 260 410 590 ]
+end
+
+to-report cdd-normals
+  report [ 0 0 0 0 10 60 130 110 30 0 0 0 ]
+end
+
+;; Ontario grid, average g CO2e/kWh: 2025-2027 as in the project, held outside that range
+to-report grid-factor [ y ]
+  if y <= 2025 [ report 38 ]
+  if y = 2026 [ report 59 ]
+  report 73
+end
+
+to run-month
+  let gf grid-factor (start-year + floor (ticks / 12))
+  set override-now? false
+  set fix-now? false
+  if not retuned? and ticks = retune-tick [ start-retune ]
+  let reporting? retuned? and ticks > retune-tick
+  if reporting? [
+    set saving saving * (1 - drift-in-use / 100)
+    occupant-pressure
+  ]
+  ;; metered use this month (the re-tuning month itself gets half the saving)
+  let s ifelse-value reporting? [ saving ] [ ifelse-value retuned? [ saving / 2 ] [ 0 ] ]
+  set last-gas (g0 + g1 * hdd) * (1 - s) * (1 + random-normal 0 0.04)
+  set last-elec (e0 + e1 * cdd) * (1 - s) * (1 + random-normal 0 0.04)
+  ;; a known one-off (meter fault, event, shutdown): kept on record, left out of the analysis
+  let anomaly? random-float 1 < 0.005
+  if anomaly? [
+    let k ifelse-value (random 2 = 0) [ 1.3 + random-float 0.3 ] [ 0.4 + random-float 0.3 ]
+    ifelse random 2 = 0 [ set last-gas last-gas * k ] [ set last-elec last-elec * k ]
+    set total-anomalies total-anomalies + 1
+    log-line (word date-now "  " bname ": known anomaly, month excluded and documented")
+  ]
+  let period "Baseline"
+  let pred 0
+  let act 0
+  set last-gas-pred 0
+  set last-elec-pred 0
+  ifelse not retuned? [
+    ifelse anomaly? [ set period "Excluded" ] [
+      set b-hdd lput hdd b-hdd
+      set b-cdd lput cdd b-cdd
+      set b-gas lput last-gas b-gas
+      set b-elec lput last-elec b-elec
+    ]
+  ] [
+    ifelse not reporting? [ set period "Re-tuning month" ] [
+      set last-gas-pred gas-a + gas-b * hdd
+      set last-elec-pred el-a + el-b * cdd
+      set pred last-gas-pred * ef-gas + last-elec-pred * gf / 1000
+      set act last-gas * ef-gas + last-elec * gf / 1000
+      ifelse anomaly? [ set period "Excluded" ] [
+        set period "After"
+        set pred-co2 lput pred pred-co2
+        set act-co2 lput act act-co2
+        set exp-co2 lput (target * pred) exp-co2
+        set recent lput ((pred - act) / pred) recent
+        if length recent > 3 [ set recent but-first recent ]
+      ]
+      check-windows
+      facilities-check
+    ]
+  ]
+  add-record period gf pred act anomaly?
+end
+
+to start-retune
+  set retuned? true
+  set target expected-saving / 100 * (0.7 + random-float 0.6)
+  set saving target
+  let g fit-line b-hdd b-gas
+  set gas-a item 0 g  set gas-b item 1 g  set gas-r2 item 2 g  set gas-cv item 3 g  set gas-n item 4 g
+  set gas-ok? passes-gate? g
+  let fe fit-line b-cdd b-elec
+  set el-a item 0 fe  set el-b item 1 fe  set el-r2 item 2 fe  set el-cv item 3 fe  set el-n item 4 fe
+  set el-ok? passes-gate? fe
+  log-line (word date-now "  " bname " re-tuned" ifelse-value pilot? [ " (pilot)" ] [ "" ]
+                 ". Baseline from " gas-n " months. Gas vs HDD: R2 " precision gas-r2 2 ", CV(RMSE) "
+                 precision gas-cv 1 "%, " pass-word gas-ok? ". Electricity vs CDD: R2 " precision el-r2 2
+                 ", CV(RMSE) " precision el-cv 1 "%, " pass-word el-ok? ".")
+end
+
+;; IPMVP Option C baseline, as in the Excel tracker: INTERCEPT, SLOPE, RSQ,
+;; plus CV(RMSE) for the ASHRAE Guideline 14 check. Reports [a b r2 cv n].
+to-report fit-line [ xs ys ]
+  let n length xs
+  if n < 3 [ report (list ifelse-value (n > 0) [ mean ys ] [ 0 ] 0 0 100 n) ]
+  let xm mean xs
+  let ym mean ys
+  let sxy sum (map [ [ x y ] -> (x - xm) * (y - ym) ] xs ys)
+  let sxx sum (map [ x -> (x - xm) ^ 2 ] xs)
+  let syy sum (map [ y -> (y - ym) ^ 2 ] ys)
+  let b ifelse-value (sxx > 0) [ sxy / sxx ] [ 0 ]
+  let a ym - b * xm
+  let r2 ifelse-value (sxx > 0 and syy > 0) [ (sxy ^ 2) / (sxx * syy) ] [ 0 ]
+  let sse sum (map [ [ x y ] -> (y - (a + b * x)) ^ 2 ] xs ys)
+  let cv ifelse-value (ym != 0) [ 100 * sqrt (sse / (n - 2)) / ym ] [ 100 ]
+  report (list a b r2 cv n)
+end
+
+;; The gate: at least 12 months, R2 of 0.75 or more, CV(RMSE) within the limit
+to-report passes-gate? [ f ]
+  report item 4 f >= 12 and item 2 f >= r2-limit and item 3 f <= cv-limit
+end
+
+to-report r2-limit
+  report 0.75
+end
+
+to-report cv-limit             ; % - confirm against the Guideline 14 text before the April gate
+  report 20
+end
+
+to occupant-pressure
+  let weather-load (hdd / 600) + (cdd / 100)     ; about 1 in a cold or hot month
+  let depth saving / 0.16                        ; deeper savings mean tighter settings
+  let p (override-in-use / 100) * weather-load * depth
+  if consult-occupants? [ set p p * 0.4 ]
+  if random-float 1 < p [
+    set saving saving * 0.8
+    set override-now? true
+    set overrides-here overrides-here + 1
+    set total-overrides total-overrides + 1
+    ask one-of people with [ home-b = myself ] [ set mood-timer 3 ]
+    log-line (word date-now "  " bname ": setting overridden after occupant complaints ("
+                   ifelse-value (hdd >= cdd) [ "heating" ] [ "cooling" ] ")")
+  ]
+end
+
+to-report drift-in-use
+  report ifelse-value (my-drift >= 0) [ my-drift ] [ drift-rate ]
+end
+
+to-report override-in-use
+  report ifelse-value (my-override >= 0) [ my-override ] [ override-rate ]
+end
+
+;; Save on Energy checks the first 12 months; Bourassa et al. (2004) looked at years 2 to 4
+to check-windows
+  let m ticks - retune-tick
+  if m = 12 [ set kept-m12 window-kept ]
+  if m = 48 [ set kept-m48 window-kept ]
+end
+
+to-report window-kept          ; % of the expected saving delivered over the last 12 reporting months
+  let n min list 12 length pred-co2
+  if n = 0 [ report false ]
+  let ex sum last-n exp-co2 n
+  if ex <= 0 [ report false ]
+  report 100 * ((sum last-n pred-co2 n) - (sum last-n act-co2 n)) / ex
+end
+
+to facilities-check
+  set tracked? is-tracked?
+  if fixing? [
+    set fix-timer fix-timer - 1
+    if fix-timer <= 0 [
+      set saving target
+      set fixing? false
+      set recent []
+      set fix-now? true
+      set fixes-here fixes-here + 1
+      set total-fixes total-fixes + 1
+      ask trucks with [ job = myself ] [ die ]
+      log-line (word date-now "  " bname ": Facilities restored the re-tuned settings")
+    ]
+    stop
+  ]
+  if tracked? and length recent = 3 and mean recent < target * alert-level / 100 [
+    set fixing? true
+    set fix-timer response-time
+    set total-alerts total-alerts + 1
+    log-line (word date-now "  " bname ": tracker alert, measured saving " precision (100 * mean recent) 1
+                   "% against " precision (100 * target) 1 "% expected. Facilities notified")
+    let me-b self
+    hatch-trucks 1 [
+      set job me-b
+      set hidden? false
+      set shape "truck" set size 3.2
+      set color [3 70 148]
+      setxy ([cx] of me-b + [hw] of me-b + 2.5) ([cy] of me-b + [hh] of me-b)
+      set heading 90
+    ]
+  ]
+end
+
+;; Which buildings the tracker covers. The project tracks one or two pilots from
+;; April 2027; the tracker is built to extend to all 12.
+to-report is-tracked?
+  if not (retuned? and gas-ok? and el-ok?) [ report false ]
+  if ticks < tracking-start or tracking = "no tracking" [ report false ]
+  if tracking = "pilot buildings only" [ report pilot? ]
+  if tracking = "pilots, then all from 2028" [ report pilot? or ticks >= all-start ]
+  report true
+end
+
+;; ------------------------------------------------------------------
+;;  RESULTS
+;; ------------------------------------------------------------------
+
+to update-campus-numbers
+  let done bldgs with [ retuned? and not empty? pred-co2 ]
+  ifelse any? done [
+    let expected 0
+    let delivered 0
+    let t-now 0
+    let t-exp 0
+    ask done [
+      let n min list 12 length pred-co2
+      let p sum last-n pred-co2 n
+      let a sum last-n act-co2 n
+      let ex sum last-n exp-co2 n
+      set expected expected + ex
+      set delivered delivered + (p - a)
+      set t-now t-now + (p - a) * 12 / n / 1000
+      set t-exp t-exp + ex * 12 / n / 1000
+    ]
+    set kept-pct ifelse-value (expected > 0) [ 100 * delivered / expected ] [ 0 ]
+    set t-kept t-now
+    set t-expected t-exp
+  ] [
+    set kept-pct 0
+    set t-kept 0
+    set t-expected 0
+  ]
+end
+
+to-report kept-year1
+  let b bldgs with [ is-number? kept-m12 ]
+  report ifelse-value any? b [ precision (mean [ kept-m12 ] of b) 1 ] [ "-" ]
+end
+
+to-report kept-year4
+  let b bldgs with [ is-number? kept-m48 ]
+  report ifelse-value any? b [ precision (mean [ kept-m48 ] of b) 1 ] [ "-" ]
+end
+
+to-report retuned-count
+  report count bldgs with [ retuned? ]
+end
+
+to-report tracked-count
+  report count bldgs with [ tracked? ]
+end
+
+to-report gate-text
+  report (word count bldgs with [ retuned? and gas-ok? and el-ok? ] " of " retuned-count)
+end
+
+to-report focus-bldg
+  report one-of bldgs with [ idx = focus ]
+end
+
+to-report focus-name
+  let b focus-bldg
+  report ifelse-value (b = nobody) [ "-" ] [ (word [bname] of b ifelse-value ([pilot?] of b) [ " (pilot)" ] [ "" ]) ]
+end
+
+to-report focus-status
+  let b focus-bldg
+  if b = nobody [ report "-" ]
+  if not [retuned?] of b [ report (word "not re-tuned yet (planned for " month-label [retune-tick] of b ")") ]
+  if [fixing?] of b [ report "tracker alert: Facilities is fixing it" ]
+  if empty? [recent] of b [ report "re-tuned, waiting for data" ]
+  report (word precision (100 * mean [recent] of b) 1 "% saved over the last 3 months (expected "
+               precision (100 * [target] of b) 1 "%), "
+               ifelse-value ([tracked?] of b) [ "tracked" ] [ "not tracked" ]
+               ", " ([overrides-here] of b) " overrides, " ([fixes-here] of b) " fixes")
+end
+
+to-report focus-gas-text
+  let b focus-bldg
+  if b = nobody [ report "-" ]
+  if not [retuned?] of b [ report "fitted at re-tuning" ]
+  report [ (word round gas-a " + " precision gas-b 1 " x HDD | R2 " precision gas-r2 2
+                 " | CV " precision gas-cv 1 "% | " pass-word gas-ok?) ] of b
+end
+
+to-report focus-elec-text
+  let b focus-bldg
+  if b = nobody [ report "-" ]
+  if not [retuned?] of b [ report "fitted at re-tuning" ]
+  report [ (word round el-a " + " precision el-b 1 " x CDD | R2 " precision el-r2 2
+                 " | CV " precision el-cv 1 "% | " pass-word el-ok?) ] of b
+end
+
+to-report date-label                  ; the month just simulated
+  report ifelse-value (ticks = 0) [ month-label 0 ] [ month-label (ticks - 1) ]
+end
+
+to final-summary
+  log-line "----"
+  log-line (word "End of " end-year ". Tracking: " tracking ". Consult occupants: " consult-occupants? ".")
+  log-line (word "Last 12 months: " precision kept-pct 1 "% of expected savings kept, "
+                 round t-kept " t CO2e a year saved (expected " round t-expected ").")
+  log-line (word "Average kept in year 1: " kept-year1 "%. In year 4: " kept-year4 "%.")
+  log-line (word "Overrides " total-overrides ", tracker alerts " total-alerts ", fixes " total-fixes
+                 ", documented anomalies " total-anomalies ".")
+end
+
+;; ------------------------------------------------------------------
+;;  EXPORT (same layout as the monthly tracker)
+;; ------------------------------------------------------------------
+
+to add-record [ period gf pred act anomaly? ]
+  let after? period = "After"
+  let ev ""
+  if override-now? [ set ev "Override" ]
+  if fix-now? [ set ev ifelse-value override-now? [ "Override + Facilities fix" ] [ "Facilities fix" ] ]
+  if anomaly? [ set ev "Anomaly (exclude)" ]
+  let gas-base ifelse-value after? [ last-gas-pred ] [ "" ]
+  let el-base ifelse-value after? [ last-elec-pred ] [ "" ]
+  set records lput (list bname yes-no pilot? month-iso ticks
+                         round last-gas round last-elec ev
+                         ifelse-value anomaly? [ "known one-off (meter fault, event or shutdown)" ] [ "" ]
+                         precision hdd 1 precision cdd 1 period
+                         ifelse-value after? [ round gas-base ] [ "" ]
+                         ifelse-value after? [ round (gas-base - last-gas) ] [ "" ]
+                         ifelse-value after? [ round el-base ] [ "" ]
+                         ifelse-value after? [ round (el-base - last-elec) ] [ "" ]
+                         ifelse-value after? [ gf ] [ "" ]
+                         ifelse-value after? [ round pred ] [ "" ]
+                         ifelse-value after? [ round (pred - act) ] [ "" ]
+                         ifelse-value after? [ precision (100 * (pred - act) / pred) 2 ] [ "" ]
+                         ifelse-value after? [ round (target * pred) ] [ "" ]
+                         ifelse-value after? [ ticks - retune-tick ] [ "" ]) records
+end
+
+;; Columns follow a building sheet of the Excel tracker: the first five after the
+;; month (gas, electricity, event, notes) can be pasted straight into its input columns.
+to export-tracker
+  let f "model_tracker_output.csv"
+  if file-exists? f [ file-delete f ]
+  file-open f
+  file-print (word "building,pilot,month,gas_m3,elec_kwh,event,notes,hdd,cdd,period,"
+                   "gas_baseline_m3,gas_saved_m3,elec_baseline_kwh,elec_saved_kwh,grid_g_co2e_per_kwh,"
+                   "baseline_co2e_kg,co2e_saved_kg,saving_pct,expected_saving_kg,months_since_retuning")
+  foreach sort-on [ idx ] bldgs [ b ->
+    foreach [records] of b [ r -> file-print csv-line r ]
+  ]
+  file-close
+  let g "model_baselines.csv"
+  if file-exists? g [ file-delete g ]
+  file-open g
+  file-print "building,pilot,retune_month,fuel,driver,months,slope,intercept,rsq,cv_rmse_pct,passes_gate"
+  foreach sort-on [ idx ] (bldgs with [ retuned? ]) [ b ->
+    ask b [
+      file-print csv-line (list bname yes-no pilot? month-iso retune-tick "gas_m3" "HDD" gas-n
+                                precision gas-b 4 precision gas-a 2 precision gas-r2 3 precision gas-cv 2 yes-no gas-ok?)
+      file-print csv-line (list bname yes-no pilot? month-iso retune-tick "electricity_kwh" "CDD" el-n
+                                precision el-b 4 precision el-a 2 precision el-r2 3 precision el-cv 2 yes-no el-ok?)
+    ]
+  ]
+  file-close
+  log-line (word "Exported " f " and " g " to the model's folder.")
+end
+
+;; ------------------------------------------------------------------
+;;  LOOK
+;; ------------------------------------------------------------------
+
+to update-visuals
+  ask bldgs [
+    let c status-color
+    let rim ifelse-value (idx = focus) [ [255 214 64] ]
+             [ ifelse-value tracked? [ [90 180 255] ] [ map [ v -> v * 0.6 ] c ] ]
+    ask foot [ set pcolor c ]
+    ask edge [ set pcolor rim ]
+    let txt (word bname ifelse-value pilot? [ "*" ] [ "" ])
+    if retuned? and not empty? recent [ set txt (word txt "  " round (100 * mean recent) "%") ]
+    let x0 cx
+    ask name-tag [ set label txt  set xcor min list max-pxcor (x0 + 0.5 + length txt / 3) ]
+  ]
+  let m ticks mod 12
+  let band ifelse-value (member? m [ 11 0 1 2 ]) [ [34 58 98] ]
+           [ ifelse-value (member? m [ 5 6 7 ]) [ [112 66 40] ] [ [30 40 58] ] ]
+  ask patches with [ pycor >= 21 ] [ set pcolor band ]
+  ask date-tag [ set label month-label ticks ]
+end
+
+to-report status-color
+  if not retuned? [ report [150 155 160] ]
+  let r saving / target
+  if r >= 0.8 [ report [64 168 104] ]
+  if r >= 0.5 [ report [232 172 58] ]
+  report [208 78 68]
+end
+
+to update-people
+  ask people [
+    if mood-timer > 0 [ set mood-timer mood-timer - 1 ]
+    set color ifelse-value (mood-timer > 0) [ [235 70 60] ] [ [235 238 242] ]
+    let b home-b
+    rt random 360
+    fd 0.7
+    if abs (xcor - [cx] of b) > [hw] of b - 1 or abs (ycor - [cy] of b) > [hh] of b - 1 [
+      facexy [cx] of b [cy] of b
+      fd 1
+    ]
+  ]
+end
+
+to setup-plot-ranges
+  foreach [ "Savings kept (% of expected)" "Campus CO2e saved (t/yr)"
+            "Focus building: gas (thousand m3/month)" "Focus building: electricity (MWh/month)"
+            "Overrides, alerts and fixes (total)" ] [ p ->
+    set-current-plot p
+    set-plot-x-range start-year (end-year + 1)
+  ]
+end
+
+to do-plots
+  let yr start-year + ticks / 12
+  if any? bldgs with [ retuned? and not empty? pred-co2 ] [
+    set-current-plot "Savings kept (% of expected)"
+    set-current-plot-pen "measured" plotxy yr kept-pct
+    set-current-plot-pen "expected" plotxy yr 100
+    set-current-plot "Campus CO2e saved (t/yr)"
+    set-current-plot-pen "measured" plotxy yr t-kept
+    set-current-plot-pen "expected" plotxy yr t-expected
+    set-current-plot-pen "UTM estimate" plotxy yr 250
+  ]
+  let b focus-bldg
+  if b != nobody [
+    set-current-plot "Focus building: gas (thousand m3/month)"
+    set-current-plot-pen "actual" plotxy yr [last-gas] of b / 1000
+    if [last-gas-pred] of b > 0 [ set-current-plot-pen "baseline" plotxy yr [last-gas-pred] of b / 1000 ]
+    set-current-plot "Focus building: electricity (MWh/month)"
+    set-current-plot-pen "actual" plotxy yr [last-elec] of b / 1000
+    if [last-elec-pred] of b > 0 [ set-current-plot-pen "baseline" plotxy yr [last-elec-pred] of b / 1000 ]
+  ]
+  set-current-plot "Overrides, alerts and fixes (total)"
+  set-current-plot-pen "overrides" plotxy yr total-overrides
+  set-current-plot-pen "alerts" plotxy yr total-alerts
+  set-current-plot-pen "fixes" plotxy yr total-fixes
+end
+
+;; ------------------------------------------------------------------
+;;  HELPERS
+;; ------------------------------------------------------------------
+
+to log-line [ s ]
+  output-print s
+end
+
+to-report date-now
+  report month-label ticks
+end
+
+to-report start-year
+  report 2022
+end
+
+to-report month-number [ s ]          ; "2026-03" -> months since January of start-year
+  let y read-from-string substring s 0 4
+  let ms substring s 5 (min list 7 length s)
+  if length ms = 2 and first ms = "0" [ set ms but-first ms ]
+  report (y - start-year) * 12 + (read-from-string ms - 1)
+end
+
+to-report valid-month? [ s ]           ; YYYY-MM (or YYYY-MM-DD)
+  report length s >= 6 and member? first s "12" and member? item 4 s "-/"
+end
+
+to-report month-index [ s ]           ; re-tuning month, with at least 12 baseline months before it
+  report max list 12 month-number s
+end
+
+to-report month-label [ t ]
+  report (word item (t mod 12) [ "Jan" "Feb" "Mar" "Apr" "May" "Jun" "Jul" "Aug" "Sep" "Oct" "Nov" "Dec" ]
+               " " (start-year + floor (t / 12)))
+end
+
+to-report month-iso [ t ]
+  let m (t mod 12) + 1
+  report (word (start-year + floor (t / 12)) "-" ifelse-value (m < 10) [ "0" ] [ "" ] m)
+end
+
+to-report pass-word [ ok? ]
+  report ifelse-value ok? [ "passes" ] [ "FAILS the gate" ]
+end
+
+to-report yes-no [ b ]
+  report ifelse-value b [ "yes" ] [ "no" ]
+end
+
+to-report last-n [ lst n ]
+  report sublist lst (length lst - n) (length lst)
+end
+
+to-report numeric? [ s ]
+  report length s > 0 and member? first s "0123456789.-"
+end
+
+to-report read-number [ s ]
+  let t clean s
+  if t = "" [ report 0 ]
+  report read-from-string t
+end
+
+to-report split-csv [ s ]
+  let out []
+  let cur ""
+  foreach (range length s) [ i ->
+    let c item i s
+    ifelse c = "," [ set out lput cur out set cur "" ] [ set cur word cur c ]
+  ]
+  report lput cur out
+end
+
+to-report csv-line [ items ]
+  let out ""
+  let start? true
+  foreach items [ x ->
+    let s (word x)
+    if member? "," s [ set s (word "\"" s "\"") ]
+    set out ifelse-value start? [ s ] [ (word out "," s) ]
+    set start? false
+  ]
+  report out
+end
+
+to-report clean [ s ]                 ; drop quotes, and spaces, tabs and line ends at either end
+  let out ""
+  foreach (range length s) [ i ->
+    let c item i s
+    if c != "\"" [ set out word out c ]
+  ]
+  while [ length out > 0 and member? first out " \t\r" ] [ set out but-first out ]
+  while [ length out > 0 and member? last out " \t\r" ] [ set out but-last out ]
+  report out
+end
+]]></code>
+  <widgets>
+    <view x="235" y="10" width="733" height="445" minPxcor="-40" maxPxcor="40" minPycor="-24" maxPycor="24" patchSize="9.0" wrappingAllowedX="false" wrappingAllowedY="false" fontSize="10" updateMode="1" showTickCounter="true" tickCounterLabel="months" frameRate="15.0"></view>
+    <note x="5" y="5" width="220" height="40" fontSize="12" markdown="false" textColorLight="-16777216" textColorDark="-1" backgroundLight="0" backgroundDark="0">BUILDING SAVINGS TRACKER
+UTM re-tuning, 2026-2029</note>
+    <button x="5" y="50" width="105" height="40" display="setup" forever="false" kind="Observer" disableUntilTicks="false">setup</button>
+    <button x="120" y="50" width="105" height="40" display="go" forever="true" kind="Observer" disableUntilTicks="false">go</button>
+    <button x="5" y="95" width="105" height="40" display="1 month" forever="false" kind="Observer" disableUntilTicks="false">go</button>
+    <button x="120" y="95" width="105" height="40" display="1 year" forever="false" kind="Observer" disableUntilTicks="false">go-one-year</button>
+    <note x="5" y="145" width="220" height="18" fontSize="10" markdown="false" textColorLight="-16777216" textColorDark="-1" backgroundLight="0" backgroundDark="0">TRACKER AND FACILITIES</note>
+    <chooser x="5" y="165" width="220" height="60" display="tracking" variable="tracking" current="2"><choice type="string" value="no tracking"></choice><choice type="string" value="pilot buildings only"></choice><choice type="string" value="pilots, then all from 2028"></choice><choice type="string" value="all buildings from 2027"></choice></chooser>
+    <slider x="5" y="230" width="220" height="50" display="alert-level" variable="alert-level" min="30" max="90" default="60.0" step="5" direction="Horizontal" units="% of expected"></slider>
+    <slider x="5" y="285" width="220" height="50" display="response-time" variable="response-time" min="1" max="12" default="3.0" step="1" direction="Horizontal" units="months"></slider>
+    <note x="5" y="340" width="220" height="18" fontSize="10" markdown="false" textColorLight="-16777216" textColorDark="-1" backgroundLight="0" backgroundDark="0">RE-TUNING</note>
+    <slider x="5" y="360" width="220" height="50" display="expected-saving" variable="expected-saving" min="5" max="30" default="16.0" step="1" direction="Horizontal" units="%"></slider>
+    <slider x="5" y="415" width="220" height="50" display="drift-rate" variable="drift-rate" min="0" max="2" default="0.2" step="0.05" direction="Horizontal" units="%/month"></slider>
+    <note x="5" y="470" width="220" height="18" fontSize="10" markdown="false" textColorLight="-16777216" textColorDark="-1" backgroundLight="0" backgroundDark="0">OCCUPANTS</note>
+    <switch x="5" y="490" width="220" height="40" display="consult-occupants?" variable="consult-occupants?" on="false"></switch>
+    <slider x="5" y="535" width="220" height="50" display="override-rate" variable="override-rate" min="0" max="15" default="2.5" step="0.5" direction="Horizontal" units="%"></slider>
+    <note x="5" y="590" width="220" height="18" fontSize="10" markdown="false" textColorLight="-16777216" textColorDark="-1" backgroundLight="0" backgroundDark="0">DATA AND RUN</note>
+    <switch x="5" y="610" width="220" height="40" display="use-measured-rates?" variable="use-measured-rates?" on="false"></switch>
+    <switch x="5" y="655" width="220" height="40" display="scale-to-utm-estimate?" variable="scale-to-utm-estimate?" on="true"></switch>
+    <slider x="5" y="700" width="220" height="50" display="end-year (press setup after changing)" variable="end-year" min="2030" max="2040" default="2039.0" step="1" direction="Horizontal"></slider>
+    <slider x="5" y="755" width="220" height="50" display="focus building" variable="focus" min="1" max="12" default="1.0" step="1" direction="Horizontal"></slider>
+    <button x="5" y="810" width="220" height="40" display="export CSV for the tracker" forever="false" kind="Observer" disableUntilTicks="false">export-tracker</button>
+    <monitor x="235" y="465" width="103" height="60" display="Month" precision="1" fontSize="11">date-label</monitor>
+    <monitor x="340" y="465" width="103" height="60" display="Re-tuned" precision="1" fontSize="11">(word retuned-count " of " count bldgs)</monitor>
+    <monitor x="445" y="465" width="103" height="60" display="Tracked" precision="1" fontSize="11">(word tracked-count " of " count bldgs)</monitor>
+    <monitor x="550" y="465" width="103" height="60" display="Pass the gate" precision="1" fontSize="11">gate-text</monitor>
+    <monitor x="655" y="465" width="103" height="60" display="Savings kept %" precision="1" fontSize="11">ifelse-value (retuned-count = 0) [ "-" ] [ precision kept-pct 1 ]</monitor>
+    <monitor x="760" y="465" width="103" height="60" display="t CO2e/yr saved" precision="1" fontSize="11">ifelse-value (retuned-count = 0) [ "-" ] [ round t-kept ]</monitor>
+    <monitor x="865" y="465" width="103" height="60" display="Overrides" precision="1" fontSize="11">total-overrides</monitor>
+    <monitor x="235" y="530" width="103" height="60" display="Kept in year 1 %" precision="1" fontSize="11">kept-year1</monitor>
+    <monitor x="340" y="530" width="103" height="60" display="Kept in year 4 %" precision="1" fontSize="11">kept-year4</monitor>
+    <monitor x="445" y="530" width="103" height="60" display="Tracker alerts" precision="1" fontSize="11">total-alerts</monitor>
+    <monitor x="550" y="530" width="103" height="60" display="Fixes" precision="1" fontSize="11">total-fixes</monitor>
+    <monitor x="655" y="530" width="103" height="60" display="Months excluded" precision="1" fontSize="11">total-anomalies</monitor>
+    <monitor x="760" y="530" width="208" height="60" display="Focus building" precision="1" fontSize="11">focus-name</monitor>
+    <monitor x="235" y="595" width="733" height="60" display="Focus status" precision="1" fontSize="11">focus-status</monitor>
+    <monitor x="235" y="660" width="365" height="60" display="Focus gas baseline (m3/month)" precision="1" fontSize="10">focus-gas-text</monitor>
+    <monitor x="603" y="660" width="365" height="60" display="Focus electricity baseline (kWh/month)" precision="1" fontSize="10">focus-elec-text</monitor>
+    <note x="235" y="725" width="230" height="125" fontSize="10" markdown="false" textColorLight="-16777216" textColorDark="-1" backgroundLight="0" backgroundDark="0">Grey = not re-tuned yet
+Green = savings holding (80%+)
+Amber = slipping (50-80%)
+Red = mostly lost
+Blue outline = covered by the tracker
+Yellow outline = focus building
+* = pilot building
+Red person = setting overridden
+Truck = Facilities fixing it</note>
+    <output x="470" y="725" width="498" height="125" fontSize="10"></output>
+    <plot x="978" y="10" width="450" height="165" display="Savings kept (% of expected)" xAxis="year" yAxis="%" xMin="2022.0" xMax="2040.0" yMin="0.0" yMax="120.0" autoPlotX="false" autoPlotY="true" legend="true"><setup></setup><update></update><pen display="measured" interval="1.0" mode="0" color="-13345367" legend="true"><setup></setup><update></update></pen><pen display="expected" interval="1.0" mode="0" color="-7500403" legend="true"><setup></setup><update></update></pen></plot>
+    <plot x="978" y="178" width="450" height="165" display="Campus CO2e saved (t/yr)" xAxis="year" yAxis="t CO2e/yr" xMin="2022.0" xMax="2040.0" yMin="0.0" yMax="300.0" autoPlotX="false" autoPlotY="true" legend="true"><setup></setup><update></update><pen display="measured" interval="1.0" mode="0" color="-10899396" legend="true"><setup></setup><update></update></pen><pen display="expected" interval="1.0" mode="0" color="-7500403" legend="true"><setup></setup><update></update></pen><pen display="UTM estimate" interval="1.0" mode="0" color="-955883" legend="true"><setup></setup><update></update></pen></plot>
+    <plot x="978" y="346" width="450" height="165" display="Focus building: gas (thousand m3/month)" xAxis="year" yAxis="thousand m3" xMin="2022.0" xMax="2040.0" yMin="0.0" yMax="10.0" autoPlotX="false" autoPlotY="true" legend="true"><setup></setup><update></update><pen display="actual" interval="1.0" mode="0" color="-14737633" legend="true"><setup></setup><update></update></pen><pen display="baseline" interval="1.0" mode="0" color="-955883" legend="true"><setup></setup><update></update></pen></plot>
+    <plot x="978" y="514" width="450" height="165" display="Focus building: electricity (MWh/month)" xAxis="year" yAxis="MWh" xMin="2022.0" xMax="2040.0" yMin="0.0" yMax="10.0" autoPlotX="false" autoPlotY="true" legend="true"><setup></setup><update></update><pen display="actual" interval="1.0" mode="0" color="-14737633" legend="true"><setup></setup><update></update></pen><pen display="baseline" interval="1.0" mode="0" color="-955883" legend="true"><setup></setup><update></update></pen></plot>
+    <plot x="978" y="682" width="450" height="168" display="Overrides, alerts and fixes (total)" xAxis="year" yAxis="count" xMin="2022.0" xMax="2040.0" yMin="0.0" yMax="10.0" autoPlotX="false" autoPlotY="true" legend="true"><setup></setup><update></update><pen display="overrides" interval="1.0" mode="0" color="-2674135" legend="true"><setup></setup><update></update></pen><pen display="alerts" interval="1.0" mode="0" color="-955883" legend="true"><setup></setup><update></update></pen><pen display="fixes" interval="1.0" mode="0" color="-13345367" legend="true"><setup></setup><update></update></pen></plot>
+  </widgets>
+  <info><![CDATA[## WHAT IS IT?
+
+UTM is re-tuning the heating, cooling and ventilation controls in 12 buildings between 2026 and 2029 and expects about 250 t CO2e a year in savings. Most re-tuning changes are settings, which are easy to undo, so savings can fade without anyone noticing. Ontario's Save on Energy re-tuning program only checks savings for the first 12 months.
+
+This model is the explanation half of the project "Tracking the persistence of energy savings from UTM's building re-tuning" (Lawson Climate Institute, Campus as a Living Lab). The measurement half is the monthly Excel tracker. The model uses the same method as the tracker and asks what keeps savings in place over a decade, which one year of data cannot show.
+
+## HOW IT WORKS
+
+* **Time.** One tick is one month, from January 2022 to December of `end-year` (2039 by default, ten years after the last re-tuning). Like the Excel tracker, it starts in 2022 so the COVID years 2020 and 2021 are left out.
+* **Weather.** Monthly heating and cooling degree-days (base 18 C) from approximate Toronto Pearson normals, with colder and milder years. If `weather.csv` is in the model's folder, its months are used instead.
+* **Energy use.** Each building uses natural gas (m3) and electricity (kWh). Gas rises with heating degree-days and electricity with cooling degree-days. After re-tuning, both drop by the building's saving.
+* **Baseline (IPMVP Option C).** In the re-tuning month the model fits two straight lines on every month before the work, the same way the tracker does with Excel's SLOPE, INTERCEPT, RSQ and STEYX: gas against HDD and electricity against CDD. The re-tuning month itself and any month marked as an anomaly are left out. Anomalies are written to the log and to the export, not deleted.
+* **Accuracy check (the gate).** A baseline passes when it has at least 12 months, R2 of 0.75 or more, and CV(RMSE) of 20% or less (ASHRAE Guideline 14). A building can only be tracked if both its baselines pass.
+* **Measured saving.** Each month after re-tuning, the baselines estimate what the building would have used in that weather. The difference from actual use is converted to CO2e with 1.93 kg CO2e/m3 for gas and the Ontario grid average for electricity (38 g/kWh in 2025, 59 in 2026, 73 in 2027, held at 73 after that).
+* **Drift.** Savings shrink a little every month (`drift-rate`).
+* **Overrides.** In cold or hot months, and when savings are deep, occupants may get a setting overridden. Each override removes 20% of the remaining saving. Informing and consulting occupants lowers the chance.
+* **Tracker and Facilities.** Facilities can only see buildings the tracker covers (`tracking`). Tracking starts in April 2027, when the pilot baselines pass the gate. If a tracked building's measured saving over the last three months falls below `alert-level` % of what was expected, Facilities is alerted and restores the settings after `response-time` months. Untracked buildings are never fixed.
+
+## HOW IT FITS THE PROJECT
+
+* One or two pilot buildings first, with the tracker built to extend to all 12. Pilots are marked in `buildings.csv` (* on the map). The default `tracking` setting follows the project plan: pilots from April 2027, then every re-tuned building from January 2028.
+* Gas and electricity are handled separately, against HDD and CDD.
+* At least 12 baseline months before each re-tuning. The re-tuning month and known anomalies are excluded.
+* The ASHRAE Guideline 14 gate decides whether a building can be tracked.
+* Impact is the energy saved against the weather-adjusted baseline, converted to CO2e with average emission factors.
+* *Kept in year 1* is the window Save on Energy checks. *Kept in year 4* is the window where Bourassa et al. (2004) saw savings fall.
+* The model runs with measured rates: put the drift and override rates measured with the tracker in `measured-rates.csv` and turn on `use-measured-rates?` (project months Sep-Oct 2027).
+* The model and the Excel tracker (Re-tuning_Savings_Tracker_v2.xlsx) use the same periods (Baseline, Re-tuning month, After, Excluded), the same gate, the same emission factors and the same alert rule. See THE EXCEL TRACKER below.
+
+## HOW TO USE IT
+
+1. Press **setup**, then **go** (or **1 month** / **1 year** to step through).
+2. Buildings turn from grey to green as they are re-tuned, then amber and red as savings slip. A blue outline means the tracker covers the building. A yellow outline is the focus building.
+3. Use **focus** to pick a building. Its gas and electricity plots show actual use against the baseline, and the monitors show both baseline equations and whether they pass the gate.
+4. The log under the map records each re-tuning and its baseline check, overrides, tracker alerts, fixes and excluded months.
+5. Change **tracking** and **consult-occupants?** and run again to compare. The BehaviorSpace experiment *Tracking scenarios* runs every combination 10 times.
+
+**Results.** *Savings kept %* is the CO2e actually saved over the last 12 months as a share of what the re-tuned buildings were expected to save. *t CO2e/yr saved* is the same saving in tonnes a year. With the default buildings, all 12 at full savings come to about 250 t.
+
+## THE EXCEL TRACKER
+
+The tracker and the model exchange plain CSV files, saved from the tracker with File > Save As > CSV:
+
+* Tracker sheet **Weather** saves as `weather.csv` (month, HDD, CDD).
+* Tracker sheet **model_buildings** saves as `buildings.csv`. Its gas and electricity totals are the baseline lines worked out for a normal weather year.
+* Tracker sheet **model_rates** saves as `measured-rates.csv` (drift and overrides measured after re-tuning).
+* The model's **export-tracker** button writes `model_tracker_output.csv`. For any building, its gas_m3, elec_kwh, event and notes columns paste into columns B to E of a building sheet in the tracker, and the tracker then recalculates the same baselines and savings. This is how the two are checked against each other.
+
+## DATA FILES
+
+All files go in the same folder as the model. Lines starting with # are ignored.
+
+* **buildings.csv**: name, area_m2, retune_month (YYYY-MM), energy_factor, pilot (yes/no), gas_m3_per_year, elec_kwh_per_year. The last three columns are optional. The list included is an example only: the actual buildings, dates and pilots still need to be confirmed with Facilities and the Sustainability Office. Up to 12 buildings are used.
+* **weather.csv** (optional): month (YYYY-MM), HDD, CDD, from Environment and Climate Change Canada daily data for Toronto Pearson.
+* **measured-rates.csv** (optional): building, drift_pct_per_month, overrides_per_year, read when `use-measured-rates?` is on. Buildings not listed use the sliders.
+* **Outputs** from export-tracker: `model_tracker_output.csv` (one row per building and month) and `model_baselines.csv` (intercept, slope, R2, CV(RMSE) and gate result per building and fuel).
+
+Until Facilities supplies meter data, energy use is estimated from floor area and scaled so that a 16% saving in all buildings comes to about 250 t CO2e a year (`scale-to-utm-estimate?`). Once annual gas and electricity totals are entered in buildings.csv (the tracker's model_buildings sheet works them out), the scaling turns itself off, and buildings without totals take the average energy use per m2 of those with them.
+
+## CALIBRATION
+
+The defaults were chosen so that, with no tracking, buildings keep about 80% of their expected saving in year 4. This matches the evidence the project relies on: a fifth to a quarter of savings gone after three to four years (Bourassa et al., 2004). The starting saving of 16% is the typical result from Mills (2011). The override and consultation effects are placeholders until the tracker measures them.
+
+## THINGS TO TRY
+
+* Compare the four **tracking** settings at the end of the run. How much of the 250 t does each keep?
+* Compare *Kept in year 1* with *Kept in year 4*. A 12-month check can look fine while savings are already slipping.
+* Raise **response-time**. How much does a slow fix cost?
+* Raise **expected-saving**. Deeper savings mean tighter settings and more overrides.
+* Set **drift-rate** to 0 to see the effect of overrides alone.
+
+## LIMITATIONS
+
+* Building data, energy intensities and occupant behaviour are placeholders until real data is available.
+* One saving fraction applies to both fuels in a building.
+* The baseline is fitted once, before re-tuning, and is not updated for changes in use or floor area.
+* The CV(RMSE) limit used for the gate (20%) should be confirmed against the Guideline 14 text before the April 2027 gate.
+* Grid emission factors after 2027 are held at the 2027 value.
+* Results change from run to run because of weather and chance. Compare several runs (BehaviorSpace) before drawing conclusions.
+
+## REFERENCES
+
+* ASHRAE. (2014). *Guideline 14-2014: Measurement of energy, demand, and water savings*.
+* Bourassa, N. J., Piette, M. A., & Motegi, N. (2004). *Evaluation of persistence of savings from SMUD retrocommissioning program*. Lawrence Berkeley National Laboratory.
+* Efficiency Valuation Organization. (2022). *International Performance Measurement and Verification Protocol (IPMVP)*.
+* Mills, E. (2011). Building commissioning: A golden opportunity for reducing energy costs and greenhouse gas emissions in the United States. *Energy Efficiency, 4*, 145-173.
+* Save on Energy. (2025). *Existing Building Commissioning M&V Guide, v1.2*.
+* University of Toronto Mississauga. (2024). *Broader public sector energy conservation and demand management plan (updated)*.
+
+Model by Nicolas Vargas Gonzalez, MScSM, Institute for Management & Innovation, University of Toronto Mississauga.
+]]></info>
+  <turtleShapes>
+    <shape name="default" rotatable="true" editableColorIndex="0">
+      <polygon color="-1920102913" filled="true" marked="true">
+        <point x="150" y="5"></point>
+        <point x="40" y="250"></point>
+        <point x="150" y="205"></point>
+        <point x="260" y="250"></point>
+      </polygon>
+    </shape>
+    <shape name="person" rotatable="false" editableColorIndex="0">
+      <circle x="110" y="5" marked="true" color="-1920102913" diameter="80" filled="true"></circle>
+      <polygon color="-1920102913" filled="true" marked="true">
+        <point x="105" y="90"></point>
+        <point x="120" y="195"></point>
+        <point x="90" y="285"></point>
+        <point x="105" y="300"></point>
+        <point x="135" y="300"></point>
+        <point x="150" y="225"></point>
+        <point x="165" y="300"></point>
+        <point x="195" y="300"></point>
+        <point x="210" y="285"></point>
+        <point x="180" y="195"></point>
+        <point x="195" y="90"></point>
+      </polygon>
+      <rectangle endX="172" startY="79" marked="true" color="-1920102913" endY="94" startX="127" filled="true"></rectangle>
+      <polygon color="-1920102913" filled="true" marked="true">
+        <point x="195" y="90"></point>
+        <point x="240" y="150"></point>
+        <point x="225" y="180"></point>
+        <point x="165" y="105"></point>
+      </polygon>
+      <polygon color="-1920102913" filled="true" marked="true">
+        <point x="105" y="90"></point>
+        <point x="60" y="150"></point>
+        <point x="75" y="180"></point>
+        <point x="135" y="105"></point>
+      </polygon>
+    </shape>
+    <shape name="tree" rotatable="false" editableColorIndex="0">
+      <circle x="118" y="3" marked="true" color="-1920102913" diameter="94" filled="true"></circle>
+      <rectangle endX="180" startY="195" marked="false" color="-1653716737" endY="300" startX="120" filled="true"></rectangle>
+      <circle x="65" y="21" marked="true" color="-1920102913" diameter="108" filled="true"></circle>
+      <circle x="116" y="41" marked="true" color="-1920102913" diameter="127" filled="true"></circle>
+      <circle x="45" y="90" marked="true" color="-1920102913" diameter="120" filled="true"></circle>
+      <circle x="104" y="74" marked="true" color="-1920102913" diameter="152" filled="true"></circle>
+    </shape>
+    <shape name="truck" rotatable="false" editableColorIndex="0">
+      <rectangle endX="195" startY="45" marked="true" color="-1920102913" endY="187" startX="4" filled="true"></rectangle>
+      <polygon color="-1920102913" filled="true" marked="true">
+        <point x="296" y="193"></point>
+        <point x="296" y="150"></point>
+        <point x="259" y="134"></point>
+        <point x="244" y="104"></point>
+        <point x="208" y="104"></point>
+        <point x="207" y="194"></point>
+      </polygon>
+      <rectangle endX="195" startY="60" marked="false" color="-1" endY="105" startX="195" filled="true"></rectangle>
+      <polygon color="255" filled="true" marked="false">
+        <point x="238" y="112"></point>
+        <point x="252" y="141"></point>
+        <point x="219" y="141"></point>
+        <point x="218" y="112"></point>
+      </polygon>
+      <circle x="234" y="174" marked="false" color="255" diameter="42" filled="true"></circle>
+      <rectangle endX="214" startY="185" marked="true" color="-1920102913" endY="194" startX="181" filled="true"></rectangle>
+      <circle x="144" y="174" marked="false" color="255" diameter="42" filled="true"></circle>
+      <circle x="24" y="174" marked="false" color="255" diameter="42" filled="true"></circle>
+      <circle x="24" y="174" marked="true" color="-1920102913" diameter="42" filled="false"></circle>
+      <circle x="144" y="174" marked="true" color="-1920102913" diameter="42" filled="false"></circle>
+      <circle x="234" y="174" marked="true" color="-1920102913" diameter="42" filled="false"></circle>
+    </shape>
+    <shape name="blank" rotatable="true" editableColorIndex="0"></shape>
+  </turtleShapes>
+  <linkShapes>
+    <shape name="default" curviness="0.0">
+      <lines>
+        <line x="-0.2" visible="false">
+          <dash value="0.0"></dash>
+          <dash value="1.0"></dash>
+        </line>
+        <line x="0.0" visible="true">
+          <dash value="1.0"></dash>
+          <dash value="0.0"></dash>
+        </line>
+        <line x="0.2" visible="false">
+          <dash value="0.0"></dash>
+          <dash value="1.0"></dash>
+        </line>
+      </lines>
+      <indicator>
+        <shape name="link direction" rotatable="true" editableColorIndex="0">
+          <line endX="90" startY="150" marked="true" color="-1920102913" endY="180" startX="150"></line>
+          <line endX="210" startY="150" marked="true" color="-1920102913" endY="180" startX="150"></line>
+        </shape>
+      </indicator>
+    </shape>
+  </linkShapes>
+  <experiments><experiment name="Tracking scenarios" repetitions="10" sequentialRunOrder="true" runMetricsEveryStep="false" timeLimit="0"><setup>setup</setup><go>go</go><metrics><metric>kept-pct</metric><metric>t-kept</metric><metric>t-expected</metric><metric>kept-year1</metric><metric>kept-year4</metric><metric>total-overrides</metric><metric>total-alerts</metric><metric>total-fixes</metric></metrics><constants><enumeratedValueSet variable="use-measured-rates?"><value value="false"></value></enumeratedValueSet><enumeratedValueSet variable="end-year"><value value="2039"></value></enumeratedValueSet><enumeratedValueSet variable="tracking"><value value='"no tracking"'></value><value value='"pilot buildings only"'></value><value value='"pilots, then all from 2028"'></value><value value='"all buildings from 2027"'></value></enumeratedValueSet><enumeratedValueSet variable="consult-occupants?"><value value="false"></value><value value="true"></value></enumeratedValueSet></constants></experiment></experiments>
+</model>

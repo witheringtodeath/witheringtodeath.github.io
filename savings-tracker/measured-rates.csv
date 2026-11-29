@@ -1,0 +1,6 @@
+# Rates measured with the Excel tracker (project months Sep-Oct 2027). Read only when use-measured-rates? is on.
+# building (same name as in buildings.csv), drift_pct_per_month, overrides_per_year
+# Buildings not listed use the sliders. Remove the # from a line to use it, for example:
+# Maanjiwe,0.15,1
+# IB,0.25,2
+building,drift_pct_per_month,overrides_per_year

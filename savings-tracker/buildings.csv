@@ -1,0 +1,16 @@
+# UTM re-tuning buildings. EXAMPLE ONLY: buildings, dates and pilots to be confirmed with Facilities and the Sustainability Office.
+# name, area_m2, retune_month (YYYY-MM), energy_factor (1.0 = average use per m2), pilot (yes/no), gas_m3_per_year, elec_kwh_per_year
+# Leave the last two empty until Facilities supplies meter totals; when filled, the 250 t scaling turns itself off.
+name,area_m2,retune_month,energy_factor,pilot,gas_m3_per_year,elec_kwh_per_year
+Maanjiwe,20500,2026-03,1.00,yes,,
+IB,13000,2026-06,0.90,yes,,
+Deerfield,10440,2026-09,1.00,no,,
+Library,10080,2027-01,0.85,no,,
+Innovation,6300,2027-04,0.95,no,,
+Kaneff,3000,2027-07,1.10,no,,
+RAWC,6780,2027-10,1.30,no,,
+Health Sci,5960,2028-01,1.20,no,,
+Davis,20000,2028-04,1.15,no,,
+CCT,9000,2028-08,1.00,no,,
+HMALC,10000,2029-01,0.90,no,,
+Oscar Peterson,8000,2029-06,0.80,no,,
