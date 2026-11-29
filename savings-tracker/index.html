@@ -1,0 +1,546 @@
+<!doctype html>
+<!--
+  Savings Tracker: Making UTM's Building Upgrades Last
+  Model and guide: Nicolas Vargas Gonzalez (witheringtodeath_), MScSM, University of Toronto Mississauga
+  Web version coded with Claude (Anthropic), ported from the NetLogo model Savings_Tracker.nlogo
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Savings Tracker · Making UTM's Building Upgrades Last</title>
+<meta name="description" content="An agent-based model of twelve UTM buildings from 2024 to 2030: re-tuning cuts their energy use, drift and occupant overrides wear the savings down, and monitoring or consulting occupants keeps them. Runs in your browser.">
+<meta name="author" content="Nicolas Vargas Gonzalez (witheringtodeath_)">
+<meta property="og:title" content="Savings Tracker: Making UTM's Building Upgrades Last">
+<meta property="og:description" content="Watch twelve campus buildings keep, or lose, their energy savings from 2024 to 2030, and test what keeps them.">
+<meta property="og:image" content="../assets/img/savings-tracker.webp">
+<meta name="theme-color" content="#07080f">
+<link rel="icon" href="../assets/savings-icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/site.css">
+<style>
+  :root {
+    --leaf: #3ddc97; --leaf-2: #0aac6a;
+    --good: #0aac23; --warning: #fbb315; --critical: #dc3c3d; --waiting: #5b6378;
+    --s1: #338ced; --s2: #e76624; --s3: #00a888; --s4: #d28e05; --s-red: #eb6263;
+    --truck: #034694;
+    --wide: 1320px;
+  }
+  .wrap-wide { width: min(var(--wide), calc(100% - 32px)); margin: 0 auto; }
+  .backdrop { background: radial-gradient(900px 520px at 85% -10%, rgba(61, 220, 151, .13), transparent 70%),
+    radial-gradient(800px 480px at -10% 30%, rgba(0, 229, 255, .07), transparent 70%),
+    radial-gradient(900px 600px at 50% 120%, rgba(155, 125, 255, .08), transparent 70%), var(--bg); }
+  .eyebrow.leaf { color: var(--leaf); }
+  .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+  /* hero */
+  .st-hero { display: grid; grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr); gap: 24px 48px; align-items: end; padding: clamp(32px, 4.5vw, 56px) 0 clamp(22px, 3vw, 32px); }
+  .st-hero h1 { font-family: var(--serif); font-size: clamp(40px, 5.2vw, 70px); line-height: .98; letter-spacing: -0.02em; margin: 12px 0 16px; }
+  .st-hero h1 em { font-style: italic; background: linear-gradient(90deg, var(--leaf), #8fe9ff); -webkit-background-clip: text; background-clip: text; color: transparent; padding-right: .06em; }
+  .st-hero .lede { margin: 0; font-size: clamp(16.5px, 1.4vw, 18.5px); max-width: 66ch; }
+  .byline { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 14px 16px; align-items: center; padding: 18px 20px; border: 1px solid var(--line); border-radius: var(--r); background: linear-gradient(180deg, rgba(22, 26, 40, .7), rgba(12, 14, 24, .7)); }
+  .byline img { width: 54px; height: 54px; }
+  .byline p { margin: 0; font-size: 14.5px; color: var(--ink-2); line-height: 1.5; }
+  .byline b { color: var(--ink); font-weight: 650; }
+  .byline .claude { grid-column: 1 / -1; border-top: 1px solid var(--line); padding-top: 12px; font: 500 12.5px var(--mono); color: var(--muted); }
+  @media (max-width: 900px) { .st-hero { grid-template-columns: minmax(0, 1fr); } }
+
+  /* the simulator */
+  .sim { display: grid; gap: 14px; }
+  .panel { background: linear-gradient(180deg, rgba(18, 22, 34, .92), rgba(11, 13, 22, .92)); border: 1px solid var(--line); border-radius: 20px; box-shadow: 0 30px 80px -50px rgba(0, 0, 0, .9), inset 0 1px 0 rgba(255, 255, 255, .035); min-width: 0; }
+  .sim-bar { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px; padding: 12px 14px; }
+  .runbtns { display: flex; gap: 8px; flex-wrap: wrap; }
+  .b { display: inline-flex; align-items: center; justify-content: center; gap: 8px; height: 40px; padding: 0 15px; border-radius: 11px; border: 1px solid var(--line-2); background: var(--raised); color: var(--ink); font: 650 14px var(--sans); cursor: pointer; white-space: nowrap; transition: border-color .15s, background .15s, transform .1s, filter .15s; }
+  .b:hover { border-color: #46507a; }
+  .b:active { transform: translateY(1px); }
+  .b:disabled { opacity: .45; cursor: default; }
+  .b svg { width: 16px; height: 16px; flex: none; }
+  .b.go { min-width: 92px; border-color: transparent; color: #04170e; background: linear-gradient(135deg, #5df2b0, var(--leaf-2)); box-shadow: 0 10px 28px -12px var(--leaf), inset 0 1px 0 rgba(255, 255, 255, .35); }
+  .b.go:hover { filter: brightness(1.06); }
+  .b.go[aria-pressed="true"] { background: linear-gradient(135deg, #f6f7fb, #c8cee0); color: #0a0c14; box-shadow: 0 10px 28px -14px #c8cee0, inset 0 1px 0 #fff; }
+  .b.ghost { background: transparent; }
+  .b.small { height: 32px; padding: 0 11px; font-size: 13px; border-radius: 9px; }
+  .seg { display: inline-flex; padding: 3px; border-radius: 11px; background: var(--bg-2); border: 1px solid var(--line); }
+  .seg button { border: 0; background: transparent; color: var(--muted); font: 600 12.5px var(--mono); padding: 0 10px; height: 32px; border-radius: 8px; cursor: pointer; }
+  .seg button[aria-pressed="true"] { background: var(--raised); color: var(--ink); box-shadow: inset 0 0 0 1px var(--line-2); }
+  .seg-label { font: 600 11px var(--mono); letter-spacing: .1em; text-transform: uppercase; color: var(--muted); margin-right: 2px; }
+  .speed { display: inline-flex; align-items: center; gap: 8px; }
+
+  .timeline { flex: 1 1 320px; min-width: 240px; display: grid; gap: 6px; }
+  .tl-head { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; }
+  .tl-month { font: 600 15px var(--mono); }
+  .tl-sub { font: 500 12px var(--mono); color: var(--muted); }
+  .tl-track { position: relative; height: 26px; cursor: pointer; touch-action: none; }
+  .tl-rail { position: absolute; left: 0; right: 0; top: 11px; height: 4px; border-radius: 4px; background: var(--line); overflow: hidden; }
+  .tl-fill { position: absolute; left: 0; top: 0; bottom: 0; width: 0; background: linear-gradient(90deg, var(--leaf-2), var(--leaf)); border-radius: 4px; }
+  .tl-years { position: absolute; inset: 0; pointer-events: none; }
+  .tl-years span { position: absolute; top: 18px; transform: translateX(-50%); font: 500 10px var(--mono); color: var(--muted); }
+  .tl-years i { position: absolute; top: 8px; width: 1px; height: 10px; background: var(--line-2); }
+  .tl-marks { position: absolute; inset: 0; pointer-events: none; }
+  .tl-marks b { position: absolute; top: 9px; width: 8px; height: 8px; margin-left: -4px; border-radius: 50%; background: var(--panel); border: 2px solid var(--waiting); }
+  .tl-marks b.on { border-color: var(--leaf); background: var(--leaf); }
+  .tl-knob { position: absolute; top: 5px; width: 16px; height: 16px; margin-left: -8px; border-radius: 50%; background: #fff; box-shadow: 0 0 0 4px rgba(61, 220, 151, .25), 0 2px 8px rgba(0, 0, 0, .5); }
+
+  .sim-grid { display: grid; grid-template-columns: minmax(0, 1fr) 320px; gap: 14px; align-items: start; }
+  .sim-main { display: grid; gap: 14px; min-width: 0; }
+  @media (max-width: 1060px) { .sim-grid { grid-template-columns: minmax(0, 1fr); } }
+
+  .map-card { padding: 10px; }
+  .map { position: relative; aspect-ratio: 81 / 49; border-radius: 13px; overflow: hidden; background: #0d1520; }
+  .map canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; cursor: default; }
+  .hud { position: absolute; left: 0; right: 0; top: 0; display: flex; justify-content: space-between; align-items: center; gap: 10px; padding: 10px 14px; pointer-events: none;
+    background: linear-gradient(180deg, rgba(5, 7, 12, .78), rgba(5, 7, 12, 0)); }
+  .hud-l { display: flex; align-items: baseline; gap: 10px; min-width: 0; }
+  .hud-month { font: 600 clamp(14px, 1.7vw, 20px) var(--mono); letter-spacing: -.01em; }
+  .hud-season { font: 500 12px var(--mono); color: var(--ink-2); }
+  .hud-r { display: flex; gap: 6px; }
+  .chip { display: inline-flex; align-items: center; gap: 6px; font: 600 11.5px var(--mono); padding: 4px 9px; border-radius: 999px; background: rgba(10, 12, 20, .7); border: 1px solid rgba(255, 255, 255, .1); color: var(--ink-2); white-space: nowrap; }
+  .chip svg { width: 13px; height: 13px; }
+  .tip { position: absolute; z-index: 5; pointer-events: none; min-width: 190px; max-width: 250px; padding: 11px 13px; border-radius: 12px; background: rgba(12, 15, 25, .96); border: 1px solid var(--line-2); box-shadow: 0 18px 40px -12px rgba(0, 0, 0, .8); font-size: 13px; color: var(--ink-2); opacity: 0; transform: translateY(4px); transition: opacity .12s, transform .12s; }
+  .tip.on { opacity: 1; transform: none; }
+  .tip h4 { margin: 0 0 6px; font: 650 14.5px var(--sans); color: var(--ink); display: flex; align-items: center; gap: 8px; }
+  .tip dl { margin: 0; display: grid; grid-template-columns: auto auto; gap: 2px 14px; }
+  .tip dt { color: var(--muted); }
+  .tip dd { margin: 0; text-align: right; font-family: var(--mono); font-variant-numeric: tabular-nums; color: var(--ink); }
+  .legend { display: flex; flex-wrap: wrap; gap: 6px 16px; padding: 10px 6px 2px; font-size: 12.5px; color: var(--muted); }
+  .legend span { display: inline-flex; align-items: center; gap: 7px; }
+  .sw { width: 12px; height: 12px; border-radius: 4px; flex: none; border: 2px solid currentColor; background: color-mix(in srgb, currentColor 35%, transparent); }
+  .dotp { width: 8px; height: 8px; border-radius: 50%; background: #e8ecf6; }
+  .dotp.red { background: #ff5c6c; box-shadow: 0 0 8px #ff5c6c; }
+  .trk { width: 16px; height: 9px; border-radius: 2px; background: var(--truck); box-shadow: inset 0 0 0 1px rgba(255, 255, 255, .7); }
+
+  /* controls */
+  .ctrl { padding: 6px 18px 16px; display: grid; }
+  .grp { padding: 14px 0; border-bottom: 1px solid var(--line); display: grid; gap: 12px; }
+  .grp:last-child { border-bottom: 0; }
+  .grp-h { font: 600 11px var(--mono); letter-spacing: .12em; text-transform: uppercase; color: var(--muted); display: flex; justify-content: space-between; align-items: center; }
+  .sw-row { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 2px 12px; align-items: center; }
+  .sw-row b { font: 600 13.5px var(--mono); color: var(--ink); }
+  .sw-row small { grid-column: 1; color: var(--muted); font-size: 12.5px; line-height: 1.4; }
+  .switch { grid-row: 1 / 3; grid-column: 2; position: relative; width: 46px; height: 26px; border-radius: 999px; border: 1px solid var(--line-2); background: var(--bg-2); cursor: pointer; transition: background .2s, border-color .2s; padding: 0; }
+  .switch::after { content: ""; position: absolute; top: 3px; left: 3px; width: 18px; height: 18px; border-radius: 50%; background: var(--muted); transition: transform .2s cubic-bezier(.3, .7, .4, 1.3), background .2s; }
+  .switch[aria-checked="true"] { background: color-mix(in srgb, var(--leaf) 30%, var(--bg-2)); border-color: var(--leaf); }
+  .switch[aria-checked="true"]::after { transform: translateX(20px); background: var(--leaf); box-shadow: 0 0 10px var(--leaf); }
+  .sl { display: grid; gap: 5px; }
+  .sl-top { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; }
+  .sl-top label { font: 600 13px var(--mono); color: var(--ink); }
+  .sl-top output { font: 600 13px var(--mono); color: var(--leaf); font-variant-numeric: tabular-nums; }
+  .sl small { color: var(--muted); font-size: 12px; line-height: 1.35; }
+  .sl { cursor: help; }
+  .sl input { cursor: pointer; }
+  input[type=range] { -webkit-appearance: none; appearance: none; width: 100%; height: 22px; background: transparent; margin: 0; cursor: pointer; --p: 50%; }
+  input[type=range]::-webkit-slider-runnable-track { height: 4px; border-radius: 4px; background: linear-gradient(90deg, var(--leaf) var(--p), var(--line-2) var(--p)); }
+  input[type=range]::-moz-range-track { height: 4px; border-radius: 4px; background: linear-gradient(90deg, var(--leaf) var(--p), var(--line-2) var(--p)); }
+  input[type=range]::-webkit-slider-thumb { -webkit-appearance: none; width: 16px; height: 16px; margin-top: -6px; border-radius: 50%; background: #fff; border: 0; box-shadow: 0 0 0 4px rgba(61, 220, 151, .2), 0 2px 6px rgba(0, 0, 0, .5); }
+  input[type=range]::-moz-range-thumb { width: 16px; height: 16px; border-radius: 50%; background: #fff; border: 0; box-shadow: 0 0 0 4px rgba(61, 220, 151, .2), 0 2px 6px rgba(0, 0, 0, .5); }
+  .seed { display: flex; gap: 8px; align-items: center; }
+  .field { height: 34px; border-radius: 9px; border: 1px solid var(--line-2); background: var(--bg-2); color: var(--ink); font: 500 13px var(--mono); padding: 0 10px; min-width: 0; width: 100%; }
+  .field:focus { outline: none; border-color: var(--leaf); box-shadow: 0 0 0 3px rgba(61, 220, 151, .18); }
+  .hint { color: var(--muted); font-size: 12px; line-height: 1.4; margin: 0; }
+  .kbd-hint { display: flex; flex-wrap: wrap; gap: 6px 12px; color: var(--muted); font-size: 12px; }
+
+  /* KPIs */
+  .kpis { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
+  @media (max-width: 560px) { .kpis { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  .kpi { padding: 14px 16px 15px; display: grid; gap: 4px; align-content: start; }
+  .kpi-l { font: 600 11px var(--mono); letter-spacing: .1em; text-transform: uppercase; color: var(--muted); }
+  .kpi-v { font: 500 clamp(24px, 2.6vw, 32px)/1.1 var(--mono); letter-spacing: -.03em; font-variant-numeric: tabular-nums; color: var(--ink); }
+  .kpi-v small { font-size: .5em; color: var(--muted); letter-spacing: 0; margin-left: 3px; }
+  .kpi-s { font-size: 12.5px; color: var(--muted); display: flex; align-items: center; gap: 6px; min-height: 18px; }
+  .meter { height: 4px; border-radius: 4px; background: var(--line); overflow: hidden; margin-top: 6px; }
+  .meter i { display: block; height: 100%; width: 0; background: var(--leaf); border-radius: 4px; transition: width .3s; }
+  .st-ico { width: 14px; height: 14px; flex: none; }
+
+  /* charts */
+  .charts { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+  @media (max-width: 860px) { .charts { grid-template-columns: minmax(0, 1fr); } }
+  .focus .chart { height: 230px; }
+  .focus .chart-head h3 { font: 650 14.5px var(--sans); color: var(--ink); margin: 0; }
+  .focus .chart-head .sub { font-size: 12.5px; color: var(--muted); margin: 2px 0 8px; }
+  .focus .chart-wrap { position: relative; border-top: 1px solid var(--line); padding-top: 14px; }
+  .chart-card { padding: 16px 16px 10px; position: relative; }
+  .chart-card h3 { font: 650 14.5px var(--sans); color: var(--ink); margin: 0; }
+  .chart-card .sub { font-size: 12.5px; color: var(--muted); margin: 2px 0 8px; min-height: 18px; }
+  .chart { position: relative; height: 210px; }
+  .chart svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
+  .chart .ax text { font: 500 10.5px var(--mono); fill: var(--muted); }
+  .chart .grid line { stroke: var(--line); stroke-width: 1; }
+  .chart .base line { stroke: var(--line-2); }
+  .ctip { position: absolute; pointer-events: none; z-index: 4; padding: 9px 11px; border-radius: 10px; background: rgba(12, 15, 25, .96); border: 1px solid var(--line-2); box-shadow: 0 14px 30px -10px rgba(0, 0, 0, .8); font-size: 12.5px; color: var(--ink-2); white-space: nowrap; opacity: 0; transition: opacity .1s; }
+  .ctip.on { opacity: 1; }
+  .ctip b { display: block; color: var(--ink); font: 600 12.5px var(--mono); margin-bottom: 4px; }
+  .ctip div { display: flex; align-items: center; gap: 7px; }
+  .ctip div span:last-child { margin-left: auto; padding-left: 12px; font-family: var(--mono); color: var(--ink); }
+  .key { width: 12px; height: 3px; border-radius: 2px; flex: none; }
+  .key.dash { background: repeating-linear-gradient(90deg, currentColor 0 4px, transparent 4px 7px) !important; height: 2px; }
+  .chart-legend { display: flex; flex-wrap: wrap; gap: 4px 14px; font-size: 12px; color: var(--ink-2); margin: 0 0 6px; }
+  .chart-legend span { display: inline-flex; align-items: center; gap: 6px; }
+
+  /* focus + list */
+  .focus-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.35fr); gap: 14px; }
+  @media (max-width: 1060px) { .focus-grid { grid-template-columns: minmax(0, 1fr); } }
+  .focus { padding: 18px 20px 20px; display: grid; gap: 14px; align-content: start; }
+  .focus-top { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+  .focus-top select { width: auto; min-width: 180px; height: 38px; font: 600 14px var(--sans); }
+  .focus-name { font-family: var(--serif); font-size: clamp(30px, 3.4vw, 40px); line-height: 1; }
+  .status-pill { display: inline-flex; align-items: center; gap: 7px; font: 600 12.5px var(--mono); padding: 5px 11px; border-radius: 999px; border: 1px solid var(--line-2); color: var(--ink); background: var(--bg-2); }
+  .status-pill i { width: 8px; height: 8px; border-radius: 50%; background: var(--c, var(--waiting)); box-shadow: 0 0 10px var(--c, transparent); }
+  .facts { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1px; background: var(--line); border: 1px solid var(--line); border-radius: 14px; overflow: hidden; }
+  .facts div { background: var(--panel); padding: 10px 12px; display: grid; gap: 2px; }
+  .facts span { font: 600 10.5px var(--mono); letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+  .facts b { font: 500 16px var(--mono); font-variant-numeric: tabular-nums; color: var(--ink); }
+  @media (max-width: 460px) { .facts { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  .eq { border: 1px dashed var(--line-2); border-radius: 14px; padding: 12px 14px; display: grid; gap: 4px; }
+  .eq code { font: 500 14px var(--mono); color: var(--ink); overflow-wrap: anywhere; }
+  .eq small { color: var(--muted); font-size: 12.5px; }
+  .gauge { display: grid; gap: 6px; }
+  .gauge-bar { position: relative; height: 10px; border-radius: 6px; background: var(--bg-2); border: 1px solid var(--line); overflow: hidden; }
+  .gauge-bar i { position: absolute; left: 0; top: 0; bottom: 0; border-radius: 6px; background: var(--c, var(--waiting)); transition: width .3s; }
+  .gauge-bar u { position: absolute; top: -2px; bottom: -2px; width: 2px; background: var(--ink); text-decoration: none; }
+  .gauge-l { display: flex; justify-content: space-between; font-size: 12.5px; color: var(--muted); }
+  .gauge-l b { color: var(--ink); font-family: var(--mono); font-weight: 500; }
+
+  .blist { padding: 8px 6px 6px; overflow-x: auto; }
+  .blist table { width: 100%; border-collapse: collapse; font-size: 13.5px; min-width: 560px; }
+  .blist th { text-align: left; font: 600 10.5px var(--mono); letter-spacing: .08em; text-transform: uppercase; color: var(--muted); padding: 10px 12px; border-bottom: 1px solid var(--line); white-space: nowrap; }
+  .blist td { padding: 8px 12px; border-bottom: 1px solid color-mix(in srgb, var(--line) 60%, transparent); white-space: nowrap; }
+  .blist td.n { font-family: var(--mono); font-variant-numeric: tabular-nums; text-align: right; }
+  .blist th.n { text-align: right; }
+  .blist tr[data-i] { cursor: pointer; }
+  .blist tr[data-i]:hover td { background: rgba(255, 255, 255, .025); }
+  .blist tr.sel td { background: color-mix(in srgb, var(--leaf) 9%, transparent); }
+  .blist tr.sel td:first-child { box-shadow: inset 3px 0 0 var(--leaf); }
+  .num { display: inline-grid; place-items: center; width: 20px; height: 20px; border-radius: 6px; background: var(--raised); font: 600 11px var(--mono); color: var(--ink-2); margin-right: 8px; }
+  .st { display: inline-flex; align-items: center; gap: 6px; font-size: 12.5px; color: var(--ink-2); }
+  .st i { width: 8px; height: 8px; border-radius: 50%; background: var(--c); }
+  .bar-mini { display: inline-block; width: 56px; height: 5px; border-radius: 3px; background: var(--line); vertical-align: middle; margin-left: 8px; overflow: hidden; }
+  .bar-mini i { display: block; height: 100%; background: var(--c); }
+
+  /* section heads */
+  .sec { padding: clamp(64px, 9vw, 110px) 0 0; }
+  .sec-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: end; gap: 18px 32px; margin-bottom: 24px; }
+  .sec-head > div { display: grid; gap: 12px; max-width: 720px; }
+  .sec-head p { margin: 0; color: var(--ink-2); }
+
+  /* strategy lab */
+  .lab-ctrl { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px; }
+  .lab-grid { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); gap: 14px; }
+  @media (max-width: 1000px) { .lab-grid { grid-template-columns: minmax(0, 1fr); } }
+  .lab-chart { padding: 16px 16px 10px; position: relative; }
+  .lab-chart .chart { height: 300px; }
+  .lab-cards { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+  @media (max-width: 520px) { .lab-cards { grid-template-columns: minmax(0, 1fr); } }
+  .lab-card { padding: 16px 16px 14px; display: grid; gap: 8px; position: relative; overflow: hidden; }
+  .lab-card::before { content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 3px; background: var(--c); }
+  .lab-card h4 { margin: 0; font: 650 14px var(--sans); color: var(--ink); display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+  .lab-card .best { font: 600 10.5px var(--mono); letter-spacing: .08em; text-transform: uppercase; color: #04170e; background: var(--leaf); padding: 2px 7px; border-radius: 999px; }
+  .lab-big { font: 500 34px/1 var(--mono); letter-spacing: -.03em; color: var(--ink); font-variant-numeric: tabular-nums; }
+  .lab-big small { font-size: 14px; color: var(--muted); letter-spacing: 0; margin-left: 4px; }
+  .range { position: relative; height: 18px; }
+  .range .rail { position: absolute; left: 0; right: 0; top: 8px; height: 2px; background: var(--line); }
+  .range .span { position: absolute; top: 5px; height: 8px; border-radius: 4px; background: color-mix(in srgb, var(--c) 45%, transparent); }
+  .range .m { position: absolute; top: 2px; width: 4px; height: 14px; margin-left: -2px; border-radius: 2px; background: var(--ink); }
+  .lab-stats { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; font-size: 12px; color: var(--muted); }
+  .lab-stats b { display: block; font: 500 15px var(--mono); color: var(--ink); }
+  .lab-empty { padding: 36px 20px; text-align: center; color: var(--muted); }
+  .progress { height: 3px; border-radius: 3px; background: var(--line); overflow: hidden; width: 140px; display: none; }
+  .progress i { display: block; height: 100%; width: 0; background: var(--leaf); }
+  .busy .progress { display: block; }
+
+  /* editor */
+  .editor { padding: 8px 8px 14px; overflow-x: auto; }
+  .editor table { width: 100%; border-collapse: collapse; min-width: 600px; }
+  .editor th { text-align: left; font: 600 10.5px var(--mono); letter-spacing: .08em; text-transform: uppercase; color: var(--muted); padding: 10px 8px; }
+  .editor td { padding: 5px 8px; }
+  .editor td:first-child { width: 36px; color: var(--muted); font: 600 12px var(--mono); text-align: center; }
+  .editor td:last-child { width: 44px; }
+  .editor .field.bad { border-color: var(--critical); }
+  .x { width: 32px; height: 32px; display: grid; place-items: center; border-radius: 8px; border: 1px solid transparent; background: transparent; color: var(--muted); cursor: pointer; }
+  .x:hover { border-color: var(--line-2); color: var(--ink); }
+  .editor-foot { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px; padding: 12px 8px 0; align-items: center; }
+  .editor-foot .runbtns { gap: 8px; }
+  .msg { font-size: 13px; color: var(--muted); }
+  .msg.bad { color: #ff8a8a; }
+  .msg.ok { color: var(--leaf); }
+
+  /* guide */
+  .guide-grid { display: grid; grid-template-columns: 240px minmax(0, 1fr); gap: 40px; align-items: start; }
+  @media (max-width: 900px) { .guide-grid { grid-template-columns: minmax(0, 1fr); gap: 20px; } }
+  .toc { position: sticky; top: 84px; display: grid; gap: 2px; padding: 14px; }
+  .toc a { text-decoration: none; color: var(--muted); font-size: 13.5px; padding: 6px 10px; border-radius: 8px; border-left: 2px solid transparent; }
+  .toc a:hover { color: var(--ink); background: var(--raised); }
+  .toc a.on { color: var(--ink); border-left-color: var(--leaf); background: color-mix(in srgb, var(--leaf) 7%, transparent); }
+  @media (max-width: 900px) { .toc { position: static; display: flex; flex-wrap: wrap; gap: 6px; } .toc a { border: 1px solid var(--line-2); border-radius: 999px; padding: 4px 11px; font-size: 12.5px; } }
+  .guide { padding: clamp(22px, 3.5vw, 44px); }
+  .guide-by { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 14px; align-items: center; padding-bottom: 20px; margin-bottom: 8px; border-bottom: 1px solid var(--line); }
+  .guide-by p { margin: 0; font-size: 14px; color: var(--muted); }
+  .guide-by b { color: var(--ink); }
+  .md { color: var(--ink-2); font-size: 16.5px; line-height: 1.7; max-width: 74ch; }
+  .md h1, .md h2, .md h3, .md h4 { color: var(--ink); scroll-margin-top: 84px; }
+  .md h1 { font-family: var(--serif); font-size: 38px; line-height: 1.05; margin: 26px 0 10px; }
+  .md h2 { font: 600 13px var(--mono); letter-spacing: .12em; color: var(--leaf); margin: 40px 0 12px; padding-top: 4px; }
+  .md h2:first-child, .md h1:first-child { margin-top: 18px; }
+  .md h3 { font: 650 18px var(--sans); margin: 26px 0 8px; }
+  .md h4 { font: 650 16px var(--sans); margin: 20px 0 6px; }
+  .md p { margin: 0 0 14px; }
+  .md ul, .md ol { margin: 0 0 16px; padding-left: 22px; }
+  .md li { margin: 4px 0; }
+  .md li::marker { color: var(--leaf); }
+  .md code { font: 500 .88em var(--mono); background: var(--raised); border: 1px solid var(--line); padding: 1px 6px; border-radius: 6px; color: var(--ink); }
+  .md pre { background: var(--bg-2); border: 1px solid var(--line); border-radius: 12px; padding: 14px 16px; overflow-x: auto; }
+  .md pre code { background: none; border: 0; padding: 0; }
+  .md a { color: var(--leaf); text-underline-offset: 3px; }
+  .md strong { color: var(--ink); }
+  .md blockquote { margin: 0 0 16px; padding: 4px 16px; border-left: 3px solid var(--line-2); color: var(--muted); }
+  .md table { border-collapse: collapse; margin: 0 0 18px; font-size: 14.5px; display: block; overflow-x: auto; }
+  .md th, .md td { border: 1px solid var(--line); padding: 7px 10px; text-align: left; }
+  .md th { color: var(--ink); background: var(--raised); }
+  .md hr { border: 0; border-top: 1px solid var(--line); margin: 28px 0; }
+  .guide-missing { padding: 26px; border: 1px dashed var(--line-2); border-radius: 14px; color: var(--muted); }
+  .guide-missing b { color: var(--ink); }
+
+  .credit-strip { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 12px; }
+  .toast { position: fixed; left: 50%; bottom: 24px; transform: translate(-50%, 20px); opacity: 0; z-index: 50; padding: 10px 16px; border-radius: 12px; background: #f6f7fb; color: #0a0c14; font: 600 13.5px var(--sans); box-shadow: 0 18px 40px -12px rgba(0, 0, 0, .8); transition: opacity .2s, transform .2s; pointer-events: none; }
+  .toast.on { opacity: 1; transform: translate(-50%, 0); }
+  @media (max-width: 560px) { .sim-bar { padding: 12px; } .b { padding: 0 12px; } .hud-season { display: none; } .ctrl { padding: 2px 16px 12px; } }
+  @media (prefers-reduced-motion: reduce) { .switch::after, .meter i, .gauge-bar i { transition: none; } }
+</style>
+</head>
+<body>
+<div class="backdrop" aria-hidden="true"></div>
+<header class="nav">
+  <div class="wrap">
+    <a class="me" href="../"><i></i>witheringtodeath_</a>
+    <nav class="nav-links" aria-label="Projects">
+      <a class="opt" href="../song-csi/">Song CSI</a>
+      <a class="opt" href="../coop-radar/">Co-op Radar</a>
+      <a href="./" aria-current="page">Savings Tracker</a>
+      <a href="#guide">Guide</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="st-hero wrap-wide">
+    <div>
+      <div class="eyebrow leaf">Savings Tracker · Agent-based model</div>
+      <h1>Making UTM's Building Upgrades <em>Last</em></h1>
+      <p class="lede">Re-tuning a building's controls cuts its energy use. Keeping that saving is the hard part: settings drift and people override them. Follow twelve UTM buildings from January 2024 to December 2030 and test what keeps the savings: monitoring the meters, consulting the occupants, or both.</p>
+    </div>
+    <div class="byline">
+      <img src="../assets/savings-icon.svg" alt="" width="54" height="54">
+      <p>Model and guide by <b>Nicolas Vargas Gonzalez</b> (witheringtodeath_), MScSM, University of Toronto Mississauga.</p>
+      <div class="claude">Web version coded with Claude (Anthropic), ported from the NetLogo model.</div>
+    </div>
+  </section>
+
+  <section class="sim wrap-wide" id="model" aria-label="The model">
+    <div class="panel sim-bar">
+      <div class="runbtns">
+        <button class="b" id="setup" title="Setup (R)"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 8a5.5 5.5 0 1 0 1.7-4"/><path d="M2.5 2.5v3h3"/></svg>Setup</button>
+        <button class="b go" id="go" aria-pressed="false" title="Go (Space)"><svg viewBox="0 0 16 16" id="go-ico"><path d="M4.5 2.8v10.4L13 8z" fill="currentColor"/></svg><span>Go</span></button>
+        <button class="b" id="step1" title="1 month (→)">1 month</button>
+        <button class="b" id="step12" title="1 year (Shift →)">1 year</button>
+      </div>
+      <div class="speed"><span class="seg-label">Speed</span>
+        <div class="seg" id="speed" role="group" aria-label="Speed">
+          <button data-v="1" aria-pressed="false">1×</button><button data-v="3" aria-pressed="true">3×</button><button data-v="8" aria-pressed="false">8×</button><button data-v="30" aria-pressed="false">Max</button>
+        </div>
+      </div>
+      <div class="timeline">
+        <div class="tl-head"><span class="tl-month mono" id="tl-month">Jan 2024</span><span class="tl-sub" id="tl-sub">Month 0 of 84 · press Go</span></div>
+        <div class="tl-track" id="tl" role="slider" tabindex="0" aria-label="Month" aria-valuemin="0" aria-valuemax="84" aria-valuenow="0">
+          <div class="tl-rail"><div class="tl-fill" id="tl-fill"></div></div>
+          <div class="tl-years" id="tl-years"></div>
+          <div class="tl-marks" id="tl-marks"></div>
+          <div class="tl-knob" id="tl-knob"></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="sim-grid">
+      <div class="sim-main">
+      <div class="panel map-card">
+        <div class="map" id="map">
+          <canvas id="cv" role="img" aria-label="Campus map: twelve buildings coloured by how much of their saving they keep"></canvas>
+          <div class="hud">
+            <div class="hud-l"><span class="hud-month" id="hud-month">Jan 2024</span><span class="hud-season" id="hud-season">Winter</span></div>
+            <div class="hud-r">
+              <span class="chip" title="Heating degree-days this month"><svg viewBox="0 0 16 16" fill="none" stroke="#8fd3ff" stroke-width="1.6" stroke-linecap="round"><path d="M8 1.5v13M2.4 4.8l11.2 6.4M2.4 11.2l11.2-6.4"/></svg><span id="hud-hdd">680</span> HDD</span>
+              <span class="chip" title="Cooling degree-days this month"><svg viewBox="0 0 16 16" fill="none" stroke="#ffc46b" stroke-width="1.6" stroke-linecap="round"><circle cx="8" cy="8" r="3"/><path d="M8 1v1.8M8 13.2V15M1 8h1.8M13.2 8H15M3 3l1.3 1.3M11.7 11.7 13 13M3 13l1.3-1.3M11.7 4.3 13 3"/></svg><span id="hud-cdd">0</span> CDD</span>
+            </div>
+          </div>
+          <div class="tip" id="tip" role="tooltip"></div>
+        </div>
+        <div class="legend" aria-label="Map key">
+          <span style="color:var(--waiting)"><i class="sw"></i>Not re-tuned yet</span>
+          <span style="color:var(--good)"><i class="sw"></i>Keeps 80% or more</span>
+          <span style="color:var(--warning)"><i class="sw"></i>50 to 80%</span>
+          <span style="color:var(--critical)"><i class="sw"></i>Under 50%</span>
+          <span><i class="dotp"></i>Occupant</span>
+          <span><i class="dotp red"></i>Overrode the settings</span>
+          <span><i class="trk"></i>Repair crew</span>
+          <span>Fill level: share of the saving still there · % label: measured saving, last 3 months</span>
+        </div>
+      </div>
+        <div class="kpis" aria-live="polite">
+          <div class="panel kpi"><span class="kpi-l">Savings kept</span><span class="kpi-v" id="k-kept">–</span><span class="kpi-s" id="k-kept-s">of expected, last 12 months</span></div>
+          <div class="panel kpi"><span class="kpi-l">Carbon kept</span><span class="kpi-v" id="k-co2">0<small>t CO₂e/yr</small></span><span class="kpi-s">out of 250 t/yr with every saving kept</span></div>
+          <div class="panel kpi"><span class="kpi-l">Energy saved</span><span class="kpi-v" id="k-mwh">0<small>MWh</small></span><span class="kpi-s">baseline minus actual, last 12 months</span></div>
+          <div class="panel kpi"><span class="kpi-l">Re-tuned</span><span class="kpi-v" id="k-done">0<small>of 12</small></span><div class="meter"><i id="k-done-bar"></i></div></div>
+          <div class="panel kpi"><span class="kpi-l">Overrides</span><span class="kpi-v" id="k-ov">0</span><span class="kpi-s">occupants changed settings</span></div>
+          <div class="panel kpi"><span class="kpi-l">Fixes</span><span class="kpi-v" id="k-fx">0</span><span class="kpi-s" id="k-fx-s">repairs finished</span></div>
+        </div>
+      </div>
+
+      <aside class="panel ctrl" aria-label="Settings">
+        <div class="grp">
+          <div class="grp-h">Strategy</div>
+          <div class="sw-row"><b id="lbl-mon">monitoring?</b><button class="switch" role="switch" aria-checked="false" aria-labelledby="lbl-mon" id="monitoring"></button><small>Facilities watch the meters and send a crew when measured savings fall below the alert level.</small></div>
+          <div class="sw-row"><b id="lbl-con">consult-occupants?</b><button class="switch" role="switch" aria-checked="false" aria-labelledby="lbl-con" id="consult"></button><small>Occupants are consulted, so overrides are 60% less likely.</small></div>
+        </div>
+        <div class="grp" id="sliders">
+          <div class="grp-h">Settings <button class="b small ghost" id="defaults" type="button">Defaults</button></div>
+        </div>
+        <div class="grp">
+          <div class="grp-h">Run</div>
+          <div class="seed">
+            <label class="sr" for="seed">Random seed</label>
+            <input class="field" id="seed" inputmode="numeric" autocomplete="off" spellcheck="false" title="Random seed: the same seed and settings give the same seven years">
+            <button class="b small" id="dice" type="button" title="New seed" aria-label="New seed"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="2" y="2" width="12" height="12" rx="3"/><circle cx="5.5" cy="5.5" r=".9" fill="currentColor"/><circle cx="10.5" cy="10.5" r=".9" fill="currentColor"/><circle cx="8" cy="8" r=".9" fill="currentColor"/></svg></button>
+            <button class="b small" id="share" type="button" title="Copy a link to these settings and seed">Copy link</button>
+          </div>
+          <p class="hint">Same seed and settings, same seven years. Keys: <kbd>Space</kbd> go, <kbd>→</kbd> 1 month, <kbd>R</kbd> setup.</p>
+        </div>
+      </aside>
+    </div>
+
+    <div class="charts">
+      <div class="panel chart-card"><h3>Savings kept (% of expected)</h3><p class="sub">Campus, last 12 months</p><div class="chart-legend"><span><i class="key" style="background:var(--s1)"></i>Measured</span><span style="color:var(--muted)"><i class="key dash"></i>Target</span></div><div class="chart" id="ch-kept"></div></div>
+      <div class="panel chart-card"><h3>Overrides and fixes (total)</h3><p class="sub">Campus, running total</p><div class="chart-legend"><span><i class="key" style="background:var(--s-red)"></i>Overrides</span><span><i class="key" style="background:var(--s1)"></i>Fixes</span></div><div class="chart" id="ch-of"></div></div>
+    </div>
+
+    <div class="focus-grid">
+      <div class="panel focus" aria-live="polite">
+        <div class="focus-top">
+          <div class="focus-name" id="f-name">Maanjiwe</div>
+          <label class="sr" for="focus">focus</label>
+          <select class="field" id="focus" title="focus: the building shown in detail"></select>
+        </div>
+        <div><span class="status-pill" id="f-status"><i></i><span>re-tuning in Mar 2026</span></span></div>
+        <div class="gauge">
+          <div class="gauge-l"><span>Saving now <b id="f-saving">–</b></span><span>Target <b id="f-target">–</b></span></div>
+          <div class="gauge-bar"><i id="f-gauge"></i><u id="f-gauge-t" style="left:0"></u></div>
+        </div>
+        <div class="facts">
+          <div><span>Floor area</span><b id="f-area">–</b></div>
+          <div><span>Energy factor</span><b id="f-factor">–</b></div>
+          <div><span>Re-tune</span><b id="f-retune">–</b></div>
+          <div><span>Measured</span><b id="f-measured">–</b></div>
+          <div><span>Overrides</span><b id="f-ov">0</b></div>
+          <div><span>Fixes</span><b id="f-fx">0</b></div>
+        </div>
+        <div class="eq">
+          <code id="f-eq">Baseline: fitted when the building is re-tuned</code>
+          <small id="f-eq-s">IPMVP Option C: monthly use against degree-days, fitted on the meter data before re-tuning.</small>
+        </div>
+        <div class="chart-wrap">
+          <div class="chart-head"><h3>Focus building: energy use (MWh/month)</h3><p class="sub" id="ch-energy-sub">Maanjiwe</p></div>
+          <div class="chart-legend"><span><i class="key" style="background:var(--s1)"></i>Actual</span><span><i class="key" style="background:var(--s2)"></i>Baseline</span><span style="color:var(--muted)"><i class="key dash" style="color:var(--s2)"></i>Baseline over its fit period</span><span><i class="key" style="background:rgba(51,140,237,.4);height:8px"></i>Being fixed</span></div>
+          <div class="chart" id="ch-energy"></div>
+        </div>
+      </div>
+      <div class="panel blist">
+        <table>
+          <caption class="sr">All buildings</caption>
+          <thead><tr><th>Building</th><th>Re-tune</th><th>Status</th><th class="n">Measured</th><th class="n">Overrides</th><th class="n">Fixes</th></tr></thead>
+          <tbody id="blist"></tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec wrap-wide" id="lab" aria-labelledby="lab-h">
+    <div class="sec-head">
+      <div>
+        <div class="eyebrow leaf">Strategy lab</div>
+        <h2 class="h2" id="lab-h">Same seven years, four strategies.</h2>
+        <p>Runs the whole model many times for each strategy, using your settings and building list. Every strategy gets the same seeds, so the weather and every building's luck are identical. Only the strategy changes.</p>
+      </div>
+      <div class="lab-ctrl" id="lab-ctrl">
+        <span class="seg-label">Runs each</span>
+        <div class="seg" id="lab-n" role="group" aria-label="Runs per strategy">
+          <button data-v="20" aria-pressed="false">20</button><button data-v="50" aria-pressed="true">50</button><button data-v="200" aria-pressed="false">200</button>
+        </div>
+        <button class="b go" id="lab-run"><svg viewBox="0 0 16 16"><path d="M4.5 2.8v10.4L13 8z" fill="currentColor"/></svg>Run the lab</button>
+        <div class="progress"><i id="lab-prog"></i></div>
+      </div>
+    </div>
+    <div class="lab-grid">
+      <div class="panel lab-chart">
+        <h3 style="font:650 14.5px var(--sans);margin:0">Savings kept (% of expected), average of all runs</h3>
+        <p class="sub" id="lab-sub" style="font-size:12.5px;color:var(--muted);margin:2px 0 8px">Press Run the lab</p>
+        <div class="chart-legend" id="lab-legend"></div>
+        <div class="chart" id="ch-lab"></div>
+      </div>
+      <div class="lab-cards" id="lab-cards"><div class="panel lab-empty" style="grid-column:1/-1">Results for each strategy show here: savings kept in December 2030, the spread across runs, carbon kept, overrides and fixes.</div></div>
+    </div>
+  </section>
+
+  <section class="sec wrap-wide" id="buildings" aria-labelledby="bld-h">
+    <div class="sec-head">
+      <div>
+        <div class="eyebrow leaf">Building list</div>
+        <h2 class="h2" id="bld-h">Try your own buildings.</h2>
+        <p>Up to twelve buildings, placed on the map in rows of four. Each needs a floor area, a re-tune month and an energy factor (1.00 is a typical building, higher uses more). A building is never re-tuned before January 2025, so it always has a year of meter data for its baseline.</p>
+      </div>
+    </div>
+    <div class="panel editor">
+      <table>
+        <thead><tr><th>#</th><th>Name</th><th>Floor area (m²)</th><th>Re-tune month</th><th>Energy factor</th><th><span class="sr">Remove</span></th></tr></thead>
+        <tbody id="ed-rows"></tbody>
+      </table>
+      <div class="editor-foot">
+        <div class="runbtns">
+          <button class="b small" id="ed-add" type="button">Add building</button>
+          <button class="b small" id="ed-reset" type="button">Use the example list</button>
+          <button class="b small" id="ed-import" type="button">Import CSV</button>
+          <button class="b small" id="ed-export" type="button">Export CSV</button>
+          <input type="file" id="ed-file" accept=".csv,text/csv,text/plain" hidden>
+        </div>
+        <div class="runbtns"><span class="msg" id="ed-msg" role="status"></span><button class="b go" id="ed-apply" type="button">Apply and set up</button></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec wrap-wide" id="guide" aria-labelledby="guide-h">
+    <div class="sec-head">
+      <div>
+        <div class="eyebrow leaf">Guide</div>
+        <h2 class="h2" id="guide-h">How the model works.</h2>
+      </div>
+      <a class="btn" id="nlogo-dl" href="Savings_Tracker.nlogo" download hidden><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3v9.5M6.2 9 10 12.8 13.8 9" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/><path d="M4 14.5v1.2A1.3 1.3 0 0 0 5.3 17h9.4a1.3 1.3 0 0 0 1.3-1.3v-1.2" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/></svg>Download the NetLogo model</a>
+    </div>
+    <div class="guide-grid">
+      <nav class="panel toc" id="toc" aria-label="Guide sections" hidden></nav>
+      <article class="panel guide">
+        <div class="guide-by">
+          <p>Written by <b>Nicolas Vargas Gonzalez</b> for the model's Info tab, shown here word for word.</p>
+        </div>
+        <div class="md" id="guide-body"><p class="muted">Loading the guide…</p></div>
+      </article>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap-wide" style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 24px">
+    <span>Model and guide by <b>Nicolas Vargas Gonzalez</b> (witheringtodeath_) · Web version coded with Claude (Anthropic)</span>
+    <span>An independent student project, not an official University of Toronto tool.</span>
+  </div>
+</footer>
+<div class="toast" id="toast" role="status"></div>
+<script src="model.js"></script>
+<script src="app.js"></script>
+<script src="../assets/site.js"></script>
+</body>
+</html>

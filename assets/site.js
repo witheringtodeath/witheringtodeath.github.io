@@ -9,7 +9,7 @@
     var host = location.hostname;
     if (!/\.github\.io$/i.test(host)) return '';
     var user = host.split('.')[0], first = location.pathname.split('/').filter(Boolean)[0] || '';
-    var isPage = !first || first === 'song-csi' || first === 'coop-radar' || /\.html?$/i.test(first);
+    var isPage = !first || first === 'song-csi' || first === 'coop-radar' || first === 'savings-tracker' || /\.html?$/i.test(first);
     return user + '/' + (isPage ? user + '.github.io' : first);
   }
   var r = repo();

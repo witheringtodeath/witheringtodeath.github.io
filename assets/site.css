@@ -66,6 +66,7 @@ a { color: inherit; }
 .btn.primary { border-color: transparent; color: #1b1204; background: linear-gradient(135deg, var(--amber), var(--amber-2)); box-shadow: 0 10px 30px -10px var(--amber-2), inset 0 1px 0 rgba(255, 255, 255, .35); }
 .btn.primary:hover { filter: brightness(1.06); }
 .btn.radar { border-color: transparent; color: #fff; background: linear-gradient(135deg, #ff2b56, #b46bff); box-shadow: 0 10px 30px -10px #ff2b56, inset 0 1px 0 rgba(255, 255, 255, .3); }
+.btn.savings { border-color: transparent; color: #04170e; background: linear-gradient(135deg, #5df2b0, #0aac6a); box-shadow: 0 10px 30px -10px #3ddc97, inset 0 1px 0 rgba(255, 255, 255, .35); }
 .btn svg { width: 18px; height: 18px; flex: none; }
 .btn small { font: 500 12px var(--mono); opacity: .72; }
 
@@ -93,6 +94,7 @@ h1, h2, h3 { margin: 0; font-weight: 400; text-wrap: balance; }
   background: linear-gradient(135deg, var(--c1), transparent 35%, transparent 65%, var(--c2)); -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0); -webkit-mask-composite: xor; mask-composite: exclude; opacity: .7; }
 .card.song { --c1: rgba(0, 229, 255, .7); --c2: rgba(255, 43, 214, .7); }
 .card.radar { --c1: rgba(255, 43, 86, .75); --c2: rgba(243, 201, 105, .6); }
+.card.savings { --c1: rgba(61, 220, 151, .75); --c2: rgba(0, 229, 255, .55); }
 .card-text { display: flex; flex-direction: column; gap: 16px; min-width: 0; }
 .card-title { display: flex; align-items: center; gap: 14px; }
 .card-title img, .card-title svg { width: 60px; height: 60px; flex: none; border-radius: 14px; }
