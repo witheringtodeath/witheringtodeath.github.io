@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T04:03+00:00",
+ "updated": "2026-12-01T04:15+00:00",
  "sources_ok": [
   "The Narwhal",
   "Corporate Knights",
@@ -7,12 +7,12 @@
   "ESG Today",
   "Carbon Brief",
   "Inside Climate News",
-  "Canary Media"
+  "Canary Media",
+  "UN News"
  ],
  "sources_failed": [
   "The Energy Mix",
-  "CBC News",
-  "UN News"
+  "CBC News"
  ],
  "items": [
   {
@@ -239,10 +239,10 @@
     "Climate & nature"
    ],
    "summary": "Water is the first thing a newborn baby needs – and the last thing any of us can live without. It is the liquid which hydrates us, it grows the rice and wheat which feeds the world, keeps clinics clean and factories running.",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/11/05-11-2026-UNICEF-Afghanistan.jpg/image560x340cropped.jpg",
+   "image_checked": true,
    "published": "2026-11-29T12:00+00:00",
-   "first_seen": "2026-12-01T03:36+00:00",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/11/05-11-2026-UNICEF-Afghanistan.jpg/image770x420cropped.jpg",
-   "image_checked": true
+   "first_seen": "2026-12-01T03:36+00:00"
   },
   {
    "id": "eadbefcc7e08",
@@ -255,10 +255,10 @@
     "Cities & transport"
    ],
    "summary": "In 2020, while volunteering at food and water distribution drives in the historic US city of Baltimore, Noemi Florea witnessed a crisis largely overlooked in one of the world’s wealthiest countries: entire communities lacked access to clean water.",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/11/25-11-2026-Cycleau-Tajikistan.jpg/image560x340cropped.jpg",
+   "image_checked": true,
    "published": "2026-11-29T12:00+00:00",
-   "first_seen": "2026-12-01T03:36+00:00",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/11/25-11-2026-Cycleau-Tajikistan.jpg/image770x420cropped.jpg",
-   "image_checked": true
+   "first_seen": "2026-12-01T03:36+00:00"
   },
   {
    "id": "63ea1d7cc6e0",
@@ -299,10 +299,10 @@
     "Climate & nature"
    ],
    "summary": "Last week, endurance swimmer and ocean advocate Lewis Pugh completed a 15-kilometre swim across the Strait of Hormuz over three days to draw attention to the devastating environmental toll of this year’s conflict in the Middle East.",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/11/25-11-2026-UNEP-Lewis-Pugh-01.jpg/image560x340cropped.jpg",
+   "image_checked": true,
    "published": "2026-11-28T12:00+00:00",
-   "first_seen": "2026-12-01T03:36+00:00",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/11/25-11-2026-UNEP-Lewis-Pugh-01.jpg/image770x420cropped.jpg",
-   "image_checked": true
+   "first_seen": "2026-12-01T03:36+00:00"
   },
   {
    "id": "83a99506183d",
