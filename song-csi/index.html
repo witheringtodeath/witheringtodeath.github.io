@@ -3,15 +3,15 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Song CSI for Mac</title>
-<meta name="description" content="Song CSI finds the beat, the key and every chord in a song, writes out tabs for guitar, bass, piano and drums, and splits it into every instrument so you can play along. Free for Apple Silicon Macs.">
+<title>Song CSI for Mac and Windows</title>
+<meta name="description" content="Song CSI finds the beat, the key and every chord in a song, writes out tabs for guitar, bass, piano and drums, and splits it into every instrument so you can play along. Free for Apple Silicon Macs and Windows PCs.">
 <meta property="og:title" content="Song CSI for Mac">
 <meta property="og:description" content="Drop a song. Crack the case. Chords, tabs and every instrument, on your Mac.">
 <meta property="og:image" content="../assets/img/song-csi-neon.webp?v=5">
 <meta name="theme-color" content="#07080f">
 <link rel="icon" href="../assets/img/song-csi-icon-64.png?v=5">
 <link rel="apple-touch-icon" href="../assets/img/song-csi-icon-180.png?v=5">
-<link rel="stylesheet" href="../assets/site.css?v=8">
+<link rel="stylesheet" href="../assets/site.css?v=9">
 </head>
 <body>
 <div class="backdrop" aria-hidden="true"></div>
@@ -30,15 +30,15 @@
 <main>
   <section class="p-hero wrap">
     <img class="icon" src="../assets/img/song-csi-icon-512.png?v=5" alt="Song CSI icon: a fingerprint with a sound wave at its centre, under a magnifying glass" width="512" height="512">
-    <div class="eyebrow">Song CSI for Mac</div>
+    <div class="eyebrow">Song CSI for Mac and Windows</div>
     <h1 class="display">Drop a song. <em>Crack the case.</em></h1>
     <p class="lede">Song CSI goes over any song for evidence: the beat, the key and every chord, written out for guitar, bass, piano or drums. Split it into vocals, drums, bass, both guitars, piano and the rest, then mute any of them and play the part yourself.</p>
     <div class="dl">
       <div class="dl-row">
         <a class="btn primary" data-download href="#get-it"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3v9.5M6.2 9 10 12.8 13.8 9" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/><path d="M4 14.5v1.2A1.3 1.3 0 0 0 5.3 17h9.4a1.3 1.3 0 0 0 1.3-1.3v-1.2" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/></svg>Download for Mac</a>
-        <a class="btn" href="#get-it">How to open it</a>
+        <a class="btn" data-download-win href="#get-it-win"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3v9.5M6.2 9 10 12.8 13.8 9" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/><path d="M4 14.5v1.2A1.3 1.3 0 0 0 5.3 17h9.4a1.3 1.3 0 0 0 1.3-1.3v-1.2" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/></svg>Download for Windows</a>
       </div>
-      <div class="dl-meta">Version 2.3 · Apple Silicon (M1 or newer) · macOS 11 or later · free</div>
+      <div class="dl-meta">Version 2.3 · Mac: Apple Silicon (M1 or newer), macOS 11 or later · Windows 10 or 11, 64-bit · free · <a href="#get-it">How to open it</a></div>
     </div>
   </section>
   <div class="hero-shot reveal"><img src="../assets/img/song-csi-neon.webp?v=5" alt="Song CSI in its Neon look: a song split into vocals, drums, bass, two guitars, piano and other, with the second guitar's solo written out as tab in Drop C sharp" width="2400" height="1455"></div>
@@ -74,15 +74,23 @@
     <div class="block-head reveal">
       <div class="eyebrow">Get it</div>
       <h2 class="h2" id="open">Download and open it.</h2>
-      <p class="lede">Song CSI isn't signed with a paid Apple developer certificate, so macOS asks you to confirm it the first time. After that it opens like any other app.</p>
+      <p class="lede">Song CSI isn't signed with a paid developer certificate, so your Mac or PC asks you to confirm it the first time. After that it opens like any other app.</p>
     </div>
+    <h3 class="os-h reveal">On a Mac</h3>
     <div class="steps">
       <div class="step reveal"><b>Download and unzip</b><p><a data-download href="#get-it">Download Song CSI</a> and double-click the zip if your Mac didn't open it already.</p></div>
       <div class="step reveal"><b>Move it to Applications</b><p>Drag <b>Song CSI</b> into your Applications folder.</p></div>
       <div class="step reveal"><b>Try to open it</b><p>macOS says it can't check the app for malicious software. Click <b>Done</b>.</p></div>
       <div class="step reveal"><b>Allow it once</b><p>Open <b>System Settings → Privacy &amp; Security</b>, scroll down, click <b>Open Anyway</b> next to Song CSI, then <b>Open</b>. On macOS 14 or earlier you can also Control-click the app and choose Open.</p></div>
     </div>
-    <p class="note reveal" style="margin-top:16px"><b>The first time you split a song</b>, Song CSI downloads its splitting engine and listening models once, about 450 MB. After that everything runs offline, and nothing you open leaves your Mac.</p>
+    <h3 class="os-h reveal" id="get-it-win">On Windows</h3>
+    <div class="steps">
+      <div class="step reveal"><b>Download the installer</b><p><a data-download-win href="#get-it-win">Download Song CSI for Windows</a> and open <b>Song-CSI-Setup-win-x64.exe</b>.</p></div>
+      <div class="step reveal"><b>Allow it once</b><p>Windows says it protected your PC. Click <b>More info</b>, then <b>Run anyway</b>.</p></div>
+      <div class="step reveal"><b>Install</b><p>It installs just for you, no administrator needed, with a Start menu shortcut. You can also add a desktop shortcut and an <b>Open with</b> option for audio files.</p></div>
+      <div class="step reveal"><b>Prefer no installer?</b><p>Get the <a data-download-win-zip href="#get-it-win">portable zip</a>, unzip it anywhere and open <b>Song CSI.exe</b>.</p></div>
+    </div>
+    <p class="note reveal" style="margin-top:16px"><b>The first time you split a song</b>, Song CSI downloads its splitting engine and listening models once, about 450 MB. On a PC with an NVIDIA graphics card it gets the faster version for it, about 3 GB, and splits songs in a fraction of the time. After that everything runs offline, and nothing you open leaves your computer.</p>
   </section>
 
   <section class="block wrap" aria-labelledby="inside">
@@ -106,7 +114,7 @@
       <h2 class="h2" id="faq">Good to know.</h2>
     </div>
     <div class="faq">
-      <details class="reveal"><summary>Does it work on Intel Macs or Windows?</summary><p>Not yet. This version is for Macs with Apple Silicon (M1 or newer).</p></details>
+      <details class="reveal"><summary>Does it work on Windows or Intel Macs?</summary><p>Windows, yes: Windows 10 or 11, 64-bit. It runs best with an NVIDIA graphics card, and works on any PC. Intel Macs aren't supported yet; the Mac version needs Apple Silicon (M1 or newer).</p></details>
       <details class="reveal"><summary>Can it open songs from Spotify, Apple Music or YouTube?</summary><p>No. Streaming services protect their audio, so Song CSI works with files you have: mp3, m4a, wav, aiff, flac or ogg, such as iTunes purchases, Bandcamp downloads or your own recordings.</p></details>
       <details class="reveal"><summary>How accurate is it?</summary><p>It's automatic, so treat it as a strong first draft and check by ear. Chords and beats are usually solid. Note-for-note tabs are best on clear single-note parts and solos, and get harder with heavy distortion or fast playing.</p></details>
       <details class="reveal"><summary>Does anything get uploaded?</summary><p>No. Analysis, splitting and every model run on your Mac. The only downloads are the engine and models, once, the first time you split a song.</p></details>
@@ -121,6 +129,6 @@
     <span>Song CSI is an independent project and isn't affiliated with CBS or the CSI television series.</span>
   </div>
 </footer>
-<script src="../assets/site.js?v=7"></script>
+<script src="../assets/site.js?v=9"></script>
 </body>
 </html>

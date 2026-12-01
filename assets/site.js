@@ -20,6 +20,15 @@
       a.title = 'The download link works once the site is on GitHub Pages with a release attached.';
     }
   });
+  var WIN = { exe: 'Song-CSI-Setup-win-x64.exe', zip: 'Song-CSI-win-x64.zip' };
+  document.querySelectorAll('[data-download-win]').forEach(function (a) { if (r) a.href = 'https://github.com/' + r + '/releases/latest/download/' + WIN.exe; });
+  document.querySelectorAll('[data-download-win-zip]').forEach(function (a) { if (r) a.href = 'https://github.com/' + r + '/releases/latest/download/' + WIN.zip; });
+  // on a Windows PC, the Windows download is the main button
+  if (/Windows/i.test(navigator.userAgent)) document.querySelectorAll('[data-download-win]').forEach(function (w) {
+    var row = w.parentNode, mac = row && row.querySelector('[data-download]');
+    if (!mac || !mac.classList.contains('primary')) return;
+    mac.classList.remove('primary'); w.classList.add('primary'); row.insertBefore(w, mac);
+  });
   document.querySelectorAll('[data-releases]').forEach(function (a) { a.href = r ? 'https://github.com/' + r + '/releases' : '#get-it'; });
 
   if ('IntersectionObserver' in window) {
