@@ -45,7 +45,7 @@ xattr -dr com.apple.quarantine "/Applications/Song CSI.app"
 
 ## Credits
 
-Song CSI runs these open-source projects on the user's Mac: Demucs (Meta AI Research, MIT), Beat This! (JKU Linz, MIT), BTC chord recognition (Park et al., MIT), Basic Pitch (Spotify, Apache 2.0) and Electron (MIT). Typefaces: Instrument Serif and Geist Mono (SIL Open Font License).
+Song CSI runs these open-source projects on the user's Mac: Demucs (Meta AI Research, MIT), Beat This! (JKU Linz, MIT), BTC chord recognition (Park et al., MIT), Basic Pitch (Spotify, Apache 2.0) and Electron (MIT). Typefaces: Archivo and IBM Plex Mono (SIL Open Font License). Mascot drawn by witheringtodeath_.
 
 ## Sustainability Brief: how the daily update works
 

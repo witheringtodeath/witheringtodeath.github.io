@@ -1,7 +1,7 @@
 // Sustainability Brief: keeps the page and the latest stories readable offline (on the subway, for example).
 // Made by witheringtodeath_ · coded with Claude (Anthropic)
-const CACHE = 'brief-v1';
-const SHELL = ['./', 'index.html', 'manifest.webmanifest', 'icon-180.png', 'icon-192.png', 'icon-512.png', '../assets/fonts/instrument-serif-latin-400-normal.woff2'];
+const CACHE = 'brief-v2';
+const SHELL = ['./', 'index.html', 'manifest.webmanifest', 'icon-180.png', 'icon-192.png', 'icon-512.png', '../assets/fonts/archivo-latin-wdth-normal.woff2'];
 
 self.addEventListener('install', (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(SHELL)).then(() => self.skipWaiting()));

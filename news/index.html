@@ -18,15 +18,15 @@
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="Brief">
 <link rel="manifest" href="manifest.webmanifest">
-<link rel="icon" href="../assets/news-icon.svg" type="image/svg+xml">
+<link rel="icon" href="../assets/img/brief-icon-64.png">
 <link rel="apple-touch-icon" href="icon-180.png">
 <style>
-  @font-face { font-family: "Instrument Serif"; font-style: normal; font-weight: 400; font-display: swap; src: url(../assets/fonts/instrument-serif-latin-400-normal.woff2) format("woff2"); }
+  @font-face { font-family: "Archivo"; font-style: normal; font-weight: 100 900; font-stretch: 62% 125%; font-display: swap; src: url(../assets/fonts/archivo-latin-wdth-normal.woff2) format("woff2"); }
   :root {
-    --bg: #07080f; --panel: #10131e; --raised: #161a28; --line: #1f2433; --line-2: #2f3650;
+    --bg: #0a0a0c; --panel: #121216; --raised: #1a1a20; --line: #24242c; --line-2: #34343e;
     --ink: #eef0f8; --ink-2: #b9c0d4; --muted: #7a839b; --accent: #eceef5;
-    --serif: "Instrument Serif", "New York", Georgia, serif;
-    --sans: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", system-ui, sans-serif;
+    --serif: "Archivo", "Helvetica Neue", Arial, sans-serif;
+    --sans: "Archivo", "Helvetica Neue", Arial, sans-serif;
     --mono: ui-monospace, "SF Mono", Menlo, monospace;
     color-scheme: dark;
   }
@@ -36,12 +36,12 @@
   a { color: inherit; }
   button { font: inherit; color: inherit; }
   :focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 6px; }
-  .wrap { width: min(760px, 100%); margin: 0 auto; padding: 0 16px; }
+  .wrap { width: min(1120px, 100%); margin: 0 auto; padding: 0 16px; }
 
   header.top { padding: calc(env(safe-area-inset-top) + 18px) 0 6px; }
   .top .wrap { display: flex; align-items: center; gap: 12px; }
-  .top img { width: 38px; height: 38px; border-radius: 10px; flex: none; }
-  .top h1 { margin: 0; font: 400 30px/1 var(--serif); letter-spacing: -.01em; }
+  .top img { width: 46px; height: 46px; border-radius: 11px; flex: none; }
+  .top h1 { margin: 0; font: 800 clamp(24px, 4vw, 34px)/1 var(--serif); font-stretch: 115%; letter-spacing: -.025em; }
   .top .when { font-size: 13px; color: var(--muted); margin-top: 3px; }
   .top .grow { flex: 1; min-width: 0; }
   .icon-btn { width: 38px; height: 38px; display: grid; place-items: center; border-radius: 10px; border: 1px solid var(--line-2); background: none; cursor: pointer; flex: none; }
@@ -49,7 +49,7 @@
   .home { font-size: 13px; color: var(--muted); text-decoration: none; }
 
   .bar { position: sticky; top: 0; z-index: 5; background: var(--bg); padding: 10px 0 0; border-bottom: 1px solid var(--line); }
-  .tabs { display: flex; gap: 4px; padding: 3px; border-radius: 10px; background: var(--panel); border: 1px solid var(--line); }
+  .tabs { max-width: 560px; display: flex; gap: 4px; padding: 3px; border-radius: 10px; background: var(--panel); border: 1px solid var(--line); }
   .tabs button { flex: 1; border: 0; background: none; padding: 8px 6px; border-radius: 7px; font-size: 14.5px; font-weight: 600; color: var(--muted); cursor: pointer; }
   .tabs button[aria-selected="true"] { background: var(--raised); color: var(--ink); box-shadow: inset 0 0 0 1px var(--line-2); }
   .tabs .n { font-weight: 500; font-size: 12.5px; color: var(--muted); margin-left: 4px; font-variant-numeric: tabular-nums; }
@@ -63,21 +63,27 @@
   .hint button { margin-left: auto; border: 0; background: none; color: var(--muted); cursor: pointer; font-size: 20px; line-height: 1; padding: 0 2px; }
 
   main { padding-bottom: 40px; }
-  .day { margin: 26px 0 4px; font-size: 13px; font-weight: 600; color: var(--muted); display: flex; justify-content: space-between; }
-  .story { padding: 16px 0 18px; border-bottom: 1px solid var(--line); }
-  .story:last-child { border-bottom: 0; }
+  .day { margin: 30px 0 14px; font: 800 15px var(--sans); font-stretch: 112%; color: var(--ink); }
+  .grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 30px 28px; }
+  @media (max-width: 720px) { .grid { grid-template-columns: minmax(0, 1fr); gap: 26px; } }
+  .story { min-width: 0; display: flex; flex-direction: column; }
+  .pic { display: block; aspect-ratio: 16 / 9; border-radius: 10px; overflow: hidden; background: var(--panel); border: 1px solid var(--line); margin-bottom: 12px; }
+  .pic img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .pic.none { display: grid; place-items: center; text-decoration: none; }
+  .pic.none span { font: 800 clamp(18px, 2.4vw, 26px) var(--sans); font-stretch: 118%; letter-spacing: -.02em; color: var(--muted); text-align: center; padding: 0 20px; }
   .meta { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 8px; font-size: 13px; color: var(--muted); margin-bottom: 5px; }
   .meta .src { color: var(--ink-2); font-weight: 600; }
   .meta .new { width: 7px; height: 7px; border-radius: 50%; background: var(--accent); }
-  .story h2 { margin: 0; font-size: 18px; line-height: 1.35; font-weight: 650; letter-spacing: -.005em; }
+  .story h2 { margin: 0; font-size: 19px; line-height: 1.3; font-weight: 700; letter-spacing: -.01em; }
   .story h2 a { text-decoration: none; }
   .story h2 a:hover { text-decoration: underline; text-underline-offset: 3px; }
   .story p { margin: 6px 0 0; color: var(--ink-2); font-size: 15.5px; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
-  .story .foot { display: flex; align-items: center; gap: 8px; margin-top: 10px; }
+  .story .foot { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-top: auto; padding-top: 12px; }
   .tag { font-size: 12.5px; color: var(--muted); border: 1px solid var(--line-2); border-radius: 999px; padding: 1px 9px; }
   .story .share { margin-left: auto; border: 0; background: none; color: var(--muted); cursor: pointer; display: inline-flex; align-items: center; gap: 6px; font-size: 13px; padding: 4px 2px; }
   .story .share svg { width: 16px; height: 16px; }
   .story.read h2, .story.read p { color: var(--muted); }
+  .story.read .pic img { opacity: .55; }
   .empty { padding: 48px 0; color: var(--muted); text-align: center; }
   .empty b { display: block; color: var(--ink); font-size: 17px; margin-bottom: 6px; }
 
@@ -93,7 +99,7 @@
 <body>
 <header class="top">
   <div class="wrap">
-    <img src="icon-180.png" alt="" width="38" height="38">
+    <img src="icon-180.png" alt="" width="46" height="46">
     <div class="grow">
       <h1>Sustainability Brief</h1>
       <div class="when" id="when">Loading…</div>
@@ -192,21 +198,25 @@
     var out = [], lastDay = null;
     shown.forEach(function (i) {
       var p = new Date(i.published), day = dayLabel(p);
-      if (day !== lastDay) { out.push('<div class="day">' + esc(day) + '</div>'); lastDay = day; }
+      if (day !== lastDay) { if (lastDay !== null) out.push('</div>'); out.push('<div class="day">' + esc(day) + '</div><div class="grid">'); lastDay = day; }
       var isNew = lastVisit && Date.parse(i.first_seen) > lastVisit && !read[i.id];
-      out.push('<article class="story' + (read[i.id] ? ' read' : '') + '" data-id="' + esc(i.id) + '">' +
+      var pic = i.image ? '<a class="pic" href="' + esc(i.link) + '" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="' + esc(i.image) + '" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer"></a>'
+        : '<a class="pic none" href="' + esc(i.link) + '" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><span>' + esc(i.source) + '</span></a>';
+      out.push('<article class="story' + (read[i.id] ? ' read' : '') + '" data-id="' + esc(i.id) + '">' + pic +
         '<div class="meta">' + (isNew ? '<span class="new" title="New since your last visit"></span>' : '') + '<span class="src">' + esc(i.source) + '</span><span>' + (i.region === 'canada' ? 'Canada' : 'International') + '</span><span>' + esc(ago(p)) + '</span></div>' +
         '<h2><a href="' + esc(i.link) + '" target="_blank" rel="noopener">' + esc(i.title) + '</a></h2>' +
         (i.summary ? '<p>' + esc(i.summary) + '</p>' : '') +
         '<div class="foot">' + (i.tags || []).map(function (t) { return '<span class="tag">' + esc(t) + '</span>'; }).join('') +
         '<button class="share" type="button" data-share="' + esc(i.id) + '" aria-label="Share: ' + esc(i.title) + '">' + SHARE_ICO + 'Share</button></div></article>');
     });
+    if (lastDay !== null) out.push('</div>');
     list.innerHTML = out.join('');
+    Array.prototype.forEach.call(list.querySelectorAll('.pic img'), function (img) { img.addEventListener('error', function () { var a = img.parentNode, st = a.closest('.story'); a.classList.add('none'); a.innerHTML = '<span>' + esc(st.querySelector('.src').textContent) + '</span>'; }); });
   }
   $('list').addEventListener('click', function (e) {
     var s = e.target.closest('[data-share]');
     if (s) { var it = state.data.items.filter(function (i) { return i.id === s.getAttribute('data-share'); })[0]; if (it) share(it.title, it.link); return; }
-    var a = e.target.closest('h2 a'); if (a) { var art = a.closest('.story'); markRead(art.getAttribute('data-id')); setTimeout(function () { art.classList.add('read'); }, 300); }
+    var a = e.target.closest('h2 a, a.pic'); if (a) { var art = a.closest('.story'); markRead(art.getAttribute('data-id')); setTimeout(function () { art.classList.add('read'); }, 300); }
   });
 
   function show(d, offline) {

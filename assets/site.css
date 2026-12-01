@@ -1,7 +1,8 @@
-/* witheringtodeath_ projects. Midnight surfaces, one warm accent, a luminous colour per project. */
-@font-face { font-family: "Instrument Serif"; font-style: normal; font-weight: 400; font-display: swap; src: url(fonts/instrument-serif-latin-400-normal.woff2) format("woff2"); }
-@font-face { font-family: "Instrument Serif"; font-style: italic; font-weight: 400; font-display: swap; src: url(fonts/instrument-serif-latin-400-italic.woff2) format("woff2"); }
-@font-face { font-family: "Geist Mono"; font-style: normal; font-weight: 100 900; font-display: swap; src: url(fonts/geist-mono-latin-wght-normal.woff2) format("woff2"); }
+/* witheringtodeath_ projects. Near-black, plain type, the mascot on every app. */
+@font-face { font-family: "Archivo"; font-style: normal; font-weight: 100 900; font-stretch: 62% 125%; font-display: swap; src: url(fonts/archivo-latin-wdth-normal.woff2) format("woff2"); }
+@font-face { font-family: "IBM Plex Mono"; font-style: normal; font-weight: 400; font-display: swap; src: url(fonts/ibm-plex-mono-latin-400-normal.woff2) format("woff2"); }
+@font-face { font-family: "IBM Plex Mono"; font-style: normal; font-weight: 500; font-display: swap; src: url(fonts/ibm-plex-mono-latin-500-normal.woff2) format("woff2"); }
+@font-face { font-family: "IBM Plex Mono"; font-style: normal; font-weight: 600; font-display: swap; src: url(fonts/ibm-plex-mono-latin-600-normal.woff2) format("woff2"); }
 
 :root {
   --bg: #07080f;
@@ -20,9 +21,9 @@
   --violet: #9b7dff;
   --radar: #ff2b56;
   --gold: #f3c969;
-  --serif: "Instrument Serif", "New York", Georgia, serif;
-  --sans: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", system-ui, sans-serif;
-  --mono: "Geist Mono", "SF Mono", ui-monospace, Menlo, monospace;
+  --serif: "Archivo", "Helvetica Neue", Arial, sans-serif;
+  --sans: "Archivo", "Helvetica Neue", Arial, sans-serif;
+  --mono: "IBM Plex Mono", ui-monospace, Menlo, monospace;
   --r: 18px;
   --wrap: 1180px;
   color-scheme: dark;
@@ -167,3 +168,48 @@ footer b { color: var(--ink-2); font: 500 14px var(--mono); }
 .reveal.in { opacity: 1; transform: none; }
 @media (prefers-reduced-motion: reduce) { .reveal { opacity: 1; transform: none; transition: none; } .hub-hero .handle span { animation: none; } html { scroll-behavior: auto; } .btn { transition: none; } }
 @media (max-width: 430px) { .nav-links { gap: 2px; } .nav-links a { padding: 7px 9px; font-size: 13.5px; } .me { font-size: 13px; gap: 8px; } }
+
+
+/* ---- plain pass: no glows, gradients or boxes; type does the work ---- */
+:root { --bg: #0a0a0c; --bg-2: #101013; --panel: #121216; --raised: #1a1a20; --line: #24242c; --line-2: #34343e; }
+body { font-size: 16.5px; }
+.backdrop { background: var(--bg) !important; }
+.backdrop::after { display: none; }
+.nav { background: var(--bg); backdrop-filter: none; -webkit-backdrop-filter: none; border-bottom-color: var(--line); }
+.me { font: 700 15px var(--sans); font-stretch: 112%; letter-spacing: -.01em; gap: 9px; }
+.me i { width: 26px; height: 26px; border-radius: 7px; background: url(img/me-64.png) center / cover; box-shadow: none; }
+.display, .h2, .card-title h2, .feat h3, .hub-hero .handle { font-family: var(--serif); font-stretch: 115%; font-weight: 800; letter-spacing: -.025em; }
+.display { font-size: clamp(40px, 6.4vw, 80px); line-height: 1; }
+.display em { font-style: normal; background: none; -webkit-text-fill-color: currentColor; color: var(--amber); padding: 0; }
+.h2 { font-size: clamp(28px, 3.8vw, 46px); line-height: 1.05; }
+.feat h3 { font-size: 20px; letter-spacing: -.01em; }
+.eyebrow { font: 600 14px var(--sans); letter-spacing: 0; text-transform: none; color: var(--muted); }
+.lede { color: var(--ink-2); }
+.btn { border-radius: 10px; box-shadow: none; transition: background .15s, border-color .15s; }
+.btn:hover { transform: none; border-color: #50505c; }
+.btn.primary, .btn.radar, .btn.savings { background: var(--ink); color: #0a0a0c; border-color: var(--ink); box-shadow: none; filter: none; }
+.btn.primary:hover, .btn.radar:hover, .btn.savings:hover { background: #fff; filter: none; }
+.btn small { font-family: var(--sans); }
+.tag { font: 500 13px var(--sans); border-color: var(--line-2); color: var(--ink-2); }
+
+/* hub */
+.hub-hero { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 24px 48px; align-items: end; }
+.hub-hero .handle { font-size: clamp(31px, 7.2vw, 84px); font-stretch: 100%; white-space: nowrap; line-height: .95; background: none; -webkit-text-fill-color: var(--ink); color: var(--ink); margin: 14px 0 20px; }
+.hub-hero .handle span { -webkit-text-fill-color: var(--amber); }
+.hub-hero .mascot { width: clamp(150px, 22vw, 280px); height: auto; transform: rotate(4deg); margin-bottom: -8px; }
+@media (max-width: 720px) { .hub-hero { grid-template-columns: minmax(0, 1fr); } .hub-hero .mascot { grid-row: 1; width: 140px; } }
+.projects { gap: 0; }
+.card { background: none; border: 0; border-top: 1px solid var(--line); border-radius: 0; box-shadow: none; padding: clamp(32px, 5vw, 56px) 0; }
+.card::before { display: none; }
+.card-title img, .card-title svg { width: 76px; height: 76px; border-radius: 18px; }
+.card-title h2 { font-size: clamp(26px, 3vw, 38px); font-stretch: 100%; }
+.shot { border-radius: 10px; box-shadow: none; border-color: var(--line-2); }
+
+/* product page */
+.p-hero .icon { filter: none; border-radius: 22%; }
+.hero-shot { box-shadow: none; border-color: var(--line-2); border-radius: 12px; }
+.feat { background: var(--panel); }
+.feat .dot { box-shadow: none; }
+.step::before { background: var(--ink); color: #0a0a0c; }
+footer b { font: 700 14px var(--sans); }
+@media (max-width: 480px) { .nav-links a.opt { display: none; } .me { font-size: 14px; } }

@@ -16,7 +16,8 @@
 <meta property="og:description" content="Do the energy savings from re-tuning UTM's 12 buildings persist? Run the model and compare tracking scenarios.">
 <meta property="og:image" content="../assets/img/savings-tracker.webp">
 <meta name="theme-color" content="#07080f">
-<link rel="icon" href="../assets/savings-icon.svg" type="image/svg+xml">
+<link rel="icon" href="../assets/img/savings-icon-64.png">
+<link rel="apple-touch-icon" href="../assets/img/savings-icon-180.png">
 <link rel="stylesheet" href="../assets/site.css">
 <style>
   :root {
@@ -367,6 +368,62 @@
   .tip h4 small { font: 600 10px var(--mono); text-transform: uppercase; letter-spacing: .06em; }
   .st-hero h1 { font-size: clamp(36px, 4.4vw, 62px); }
   @media (max-width: 560px) { .hud-l { display: none; } .hud { padding: 6px 8px; justify-content: flex-end; } .chip { font-size: 10px; padding: 2px 7px; } }
+
+  /* calm pass: flat surfaces, no glows or gradients, colour only where it carries data */
+  :root { --leaf: #eceef5; --leaf-2: #c3c8d6; }
+  .backdrop, .backdrop::after { background: var(--bg) !important; }
+  .backdrop::after { display: none; }
+  .nav { backdrop-filter: none; -webkit-backdrop-filter: none; background: var(--bg); }
+  .eyebrow, .eyebrow.leaf { font: 600 13.5px var(--sans); letter-spacing: 0; text-transform: none; color: var(--muted); }
+  .st-hero h1 em { background: none; -webkit-text-fill-color: currentColor; color: var(--ink); padding-right: 0; }
+  .byline { background: none; }
+  .panel { background: var(--panel); box-shadow: none; border-radius: 12px; border-color: var(--line); }
+  .b { border-radius: 8px; box-shadow: none; }
+  .b.go, .b.go:hover { background: var(--ink); color: #0a0c14; box-shadow: none; filter: none; }
+  .b.go[aria-pressed="true"] { background: var(--raised); color: var(--ink); border-color: var(--line-2); box-shadow: none; }
+  .seg, .seg button { border-radius: 7px; }
+  .seg-label, .grp-h, .kpi-l, .facts span, .eq > small, .blist th, .lab-tablep th, .editor th, .grp-h { font: 600 12.5px var(--sans); letter-spacing: 0; text-transform: none; color: var(--muted); }
+  .editor th { font-family: var(--mono); font-weight: 500; }
+  .sw-row b, .sl-top label { font: 600 13px var(--mono); }
+  .sl-top output { color: var(--ink-2); }
+  .switch[aria-checked="true"] { background: var(--ink-2); border-color: var(--ink-2); }
+  .switch[aria-checked="true"]::after { background: var(--bg); box-shadow: none; }
+  input[type=range]::-webkit-slider-thumb { box-shadow: none; border: 2px solid var(--bg); }
+  input[type=range]::-moz-range-thumb { box-shadow: none; border: 2px solid var(--bg); }
+  .tl-knob { box-shadow: 0 0 0 3px var(--panel); }
+  .tl-fill { background: var(--ink-2); }
+  .field:focus { box-shadow: none; border-color: var(--ink-2); }
+  .status-pill i { box-shadow: none; }
+  .chip { background: rgba(7, 8, 15, .78); border-color: var(--line); }
+  .hud { background: linear-gradient(180deg, rgba(7, 8, 15, .7), transparent); }
+  .map { border-radius: 8px; }
+  .map-card { padding: 8px; }
+  .kpis { gap: 1px; background: var(--line); overflow: hidden; }
+  .kpi { background: var(--panel); border-radius: 0; padding: 14px 16px; }
+  .kpi-v { font-weight: 500; letter-spacing: -.02em; }
+  .meter i { background: var(--ink-2); }
+  .chart-card h3, .focus .chart-head h3 { font-weight: 600; }
+  .focus-name { font-size: clamp(26px, 3vw, 34px); }
+  .md h2 { font: 650 17px var(--sans); letter-spacing: 0; color: var(--ink); margin-top: 36px; }
+  .md a { color: var(--ink); }
+  .md li::marker { color: var(--muted); }
+  .toc a.on { border-left-color: var(--ink-2); background: var(--raised); }
+  .gate.ok { background: none; color: var(--good); border: 1px solid currentColor; }
+  .gate.bad { background: none; color: #ff7a7a; border: 1px solid currentColor; }
+  .lab-tablep tr.best td { background: var(--raised); }
+  .blist tr.sel td { background: var(--raised); }
+  .blist tr.sel td:first-child { box-shadow: inset 2px 0 0 var(--ink-2); }
+  .opt-row:has(input:checked) { background: var(--raised); border-color: var(--ink-2); }
+  .dl-card:hover { border-color: var(--line-2); background: var(--raised); }
+  .pilot { color: var(--ink-2); border-color: var(--line-2); }
+  .sec { padding-top: clamp(56px, 7vw, 88px); }
+  .h2 { font-size: clamp(30px, 3.6vw, 44px); }
+  /* new type */
+  .st-hero h1 { font-stretch: 112%; font-weight: 800; letter-spacing: -.025em; font-size: clamp(30px, 3.9vw, 52px); line-height: 1.02; }
+  .focus-name { font-stretch: 112%; font-weight: 800; letter-spacing: -.02em; font-size: clamp(22px, 2.4vw, 28px); }
+  .md h1 { font-stretch: 112%; font-weight: 800; }
+  .st-hero h1 em { font-style: normal; color: #3ddc97; -webkit-text-fill-color: #3ddc97; }
+  .kpi-v, .lab-big { font-family: var(--sans); font-weight: 600; font-variant-numeric: tabular-nums; letter-spacing: -.02em; }
 </style>
 </head>
 <body>
@@ -391,7 +448,7 @@
       <p class="lede">UTM is re-tuning the heating, cooling and ventilation controls in 12 buildings between 2026 and 2029. Most of the changes are settings, which are easy to undo. Run the campus month by month from 2022, with weather-adjusted baselines fitted like the Excel tracker's, and see what keeps the savings in place: tracking, Facilities fixes, or consulting the people inside.</p>
     </div>
     <div class="byline">
-      <img src="../assets/savings-icon.svg" alt="" width="54" height="54">
+      <img src="../assets/img/savings-icon-180.png" alt="" width="54" height="54" style="border-radius:13px">
       <p>Model and guide by <b>Nicolas Vargas Gonzalez</b> (witheringtodeath_), MScSM, Institute for Management &amp; Innovation, University of Toronto Mississauga.</p>
       <div class="claude"><span>Lawson Climate Institute · Campus as a Living Lab</span><span>Web version coded with Claude (Anthropic), ported from the NetLogo model.</span></div>
     </div>
@@ -447,19 +504,19 @@
             <span><i class="trk"></i>Facilities fixing it</span>
           </div>
         </div>
-        <div class="kpis" aria-live="polite">
-          <div class="panel kpi"><span class="kpi-l">Savings kept</span><span class="kpi-v" id="k-kept">–</span><span class="kpi-s" id="k-kept-s">of expected, last 12 months</span></div>
-          <div class="panel kpi"><span class="kpi-l">CO₂e saved</span><span class="kpi-v" id="k-co2">–</span><span class="kpi-s" id="k-co2-s">UTM estimate: 250 t a year</span></div>
-          <div class="panel kpi"><span class="kpi-l">Kept in year 1</span><span class="kpi-v" id="k-y1">–</span><span class="kpi-s">the window Save on Energy checks</span></div>
-          <div class="panel kpi"><span class="kpi-l">Kept in year 4</span><span class="kpi-v" id="k-y4">–</span><span class="kpi-s">where Bourassa et al. saw savings fall</span></div>
-          <div class="panel kpi"><span class="kpi-l">Re-tuned</span><span class="kpi-v" id="k-done">0</span><div class="meter"><i id="k-done-bar"></i></div></div>
-          <div class="panel kpi"><span class="kpi-l">Tracked</span><span class="kpi-v" id="k-trk">0</span><span class="kpi-s" id="k-trk-s"></span></div>
-          <div class="panel kpi"><span class="kpi-l">Pass the gate</span><span class="kpi-v" id="k-gate">0</span><span class="kpi-s">R² ≥ 0.75, CV(RMSE) ≤ 20%</span></div>
-          <div class="panel kpi"><span class="kpi-l">Month</span><span class="kpi-v sm" id="k-month">Jan 2022</span><span class="kpi-s">the month just simulated</span></div>
-          <div class="panel kpi"><span class="kpi-l">Overrides</span><span class="kpi-v" id="k-ov">0</span></div>
-          <div class="panel kpi"><span class="kpi-l">Tracker alerts</span><span class="kpi-v" id="k-al">0</span></div>
-          <div class="panel kpi"><span class="kpi-l">Fixes</span><span class="kpi-v" id="k-fx">0</span></div>
-          <div class="panel kpi"><span class="kpi-l">Months excluded</span><span class="kpi-v" id="k-an">0</span></div>
+        <div class="kpis panel" aria-live="polite">
+          <div class="kpi"><span class="kpi-l">Savings kept</span><span class="kpi-v" id="k-kept">–</span><span class="kpi-s" id="k-kept-s">of expected, last 12 months</span></div>
+          <div class="kpi"><span class="kpi-l">CO₂e saved</span><span class="kpi-v" id="k-co2">–</span><span class="kpi-s" id="k-co2-s">UTM estimate: 250 t a year</span></div>
+          <div class="kpi"><span class="kpi-l">Kept in year 1</span><span class="kpi-v" id="k-y1">–</span><span class="kpi-s">the window Save on Energy checks</span></div>
+          <div class="kpi"><span class="kpi-l">Kept in year 4</span><span class="kpi-v" id="k-y4">–</span><span class="kpi-s">where Bourassa et al. saw savings fall</span></div>
+          <div class="kpi"><span class="kpi-l">Re-tuned</span><span class="kpi-v" id="k-done">0</span><div class="meter"><i id="k-done-bar"></i></div></div>
+          <div class="kpi"><span class="kpi-l">Tracked</span><span class="kpi-v" id="k-trk">0</span><span class="kpi-s" id="k-trk-s"></span></div>
+          <div class="kpi"><span class="kpi-l">Pass the gate</span><span class="kpi-v" id="k-gate">0</span><span class="kpi-s">R² ≥ 0.75, CV(RMSE) ≤ 20%</span></div>
+          <div class="kpi"><span class="kpi-l">Month</span><span class="kpi-v sm" id="k-month">Jan 2022</span><span class="kpi-s">the month just simulated</span></div>
+          <div class="kpi"><span class="kpi-l">Overrides</span><span class="kpi-v" id="k-ov">0</span></div>
+          <div class="kpi"><span class="kpi-l">Tracker alerts</span><span class="kpi-v" id="k-al">0</span></div>
+          <div class="kpi"><span class="kpi-l">Fixes</span><span class="kpi-v" id="k-fx">0</span></div>
+          <div class="kpi"><span class="kpi-l">Months excluded</span><span class="kpi-v" id="k-an">0</span></div>
         </div>
       </div>
 
@@ -643,8 +700,8 @@
   </div>
 </footer>
 <div class="toast" id="toast" role="status"></div>
-<script src="model.js"></script>
-<script src="app.js"></script>
+<script src="model.js?v=2.2"></script>
+<script src="app.js?v=2.2"></script>
 <script src="../assets/site.js"></script>
 </body>
 </html>

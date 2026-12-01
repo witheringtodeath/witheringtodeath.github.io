@@ -5,8 +5,10 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>MScSM Co-op Radar</title>
 <meta name="description" content="Paid sustainability internships and co-ops in the GTA and remote in Canada, for the May–August 2027 work term.">
-<link rel="icon" href="../assets/radar-icon.svg" type="image/svg+xml">
+<link rel="icon" href="../assets/img/radar-icon-64.png">
+<link rel="apple-touch-icon" href="../assets/img/radar-icon-180.png">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Spectral:wght@400;500;600&family=UnifrakturMaguntia&family=VT323&display=swap">
+<script>try { if (localStorage.getItem('radar.skin') !== '"classic"') document.documentElement.classList.add('arcade'); } catch (e) { document.documentElement.classList.add('arcade'); }</script>
 <style>[hidden]{display:none!important} body{margin:0} :root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
 
 /* Layout: an instrument panel. A dark sidebar (radar mark, views with counts, refresh status) beside a two-pane
@@ -226,6 +228,14 @@ button { cursor: pointer; }
 .track button { border: 1px solid var(--line); background: transparent; border-radius: 6px; font-size: 13px; font-weight: 600; padding: 4px 10px; color: var(--muted); }
 .track button:hover { border-color: var(--muted); color: var(--ink); }
 .track button[aria-pressed="true"] { background: var(--ink); border-color: var(--ink); color: var(--bg); }
+/* remove from board: Closed / Not applicable take a role off for good (kept under Removed as a record) */
+.remove { display: flex; flex-wrap: wrap; gap: 6px 8px; align-items: center; padding-top: 12px; border-top: 1px dashed var(--line); }
+.remove .label { margin-right: 2px; }
+.remove button { border: 1px solid var(--line); background: transparent; border-radius: 6px; font-size: 13px; font-weight: 600; padding: 4px 10px; color: var(--muted); }
+.remove button:hover { border-color: var(--danger); color: var(--danger); }
+.remove button:disabled { opacity: .5; cursor: progress; }
+.removed-note { background: var(--surface-2); border-radius: 8px; padding: 10px 12px; font-size: 14px; display: flex; flex-wrap: wrap; gap: 8px 12px; align-items: center; justify-content: space-between; }
+.chip.gone { background: transparent; color: var(--danger); box-shadow: inset 0 0 0 1px var(--danger); }
 .d-sec h3 { font-family: var(--font-body); font-size: 12px; text-transform: uppercase; letter-spacing: .08em; color: var(--muted); font-weight: 700; margin-bottom: 6px; }
 .d-sec p { margin: 0; max-width: 68ch; }
 .facts { display: grid; grid-template-columns: max-content minmax(0, 1fr); gap: 8px 18px; margin: 0; font-size: 14px; padding-top: 16px; border-top: 1px solid var(--line); }
@@ -505,6 +515,11 @@ html.arcade .track [data-act="applied"][aria-pressed="true"] { background: var(-
 html.arcade .track [data-act="interview"][aria-pressed="true"] { background: var(--urgent); box-shadow: 0 0 12px rgba(255, 179, 71, .55); }
 html.arcade .track [data-act="rejected"][aria-pressed="true"] { background: var(--danger); box-shadow: 0 0 12px rgba(255, 95, 126, .55); }
 html.arcade .track [data-act="hidden"][aria-pressed="true"] { background: #7a6a92; }
+html.arcade .remove { border-top-color: rgba(243, 201, 105, .22); }
+html.arcade .remove button { border-radius: 2px; font-family: var(--font-pixel); font-weight: 700; text-transform: uppercase; letter-spacing: .06em; font-size: 10.5px; background: rgba(16, 8, 28, .78); }
+html.arcade .remove button:hover { border-color: var(--danger); color: var(--danger); box-shadow: 0 0 10px rgba(255, 95, 126, .35); }
+html.arcade .removed-note { border-radius: 2px; background: rgba(31, 18, 51, .9); box-shadow: inset 0 0 0 1px rgba(255, 95, 126, .4); }
+html.arcade .chip.gone { background: transparent; color: var(--danger); box-shadow: inset 0 0 0 1px rgba(255, 95, 126, .55); }
 html.arcade .links a { border-radius: 2px; background: rgba(16, 8, 28, .9); color: var(--moon); }
 html.arcade .links a:hover { border-color: var(--gold); box-shadow: 0 0 12px rgba(243, 201, 105, .3); }
 html.arcade .toast { background: #120820; color: var(--ink); border: 1px solid var(--gold); border-radius: 2px; box-shadow: 0 0 18px rgba(255, 43, 86, .35); }
@@ -518,26 +533,25 @@ html.arcade .toast { background: #120820; color: var(--ink); border: 1px solid v
   html.arcade .row[aria-current="true"] .row-title::before, .castle .lit path { animation: none; }
   .bat { display: none; }
 }
-.nav [data-view="letters"]{display:none!important}
 </style>
 </head>
 <body>
 <div class="wrap app">
   <div class="night" aria-hidden="true">
     <div class="moon"></div>
-    <svg class="castle" viewBox="0 0 1200 260" preserveAspectRatio="xMidYMax meet"><path class="keep" d="M0 260 L0 214 L12 214 L12 205 L24 205 L24 214 L36 214 L36 205 L48 205 L48 214 L58 214 L58 134 L54 134 L54 128 L79 62 L104 128 L104 134 L100 134 L100 182 L112 182 L112 173 L124 173 L124 182 L136 182 L136 173 L148 173 L148 182 L160 182 L160 173 L172 173 L172 182 L176 182 L176 110 L172 110 L172 104 L199 30 L226 104 L226 110 L222 110 L222 160 L234 160 L234 151 L246 151 L246 160 L258 160 L258 151 L270 151 L270 160 L282 160 L282 151 L294 151 L294 160 L306 160 L306 151 L318 151 L318 160 L318 102 L314 102 L314 96 L332 34 L350 96 L350 102 L346 102 L346 118 L372 118 L372 92 L398 30 L400 4 L402 30 L428 92 L428 118 L454 118 L454 102 L450 102 L450 96 L468 34 L486 96 L486 102 L482 102 L482 168 L494 168 L494 159 L506 159 L506 168 L518 168 L518 159 L530 159 L530 168 L542 168 L542 159 L554 159 L554 168 L566 168 L566 118 L562 118 L562 112 L585 52 L608 112 L608 118 L604 118 L604 150 L758 150 L758 68 L754 68 L754 62 L782 8 L810 62 L810 68 L806 68 L806 176 L818 176 L818 167 L830 167 L830 176 L842 176 L842 167 L854 167 L854 176 L866 176 L866 167 L878 167 L878 176 L890 176 L890 167 L896 167 L896 176 L896 132 L892 132 L892 126 L918 74 L944 126 L944 132 L940 132 L940 194 L952 194 L952 185 L964 185 L964 194 L976 194 L976 185 L988 185 L988 194 L1000 194 L1000 185 L1012 185 L1012 194 L1024 194 L1024 185 L1036 185 L1036 194 L1048 194 L1048 185 L1058 185 L1058 194 L1058 152 L1054 152 L1054 146 L1076 102 L1098 146 L1098 152 L1094 152 L1094 214 L1106 214 L1106 205 L1118 205 L1118 214 L1130 214 L1130 205 L1142 205 L1142 214 L1154 214 L1154 205 L1166 205 L1166 214 L1178 214 L1178 205 L1190 205 L1190 214 L1200 214 L1200 260 Z"></path><g class="lit"><path d="M73 168 V155 Q78 146.5 83 155 V168 Z"></path><path d="M196 144 V132.5 Q200.5 124.9 205 132.5 V144 Z"></path><path d="M196 174 V164.5 Q200.5 156.9 205 164.5 V174 Z"></path><path d="M332 138 V128 Q336 121.2 340 128 V138 Z"></path><path d="M392 158 V138 Q400 124.4 408 138 V158 Z"></path><path d="M466 138 V128 Q470 121.2 474 128 V138 Z"></path><path d="M580 150 V138.5 Q584.5 130.9 589 138.5 V150 Z"></path><path d="M624 186 V172 Q628 165.2 632 172 V186 Z"></path><path d="M652 186 V172 Q656 165.2 660 172 V186 Z"></path><path d="M680 186 V172 Q684 165.2 688 172 V186 Z"></path><path d="M708 186 V172 Q712 165.2 716 172 V186 Z"></path><path d="M736 186 V172 Q740 165.2 744 172 V186 Z"></path><path d="M776 108 V94 Q782 83.8 788 94 V108 Z"></path><path d="M776 140 V130 Q782 119.8 788 130 V140 Z"></path><path d="M913 163 V152.5 Q917.5 144.9 922 152.5 V163 Z"></path><path d="M1070 179 V170 Q1074 163.2 1078 170 V179 Z"></path></g></svg>
-    <span class="bat b1"><svg viewBox="0 0 40 16"><path d="M20 6C17 3 13 1 8 2C9 4 8 5 6 5C5 3 2 3 0 6C3 6 5 8 6 10C8 8 11 8 13 10C15 8 17 9 20 12C23 9 25 8 27 10C29 8 32 8 34 10C35 8 37 6 40 6C38 3 35 3 34 5C32 5 31 4 32 2C27 1 23 3 20 6ZM18.6 5.5L19 2.6L20 4.2L21 2.6L21.4 5.5Z"></path></svg></span>
-    <span class="bat b2"><svg viewBox="0 0 40 16"><path d="M20 6C17 3 13 1 8 2C9 4 8 5 6 5C5 3 2 3 0 6C3 6 5 8 6 10C8 8 11 8 13 10C15 8 17 9 20 12C23 9 25 8 27 10C29 8 32 8 34 10C35 8 37 6 40 6C38 3 35 3 34 5C32 5 31 4 32 2C27 1 23 3 20 6ZM18.6 5.5L19 2.6L20 4.2L21 2.6L21.4 5.5Z"></path></svg></span>
-    <span class="bat b3"><svg viewBox="0 0 40 16"><path d="M20 6C17 3 13 1 8 2C9 4 8 5 6 5C5 3 2 3 0 6C3 6 5 8 6 10C8 8 11 8 13 10C15 8 17 9 20 12C23 9 25 8 27 10C29 8 32 8 34 10C35 8 37 6 40 6C38 3 35 3 34 5C32 5 31 4 32 2C27 1 23 3 20 6ZM18.6 5.5L19 2.6L20 4.2L21 2.6L21.4 5.5Z"></path></svg></span>
+    <svg class="castle" viewBox="0 0 1200 260" preserveAspectRatio="xMidYMax meet"><path class="keep" d="M0 260 L0 214 L12 214 L12 205 L24 205 L24 214 L36 214 L36 205 L48 205 L48 214 L58 214 L58 134 L54 134 L54 128 L79 62 L104 128 L104 134 L100 134 L100 182 L112 182 L112 173 L124 173 L124 182 L136 182 L136 173 L148 173 L148 182 L160 182 L160 173 L172 173 L172 182 L176 182 L176 110 L172 110 L172 104 L199 30 L226 104 L226 110 L222 110 L222 160 L234 160 L234 151 L246 151 L246 160 L258 160 L258 151 L270 151 L270 160 L282 160 L282 151 L294 151 L294 160 L306 160 L306 151 L318 151 L318 160 L318 102 L314 102 L314 96 L332 34 L350 96 L350 102 L346 102 L346 118 L372 118 L372 92 L398 30 L400 4 L402 30 L428 92 L428 118 L454 118 L454 102 L450 102 L450 96 L468 34 L486 96 L486 102 L482 102 L482 168 L494 168 L494 159 L506 159 L506 168 L518 168 L518 159 L530 159 L530 168 L542 168 L542 159 L554 159 L554 168 L566 168 L566 118 L562 118 L562 112 L585 52 L608 112 L608 118 L604 118 L604 150 L758 150 L758 68 L754 68 L754 62 L782 8 L810 62 L810 68 L806 68 L806 176 L818 176 L818 167 L830 167 L830 176 L842 176 L842 167 L854 167 L854 176 L866 176 L866 167 L878 167 L878 176 L890 176 L890 167 L896 167 L896 176 L896 132 L892 132 L892 126 L918 74 L944 126 L944 132 L940 132 L940 194 L952 194 L952 185 L964 185 L964 194 L976 194 L976 185 L988 185 L988 194 L1000 194 L1000 185 L1012 185 L1012 194 L1024 194 L1024 185 L1036 185 L1036 194 L1048 194 L1048 185 L1058 185 L1058 194 L1058 152 L1054 152 L1054 146 L1076 102 L1098 146 L1098 152 L1094 152 L1094 214 L1106 214 L1106 205 L1118 205 L1118 214 L1130 214 L1130 205 L1142 205 L1142 214 L1154 214 L1154 205 L1166 205 L1166 214 L1178 214 L1178 205 L1190 205 L1190 214 L1200 214 L1200 260 Z"/><g class="lit"><path d="M73 168 V155 Q78 146.5 83 155 V168 Z"/><path d="M196 144 V132.5 Q200.5 124.9 205 132.5 V144 Z"/><path d="M196 174 V164.5 Q200.5 156.9 205 164.5 V174 Z"/><path d="M332 138 V128 Q336 121.2 340 128 V138 Z"/><path d="M392 158 V138 Q400 124.4 408 138 V158 Z"/><path d="M466 138 V128 Q470 121.2 474 128 V138 Z"/><path d="M580 150 V138.5 Q584.5 130.9 589 138.5 V150 Z"/><path d="M624 186 V172 Q628 165.2 632 172 V186 Z"/><path d="M652 186 V172 Q656 165.2 660 172 V186 Z"/><path d="M680 186 V172 Q684 165.2 688 172 V186 Z"/><path d="M708 186 V172 Q712 165.2 716 172 V186 Z"/><path d="M736 186 V172 Q740 165.2 744 172 V186 Z"/><path d="M776 108 V94 Q782 83.8 788 94 V108 Z"/><path d="M776 140 V130 Q782 119.8 788 130 V140 Z"/><path d="M913 163 V152.5 Q917.5 144.9 922 152.5 V163 Z"/><path d="M1070 179 V170 Q1074 163.2 1078 170 V179 Z"/></g></svg>
+    <span class="bat b1"><svg viewBox="0 0 40 16"><path d="M20 6C17 3 13 1 8 2C9 4 8 5 6 5C5 3 2 3 0 6C3 6 5 8 6 10C8 8 11 8 13 10C15 8 17 9 20 12C23 9 25 8 27 10C29 8 32 8 34 10C35 8 37 6 40 6C38 3 35 3 34 5C32 5 31 4 32 2C27 1 23 3 20 6ZM18.6 5.5L19 2.6L20 4.2L21 2.6L21.4 5.5Z"/></svg></span>
+    <span class="bat b2"><svg viewBox="0 0 40 16"><path d="M20 6C17 3 13 1 8 2C9 4 8 5 6 5C5 3 2 3 0 6C3 6 5 8 6 10C8 8 11 8 13 10C15 8 17 9 20 12C23 9 25 8 27 10C29 8 32 8 34 10C35 8 37 6 40 6C38 3 35 3 34 5C32 5 31 4 32 2C27 1 23 3 20 6ZM18.6 5.5L19 2.6L20 4.2L21 2.6L21.4 5.5Z"/></svg></span>
+    <span class="bat b3"><svg viewBox="0 0 40 16"><path d="M20 6C17 3 13 1 8 2C9 4 8 5 6 5C5 3 2 3 0 6C3 6 5 8 6 10C8 8 11 8 13 10C15 8 17 9 20 12C23 9 25 8 27 10C29 8 32 8 34 10C35 8 37 6 40 6C38 3 35 3 34 5C32 5 31 4 32 2C27 1 23 3 20 6ZM18.6 5.5L19 2.6L20 4.2L21 2.6L21.4 5.5Z"/></svg></span>
   </div>
   <aside class="side" aria-label="Board navigation">
     <div class="brand">
       <svg class="mark" viewBox="0 0 40 40" aria-hidden="true">
-        <rect class="bg" width="40" height="40" rx="10"></rect>
-        <path class="sweep" d="M20 20 L20 4 A16 16 0 0 1 33.1 10.8 Z"></path>
-        <circle class="ring" cx="20" cy="20" r="6"></circle><circle class="ring" cx="20" cy="20" r="11"></circle><circle class="ring" cx="20" cy="20" r="16"></circle>
-        <path class="arm" d="M20 20 L33.1 10.8"></path>
-        <circle class="blip" cx="25.5" cy="10.5" r="2.3"></circle>
+        <rect class="bg" width="40" height="40" rx="10"/>
+        <path class="sweep" d="M20 20 L20 4 A16 16 0 0 1 33.1 10.8 Z"/>
+        <circle class="ring" cx="20" cy="20" r="6"/><circle class="ring" cx="20" cy="20" r="11"/><circle class="ring" cx="20" cy="20" r="16"/>
+        <path class="arm" d="M20 20 L33.1 10.8"/>
+        <circle class="blip" cx="25.5" cy="10.5" r="2.3"/>
       </svg>
       <div>
         <div class="brand-name">Co-op Radar</div>
@@ -548,30 +562,31 @@ html.arcade .toast { background: #120820; color: var(--ink); border: 1px solid v
 
     <nav class="nav" aria-label="Views">
       <div class="nav-label">Roles</div>
-      <button type="button" data-view="open" aria-current="page"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4h10M3 8h10M3 12h6"></path></svg>Open roles<span class="n">14</span></button>
+      <button type="button" data-view="open"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4h10M3 8h10M3 12h6"/></svg>Open roles<span class="n"></span></button>
       <div class="nav-label">My search</div>
-      <button type="button" data-view="saved" aria-current="false"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 2.5h7v11l-3.5-2.5-3.5 2.5z"></path></svg>Saved<span class="n"></span></button>
-      <button type="button" data-view="applied" aria-current="false"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="8" cy="8" r="5.5"></circle><path d="M5.6 8.2l1.7 1.8 3.2-3.6"></path></svg>Applied<span class="n"></span></button>
-      <button type="button" data-view="interview" aria-current="false"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 3.5h11v7H7.5l-3 2.5v-2.5h-2z"></path><path d="M5.5 6.5h5M5.5 8.5h3"></path></svg>Interviews<span class="n"></span></button>
-      <button type="button" data-view="rejected" aria-current="false"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="8" cy="8" r="5.5"></circle><path d="M6 6l4 4M10 6l-4 4"></path></svg>Not selected<span class="n"></span></button>
-      <button type="button" data-view="letters" aria-current="false"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 2.5h5.5L12 5v8.5H4z"></path><path d="M6 8h4M6 10.5h4"></path></svg>Cover letters<span class="n"></span></button>
-      <button type="button" id="profileBtn" hidden=""><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="8" cy="5.5" r="2.5"></circle><path d="M3 13.5c.8-2.6 2.8-3.8 5-3.8s4.2 1.2 5 3.8"></path></svg>My info</button>
+      <button type="button" data-view="saved"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 2.5h7v11l-3.5-2.5-3.5 2.5z"/></svg>Saved<span class="n"></span></button>
+      <button type="button" data-view="applied"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="8" cy="8" r="5.5"/><path d="M5.6 8.2l1.7 1.8 3.2-3.6"/></svg>Applied<span class="n"></span></button>
+      <button type="button" data-view="interview"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 3.5h11v7H7.5l-3 2.5v-2.5h-2z"/><path d="M5.5 6.5h5M5.5 8.5h3"/></svg>Interviews<span class="n"></span></button>
+      <button type="button" data-view="rejected"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="8" cy="8" r="5.5"/><path d="M6 6l4 4M10 6l-4 4"/></svg>Not selected<span class="n"></span></button>
+      <button type="button" data-view="letters"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 2.5h5.5L12 5v8.5H4z"/><path d="M6 8h4M6 10.5h4"/></svg>Cover letters<span class="n"></span></button>
+      <button type="button" id="profileBtn" hidden><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="8" cy="5.5" r="2.5"/><path d="M3 13.5c.8-2.6 2.8-3.8 5-3.8s4.2 1.2 5 3.8"/></svg>My info</button>
       <div class="nav-label">Archive</div>
-      <button type="button" data-view="hidden" aria-current="false"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 8s2.2-4 6-4 6 4 6 4-2.2 4-6 4-6-4-6-4z"></path><path d="M3 13L13 3"></path></svg>Hidden<span class="n"></span></button>
-      <button type="button" data-view="closed" aria-current="false"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="3" width="11" height="3" rx="1"></rect><path d="M3.5 6v7h9V6M6.5 8.5h3"></path></svg>Closed<span class="n">4</span></button>
+      <button type="button" data-view="hidden"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 8s2.2-4 6-4 6 4 6 4-2.2 4-6 4-6-4-6-4z"/><path d="M3 13L13 3"/></svg>Hidden<span class="n"></span></button>
+      <button type="button" data-view="closed"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="3" width="11" height="3" rx="1"/><path d="M3.5 6v7h9V6M6.5 8.5h3"/></svg>Closed<span class="n"></span></button>
+      <button type="button" data-view="removed"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4.5h10M6.5 4.5V3h3v1.5M4.5 4.5l.7 9h5.6l.7-9M7 7v4M9 7v4"/></svg>Removed<span class="n"></span></button>
       <div class="nav-label">More</div>
-      <button type="button" data-view="boards" aria-current="false"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="8" cy="8" r="5.5"></circle><path d="M2.5 8h11M8 2.5c1.8 1.8 1.8 9.2 0 11M8 2.5c-1.8 1.8-1.8 9.2 0 11"></path></svg>Job boards</button>
+      <button type="button" data-view="boards"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="8" cy="8" r="5.5"/><path d="M2.5 8h11M8 2.5c1.8 1.8 1.8 9.2 0 11M8 2.5c-1.8 1.8-1.8 9.2 0 11"/></svg>Job boards</button>
     </nav>
 
     <div class="side-foot">
-      <div class="status" id="runStatus">Last refreshed <b>Nov 27, 2:40 PM</b> · 1 new, 0 closed<br>New: Kiewit Jr. Project Coordinator co-op on the Darlington SMR site ($21–26/hr, Winter 2027). Mott MacDonald climate internship still closes Nov 30.<br>Refreshing works when the board is open in Claude.</div>
-      <button class="btn primary" id="refreshBtn" type="button" disabled=""><span id="refreshIcon" hidden="" class="spin"></span><span id="refreshLabel">Refresh</span></button>
+      <div class="status" id="runStatus">Connecting to your board…</div>
+      <button class="btn primary" id="refreshBtn" type="button" disabled><span id="refreshIcon" hidden class="spin"></span><span id="refreshLabel">Refresh</span></button>
       <div class="side-tools">
         <button class="btn" id="skinBtn" type="button">Classic look</button>
-        <button class="btn" id="installBtn" type="button" hidden="">Install on Mac</button>
-        <button class="btn" id="notifyBtn" type="button" hidden="">Turn on notifications</button>
-        <button class="btn" id="saveCsv" type="button">Export .csv</button>
-        <button class="btn" id="saveHtml" type="button">Save offline copy</button>
+        <button class="btn" id="installBtn" type="button" hidden>Install on Mac</button>
+        <button class="btn" id="notifyBtn" type="button" hidden>Turn on notifications</button>
+        <button class="btn" id="saveCsv" type="button" hidden>Export .csv</button>
+        <button class="btn" id="saveHtml" type="button" hidden>Save offline copy</button>
       </div>
     </div>
   </aside>
@@ -584,25 +599,25 @@ html.arcade .toast { background: #120820; color: var(--ink); border: 1px solid v
       </div>
       <div class="top-tools">
         <label class="search">
-          <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><circle cx="7" cy="7" r="4.5"></circle><path d="M10.5 10.5L14 14"></path></svg>
+          <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><circle cx="7" cy="7" r="4.5"/><path d="M10.5 10.5L14 14"/></svg>
           <input type="search" id="fText" placeholder="Search employer, title, tag" aria-label="Search roles">
           <kbd>/</kbd>
         </label>
-        <button class="btn" id="exportBtn" type="button" title="Every role on the board with all its details and your status, as an Excel workbook"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 2.5v7.5M4.8 7l3.2 3.2L11.2 7M3 12.5h10"></path></svg>Export list</button>
-        <button type="button" class="btn sound" id="soundBtn" aria-pressed="false" aria-label="Play music" title="Play music"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 7.5h3l4-3.5v12l-4-3.5h-3z" fill="currentColor" fill-opacity=".15"></path><path class="wave" d="M13.5 7.2a4 4 0 0 1 0 5.6M15.8 5a7 7 0 0 1 0 10"></path><path class="mute" d="M13.5 8l4 4M17.5 8l-4 4"></path></svg></button>
+        <button class="btn" id="exportBtn" type="button" hidden title="Every role on the board with all its details and your status, as an Excel workbook"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 2.5v7.5M4.8 7l3.2 3.2L11.2 7M3 12.5h10"/></svg>Export list</button>
+        <button type="button" class="btn sound" id="soundBtn" aria-pressed="false" aria-label="Play music" title="Play music"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 7.5h3l4-3.5v12l-4-3.5h-3z" fill="currentColor" fill-opacity=".15"/><path class="wave" d="M13.5 7.2a4 4 0 0 1 0 5.6M15.8 5a7 7 0 0 1 0 10"/><path class="mute" d="M13.5 8l4 4M17.5 8l-4 4"/></svg></button>
       </div>
     </header>
 
     <section class="overview" id="overview" aria-label="Summary">
       <div class="metrics" id="stats">
-        <div class="metric"><b class="num">14</b><span>open paid roles</span></div>
-        <div class="metric"><b class="num">4</b><span>start in summer 2027</span></div>
-        <div class="metric warn"><b class="num">2</b><span>close within 14 days</span></div>
-        <div class="metric"><b class="num">0</b><span>applied</span></div>
+        <div class="metric"><b class="num">–</b><span>open paid roles</span></div>
+        <div class="metric"><b class="num">–</b><span>start in summer 2027</span></div>
+        <div class="metric warn"><b class="num">–</b><span>close within 14 days</span></div>
+        <div class="metric"><b class="num">–</b><span>applied</span></div>
       </div>
       <div class="calwrap">
         <div class="label">Open roles by start month</div>
-        <div class="cal" id="cal" aria-label="Open roles by start month"><div class="m zero" title="0 roles starting Nov 2026"><span class="c">0</span><span class="n">Nov</span></div><div class="m zero" title="0 roles starting Dec 2026"><span class="c">0</span><span class="n">Dec</span></div><div class="m" title="5 roles starting Jan 2027"><span class="c">5</span><span class="n">Jan 27</span></div><div class="m zero" title="0 roles starting Feb 2027"><span class="c">0</span><span class="n">Feb</span></div><div class="m zero" title="0 roles starting Mar 2027"><span class="c">0</span><span class="n">Mar</span></div><div class="m zero" title="0 roles starting Apr 2027"><span class="c">0</span><span class="n">Apr</span></div><div class="m win" title="2 roles starting May 2027"><span class="c">2</span><span class="n">May</span></div><div class="m win" title="1 role starting Jun 2027"><span class="c">1</span><span class="n">Jun</span></div><div class="m win zero" title="0 roles starting Jul 2027"><span class="c">0</span><span class="n">Jul</span></div><div class="m win zero" title="0 roles starting Aug 2027"><span class="c">0</span><span class="n">Aug</span></div><div class="m zero" title="0 roles starting Sep 2027"><span class="c">0</span><span class="n">Sep</span></div><div class="m" title="Start not listed or flexible"><span class="c">6</span><span class="n">Flex</span></div></div>
+        <div class="cal" id="cal" aria-label="Open roles by start month"></div>
         <div class="cal-key small"><span class="k-room">Has open roles</span><span>MScSM internship window (SSM1110H, May–Aug)</span></div>
       </div>
     </section>
@@ -616,23 +631,26 @@ html.arcade .toast { background: #120820; color: var(--ink); border: 1px solid v
       <select id="fType" aria-label="Role type"><option value="">Internship + co-op</option><option value="Internship">Internships</option><option value="Co-op">Co-ops</option></select>
       <select id="fMode" aria-label="Work mode"><option value="">Any work mode</option><option value="Remote">Remote</option><option value="Hybrid">Hybrid</option><option value="On-site">On-site</option></select>
       <select id="fSort" aria-label="Sort"><option value="due">Closing soonest</option><option value="pay">Highest pay</option><option value="new">Newest found</option></select>
-      <span class="count" id="count">14 shown</span>
+      <span class="count" id="count"></span>
     </section>
 
     <div class="work" id="work">
-      <section class="ledger" id="list" aria-label="Roles" aria-live="polite"></section>
-      <aside class="detail" id="detail" aria-label="Role details" data-id="p-mott-macdonald-graduate-climate-sustainability-specialist-2027"></aside>
+      <section class="ledger" id="list" aria-label="Roles" aria-live="polite"></div>
+      </section>
+      <aside class="detail" id="detail" aria-label="Role details">
+        <div class="empty"><h3>Pick a role</h3><p>Its pay, deadline, details and apply link show here.</p></div>
+      </aside>
     </div>
     <div class="detail-scrim" id="detailScrim"></div>
 
-    <section class="boards" id="boards" hidden="">
+    <section class="boards" id="boards" hidden>
       <p class="small" style="margin:0">Refresh reads public job pages and employer career sites. It never signs in to LinkedIn and skips Indeed, so check LinkedIn directly too, and confirm pay on each posting.</p>
       <div class="links">
-        <a href="https://www.linkedin.com/jobs/search/?keywords=sustainability%20intern&amp;location=Toronto%2C%20Ontario%2C%20Canada&amp;f_JT=I" target="_blank" rel="noopener">LinkedIn: sustainability internships, Toronto</a>
-        <a href="https://www.linkedin.com/jobs/search/?keywords=ESG%20co-op&amp;location=Canada&amp;f_WT=2" target="_blank" rel="noopener">LinkedIn: ESG co-op, remote Canada</a>
+        <a href="https://www.linkedin.com/jobs/search/?keywords=sustainability%20intern&location=Toronto%2C%20Ontario%2C%20Canada&f_JT=I" target="_blank" rel="noopener">LinkedIn: sustainability internships, Toronto</a>
+        <a href="https://www.linkedin.com/jobs/search/?keywords=ESG%20co-op&location=Canada&f_WT=2" target="_blank" rel="noopener">LinkedIn: ESG co-op, remote Canada</a>
         <a href="https://app.energyhire.com/job-board" target="_blank" rel="noopener">EnergyHire: Ontario energy jobs</a>
         <a href="https://jobs.opg.com/" target="_blank" rel="noopener">Ontario Power Generation careers</a>
-        <a href="https://www.eluta.ca/search?q=sustainability+intern&amp;l=Toronto" target="_blank" rel="noopener">Eluta</a>
+        <a href="https://www.eluta.ca/search?q=sustainability+intern&l=Toronto" target="_blank" rel="noopener">Eluta</a>
         <a href="https://goodwork.ca/" target="_blank" rel="noopener">GoodWork.ca</a>
         <a href="https://eco.ca/" target="_blank" rel="noopener">ECO Canada</a>
         <a href="https://charityvillage.com/" target="_blank" rel="noopener">CharityVillage</a>
@@ -646,7 +664,7 @@ html.arcade .toast { background: #120820; color: var(--ink); border: 1px solid v
     </section>
   </main>
 
-  <div class="scrim" id="letterDlg" hidden="">
+  <div class="scrim" id="letterDlg" hidden>
     <div class="sheet" role="dialog" aria-modal="true" aria-labelledby="ldTitle">
       <div class="sheet-head">
         <div style="min-width:0">
@@ -656,11 +674,11 @@ html.arcade .toast { background: #120820; color: var(--ink); border: 1px solid v
         </div>
         <button class="x" id="ldClose" type="button" aria-label="Close">×</button>
       </div>
-      <div class="notice" id="ldNeedInfo" hidden=""><span>Add your details once and every letter uses them.</span><button class="btn sm" id="ldAddInfo" type="button">Add my info</button></div>
+      <div class="notice" id="ldNeedInfo" hidden><span>Add your details once and every letter uses them.</span><button class="btn sm" id="ldAddInfo" type="button">Add my info</button></div>
       <div class="fields">
         <div class="field">
           <label for="ldLength">Length</label>
-          <select id="ldLength"><option value="250">Short, about 250 words</option><option value="350" selected="">Standard, about 350 words</option><option value="450">Long, about 450 words</option></select>
+          <select id="ldLength"><option value="250">Short, about 250 words</option><option value="350" selected>Standard, about 350 words</option><option value="450">Long, about 450 words</option></select>
         </div>
         <div class="field">
           <label for="ldEmph">Anything to stress (optional)</label>
@@ -676,22 +694,22 @@ html.arcade .toast { background: #120820; color: var(--ink); border: 1px solid v
       </div>
       <div class="sheet-foot">
         <button class="btn primary" id="ldGo" type="button">Write letter</button>
-        <button class="btn" id="ldStop" type="button" hidden="">Stop</button>
+        <button class="btn" id="ldStop" type="button" hidden>Stop</button>
         <span class="note grow" id="ldStatus" aria-live="polite"></span>
       </div>
       <textarea class="letter-out" id="ldText" aria-label="Cover letter text" placeholder="Your letter appears here. You can edit it directly, and changes save as you type."></textarea>
       <div class="sheet-foot">
         <button class="btn" id="ldCopy" type="button">Copy</button>
-        <button class="btn" id="ldPdf" type="button" hidden="">Download .pdf</button>
-        <button class="btn" id="ldDocx" type="button" hidden="">Download .docx</button>
-        <button class="btn" id="ldTxt" type="button" hidden="">Download .txt</button>
+        <button class="btn" id="ldPdf" type="button" hidden>Download .pdf</button>
+        <button class="btn" id="ldDocx" type="button" hidden>Download .docx</button>
+        <button class="btn" id="ldTxt" type="button" hidden>Download .txt</button>
         <span class="note grow" id="ldSaved"></span>
       </div>
       <p class="note">Claude writes only from your info and this role's details. Read it through and check every claim before you send it.</p>
     </div>
   </div>
 
-  <div class="scrim" id="profileDlg" hidden="">
+  <div class="scrim" id="profileDlg" hidden>
     <div class="sheet" role="dialog" aria-modal="true" aria-labelledby="pfTitle">
       <div class="sheet-head">
         <div>
@@ -704,9 +722,9 @@ html.arcade .toast { background: #120820; color: var(--ink); border: 1px solid v
       <div class="upload" id="pfUpload">
         <div class="grow"><b>Start from your résumé</b><span class="note" id="pfUpNote" aria-live="polite">Upload or drop a PDF or Word file. Its text goes into the résumé field and Claude fills in any empty fields. Check everything before you save.</span></div>
         <button class="btn" id="pfUpBtn" type="button">Upload résumé</button>
-        <input type="file" id="pfFile" accept=".pdf,.docx,.txt,application/pdf,application/vnd.openxmlformats-officedocument.wordprocessingml.document,text/plain" hidden="">
+        <input type="file" id="pfFile" accept=".pdf,.docx,.txt,application/pdf,application/vnd.openxmlformats-officedocument.wordprocessingml.document,text/plain" hidden>
       </div>
-      <form id="pfForm" class="fields" novalidate="">
+      <form id="pfForm" class="fields" novalidate>
         <div class="field"><label for="pf_fullName">Full name</label><input id="pf_fullName" type="text" autocomplete="name" maxlength="120"></div>
         <div class="field"><label for="pf_email">Email</label><input id="pf_email" type="email" autocomplete="email" maxlength="160"></div>
         <div class="field"><label for="pf_phone">Phone</label><input id="pf_phone" type="tel" autocomplete="tel" maxlength="40"></div>
@@ -733,7 +751,7 @@ html.arcade .toast { background: #120820; color: var(--ink); border: 1px solid v
   </div>
 </div>
 <div class="toast" id="toast" hidden></div>
-<script>window.RADAR_SNAPSHOT = {"takenAt":"2026-11-27T20:31:39.824Z","run":{"added":1,"closed":0,"finishedAt":"2026-11-27T19:40:40Z","note":"New: Kiewit Jr. Project Coordinator co-op on the Darlington SMR site ($21–26/hr, Winter 2027). Mott MacDonald climate internship still closes Nov 30.","startedAt":"2026-11-27T19:27:51Z","state":"done","updated":6},"postings":[{"id":"p-arcadis-environmental-planner-intern-co-op","applyUrl":"https://ecoworks.eco.ca/jobs/626834309/apply","deadline":"","durationMonths":4,"eligibility":"Open – current Bachelor's or Master's students in environmental planning, environmental science, urban planning, geography or related","employer":"Arcadis","firstSeen":"2026-11-20T03:33:44Z","fit":"Hands-on environmental assessment and compliance experience at a major consultancy that explicitly accepts master's students.","lastSeen":"2026-11-27T19:40:22Z","location":"Markham, ON","pay":"The salary range for this position is $20-$32 per hour.","payHourlyMax":32,"payHourlyMin":20,"postedDate":"","source":"ECO Canada","startMonth":"2027-01","status":"open","summary":"Assists with desktop environmental reviews, permitting and regulatory-compliance support, environmental assessments and technical reports, with occasional fieldwork.","tags":["Environmental compliance","Consulting","Policy"],"term":"Winter 2027 (Jan start, 4 or 8 months)","title":"Environmental Planner Intern/Co-op","type":"Co-op","workMode":"On-site"},{"id":"p-celestica-student-intern-corporate-sustainability","applyUrl":"https://careers.celestica.com/talentcommunity/apply/1454470533/?locale=en_US","deadline":"","durationMonths":16,"eligibility":"Open – 3rd/4th-year undergrad or Masters internship-program students in engineering, environmental studies, business or sciences; transcript required","employer":"Celestica","firstSeen":"2026-11-20T03:33:44Z","fit":"Corporate sustainability reporting and data work at a global manufacturer that accepts master's students, though the 16-month length is long.","lastSeen":"2026-11-26T15:21:54Z","location":"Toronto, ON","pay":"Hourly Wage: $23-30 CAD/hr","payHourlyMax":30,"payHourlyMin":23,"postedDate":"2026-11-04","source":"Company site","startMonth":"","status":"open","summary":"Consolidates, analyzes and reports sustainability performance metrics, supports sustainability data software and helps run corporate sustainability initiatives across global sites.","tags":["Reporting","ESG","Data"],"term":"16 months (posting lists start as May 2026 – confirm with employer)","title":"Student Intern, Corporate Sustainability","type":"Internship","workMode":"Hybrid"},{"id":"p-csa-group-standards-intern","applyUrl":"https://csa.wd10.myworkdayjobs.com/en-US/csa/job/Toronto/Standards-Intern_R004947","deadline":"","durationMonths":null,"eligibility":"Requires a completed undergraduate degree; listed as Regular full-time, so confirm it can work as an MScSM placement","employer":"CSA Group","firstSeen":"2026-11-26T15:39:17Z","fit":"Energy-efficiency and renewables standards work at Canada's national standards body, mixing policy, stakeholder engagement and technical research.","lastSeen":"2026-11-26T15:39:17Z","location":"Toronto, ON","pay":"The typical hiring range for this position is $67,970–$89,208 CAD gross annually.","payHourlyMax":42.89,"payHourlyMin":32.68,"postedDate":"2026-11-24","source":"Company site (via LinkedIn)","startMonth":"","status":"open","summary":"Supports CSA's Electrical standards sector on energy efficiency and renewables through standards research, committee coordination and drafting new standards.","tags":["Energy","Renewables","Standards","Policy"],"term":"Not stated (listed as a regular full-time role, no end date given)","title":"Standards Intern","type":"Internship","workMode":""},{"id":"p-dexterra-group-sustainability-coordinator-co-op-student","applyUrl":"https://ca.indeed.com/viewjob?jk=db62f34f388dced0","deadline":"","durationMonths":4,"eligibility":"Open – college or university students in Environmental Studies, Sustainability, Business, Public Policy or related, returning to studies after the term","employer":"Dexterra Group","firstSeen":"2026-11-26T04:43:37Z","fit":"Hands-on GHG tracking and ESG reporting work that maps directly onto MScSM coursework, with a remote or hybrid setup.","lastSeen":"2026-11-26T15:21:54Z","location":"Remote (Canada) – Mississauga, ON office optional","pay":"$20 an hour","payHourlyMax":20,"payHourlyMin":20,"postedDate":"","source":"Indeed","startMonth":"2027-01","status":"open","summary":"Supports corporate sustainability programs on energy reduction, waste diversion and sustainable procurement, tracks GHG and waste data, and helps with ESG reporting.","tags":["ESG","Carbon accounting","Reporting","Circular economy"],"term":"Winter 2027 (Jan–Apr, 16 weeks) or Jan–Aug (32 weeks) – year not stated on posting","title":"Sustainability Coordinator Co-op Student","type":"Co-op","workMode":"Remote"},{"id":"p-edf-power-solutions-intern-canada-and-north-east-development-summer","applyUrl":"https://caenglish-edf-re.icims.com/jobs/5150/intern---canada-and-north-east-development---summer-2027-[hybrid]/job","deadline":"","durationMonths":4,"eligibility":"Open – current Bachelor's or graduate students in business, science, renewable energy, engineering or related","employer":"EDF power solutions","firstSeen":"2026-11-20T03:33:44Z","fit":"Energy-transition project development mixing stakeholder engagement and business analysis, open to graduate students.","lastSeen":"2026-11-27T19:40:22Z","location":"Toronto, ON","pay":"The full pay range for this role is $17.95 to $27.55 hourly, and the good faith estimated starting pay for this position upon hire is $22.00 to $32.00 hourly.","payHourlyMax":32,"payHourlyMin":22,"postedDate":"","source":"Company site","startMonth":"2027-05","status":"open","summary":"Supports development of wind, solar and battery-storage projects in Canada and the US Northeast, including permitting, GIS site screening, PPA and financial analysis, and community engagement.","tags":["Energy","Renewables","Project development"],"term":"Summer 2027 (May–Aug)","title":"Intern - Canada and North East Development - Summer 2027 [Hybrid]","type":"Internship","workMode":"Hybrid"},{"id":"p-edf-power-solutions-intern-canada-and-north-east-development-winter","applyUrl":"https://caenglish-edf-re.icims.com/jobs/5149/intern---canada-and-north-east-development--winter-2027-%5bhybrid%5d/job","deadline":"","durationMonths":4,"eligibility":"Open – undergraduate or graduate students","employer":"EDF power solutions","firstSeen":"2026-11-20T03:33:44Z","fit":"A January start in renewable-energy development that accepts master's students.","lastSeen":"2026-11-20T03:50:23Z","location":"Toronto, ON","pay":"The full pay range for this role is $17.95 to $27.55 hourly; the good faith estimated starting pay for this position upon hire is $22.00 to $32.00 hourly","payHourlyMax":32,"payHourlyMin":22,"postedDate":"","source":"Company site","startMonth":"2027-01","status":"closed","summary":"Renewable project development support (wind, solar and storage permitting, GIS siting, PPA economics and community responses) from the downtown Toronto office at least 3 days a week.","tags":["Energy","Renewables","Project development"],"term":"Winter 2027 (Jan–Apr)","title":"Intern - Canada and North East Development - Winter 2027 [Hybrid]","type":"Internship","workMode":"Hybrid"},{"id":"p-gfl-environmental-project-coordinator-co-op","applyUrl":"https://www.linkedin.com/jobs/view/4490989992/","deadline":"","durationMonths":8,"eligibility":"Must be enrolled in a post-secondary co-op program (project management, change management, business or related); GFL's earlier 4-month version of this role was limited to Canadian citizens, PR and protected persons","employer":"GFL Environmental","firstSeen":"2026-11-26T15:44:36Z","fit":"Project-management experience inside North America's largest diversified environmental services company, though the work itself is general rather than sustainability-specific.","lastSeen":"2026-11-26T15:44:36Z","location":"Vaughan, ON","pay":"Not stated on the posting","payHourlyMax":null,"payHourlyMin":null,"postedDate":"2026-11-19","source":"LinkedIn","startMonth":"","status":"open","summary":"Supports GFL's project and change managers with project charters, status reports, risk and issue logs, scheduling, stakeholder communications and basic budget tracking.","tags":["Project management","Waste management","Operations"],"term":"8 months (start date not stated)","title":"Project Coordinator Co-op","type":"Co-op","workMode":"On-site"},{"id":"p-government-of-canada-federal-student-work-experience-program-fswep","applyUrl":"https://www.canada.ca/en/public-service-commission/jobs/services/recruitment/students/federal-student-work-program.html","deadline":"","durationMonths":null,"eligibility":"Full-time students returning to studies; preference to Canadian citizens/PR","employer":"Government of Canada","firstSeen":"2026-11-20T03:33:44Z","fit":"One application puts an MScSM student in front of federal environment and climate hiring managers for summer 2027 terms.","lastSeen":"2026-11-27T19:40:22Z","location":"Canada-wide (GTA locations selectable)","pay":"Paid at federal student rates (linked TBS 'Student rates of pay', effective May 1, 2025): Master's $25.17 | $27.18 | $29.34 | $31.69 per hour","payHourlyMax":31.69,"payHourlyMin":25.17,"postedDate":"","source":"Government of Canada","startMonth":"","status":"open","summary":"Year-round inventory that federal departments, including ECCC and NRCan, use to hire students for paid work terms; placement field depends on the interests you select.","tags":["Government","Policy","Climate"],"term":"Flexible","title":"Federal Student Work Experience Program (FSWEP) – student inventory","type":"Internship","workMode":"On-site"},{"id":"p-green-infrastructure-partners-risk-analyst-intern","applyUrl":"https://gipi.wd3.myworkdayjobs.com/Careers/job/Markham-ON/Risk-Analyst-Intern_R10380","deadline":"2027-03-31","durationMonths":16,"eligibility":"Must be in a co-op or internship program in engineering, computer science, data science, math, statistics or related, and available for a continuous 16-month term","employer":"Green Infrastructure Partners (GIP)","firstSeen":"2026-11-26T15:47:41Z","fit":"Quantitative risk and AI-tooling experience at a large Canadian infrastructure builder, though the work is construction risk rather than sustainability.","lastSeen":"2026-11-26T15:47:41Z","location":"Markham / Toronto, ON","pay":"Not stated on the posting","payHourlyMax":null,"payHourlyMin":null,"postedDate":"2026-11-20","source":"Company site (via LinkedIn)","startMonth":"","status":"open","summary":"Supports GIP's risk group on major infrastructure bids and projects with risk registers, risk workshops, cost and schedule risk modelling, and AI and automation tools for risk reporting.","tags":["Risk","Infrastructure","Analytics"],"term":"16 months (start date not stated)","title":"Risk Analyst Intern","type":"Internship","workMode":""},{"id":"p-kiewit-jr-project-coordinator-co-op-winter-2027-8-12-months","applyUrl":"https://kiewitcareers.kiewit.com/job/Darlington-Jr_-Project-Coordinator-Co-op-Winter-2027-%288-12-months%29-ON/1427960800/","deadline":"","durationMonths":8,"eligibility":"Open – post-secondary degree or diploma students; Civil/Mechanical/Electrical Engineering preferred, not required; G licence and own vehicle required","employer":"Kiewit (Kiewit Nuclear Solutions)","firstSeen":"2026-11-27T19:40:22Z","fit":"A rare seat on Canada's first SMR construction site where engineering is preferred but not required, giving direct nuclear project experience.","lastSeen":"2026-11-27T19:40:22Z","location":"Clarington (Darlington), ON","pay":"Base Compensation: $21.00/hr - $26.00/hr","payHourlyMax":26,"payHourlyMin":21,"postedDate":"","source":"Company site","startMonth":"2027-01","status":"open","summary":"Supports the site-establishment team building the fabrication, warehouse and administration buildings on the DNNP (Darlington new nuclear) site, handling work packages, deviation approvals, progress reporting and scheduling.","tags":["Nuclear","Energy","SMR","Project coordination"],"term":"Winter 2027 (8–12 months)","title":"Jr. Project Coordinator Co-op - Winter 2027 (8-12 months)","type":"Co-op","workMode":"On-site"},{"id":"p-mackenzie-investments-summer-intern-2027-resources","applyUrl":"https://careersen-mackenzieinvestments.icims.com/jobs/5990/summer-intern-2027---investment-management%2c-resources/job","deadline":"2026-09-20","durationMonths":4,"eligibility":"Open – current master's students in science, business, economics or renewable energy who hold a science, engineering or economics bachelor's; French is an asset","employer":"Mackenzie Investments","firstSeen":"2026-11-26T15:51:43Z","fit":"Requires a current master's student and centres on sustainability measurement for resource investing, a direct match for MScSM training in sustainable finance and the energy transition.","lastSeen":"2026-11-26T15:51:43Z","location":"Greater Toronto Area, ON","pay":"The expected annual base salary range (prorated for the term) for this role is $68,250 and $78,000","payHourlyMax":37.5,"payHourlyMin":32.81,"postedDate":"","source":"Company site (via LinkedIn)","startMonth":"2027-05","status":"closed","summary":"Helps the Resources investment team set quantitative and qualitative sustainable-development measurement standards for its natural-resources investment universe, research investment themes and improve processes with AI.","tags":["ESG","Finance","Energy","Sustainable investing"],"term":"Summer 2027 (May–Aug)","title":"Summer Intern 2027 - Investment Management, Resources","type":"Internship","workMode":"Hybrid"},{"id":"p-manulife-summer-intern-2027-esg-sustainable-finance-intern","applyUrl":"https://ca.indeed.com/viewjob?jk=e54bbbde9e2c169f","deadline":"","durationMonths":null,"eligibility":"Open – current undergraduate or graduate students in finance, economics, business or related","employer":"Manulife","firstSeen":"2026-11-20T03:33:44Z","fit":"Climate-risk, financed-emissions and ESG-reporting work that maps directly onto MScSM training, with graduate students eligible.","lastSeen":"2026-11-26T05:34:29Z","location":"Toronto, ON","pay":"$39,000.00 CAD - $60,450.00 CAD (annual salary pro-rated based on the length of the work-term)","payHourlyMax":29.06,"payHourlyMin":18.75,"postedDate":"2026-09-29","source":"Indeed","startMonth":"","status":"closed","summary":"Supports Manulife's General Account ESG team in integrating ESG and climate factors into investment decisions, including climate risk analysis, portfolio emissions, ESG metrics and reporting.","tags":["ESG","Finance","Climate risk","Reporting"],"term":"Summer 2027","title":"Summer Intern 2027 - ESG & Sustainable Finance Intern","type":"Internship","workMode":"Hybrid"},{"id":"p-mott-macdonald-climate-change-and-sustainability-internship-2027","applyUrl":"https://apply.mottmac.com/job/Toronto-Climate-Change-and-Sustainability-Internship-2027-ON/1377316957/","deadline":"2026-11-30","durationMonths":3,"eligibility":"Open – Bachelor's or Master's students in engineering, environmental sciences, sustainability or related; 3 days/week in office","employer":"Mott MacDonald","firstSeen":"2026-11-20T03:33:44Z","fit":"Core carbon-accounting and climate-resilience consulting work that names sustainability master's students as eligible.","lastSeen":"2026-11-27T19:40:22Z","location":"Toronto, ON","pay":"The expected salary range for this position is from $18/hr - $35/hr.","payHourlyMax":35,"payHourlyMin":18,"postedDate":"","source":"Company site","startMonth":"2027-01","status":"open","summary":"Supports consulting teams on GHG inventories, climate risk and resilience assessments, net-zero strategies and green-building certifications such as LEED, Envision and CaGBC Zero Carbon.","tags":["Climate","Carbon accounting","Consulting"],"term":"Winter 2027 (Jan–Apr/May)","title":"Climate Change and Sustainability Internship - 2027","type":"Internship","workMode":"Hybrid"},{"id":"p-mott-macdonald-graduate-climate-sustainability-specialist-2027","applyUrl":"https://apply.mottmac.com/job/Toronto-Graduate-Climate-Change-and-Sustainability-Specialist-2027-ON/1377745057/","deadline":"2026-11-30","durationMonths":null,"eligibility":"Recent grads or final-year students with a bachelor's in engineering, environmental science, sustainability or related; a permanent full-time job, not a student work term","employer":"Mott MacDonald","firstSeen":"2026-11-26T15:49:42Z","fit":"Core MScSM consulting work on the same team as the board's Mott MacDonald internship, but as a permanent graduate job starting June 2027.","lastSeen":"2026-11-27T19:40:22Z","location":"Toronto, ON","pay":"The expected salary range for this position is from $63,000 - $77,000","payHourlyMax":37.02,"payHourlyMin":30.29,"postedDate":"","source":"Company site (via LinkedIn)","startMonth":"2027-06","status":"open","summary":"Supports Mott MacDonald's Climate Change & Sustainability team on GHG inventories, climate risk and resilience assessments, net-zero strategies and LEED, Envision and CaGBC Zero Carbon certifications for infrastructure projects.","tags":["Climate","Carbon accounting","Consulting"],"term":"Permanent, starts June 7, 2027 (3-year Blueprint graduate program)","title":"Graduate Climate Change and Sustainability Specialist - 2027","type":"New grad (permanent)","workMode":"Hybrid"},{"id":"p-prologis-energy-sales-intern","applyUrl":"https://prologis.wd5.myworkdayjobs.com/Prologis_External_Careers/job/San-Francisco-California/Energy-Sales-Intern_R6860","deadline":"2027-02-28","durationMonths":null,"eligibility":"Open – undergrads (rising 2nd–4th year) or current graduate students; graduate rate in Toronto is C$50–57/hr","employer":"Prologis","firstSeen":"2026-11-26T15:39:17Z","fit":"Hands-on solar and storage deal work with a separate, higher pay band for graduate students, a strong energy-transition placement for an MScSM student.","lastSeen":"2026-11-26T15:39:17Z","location":"Toronto, ON (also San Francisco, Denver, Los Angeles)","pay":"For Toronto (CAD): Undergraduate: $36–C$43 per hour. Graduate: $50–C$57 per hour.","payHourlyMax":57,"payHourlyMin":50,"postedDate":"2026-10-28","source":"Company site (via LinkedIn)","startMonth":"","status":"open","summary":"Supports Prologis Energy's sales team with rooftop solar and storage proposals, utility bill impact estimates, early-stage financial models, and regulatory and PPA research.","tags":["Energy","Renewables","Finance","Sales"],"term":"Summer 2027 (10–12 weeks)","title":"Energy Sales Intern","type":"Internship","workMode":""},{"id":"p-resource-innovations-energy-engineering-intern","applyUrl":"https://apply.workable.com/resource-innovations/j/4CAAA40639/apply","deadline":"","durationMonths":null,"eligibility":"Canadian citizens/PR only (or refugee status); post-secondary STEAM or business students","employer":"Resource Innovations","firstSeen":"2026-11-20T03:33:44Z","fit":"Energy-efficiency program evaluation is core sustainability-management work, and the role is open to non-engineering students.","lastSeen":"2026-11-27T19:40:22Z","location":"Toronto, ON","pay":"$27/hour","payHourlyMax":27,"payHourlyMin":27,"postedDate":"2026-10-09","source":"Company site","startMonth":"2027-01","status":"open","summary":"Evaluates, measures and verifies installed energy-efficiency measures and assesses utility demand-side management programs, including data analysis and technical reports.","tags":["Energy","Energy efficiency","Analytics"],"term":"Winter 2027 (Jan–May, possible extension)","title":"Energy Engineering Intern","type":"Co-op","workMode":"On-site"},{"id":"p-scarborough-transit-connect-environmental-intern-co-op","applyUrl":"https://www.jobs.ca/job/02b43747-ea3d-4568-ac32-f5e44a8e0835","deadline":"","durationMonths":null,"eligibility":"Open – students enrolled in a post-secondary co-op program in Environmental Sciences, Environmental Engineering or a related discipline","employer":"Scarborough Transit Connect (Aecon–FCC joint venture)","firstSeen":"2026-11-26T05:47:07Z","fit":"Hands-on environmental compliance and EMS experience on a major Toronto transit project; it was posted in March 2026 with rolling review, so confirm it is still open before applying.","lastSeen":"2026-11-26T05:52:00Z","location":"Scarborough (Toronto), ON","pay":"Compensation: $25 - $29 hourly.","payHourlyMax":29,"payHourlyMin":25,"postedDate":"2026-03-12","source":"Jobs.ca","startMonth":"","status":"closed","summary":"Supports the Scarborough Subway Extension environmental team with dust, noise, soil and water monitoring data, waste tracking, permit compliance and ISO 14001 audits.","tags":["Environmental compliance","ISO 14001","Infrastructure"],"term":"Not stated (rolling review)","title":"Environmental Intern Co-op","type":"Co-op","workMode":"On-site"},{"id":"p-ttm-technologies-ehss-intern-summer-2027","applyUrl":"https://www.linkedin.com/jobs/view/4488023473/","deadline":"","durationMonths":4,"eligibility":"Canadian citizens/PR only (Controlled Goods Program); must return to the final year of a relevant program in Sept 2027 and graduate by June 2028; US travel required","employer":"TTM Technologies","firstSeen":"2026-11-26T15:41:21Z","fit":"Hands-on environmental compliance and EHS management in a manufacturing setting, with a presentation to US executives and a possible permanent offer after graduation.","lastSeen":"2026-11-26T15:41:21Z","location":"Scarborough (Toronto), ON","pay":"Not stated on the posting (its Compensation section gives no amount for Canada)","payHourlyMax":null,"payHourlyMin":null,"postedDate":"2026-11-12","source":"LinkedIn","startMonth":"2027-05","status":"open","summary":"Supports site environmental, health, safety and security work at a circuit-board plant, including inspections, hazard assessments, EHS data reports, OHSA/WHMIS compliance and waste and spill-prevention projects, plus a four-month improvement project.","tags":["Environmental compliance","EHS","Manufacturing"],"term":"Summer 2027 (May–Aug)","title":"EHSS Intern - Summer 2027","type":"Internship","workMode":"On-site"}],"tracking":{}};</script>
+<script>window.RADAR_SNAPSHOT = {"takenAt": "2026-12-01T03:59:44.516743Z", "run": {"added": 1, "closed": 4, "finishedAt": "2026-12-01T02:28:45Z", "note": "Off-season lull: OPG, OEB and Hydro One Winter 2027 nuclear/energy co-ops have all closed and summer 2027 energy roles usually post in January; the one new role is Brattle's paid Summer 2027 energy-market analyst internship in Toronto.", "startedAt": "2026-12-01T02:18:14Z", "state": "done", "updated": 5}, "postings": [{"applyUrl": "https://csa.wd10.myworkdayjobs.com/en-US/csa/job/Toronto/Standards-Intern_R004947", "deadline": "", "durationMonths": null, "eligibility": "Requires a completed undergraduate degree; listed as Regular full-time, so confirm it can work as an MScSM placement", "employer": "CSA Group", "firstSeen": "2026-11-26T15:39:17Z", "fit": "Energy-efficiency and renewables standards work at Canada's national standards body, mixing policy, stakeholder engagement and technical research.", "lastSeen": "2026-11-26T15:39:17Z", "location": "Toronto, ON", "pay": "The typical hiring range for this position is $67,970–$89,208 CAD gross annually.", "payHourlyMax": 42.89, "payHourlyMin": 32.68, "postedDate": "2026-11-24", "source": "Company site (via LinkedIn)", "startMonth": "", "status": "open", "summary": "Supports CSA's Electrical standards sector on energy efficiency and renewables through standards research, committee coordination and drafting new standards.", "tags": ["Energy", "Renewables", "Standards", "Policy"], "term": "Not stated (listed as a regular full-time role, no end date given)", "title": "Standards Intern", "type": "Internship", "workMode": "", "id": "p-csa-group-standards-intern"}, {"applyUrl": "https://jobs.smartrecruiters.com/Dexterra/744000104313484", "deadline": "", "durationMonths": 4, "eligibility": "Open – college or university students in Environmental Studies, Sustainability, Business, Public Policy or related, returning to studies after the term", "employer": "Dexterra Group", "firstSeen": "2026-11-26T04:43:37Z", "fit": "Hands-on GHG tracking and ESG reporting work that maps directly onto MScSM coursework, with a remote or hybrid setup.", "lastSeen": "2026-12-01T02:28:31Z", "location": "Remote (Canada) – Mississauga, ON office optional", "pay": "$20 an hour", "payHourlyMax": 20, "payHourlyMin": 20, "postedDate": "", "source": "Company site", "startMonth": "2027-01", "status": "closed", "summary": "Supports corporate sustainability programs on energy reduction, waste diversion and sustainable procurement, tracks GHG and waste data, and helps with ESG reporting.", "tags": ["ESG", "Carbon accounting", "Reporting", "Circular economy"], "term": "Winter 2027 (Jan–Apr, 16 weeks) or Jan–Aug (32 weeks) – year not stated on posting", "title": "Sustainability Coordinator Co-op Student", "type": "Co-op", "workMode": "Remote", "id": "p-dexterra-group-sustainability-coordinator-co-op-student"}, {"applyUrl": "https://caenglish-edf-re.icims.com/jobs/5150/intern---canada-and-north-east-development---summer-2027-[hybrid]/job", "deadline": "", "durationMonths": 4, "eligibility": "Open – current Bachelor's or graduate students in business, science, renewable energy, engineering or related", "employer": "EDF power solutions", "firstSeen": "2026-11-20T03:33:44Z", "fit": "Energy-transition project development mixing stakeholder engagement and business analysis, open to graduate students.", "lastSeen": "2026-12-01T02:28:31Z", "location": "Toronto, ON", "pay": "The full pay range for this role is $17.95 to $27.55 hourly, and the good faith estimated starting pay for this position upon hire is $22.00 to $32.00 hourly.", "payHourlyMax": 32, "payHourlyMin": 22, "postedDate": "", "source": "Company site", "startMonth": "2027-05", "status": "open", "summary": "Supports development of wind, solar and battery-storage projects in Canada and the US Northeast, including permitting, GIS site screening, PPA and financial analysis, and community engagement.", "tags": ["Energy", "Renewables", "Project development"], "term": "Summer 2027 (May–Aug)", "title": "Intern - Canada and North East Development - Summer 2027 [Hybrid]", "type": "Internship", "workMode": "Hybrid", "id": "p-edf-power-solutions-intern-canada-and-north-east-development-summer"}, {"applyUrl": "https://www.canada.ca/en/public-service-commission/jobs/services/recruitment/students/federal-student-work-program.html", "deadline": "", "durationMonths": null, "eligibility": "Full-time students returning to studies; preference to Canadian citizens/PR", "employer": "Government of Canada", "firstSeen": "2026-11-20T03:33:44Z", "fit": "One application puts an MScSM student in front of federal environment and climate hiring managers for summer 2027 terms.", "lastSeen": "2026-12-01T02:28:31Z", "location": "Canada-wide (GTA locations selectable)", "pay": "Paid at federal student rates (linked TBS 'Student rates of pay', effective May 1, 2025): Master's $25.17 | $27.18 | $29.34 | $31.69 per hour", "payHourlyMax": 31.69, "payHourlyMin": 25.17, "postedDate": "", "source": "Government of Canada", "startMonth": "", "status": "open", "summary": "Year-round inventory that federal departments, including ECCC and NRCan, use to hire students for paid work terms; placement field depends on the interests you select.", "tags": ["Government", "Policy", "Climate"], "term": "Flexible", "title": "Federal Student Work Experience Program (FSWEP) – student inventory", "type": "Internship", "workMode": "On-site", "id": "p-government-of-canada-federal-student-work-experience-program-fswep"}, {"applyUrl": "https://careersen-mackenzieinvestments.icims.com/jobs/5990/summer-intern-2027---investment-management%2c-resources/job", "deadline": "2026-09-20", "durationMonths": 4, "eligibility": "Open – current master's students in science, business, economics or renewable energy who hold a science, engineering or economics bachelor's; French is an asset", "employer": "Mackenzie Investments", "firstSeen": "2026-11-26T15:51:43Z", "fit": "Requires a current master's student and centres on sustainability measurement for resource investing, a direct match for MScSM training in sustainable finance and the energy transition.", "lastSeen": "2026-11-26T15:51:43Z", "location": "Greater Toronto Area, ON", "pay": "The expected annual base salary range (prorated for the term) for this role is $68,250 and $78,000", "payHourlyMax": 37.5, "payHourlyMin": 32.81, "postedDate": "", "source": "Company site (via LinkedIn)", "startMonth": "2027-05", "status": "closed", "summary": "Helps the Resources investment team set quantitative and qualitative sustainable-development measurement standards for its natural-resources investment universe, research investment themes and improve processes with AI.", "tags": ["ESG", "Finance", "Energy", "Sustainable investing"], "term": "Summer 2027 (May–Aug)", "title": "Summer Intern 2027 - Investment Management, Resources", "type": "Internship", "workMode": "Hybrid", "id": "p-mackenzie-investments-summer-intern-2027-resources"}, {"applyUrl": "https://apply.mottmac.com/job/Toronto-Climate-Change-and-Sustainability-Internship-2027-ON/1377316957/", "deadline": "2026-11-30", "durationMonths": 3, "eligibility": "Open – Bachelor's or Master's students in engineering, environmental sciences, sustainability or related; 3 days/week in office", "employer": "Mott MacDonald", "firstSeen": "2026-11-20T03:33:44Z", "fit": "Core carbon-accounting and climate-resilience consulting work that names sustainability master's students as eligible.", "lastSeen": "2026-12-01T02:28:31Z", "location": "Toronto, ON", "pay": "The expected salary range for this position is from $18/hr - $35/hr.", "payHourlyMax": 35, "payHourlyMin": 18, "postedDate": "", "source": "Company site", "startMonth": "2027-01", "status": "closed", "summary": "Supports consulting teams on GHG inventories, climate risk and resilience assessments, net-zero strategies and green-building certifications such as LEED, Envision and CaGBC Zero Carbon.", "tags": ["Climate", "Carbon accounting", "Consulting"], "term": "Winter 2027 (Jan–Apr/May)", "title": "Climate Change and Sustainability Internship - 2027", "type": "Internship", "workMode": "Hybrid", "id": "p-mott-macdonald-climate-change-and-sustainability-internship-2027"}, {"applyUrl": "https://apply.mottmac.com/job/Toronto-Graduate-Climate-Change-and-Sustainability-Specialist-2027-ON/1377745057/", "deadline": "2026-11-30", "durationMonths": null, "eligibility": "Recent grads or final-year students with a bachelor's in engineering, environmental science, sustainability or related; a permanent full-time job, not a student work term", "employer": "Mott MacDonald", "firstSeen": "2026-11-26T15:49:42Z", "fit": "Core MScSM consulting work on the same team as the board's Mott MacDonald internship, but as a permanent graduate job starting June 2027.", "lastSeen": "2026-12-01T02:28:31Z", "location": "Toronto, ON", "pay": "The expected salary range for this position is from $63,000 - $77,000", "payHourlyMax": 37.02, "payHourlyMin": 30.29, "postedDate": "", "source": "Company site (via LinkedIn)", "startMonth": "2027-06", "status": "closed", "summary": "Supports Mott MacDonald's Climate Change & Sustainability team on GHG inventories, climate risk and resilience assessments, net-zero strategies and LEED, Envision and CaGBC Zero Carbon certifications for infrastructure projects.", "tags": ["Climate", "Carbon accounting", "Consulting"], "term": "Permanent, starts June 7, 2027 (3-year Blueprint graduate program)", "title": "Graduate Climate Change and Sustainability Specialist - 2027", "type": "New grad (permanent)", "workMode": "Hybrid", "id": "p-mott-macdonald-graduate-climate-sustainability-specialist-2027"}, {"applyUrl": "https://prologis.wd5.myworkdayjobs.com/Prologis_External_Careers/job/San-Francisco-California/Energy-Sales-Intern_R6860", "deadline": "2027-02-28", "durationMonths": null, "eligibility": "Open – undergrads (rising 2nd–4th year) or current graduate students; graduate rate in Toronto is C$50–57/hr", "employer": "Prologis", "firstSeen": "2026-11-26T15:39:17Z", "fit": "Hands-on solar and storage deal work with a separate, higher pay band for graduate students, a strong energy-transition placement for an MScSM student.", "lastSeen": "2026-11-26T15:39:17Z", "location": "Toronto, ON (also San Francisco, Denver, Los Angeles)", "pay": "For Toronto (CAD): Undergraduate: $36–C$43 per hour. Graduate: $50–C$57 per hour.", "payHourlyMax": 57, "payHourlyMin": 50, "postedDate": "2026-10-28", "source": "Company site (via LinkedIn)", "startMonth": "", "status": "open", "summary": "Supports Prologis Energy's sales team with rooftop solar and storage proposals, utility bill impact estimates, early-stage financial models, and regulatory and PPA research.", "tags": ["Energy", "Renewables", "Finance", "Sales"], "term": "Summer 2027 (10–12 weeks)", "title": "Energy Sales Intern", "type": "Internship", "workMode": "", "id": "p-prologis-energy-sales-intern"}, {"applyUrl": "https://apply.workable.com/resource-innovations/j/4CAAA40639/apply", "deadline": "", "durationMonths": null, "eligibility": "Canadian citizens/PR only (or refugee status); post-secondary STEAM or business students", "employer": "Resource Innovations", "firstSeen": "2026-11-20T03:33:44Z", "fit": "Energy-efficiency program evaluation is core sustainability-management work, and the role is open to non-engineering students.", "lastSeen": "2026-12-01T02:28:31Z", "location": "Toronto, ON", "pay": "$27/hour", "payHourlyMax": 27, "payHourlyMin": 27, "postedDate": "2026-10-09", "source": "Company site", "startMonth": "2027-01", "status": "open", "summary": "Evaluates, measures and verifies installed energy-efficiency measures and assesses utility demand-side management programs, including data analysis and technical reports.", "tags": ["Energy", "Energy efficiency", "Analytics"], "term": "Winter 2027 (Jan–May, possible extension)", "title": "Energy Engineering Intern", "type": "Co-op", "workMode": "On-site", "id": "p-resource-innovations-energy-engineering-intern"}, {"applyUrl": "https://www.jobs.ca/job/02b43747-ea3d-4568-ac32-f5e44a8e0835", "deadline": "", "durationMonths": null, "eligibility": "Open – students enrolled in a post-secondary co-op program in Environmental Sciences, Environmental Engineering or a related discipline", "employer": "Scarborough Transit Connect (Aecon–FCC joint venture)", "firstSeen": "2026-11-26T05:47:07Z", "fit": "Hands-on environmental compliance and EMS experience on a major Toronto transit project; it was posted in March 2026 with rolling review, so confirm it is still open before applying.", "lastSeen": "2026-11-26T05:52:00Z", "location": "Scarborough (Toronto), ON", "pay": "Compensation: $25 - $29 hourly.", "payHourlyMax": 29, "payHourlyMin": 25, "postedDate": "2026-03-12", "source": "Jobs.ca", "startMonth": "", "status": "closed", "summary": "Supports the Scarborough Subway Extension environmental team with dust, noise, soil and water monitoring data, waste tracking, permit compliance and ISO 14001 audits.", "tags": ["Environmental compliance", "ISO 14001", "Infrastructure"], "term": "Not stated (rolling review)", "title": "Environmental Intern Co-op", "type": "Co-op", "workMode": "On-site", "id": "p-scarborough-transit-connect-environmental-intern-co-op"}, {"applyUrl": "https://www.linkedin.com/jobs/view/4488023473/", "deadline": "", "durationMonths": 4, "eligibility": "Canadian citizens/PR only (Controlled Goods Program); must return to the final year of a relevant program in Sept 2027 and graduate by June 2028; US travel required", "employer": "TTM Technologies", "firstSeen": "2026-11-26T15:41:21Z", "fit": "Hands-on environmental compliance and EHS management in a manufacturing setting, with a presentation to US executives and a possible permanent offer after graduation.", "lastSeen": "2026-11-26T15:41:21Z", "location": "Scarborough (Toronto), ON", "pay": "Not stated on the posting (its Compensation section gives no amount for Canada)", "payHourlyMax": null, "payHourlyMin": null, "postedDate": "2026-11-12", "source": "LinkedIn", "startMonth": "2027-05", "status": "open", "summary": "Supports site environmental, health, safety and security work at a circuit-board plant, including inspections, hazard assessments, EHS data reports, OHSA/WHMIS compliance and waste and spill-prevention projects, plus a four-month improvement project.", "tags": ["Environmental compliance", "EHS", "Manufacturing"], "term": "Summer 2027 (May–Aug)", "title": "EHSS Intern - Summer 2027", "type": "Internship", "workMode": "On-site", "id": "p-ttm-technologies-ehss-intern-summer-2027"}], "tracking": {}};</script>
 <script>
 const $ = id => document.getElementById(id);
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
@@ -741,11 +759,12 @@ const safeUrl = u => { try { const x = new URL(String(u)); return /^https?:$/.te
 const DAY = 864e5;
 const store = { get(k, d) { try { const v = localStorage.getItem('radar.' + k); return v == null ? d : JSON.parse(v); } catch (e) { return d; } }, set(k, v) { try { localStorage.setItem('radar.' + k, JSON.stringify(v)); } catch (e) {} } };
 
-const VIEW_IDS = ['open', 'saved', 'applied', 'interview', 'rejected', 'letters', 'hidden', 'closed', 'boards'];
+const VIEW_IDS = ['open', 'saved', 'applied', 'interview', 'rejected', 'letters', 'hidden', 'closed', 'removed', 'boards'];
 const STATE_LABEL = { saved: 'Saved', applied: 'Applied', interview: 'Interview', rejected: 'Not selected', hidden: 'Hidden' };
+const REMOVE_LABEL = { closed: 'Closed', not_applicable: 'Not applicable' };
 const OFF_OPEN = ['hidden', 'rejected'];
 const S = {
-  postings: new Map(), tracking: new Map(), run: null, request: null, config: null,
+  postings: new Map(), rawPostings: new Map(), dismissed: new Map(), tracking: new Map(), run: null, request: null, config: null,
   loaded: false, dbOk: true, sel: null,
   f: Object.assign({ term: 'any', view: 'open', type: '', mode: '', sort: 'due', text: '' }, store.get('filters', {})),
 };
@@ -831,12 +850,27 @@ const VIEWS = {
   letters: ['Cover letters', 'Roles with a cover letter draft.', 'No cover letters yet', 'Open a role and press Write cover letter.'],
   hidden: ['Hidden', 'Roles you hid. Unhide one to put it back in Open roles.', 'Nothing hidden', 'Roles you hide land here.'],
   closed: ['Closed', 'Roles whose deadline passed or that were taken down.', 'Nothing closed', 'Roles move here when their deadline passes.'],
+  removed: ['Removed', 'Roles you took off the board as Closed or Not applicable. Refresh won\'t add them back. They stay here as a record.', 'Nothing removed', 'Press Closed or Not applicable on a role to take it off the board for good.'],
   boards: ['Job boards', 'Places to search yourself, beyond what Refresh finds.', '', ''],
 };
 
 /* ---------- rendering ---------- */
+/* roles taken off the board: each record keeps a copy of the posting as it was when removed */
+function removedRoles() {
+  return [...S.dismissed.values()].map(d => Object.assign({}, d.posting || {}, {
+    id: d.id, title: d.posting?.title || d.title || 'Untitled role', employer: d.posting?.employer || d.employer || '', _removed: d,
+  }));
+}
+const roleById = id => S.f.view === 'removed' ? removedRoles().find(p => p.id === id) || null : S.postings.get(id) || null;
+function rebuildPostings() { S.postings = new Map([...S.rawPostings].filter(([id]) => !S.dismissed.has(id))); }
+const hayOf = p => [p.title, p.employer, p.location, p.summary, p.fit, ...(Array.isArray(p.tags) ? p.tags : [])].join(' ').toLowerCase();
+
 function filtered() {
   const f = S.f, q = f.text.trim().toLowerCase(), isOpenView = f.view === 'open';
+  if (f.view === 'removed') {
+    return removedRoles().filter(p => !q || hayOf(p).includes(q))
+      .sort((a, b) => String(b._removed.dismissedAt || '').localeCompare(String(a._removed.dismissedAt || '')));
+  }
   let arr = [...S.postings.values()];
   arr = arr.filter(p => {
     const t = trackState(p.id);
@@ -859,7 +893,15 @@ function filtered() {
 }
 
 function rowHTML(p) {
-  const t = trackState(p.id), fresh = p.firstSeen && (Date.now() - new Date(p.firstSeen)) < 3 * DAY;
+  const t = trackState(p.id), fresh = p.firstSeen && (Date.now() - new Date(p.firstSeen)) < 3 * DAY, gone = p._removed;
+  if (gone) {
+    const when = fmtDate(gone.dismissedAt, { month: 'short', day: 'numeric', year: 'numeric' });
+    return `<button type="button" class="row dim" data-id="${esc(p.id)}" aria-current="${p.id === S.sel}">
+    ${logoHTML(p)}
+    <span class="row-main"><span class="row-title">${esc(p.title)}</span><span class="row-sub">${esc(p.employer)} · ${esc(p.location || 'Location not listed')}</span><span class="row-marks"><span class="chip gone">${esc(REMOVE_LABEL[gone.reason] || 'Removed')}</span></span></span>
+    <span class="row-side"><span class="pay">${payText(p)}</span><span class="due none">${when ? 'Removed ' + esc(when) : 'Removed'}</span></span>
+  </button>`;
+  }
   const marks = [
     fresh && isOpen(p) ? '<span class="chip new">New</span>' : '',
     termOf(p) === 'summer' ? '<span class="chip">Summer 2027</span>' : '',
@@ -877,7 +919,7 @@ function rowHTML(p) {
 }
 
 function detailHTML(p) {
-  const url = safeUrl(p.applyUrl), t = trackState(p.id);
+  const url = safeUrl(p.applyUrl), t = trackState(p.id), gone = p._removed, canRemove = !!db && !SNAP;
   const long = { month: 'long', day: 'numeric', year: 'numeric' };
   const elig = String(p.eligibility || '');
   const tAt = S.tracking.get(p.id)?.at;
@@ -902,17 +944,22 @@ function detailHTML(p) {
     </div>
     <div class="d-pay"><span class="pay">${payText(p)}</span>${p.pay ? `<span class="pay-raw">As posted: ${esc(p.pay)}</span>` : ''}</div>
     <div class="d-actions">
-      ${url ? `<a class="btn primary" href="${esc(url)}" target="_blank" rel="noopener">Apply on the posting</a>` : ''}
-      ${S.letterOn ? `<button type="button" class="btn" data-letter>${hasLetter(p.id) ? 'Edit cover letter' : 'Write cover letter'}</button>` : ''}
-      ${dueHTML(p)}
+      ${url ? `<a class="btn${gone ? '' : ' primary'}" href="${esc(url)}" target="_blank" rel="noopener">${gone ? 'View the posting' : 'Apply on the posting'}</a>` : ''}
+      ${S.letterOn && !gone ? `<button type="button" class="btn" data-letter>${hasLetter(p.id) ? 'Edit cover letter' : 'Write cover letter'}</button>` : ''}
+      ${gone ? '' : dueHTML(p)}
     </div>
-    <div class="track" role="group" aria-label="Track this role">
+    ${gone ? `<div class="removed-note"><span>Marked <b>${esc(REMOVE_LABEL[gone.reason] || 'removed')}</b>${fmtDate(gone.dismissedAt, long) ? ' on ' + esc(fmtDate(gone.dismissedAt, long)) : ''}. It's off the board and Refresh won't add it back.</span>${canRemove ? '<button type="button" class="btn sm" data-restore>Put back on the board</button>' : ''}</div>` : `<div class="track" role="group" aria-label="Track this role">
       <button type="button" data-act="saved" aria-pressed="${t === 'saved'}">Save</button>
       <button type="button" data-act="applied" aria-pressed="${t === 'applied'}">Applied</button>
       <button type="button" data-act="interview" aria-pressed="${t === 'interview'}">Interview</button>
       <button type="button" data-act="rejected" aria-pressed="${t === 'rejected'}">Not selected</button>
       <button type="button" data-act="hidden" aria-pressed="${t === 'hidden'}">${t === 'hidden' ? 'Unhide' : 'Hide'}</button>
-    </div>
+    </div>`}
+    ${!gone && canRemove ? `<div class="remove" role="group" aria-label="Remove from the board">
+      <span class="label">Remove from board</span>
+      <button type="button" data-remove="closed" title="The posting is closed. Take it off the board for good.">Closed</button>
+      <button type="button" data-remove="not_applicable" title="This role doesn't apply to you. Take it off the board for good.">Not applicable</button>
+    </div>` : ''}
     ${p.summary ? `<section class="d-sec"><h3>The work</h3><p>${esc(p.summary)}</p></section>` : ''}
     ${p.fit ? `<section class="d-sec"><h3>Why it fits</h3><p>${esc(p.fit)}</p></section>` : ''}
     <dl class="facts">${facts.map(f => `<dt>${esc(f[0])}</dt><dd${f[2] ? ` class="${f[2]}"` : ''}>${esc(f[1])}</dd>`).join('')}</dl>
@@ -923,7 +970,7 @@ function detailHTML(p) {
 
 function markSel() { document.querySelectorAll('#list .row').forEach(r => r.setAttribute('aria-current', String(r.dataset.id === S.sel))); }
 function renderDetail() {
-  const box = $('detail'), p = S.sel ? S.postings.get(S.sel) : null;
+  const box = $('detail'), p = S.sel ? roleById(S.sel) : null;
   const ae = document.activeElement, act = ae && box.contains(ae) ? (ae.dataset.act || (ae.hasAttribute('data-letter') ? 'letter' : '')) : '';
   if (!p) { box.removeAttribute('data-id'); box.innerHTML = `<div class="empty"><h3>Pick a role</h3><p>Its pay, deadline, details and apply link show here.</p></div>`; return; }
   box.dataset.id = p.id; box.innerHTML = detailHTML(p);
@@ -940,7 +987,7 @@ function render() {
   $('filters').classList.toggle('only-sort', S.f.view !== 'open');
 
   const all = [...S.postings.values()], open = all.filter(p => isOpen(p) && !OFF_OPEN.includes(trackState(p.id)));
-  const counts = { open: open.length, saved: 0, applied: 0, interview: 0, rejected: 0, hidden: 0, letters: 0, closed: 0 };
+  const counts = { open: open.length, saved: 0, applied: 0, interview: 0, rejected: 0, hidden: 0, letters: 0, closed: 0, removed: S.dismissed.size };
   for (const p of all) { const t = trackState(p.id); if (t && t in counts) counts[t]++; if (hasLetter(p.id)) counts.letters++; if (!isOpen(p)) counts.closed++; }
   document.querySelectorAll('.nav [data-view]').forEach(b => { const n = b.querySelector('.n'); if (n) n.textContent = S.loaded && counts[b.dataset.view] ? counts[b.dataset.view] : ''; });
   const summer = open.filter(p => termOf(p) === 'summer').length;
@@ -962,7 +1009,7 @@ function render() {
   if (!S.loaded || boards) return;
   const rows = filtered();
   $('count').textContent = `${rows.length} shown`;
-  if (!all.length) list.innerHTML = `<div class="empty"><h3>No roles yet</h3><p>Press Refresh and Claude will search for paid sustainability internships and co-ops. New roles land here as they're found.</p></div>`;
+  if (!all.length && S.f.view !== 'removed') list.innerHTML = `<div class="empty"><h3>No roles yet</h3><p>Press Refresh and Claude will search for paid sustainability internships and co-ops. New roles land here as they're found.</p></div>`;
   else if (!rows.length) list.innerHTML = `<div class="empty"><h3>${esc(v[2])}</h3><p>${esc(v[3])}</p></div>`;
   else list.innerHTML = rows.map(rowHTML).join('');
   if (!rows.some(p => p.id === S.sel)) S.sel = rows[0]?.id || null;
@@ -1052,6 +1099,42 @@ function setTrack(id, act) {
   pending.set(id, p);
 }
 
+/* ---------- remove from board (Closed / Not applicable) ----------
+   The role's posting is copied into dismissed/<id> with the reason and date, then deleted from postings.
+   Refresh reads dismissed and never adds those roles back. Put back on the board restores the copy. */
+const removing = new Set(), restoring = new Set();
+async function removeRole(id, reason) {
+  const p = S.postings.get(id);
+  if (!p || !db || SNAP || removing.has(id) || !REMOVE_LABEL[reason]) return;
+  removing.add(id);
+  const posting = Object.assign({}, p); delete posting.id;
+  const rec = { reason, dismissedAt: new Date().toISOString(), title: String(p.title || ''), employer: String(p.employer || ''), applyUrl: String(p.applyUrl || ''), posting };
+  S.dismissed.set(id, Object.assign({ id }, rec)); rebuildPostings();
+  closeDrawer(); S.sel = null; render(); updateBadge();
+  try {
+    await db.collection('dismissed').doc(id).set(rec);
+  } catch (e) {
+    S.dismissed.delete(id); rebuildPostings(); render(); updateBadge();
+    toast(e?.code === 'quota_exceeded' ? 'The board is full, so that role wasn\'t removed.' : 'Couldn\'t remove that role. Check your connection and try again.');
+    removing.delete(id); return;
+  }
+  try { await db.collection('postings').doc(id).delete(); } catch (e) { /* the dismissed record already keeps it off the board */ }
+  removing.delete(id);
+  toast(`Removed as ${REMOVE_LABEL[reason]}. It's kept under Removed.`);
+}
+async function restoreRole(id) {
+  const d = S.dismissed.get(id);
+  if (!d || !db || SNAP || removing.has(id) || restoring.has(id)) return;
+  restoring.add(id);
+  try {
+    if (d.posting && typeof d.posting === 'object') await db.collection('postings').doc(id).set(Object.assign({}, d.posting));
+    await db.collection('dismissed').doc(id).delete();
+    S.dismissed.delete(id); rebuildPostings(); S.sel = null; render(); updateBadge();
+    toast('Put back on the board.');
+  } catch (e) { toast('Couldn\'t put it back. Check your connection and try again.'); }
+  finally { restoring.delete(id); }
+}
+
 /* ---------- wiring ---------- */
 function saveFilters() { store.set('filters', S.f); render(); }
 document.querySelectorAll('[data-term]').forEach(b => b.onclick = () => { S.f.term = b.dataset.term; saveFilters(); });
@@ -1064,6 +1147,8 @@ $('list').addEventListener('click', e => { const r = e.target.closest('.row'); i
 $('detail').addEventListener('click', e => {
   const id = $('detail').dataset.id;
   const t = e.target.closest('[data-act]'); if (t) { setTrack(id, t.dataset.act); return; }
+  const rm = e.target.closest('[data-remove]'); if (rm) { removeRole(id, rm.dataset.remove); return; }
+  if (e.target.closest('[data-restore]')) { restoreRole(id); return; }
   if (e.target.closest('[data-letter]')) { openLetter(id); return; }
   if (e.target.closest('[data-close-detail]')) closeDrawer();
 });
@@ -1647,9 +1732,14 @@ setInterval(() => { renderRefresh(); }, 30000);
   const loadTimer = setTimeout(() => { if (!S.loaded) { $('runStatus').textContent = 'Your board can\'t be reached yet. It will load when the connection returns.'; } }, 10000);
   const onErr = e => { if (e?.code === 'revoked' || e?.code === 'not_granted') { S.dbOk = false; render(); renderRefresh(); } };
   db.collection('postings').onSnapshot(snap => {
-    S.postings = new Map(snap.docs.map(d => [d.id, Object.assign({ id: d.id }, d.data())]));
+    S.rawPostings = new Map(snap.docs.map(d => [d.id, Object.assign({ id: d.id }, d.data())])); rebuildPostings();
     if (!snap.metadata.fromCache) { S.loaded = true; clearTimeout(loadTimer); } else if (snap.size) S.loaded = true;
     render(); renderRefresh(); updateBadge();
+  }, onErr);
+  db.collection('dismissed').onSnapshot(snap => {
+    const live = new Map(snap.docs.map(d => [d.id, Object.assign({ id: d.id }, d.data())]));
+    for (const id of removing) if (S.dismissed.has(id) && !live.has(id)) live.set(id, S.dismissed.get(id)); // keep a removal in flight
+    S.dismissed = live; rebuildPostings(); render(); updateBadge();
   }, onErr);
   db.collection('tracking').onSnapshot(snap => { S.tracking = new Map(snap.docs.map(d => [d.id, Object.assign({ id: d.id }, d.data())])); render(); updateBadge(); }, onErr);
   db.doc('meta/run').onSnapshot(s => { const prev = S.run; S.run = s.exists ? s.data() : null; renderRefresh(); notifyRun(prev, S.run); }, onErr);
