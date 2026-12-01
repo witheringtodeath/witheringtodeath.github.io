@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T03:36+00:00",
+ "updated": "2026-12-01T04:03+00:00",
  "sources_ok": [
   "The Narwhal",
   "Corporate Knights",
@@ -7,12 +7,12 @@
   "ESG Today",
   "Carbon Brief",
   "Inside Climate News",
-  "Canary Media",
-  "UN News"
+  "Canary Media"
  ],
  "sources_failed": [
   "The Energy Mix",
-  "CBC News"
+  "CBC News",
+  "UN News"
  ],
  "items": [
   {
@@ -25,6 +25,8 @@
     "Climate & nature"
    ],
    "summary": "Average global temperatures surged to over 2 degrees Celsius above pre-industrial levels for the first consecutive week on record in late November, according to data from the European Union’s Copernicus Climate Change Service. It puts this month on track to…",
+   "image": "https://insideclimatenews.org/wp-content/uploads/2026/11/GettyImages-2306281176-1024x682.jpg",
+   "image_checked": true,
    "published": "2026-11-30T23:40+00:00",
    "first_seen": "2026-12-01T03:36+00:00"
   },
@@ -39,6 +41,8 @@
     "Business & ESG"
    ],
    "summary": "Global sustainability-focused private equity investor GEF Capital Partners announced that it has raised $615 million",
+   "image": "https://www.esgtoday.com/wp-content/uploads/2026/11/GEF-Capital-Pai.jpg",
+   "image_checked": false,
    "published": "2026-11-30T17:37+00:00",
    "first_seen": "2026-12-01T03:36+00:00"
   },
@@ -53,6 +57,8 @@
     "Climate & nature"
    ],
    "summary": "A line in the federal budget could reopen a decade-old debate. Northern leaders want control of their resources. Others warn of the risks for wildlife and the climate",
+   "image": "https://thenarwhal.ca/wp-content/uploads/2026/11/AP-Kulluk-Drill-Ship-1983-Paulin-WEB-1400x968.jpg",
+   "image_checked": false,
    "published": "2026-11-30T17:08+00:00",
    "first_seen": "2026-12-01T03:36+00:00"
   },
@@ -67,6 +73,8 @@
     "Energy & buildings"
    ],
    "summary": "After a snap election in Spain, the centre-left government of prime minister Pedro Sánchez is set to be replaced by…",
+   "image": "https://www.carbonbrief.org/wp-content/uploads/2026/11/span-stylefont-size0_2-2500x1542.webp",
+   "image_checked": false,
    "published": "2026-11-30T16:53+00:00",
    "first_seen": "2026-12-01T03:36+00:00"
   },
@@ -78,6 +86,8 @@
    "region": "canada",
    "tags": [],
    "summary": "As the video game industry struggles economically, independent developers are experimenting with new ways to make climate action part of play",
+   "image": "https://corporateknights.com/wp-content/uploads/2026/11/CK_ClimateVideoGame_900x900.jpg",
+   "image_checked": true,
    "published": "2026-11-30T16:52+00:00",
    "first_seen": "2026-12-01T03:36+00:00"
   },
@@ -92,6 +102,8 @@
     "Finance"
    ],
    "summary": "Energy infrastructure investment manager Copenhagen Infrastructure Partners (CIP) announced today that it has reached financial",
+   "image": "https://www.esgtoday.com/wp-content/uploads/2026/11/CIP-2.jpg",
+   "image_checked": false,
    "published": "2026-11-30T15:23+00:00",
    "first_seen": "2026-12-01T03:36+00:00"
   },
@@ -105,6 +117,8 @@
     "Finance"
    ],
    "summary": "Green expenditure from proceeds of a European Commission €78.5 billion green bond program was “materially",
+   "image": "https://www.esgtoday.com/wp-content/uploads/2026/11/European-Court-of-Auditors.jpg",
+   "image_checked": false,
    "published": "2026-11-30T15:06+00:00",
    "first_seen": "2026-12-01T03:36+00:00"
   },
@@ -119,6 +133,8 @@
     "Policy"
    ],
    "summary": "French energy giant TotalEnergies announced an agreement with renewable energy company RES for the acquisition",
+   "image": "https://www.esgtoday.com/wp-content/uploads/2026/11/TotalEnergies.jpg",
+   "image_checked": false,
    "published": "2026-11-30T14:27+00:00",
    "first_seen": "2026-12-01T03:36+00:00"
   },
@@ -130,6 +146,8 @@
    "region": "international",
    "tags": [],
    "summary": "Industrial carbon capture technology startup ARK Capture Solutions announced that it has raised €5.4 million",
+   "image": "https://www.esgtoday.com/wp-content/uploads/2026/11/ARK-Capture.jpg",
+   "image_checked": false,
    "published": "2026-11-30T12:28+00:00",
    "first_seen": "2026-12-01T03:36+00:00"
   },
@@ -144,6 +162,8 @@
     "Business & ESG"
    ],
    "summary": "Switzerland’s Federal Council announced that it has adopted its legislative proposal for the Federal Act",
+   "image": "https://www.esgtoday.com/wp-content/uploads/2026/11/Swiss-parliament.jpg",
+   "image_checked": false,
    "published": "2026-11-30T12:03+00:00",
    "first_seen": "2026-12-01T03:36+00:00"
   },
@@ -157,6 +177,8 @@
     "Climate & nature"
    ],
    "summary": "Damaging back-to-back rain events that swamped Florida this month coincided with the end of one of the quietest hurricane seasons on record, with only one storm, Isaias, reaching hurricane strength—the fewest since 1925. Parts of the state were drenched with…",
+   "image": "https://insideclimatenews.org/wp-content/uploads/2026/11/GettyImages-2305763518-1024x683.jpg",
+   "image_checked": true,
    "published": "2026-11-30T10:00+00:00",
    "first_seen": "2026-12-01T03:36+00:00"
   },
@@ -171,6 +193,8 @@
     "Cities & transport"
    ],
    "summary": "Sustainable transition-focused investor Impax Asset Management has appointed former HSBC Asset Management UK CEO Stuart",
+   "image": "https://www.esgtoday.com/wp-content/uploads/2026/11/Impax-White2.jpg",
+   "image_checked": false,
    "published": "2026-11-30T09:34+00:00",
    "first_seen": "2026-12-01T03:36+00:00"
   },
@@ -185,6 +209,8 @@
     "Energy & buildings"
    ],
    "summary": "This story was originally published by Grist . Sign up for Grist’s weekly newsletter here . Climate activists around the country saw this month’s midterm elections as a win. From congressional seats to governors’ mansions to local offices, progressive…",
+   "image": "https://img.canarymedia.com/content/uploads/FranKorten.jpg?auto=compress%2Cformat&crop=focalpoint&fit=crop&fp-x=0.5&fp-y=0.5&h=630&q=82&w=1200&s=284f1aa68c43b2c1449270bb6f9ce97a",
+   "image_checked": true,
    "published": "2026-11-30T08:30+00:00",
    "first_seen": "2026-12-01T03:36+00:00"
   },
@@ -198,6 +224,8 @@
     "Energy & buildings"
    ],
    "summary": "Four years ago, Kevin Malone and his wife bought a 100-year-old home in Attleboro, Massachusetts. It came with an oil-burning heating system that had years of life left in it. After paying last winter’s skyrocketing heating oil prices, however, the couple…",
+   "image": "https://img.canarymedia.com/content/uploads/Heat-pump-on-yellow-wall-Seattle_Flickr.jpg?auto=compress%2Cformat&crop=focalpoint&fit=crop&fp-x=0.5&fp-y=0.5&h=630&q=82&w=1200&s=2ec387434bd079d4a99183ade3535bf3",
+   "image_checked": true,
    "published": "2026-11-30T08:30+00:00",
    "first_seen": "2026-12-01T03:36+00:00"
   },
@@ -212,7 +240,9 @@
    ],
    "summary": "Water is the first thing a newborn baby needs – and the last thing any of us can live without. It is the liquid which hydrates us, it grows the rice and wheat which feeds the world, keeps clinics clean and factories running.",
    "published": "2026-11-29T12:00+00:00",
-   "first_seen": "2026-12-01T03:36+00:00"
+   "first_seen": "2026-12-01T03:36+00:00",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/11/05-11-2026-UNICEF-Afghanistan.jpg/image770x420cropped.jpg",
+   "image_checked": true
   },
   {
    "id": "eadbefcc7e08",
@@ -226,7 +256,9 @@
    ],
    "summary": "In 2020, while volunteering at food and water distribution drives in the historic US city of Baltimore, Noemi Florea witnessed a crisis largely overlooked in one of the world’s wealthiest countries: entire communities lacked access to clean water.",
    "published": "2026-11-29T12:00+00:00",
-   "first_seen": "2026-12-01T03:36+00:00"
+   "first_seen": "2026-12-01T03:36+00:00",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/11/25-11-2026-Cycleau-Tajikistan.jpg/image770x420cropped.jpg",
+   "image_checked": true
   },
   {
    "id": "63ea1d7cc6e0",
@@ -236,6 +268,8 @@
    "region": "international",
    "tags": [],
    "summary": "In May, on a dark stretch of beach on the Atlantic coast of Florida, Bo Huff came upon a sea turtle doing something seemingly normal. A moment later, he realized it was actually one of the odder things to happen on this shoreline in years. Huff, a nighttime…",
+   "image": "https://insideclimatenews.org/wp-content/uploads/2026/11/GettyImages-2296083006-1024x683.jpg",
+   "image_checked": true,
    "published": "2026-11-29T10:00+00:00",
    "first_seen": "2026-12-01T03:36+00:00"
   },
@@ -250,6 +284,8 @@
     "Business & ESG"
    ],
    "summary": "This week in ESG news: COP31 ends without a final agreement over failure to address",
+   "image": "https://www.esgtoday.com/wp-content/uploads/2026/11/Wind-Austria-1.jpg",
+   "image_checked": false,
    "published": "2026-11-29T08:57+00:00",
    "first_seen": "2026-12-01T03:36+00:00"
   },
@@ -264,7 +300,9 @@
    ],
    "summary": "Last week, endurance swimmer and ocean advocate Lewis Pugh completed a 15-kilometre swim across the Strait of Hormuz over three days to draw attention to the devastating environmental toll of this year’s conflict in the Middle East.",
    "published": "2026-11-28T12:00+00:00",
-   "first_seen": "2026-12-01T03:36+00:00"
+   "first_seen": "2026-12-01T03:36+00:00",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/11/25-11-2026-UNEP-Lewis-Pugh-01.jpg/image770x420cropped.jpg",
+   "image_checked": true
   },
   {
    "id": "83a99506183d",
@@ -276,6 +314,8 @@
     "Climate & nature"
    ],
    "summary": "Deep in the Alaka‘i plateau, 4,000 feet high in the mountains of the remote Hawaiian island of Kaua‘i, the forest is quiet. For conservationists at the Kaua‘i Forest Bird Recovery Project, this silence is both a somber reminder of species already lost, as…",
+   "image": "https://insideclimatenews.org/wp-content/uploads/2026/11/jMatt_KFBRP-28-1024x682.jpg",
+   "image_checked": true,
    "published": "2026-11-28T10:00+00:00",
    "first_seen": "2026-12-01T03:36+00:00"
   },
@@ -289,6 +329,8 @@
     "Climate & nature"
    ],
    "summary": "From our collaborating partner “Living on Earth,” public radio’s environmental news magazine, an interview by host Steve Curwood with author David Helvarg. Kelp forests are one of the most productive ecosystems on Earth, and the nearly 1 million square miles…",
+   "image": "https://insideclimatenews.org/wp-content/uploads/2026/11/GettyImages-1253442903-1024x682.jpg",
+   "image_checked": true,
    "published": "2026-11-28T09:55+00:00",
    "first_seen": "2026-12-01T03:36+00:00"
   },
@@ -302,6 +344,8 @@
     "Climate & nature"
    ],
    "summary": "Sinking land and rising seas could expose more than seven million people living in Africa’s coastal “megacities” to flooding by…",
+   "image": "https://www.carbonbrief.org/wp-content/uploads/2026/11/span-stylefont-size1-2-1024x428.png",
+   "image_checked": false,
    "published": "2026-11-27T19:00+00:00",
    "first_seen": "2026-12-01T03:36+00:00"
   },
@@ -315,6 +359,8 @@
     "Business & ESG"
    ],
    "summary": "OPINION | Better monitoring tools can help companies find forced labour and support the people looking to eliminate it on the ground",
+   "image": "https://corporateknights.com/wp-content/uploads/2026/11/CK_SupplyChain_1000x700.jpg",
+   "image_checked": true,
    "published": "2026-11-27T16:00+00:00",
    "first_seen": "2026-12-01T03:36+00:00"
   },
@@ -328,6 +374,8 @@
     "Energy & buildings"
    ],
    "summary": "Ontario needs more energy and more places to store it. A buzz of activity in one rural area shows the gulf between those pushing projects — and those who have to live with them",
+   "image": "https://thenarwhal.ca/wp-content/uploads/2026/11/ON-Napanee-Energy-Boom-Lisk-58-WEB-1400x933.jpg",
+   "image_checked": false,
    "published": "2026-11-27T13:00+00:00",
    "first_seen": "2026-12-01T03:36+00:00"
   },
@@ -339,6 +387,8 @@
    "region": "international",
    "tags": [],
    "summary": "The European Commission announced the adoption of two new delegated acts aimed at simplifying requirements",
+   "image": "https://www.esgtoday.com/wp-content/uploads/2026/11/EU-flags3-3.jpg",
+   "image_checked": false,
    "published": "2026-11-27T10:20+00:00",
    "first_seen": "2026-12-01T03:36+00:00"
   },
@@ -350,6 +400,8 @@
    "region": "international",
    "tags": [],
    "summary": "Almost 20 years ago, a Penn State University geoscientist named Terry Engelder published an eye-popping estimate of the volume of gas sitting beneath Pennsylvania. That calculation helped trigger the state’s fracking boom. It’s now the second-biggest producer…",
+   "image": "https://insideclimatenews.org/wp-content/uploads/2026/11/GettyImages-452089747.jpg",
+   "image_checked": true,
    "published": "2026-11-27T10:00+00:00",
    "first_seen": "2026-12-01T03:36+00:00"
   },
@@ -363,6 +415,8 @@
     "Climate & nature"
    ],
    "summary": "This story is from Floodlight, a nonprofit newsroom that investigates the powers stalling climate action. Sign up for Floodlight’s newsletter here. When an ammonia leak outside a hotel in Weatherford, Okla., injured 74 people last November, the federal…",
+   "image": "https://insideclimatenews.org/wp-content/uploads/2026/11/Sequence-01.00_00_04_16.Still001.jpg",
+   "image_checked": true,
    "published": "2026-11-27T09:55+00:00",
    "first_seen": "2026-12-01T03:36+00:00"
   },
@@ -376,6 +430,8 @@
     "Energy & buildings"
    ],
    "summary": "See more from Canary Media’s “Chart of the Week” column . Solar energy is poised to become the No. 2 source of electricity in China, capping off a remarkable ascent over the last decade. Hydropower has historically been the runner-up on China’s grid — a…",
+   "image": "https://img.canarymedia.com/content/uploads/COTW-china-solar-1.png?auto=compress%2Cformat&crop=focalpoint&fit=crop&fp-x=0.5&fp-y=0.5&h=630&q=80&w=1200&s=071bb0a4d89329918f3e0caa9cfa707c",
+   "image_checked": true,
    "published": "2026-11-27T08:30+00:00",
    "first_seen": "2026-12-01T03:36+00:00"
   },
@@ -389,6 +445,8 @@
     "Climate & nature"
    ],
    "summary": "SUNSET BEACH, Calif.—Lara Mitry was prepared to host her first Thanksgiving in the beachside home she recently purchased. Then the combo of historically-high king tides, and a surge in sea levels driven by a super El Niño pummeled California. “We didn’t know…",
+   "image": "https://insideclimatenews.org/wp-content/uploads/2026/11/GettyImages-2307034678-1024x648.jpg",
+   "image_checked": true,
    "published": "2026-11-27T03:25+00:00",
    "first_seen": "2026-12-01T03:36+00:00"
   },
@@ -402,6 +460,8 @@
     "Energy & buildings"
    ],
    "summary": "Quebec manufacturer targets medium-distance routes and has pilot projects and full production planned for next year",
+   "image": "https://cms.electricautonomy.ca/wp-content/uploads/2026/11/Prevost-coach.jpg",
+   "image_checked": true,
    "published": "2026-11-26T20:15+00:00",
    "first_seen": "2026-12-01T03:36+00:00"
   },
@@ -413,6 +473,8 @@
    "region": "canada",
    "tags": [],
    "summary": "Activist Micah Bornfree, creator of the Outcry app, wants protest movements to harness the power of artificial intelligence",
+   "image": "https://corporateknights.com/wp-content/uploads/2026/11/CK_Micah-Bornfree_1000x700.jpg",
+   "image_checked": true,
    "published": "2026-11-26T16:01+00:00",
    "first_seen": "2026-12-01T03:36+00:00"
   },
@@ -427,6 +489,8 @@
     "Policy"
    ],
    "summary": "Government incentives paid up to 80 per cent for 21 buildings, where load management software eliminated the need for electrical upgrades",
+   "image": "https://cms.electricautonomy.ca/wp-content/uploads/2022/05/hero-murb-regulations-1024x640.jpg",
+   "image_checked": false,
    "published": "2026-11-26T14:48+00:00",
    "first_seen": "2026-12-01T03:36+00:00"
   },
@@ -440,6 +504,8 @@
     "Energy & buildings"
    ],
    "summary": "With growing electricity demand comes the need to find clean energy sources. Battery storage projects, like one being built in Ottawa, offer emissions-free power. But some residents and conservation groups worry about environmental risks",
+   "image": "https://thenarwhal.ca/wp-content/uploads/2026/11/ON-Ottawa-BESS-Newman-24-WEB-1400x933.jpg",
+   "image_checked": false,
    "published": "2026-11-26T13:00+00:00",
    "first_seen": "2026-12-01T03:36+00:00"
   },
@@ -453,6 +519,8 @@
     "Climate & nature"
    ],
    "summary": "The most critical parts of the East Side Coastal Resiliency Project’s flood protection system may be the ones New Yorkers will never see. In the new John V. Lindsay East River Park in lower Manhattan, engineers have been working on an ambitious challenge…",
+   "image": "https://insideclimatenews.org/wp-content/uploads/2026/11/9_barges_to_the_north-1024x683.jpg",
+   "image_checked": true,
    "published": "2026-11-26T10:00+00:00",
    "first_seen": "2026-12-01T03:36+00:00"
   },
@@ -466,6 +534,8 @@
     "Energy & buildings"
    ],
    "summary": "Electric vehicle producer Harbinger announced that it has secured more than $100 million in debt",
+   "image": "https://www.esgtoday.com/wp-content/uploads/2026/11/Harbinger2-1.jpg",
+   "image_checked": false,
    "published": "2026-11-26T06:25+00:00",
    "first_seen": "2026-12-01T03:36+00:00"
   },
@@ -477,6 +547,8 @@
    "region": "international",
    "tags": [],
    "summary": "The U.S. Army detonated five tons of degraded lead azide explosives in southeast Iowa this morning, following delays and legal challenges over concerns about toxic dust generated by the blast. Shortly after 9 a.m. local time, a series of explosions ignited…",
+   "image": "https://insideclimatenews.org/wp-content/uploads/2026/11/GettyImages-2306835116-1024x683.jpg",
+   "image_checked": true,
    "published": "2026-11-25T21:24+00:00",
    "first_seen": "2026-12-01T03:36+00:00"
   },
@@ -491,6 +563,8 @@
     "Policy"
    ],
    "summary": "Alberta could give itself broad powers over gas companies, as it looks to double oil production. What does that mean for Albertans? Could energy giants like TC Energy sue the province? Here’s what you need to know about Bill 45",
+   "image": "https://thenarwhal.ca/wp-content/uploads/2026/11/Oil-Gas-Amber-Braken-The-Narwhal-WEB-1400x933.jpg",
+   "image_checked": false,
    "published": "2026-11-25T20:35+00:00",
    "first_seen": "2026-12-01T03:36+00:00"
   },
@@ -504,6 +578,8 @@
     "Energy & buildings"
    ],
    "summary": "Join us on December 10 to gain insights on how to make aging EV fast-charging infrastructure new again.",
+   "image": "https://cms.electricautonomy.ca/wp-content/uploads/2024/04/Electric-Autonomy-Media-logo.png",
+   "image_checked": true,
    "published": "2026-11-25T16:17+00:00",
    "first_seen": "2026-12-01T03:36+00:00"
   },
@@ -517,6 +593,8 @@
     "Policy"
    ],
    "summary": "COP31 came to a dramatic close last weekend when a coalition of nations rejected the proposed “Antalya pact”, citing its…",
+   "image": "https://www.carbonbrief.org/wp-content/uploads/2026/10/cb-plus-banner-scaled.png",
+   "image_checked": false,
    "published": "2026-11-25T16:09+00:00",
    "first_seen": "2026-12-01T03:36+00:00"
   },
@@ -531,6 +609,8 @@
     "Policy"
    ],
    "summary": "A discount electricity rate for heat pump owners in Maine seemed dead earlier this year. Now, it's been revived as regulators look for ways to encourage households to ditch increasingly pricey heating oil and make winter warming more affordable for those…",
+   "image": "https://img.canarymedia.com/content/uploads/Heat-pump-snow-Freeport-Maine_2026-11-24-224936_mnsu_2026-11-24-225029_rkcj.jpg?auto=compress%2Cformat&crop=focalpoint&fit=crop&fp-x=0.5&fp-y=0.5&h=630&q=82&w=1200&s=43ac8f22f460c943ecf0a15f8f7cc7d3",
+   "image_checked": true,
    "published": "2026-11-25T08:30+00:00",
    "first_seen": "2026-12-01T03:36+00:00"
   },
@@ -544,6 +624,8 @@
     "Energy & buildings"
    ],
    "summary": "U.S. electric vehicle sales fell off a cliff last year after Republicans deleted the federal EV tax credit. But sky-high gasoline prices are causing EV adoption to soar among one of the populations most exposed to fuel costs: Uber drivers. The ride-hailing…",
+   "image": "https://img.canarymedia.com/content/uploads/Tesla-Ubrer-driver-Toronto_GettyImages-1540973132.jpg?auto=compress%2Cformat&crop=focalpoint&fit=crop&fp-x=0.5&fp-y=0.5&h=630&q=82&w=1200&s=add3ba14128ca6e4108ddd64ebf853af",
+   "image_checked": true,
    "published": "2026-11-25T08:30+00:00",
    "first_seen": "2026-12-01T03:36+00:00"
   },
@@ -557,6 +639,8 @@
     "Business & ESG"
    ],
    "summary": "From families to co-operatives, long-term owners dominate this year’s ranking. Could their ownership models be the key to their success?",
+   "image": "https://corporateknights.com/wp-content/uploads/2026/11/CK_Public25_1000x700-scaled.jpg",
+   "image_checked": true,
    "published": "2026-11-25T05:00+00:00",
    "first_seen": "2026-12-01T03:36+00:00"
   },
@@ -570,6 +654,8 @@
     "Policy"
    ],
    "summary": "Following the close of COP31 in Antalya, Turkey, Carbon Brief’s journalists answered a range of questions in a CB Live…",
+   "image": "https://www.carbonbrief.org/wp-content/uploads/2026/11/media-reax-china-768x512.jpg",
+   "image_checked": false,
    "published": "2026-11-24T17:06+00:00",
    "first_seen": "2026-12-01T03:36+00:00"
   },
@@ -583,6 +669,8 @@
     "Policy"
    ],
    "summary": "OPINION | Despite notable progress, the aggregate of contemplated global action still puts us on track for nearly 3°C of warming by the end of the century",
+   "image": "https://corporateknights.com/wp-content/uploads/2026/11/Cop31-Youth.png",
+   "image_checked": true,
    "published": "2026-11-24T16:54+00:00",
    "first_seen": "2026-12-01T03:36+00:00"
   },
@@ -597,6 +685,8 @@
     "Policy"
    ],
    "summary": "The COP31 climate talks in Antalya, Turkey, failed to agree on a “pact” that – despite making no clear reference…",
+   "image": "https://www.carbonbrief.org/wp-content/uploads/2026/11/UNFCCC-COP31-5816.jpg",
+   "image_checked": false,
    "published": "2026-11-24T16:33+00:00",
    "first_seen": "2026-12-01T03:36+00:00"
   },
@@ -611,6 +701,8 @@
     "Energy & buildings"
    ],
    "summary": "Hydro-Québec’s big 1960s dams destroyed Innu homelands and kept the Cree in court for years. Similar stories still echo across Canada — including in the electrification plan emphasized in the latest federal budget",
+   "image": "https://thenarwhal.ca/wp-content/uploads/2026/11/CP-Fed-Budget-Electricity2-2026-WEB-1400x876.jpg",
+   "image_checked": false,
    "published": "2026-11-24T15:00+00:00",
    "first_seen": "2026-12-01T03:36+00:00"
   },
@@ -624,6 +716,8 @@
     "Energy & buildings"
    ],
    "summary": "'Voluntary guidance' points to NACS, CCS1 in an effort to avoid patchwork of technology as Chinese manufacturers are entering the market",
+   "image": "https://cms.electricautonomy.ca/wp-content/uploads/2026/11/NACS-port.jpeg",
+   "image_checked": true,
    "published": "2026-11-24T13:38+00:00",
    "first_seen": "2026-12-01T03:36+00:00"
   },
@@ -637,6 +731,8 @@
     "Policy"
    ],
    "summary": "Dozens of First Nations excluded from a three-hour public hearing on development bill",
+   "image": "https://thenarwhal.ca/wp-content/uploads/2026/11/06-02-28-TN-Bill5-Rally-SN-31-1400x933.jpg",
+   "image_checked": false,
    "published": "2026-11-24T13:00+00:00",
    "first_seen": "2026-12-01T03:36+00:00"
   },
@@ -651,6 +747,8 @@
     "Energy & buildings"
    ],
    "summary": "For big corporations in North Carolina with ambitious climate goals, the clean transition tariff is becoming something of a white whale. Tech firms and other large electricity consumers have long sought this special rate structure because, across most of the…",
+   "image": "https://img.canarymedia.com/content/uploads/Duke-solar-panels-Stanton-Flickr.jpg?auto=compress%2Cformat&crop=focalpoint&fit=crop&fp-x=0.5&fp-y=0.5&h=630&q=82&w=1200&s=77dbd7b7cd70e029d2c914aab8d4b70c",
+   "image_checked": true,
    "published": "2026-11-24T08:30+00:00",
    "first_seen": "2026-12-01T03:36+00:00"
   }
