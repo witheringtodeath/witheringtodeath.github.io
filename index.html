@@ -11,9 +11,9 @@
 <meta name="theme-color" content="#07080f">
 <link rel="icon" href="assets/img/me-64.png?v=5">
 <link rel="apple-touch-icon" href="assets/img/me-180.png?v=5">
-<link rel="stylesheet" href="assets/site.css?v=7">
+<link rel="stylesheet" href="assets/site.css?v=8">
 </head>
-<body>
+<body class="home">
 <div class="backdrop" aria-hidden="true"></div>
 <header class="nav">
   <div class="wrap">
@@ -127,7 +127,40 @@
     document.querySelectorAll('.next').forEach(function (b) { b.disabled = i === slides.length - 1; });
     try { history.replaceState(null, '', i === 0 ? location.pathname + location.search : '#' + slides[i].id); } catch (e) {}
   }
-  var t; track.addEventListener('scroll', function () { clearTimeout(t); t = setTimeout(function () { mark(Math.round(track.scrollLeft / track.clientWidth)); }, 60); }, { passive: true });
+  // layered movement while slides pass: the picture drifts and tilts, the text fades
+  var raf = 0;
+  function paint() {
+    raf = 0; var w = track.clientWidth || 1;
+    slides.forEach(function (s) {
+      var o = (s.offsetLeft - track.offsetLeft - track.scrollLeft) / w, a = Math.min(1, Math.abs(o));
+      if (a > 1.2) return;
+      var shot = s.querySelector('.shot'), text = s.querySelector('.card-text');
+      if (shot) shot.style.transform = reduce ? '' : 'translateX(' + (o * -14).toFixed(2) + '%) rotate(' + (o * 3).toFixed(2) + 'deg) scale(' + (1 - a * .08).toFixed(3) + ')';
+      if (text) { text.style.opacity = (1 - a * 1.3).toFixed(3); text.style.transform = reduce ? '' : 'translateX(' + (o * 8).toFixed(2) + '%)'; }
+    });
+  }
+  var t; track.addEventListener('scroll', function () {
+    if (!raf) raf = requestAnimationFrame(paint);
+    clearTimeout(t); t = setTimeout(function () { mark(Math.round(track.scrollLeft / track.clientWidth)); }, 60);
+  }, { passive: true });
+  // autoplay: moves on by itself every 6 s; any touch pauses it for 20 s, hovering pauses it
+  var DWELL = 6000, idleUntil = 0, hovering = false, visible = true, timer = 0, startedAt = 0;
+  function schedule() {
+    clearTimeout(timer);
+    if (reduce) return;
+    startedAt = Date.now(); car.style.setProperty('--dwell', DWELL + 'ms'); car.classList.remove('ticking'); void car.offsetWidth; car.classList.add('ticking');
+    timer = setTimeout(function () {
+      if (hovering || !visible || document.hidden || Date.now() < idleUntil) { schedule(); return; }
+      go(cur + 1 >= slides.length ? 0 : cur + 1, true); schedule();
+    }, DWELL);
+  }
+  function hold(ms) { idleUntil = Date.now() + ms; car.classList.add('held'); clearTimeout(car._h); car._h = setTimeout(function () { car.classList.remove('held'); schedule(); }, ms); }
+  ['pointerdown', 'wheel', 'touchstart', 'keydown'].forEach(function (ev) { car.addEventListener(ev, function () { hold(20000); }, { passive: true }); });
+  car.addEventListener('mouseenter', function () { hovering = true; car.classList.add('held'); });
+  car.addEventListener('mouseleave', function () { hovering = false; if (Date.now() >= idleUntil) { car.classList.remove('held'); schedule(); } });
+  car.addEventListener('focusin', function () { hold(20000); });
+  if ('IntersectionObserver' in window) new IntersectionObserver(function (es) { visible = es[0].isIntersecting; }, { threshold: .35 }).observe(car);
+  document.addEventListener('keydown', function (e) { if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') hold(20000); });
   document.querySelectorAll('.prev').forEach(function (b) { b.addEventListener('click', function () { go(cur - 1, true); }); });
   document.querySelectorAll('.next').forEach(function (b) { b.addEventListener('click', function () { go(cur + 1, true); }); });
   tabs.forEach(function (tb, k) {
@@ -143,6 +176,8 @@
   addEventListener('hashchange', function () { go(fromHash(), true); });
   addEventListener('resize', function () { go(cur, false); });
   go(fromHash(), false);
+  requestAnimationFrame(paint);
+  if (location.hash) hold(20000); else schedule();
   if (location.hash) document.querySelector('.carousel').scrollIntoView({ block: 'start' });
 })();
 </script>

@@ -272,3 +272,25 @@ footer b { font: 700 14px var(--sans); }
 .car-count b { color: var(--amber); font-weight: 400; }
 @media (max-width: 760px) { .car-tab { padding: 4px; } .car-tab img { width: 42px; height: 42px; } .car-count { display: none; } }
 @media (prefers-reduced-motion: reduce) { .carousel .next, .carousel .prev, .car-tab[aria-selected="true"] img { animation: none !important; } }
+
+/* ---- round 3: malachite arrows, a moving carousel, a faint malachite home ---- */
+:root { --mala: #1fbf84; --mala-2: #128f62; --mala-ink: #03140c; }
+.car-side, .car-btn { background: var(--mala); color: var(--mala-ink); }
+.car-side:hover:not(:disabled), .car-btn:hover:not(:disabled) { background: #3ad59a; }
+.car-count b { color: var(--mala); }
+.car-tab[aria-selected="true"] { background: var(--raised); color: var(--ink); border-color: var(--mala-2); position: relative; overflow: hidden; }
+/* the active tab fills up while the carousel waits to move on */
+.car-tab::after { content: ""; position: absolute; left: 0; bottom: 0; height: 3px; width: 0; background: var(--mala); border-radius: 2px; }
+.carousel.ticking:not(.held) .car-tab[aria-selected="true"]::after { animation: fill var(--dwell, 6s) linear forwards; }
+@keyframes fill { to { width: 100%; } }
+.slide .shot { transition: opacity .5s ease; will-change: transform; }
+.slide .card-text { will-change: opacity, transform; }
+.slide .shot { opacity: 1; transform: none; }
+.slide.is-on .card-title img { animation: wiggle .6s cubic-bezier(.3, 1.6, .5, 1); }
+@keyframes wiggle { 0% { transform: rotate(-14deg) scale(.8); } 100% { transform: none; } }
+body.home::before { content: ""; position: fixed; inset: 0; z-index: -1; pointer-events: none;
+  background: repeating-radial-gradient(circle at 104% -8%, transparent 0 20px, rgba(31, 191, 132, .035) 20px 22px, transparent 22px 38px, rgba(18, 143, 98, .045) 38px 39px, transparent 39px 56px),
+    radial-gradient(820px 560px at 100% 0%, rgba(18, 143, 98, .1), transparent 62%), radial-gradient(640px 460px at 0% 100%, rgba(12, 93, 66, .07), transparent 62%);
+  -webkit-mask-image: linear-gradient(200deg, #000, transparent 55%); mask-image: linear-gradient(200deg, #000, transparent 55%); }
+body.home .nav { background: rgba(10, 10, 12, .88); -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); }
+@media (prefers-reduced-motion: reduce) { .carousel .car-tab::after, .slide.is-on .card-title img { animation: none !important; } }
