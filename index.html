@@ -11,7 +11,7 @@
 <meta name="theme-color" content="#07080f">
 <link rel="icon" href="assets/img/me-64.png?v=5">
 <link rel="apple-touch-icon" href="assets/img/me-180.png?v=5">
-<link rel="stylesheet" href="assets/site.css?v=5">
+<link rel="stylesheet" href="assets/site.css?v=7">
 </head>
 <body>
 <div class="backdrop" aria-hidden="true"></div>
@@ -34,51 +34,67 @@
     <p class="lede">Tools I build for the things I spend my time on: learning songs on guitar, finding a paid placement for my master's in sustainability management, modelling how to make building energy savings last, and keeping up with sustainability news.</p>
   </section>
 
-  <section class="projects wrap" aria-label="Projects">
-    <article class="card song reveal">
-      <div class="card-text">
-        <div class="card-title"><img src="assets/img/song-csi-icon-180.png?v=5" alt="" width="76" height="76"><h2>Song CSI</h2></div>
-        <p>A Mac app that investigates any song you drop on it. It finds the beat, the key and every chord, writes out tabs for guitar, bass, piano and drums, and splits the song into vocals, drums, bass, both guitars, piano and the rest, so you can mute any part and play it yourself.</p>
-        <div class="tags"><span class="tag">macOS · Apple Silicon</span><span class="tag">Runs on your Mac</span><span class="tag">Free</span></div>
-        <div class="card-actions">
-          <a class="btn primary" data-download href="song-csi/#get-it"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3v9.5M6.2 9 10 12.8 13.8 9" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/><path d="M4 14.5v1.2A1.3 1.3 0 0 0 5.3 17h9.4a1.3 1.3 0 0 0 1.3-1.3v-1.2" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/></svg>Download for Mac</a>
-          <a class="btn" href="song-csi/">See what it does</a>
+  <section class="carousel wrap" aria-roledescription="carousel" aria-label="Projects">
+    <div class="car-viewport">
+      <button class="car-side prev" type="button" aria-label="Previous project"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12.5 4 6.5 10l6 6"/></svg></button>
+      <div class="car-track" id="car-track" tabindex="0" aria-live="polite">
+      <article class="card slide song" id="song-csi" aria-roledescription="slide" aria-label="1 of 4: Song CSI">
+        <div class="card-text">
+          <div class="card-title"><img src="assets/img/song-csi-icon-180.png?v=5" alt="" width="76" height="76"><h2>Song CSI</h2></div>
+          <p>A Mac app that investigates any song you drop on it. It finds the beat, the key and every chord, writes out tabs for guitar, bass, piano and drums, and splits the song into vocals, drums, bass, both guitars, piano and the rest, so you can mute any part and play it yourself.</p>
+          <div class="tags"><span class="tag">macOS · Apple Silicon</span><span class="tag">Runs on your Mac</span><span class="tag">Free</span></div>
+          <div class="card-actions">
+            <a class="btn primary" data-download href="song-csi/#get-it"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3v9.5M6.2 9 10 12.8 13.8 9" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/><path d="M4 14.5v1.2A1.3 1.3 0 0 0 5.3 17h9.4a1.3 1.3 0 0 0 1.3-1.3v-1.2" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/></svg>Download for Mac</a>
+            <a class="btn" href="song-csi/">See what it does</a>
+          </div>
         </div>
-      </div>
-      <a class="shot" href="song-csi/" aria-label="Song CSI"><img src="assets/img/song-csi-neon.webp?v=5" alt="Song CSI in its Neon look, showing a song split into seven instrument tracks and the second guitar's notes as tab" width="2400" height="1455" loading="lazy"></a>
-    </article>
-
-    <article class="card radar reveal">
-      <div class="card-text">
-        <div class="card-title"><img src="assets/img/radar-icon-180.png?v=5" alt="" width="76" height="76"><h2>MScSM Co-op Radar</h2></div>
-        <p>A board of paid sustainability internships and co-ops in the Greater Toronto Area and remote in Canada, aimed at the May to August 2027 work term. Every role shows its pay, deadline and an apply link, and you can mark the ones you save and apply to.</p>
-        <div class="tags"><span class="tag">Paid roles only</span><span class="tag">GTA + remote</span><span class="tag">Summer 2027</span></div>
-        <div class="card-actions">
-          <a class="btn radar" href="coop-radar/">Open the board</a>
+        <a class="shot" href="song-csi/" aria-label="Song CSI"><img src="assets/img/song-csi-neon.webp?v=5" alt="Song CSI in its Neon look, showing a song split into seven instrument tracks and the second guitar's notes as tab" width="2400" height="1455" loading="lazy"></a>
+      </article>
+      <article class="card slide radar" id="coop-radar" aria-roledescription="slide" aria-label="2 of 4: Co-op Radar">
+        <div class="card-text">
+          <div class="card-title"><img src="assets/img/radar-icon-180.png?v=5" alt="" width="76" height="76"><h2>MScSM Co-op Radar</h2></div>
+          <p>A board of paid sustainability internships and co-ops in the Greater Toronto Area and remote in Canada, aimed at the May to August 2027 work term. Every role shows its pay, deadline and an apply link, and you can mark the ones you save and apply to.</p>
+          <div class="tags"><span class="tag">Paid roles only</span><span class="tag">GTA + remote</span><span class="tag">Summer 2027</span></div>
+          <div class="card-actions">
+            <a class="btn radar" href="coop-radar/">Open the board</a>
+          </div>
         </div>
-      </div>
-      <a class="shot" href="coop-radar/" aria-label="MScSM Co-op Radar"><img src="assets/img/coop-radar.webp?v=5" alt="The Co-op Radar board, with open roles, pay, deadlines and a calendar of start months" width="2400" height="1500" loading="lazy"></a>
-    </article>
-    <article class="card savings reveal">
-      <div class="card-text">
-        <div class="card-title"><img src="assets/img/savings-icon-180.png?v=5" alt="" width="76" height="76"><h2>Savings Tracker</h2></div>
-        <p>Do the energy savings from re-tuning UTM's 12 buildings persist? An agent-based model of the campus from 2022 to 2039, with weather-adjusted baselines like the Excel tracker's, an ASHRAE Guideline 14 gate, drift, occupant overrides and Facilities fixes. Compare tracking scenarios right in your browser.</p>
-        <div class="tags"><span class="tag">NetLogo model, on the web</span><span class="tag">IPMVP Option C</span><span class="tag">Scenario lab</span></div>
-        <div class="card-actions">
-          <a class="btn savings" href="savings-tracker/">Run the model</a>
+        <a class="shot" href="coop-radar/" aria-label="MScSM Co-op Radar"><img src="assets/img/coop-radar.webp?v=5" alt="The Co-op Radar board, with open roles, pay, deadlines and a calendar of start months" width="2400" height="1500" loading="lazy"></a>
+      </article>
+      <article class="card slide savings" id="savings-tracker" aria-roledescription="slide" aria-label="3 of 4: Savings Tracker">
+        <div class="card-text">
+          <div class="card-title"><img src="assets/img/savings-icon-180.png?v=5" alt="" width="76" height="76"><h2>Savings Tracker</h2></div>
+          <p>Do the energy savings from re-tuning UTM's 12 buildings persist? An agent-based model of the campus from 2022 to 2039, with weather-adjusted baselines like the Excel tracker's, an ASHRAE Guideline 14 gate, drift, occupant overrides and Facilities fixes. Compare tracking scenarios right in your browser.</p>
+          <div class="tags"><span class="tag">NetLogo model, on the web</span><span class="tag">IPMVP Option C</span><span class="tag">Scenario lab</span></div>
+          <div class="card-actions">
+            <a class="btn savings" href="savings-tracker/">Run the model</a>
+          </div>
         </div>
+        <a class="shot" href="savings-tracker/" aria-label="Savings Tracker"><img src="assets/img/savings-tracker.webp?v=5" alt="The Savings Tracker campus map in January 2031, with buildings coloured by how much of their energy saving they keep" width="1320" height="760" loading="lazy"></a>
+      </article>
+      <article class="card slide news" id="brief" aria-roledescription="slide" aria-label="4 of 4: Brief">
+        <div class="card-text">
+          <div class="card-title"><img src="assets/img/brief-icon-180.png?v=5" alt="" width="76" height="76"><h2>Sustainability Brief</h2></div>
+          <p>Daily sustainability news for the commute, sorted into Canada and International: policy, business and ESG, energy and buildings, finance, climate and nature. Updated every morning before 6, saved for reading offline, and easy to add to your phone's home screen.</p>
+          <div class="tags"><span class="tag">Updated daily</span><span class="tag">Canada + International</span><span class="tag">Works offline</span></div>
+          <div class="card-actions"><a class="btn" href="news/">Read today's brief</a></div>
+        </div>
+        <a class="shot" href="news/" aria-label="Sustainability Brief"><img src="assets/img/brief-art.webp?v=5" alt="witheringtodeath_ drawn as a cartoon, holding a coffee, with the Sustainability Brief on the table" width="1600" height="1000" loading="lazy"></a>
+      </article>
       </div>
-      <a class="shot" href="savings-tracker/" aria-label="Savings Tracker"><img src="assets/img/savings-tracker.webp?v=5" alt="The Savings Tracker campus map in January 2031, with buildings coloured by how much of their energy saving they keep" width="1320" height="760" loading="lazy"></a>
-    </article>
-      <article class="card news reveal">
-      <div class="card-text">
-        <div class="card-title"><img src="assets/img/brief-icon-180.png?v=5" alt="" width="76" height="76"><h2>Sustainability Brief</h2></div>
-        <p>Daily sustainability news for the commute, sorted into Canada and International: policy, business and ESG, energy and buildings, finance, climate and nature. Updated every morning before 6, saved for reading offline, and easy to add to your phone's home screen.</p>
-        <div class="tags"><span class="tag">Updated daily</span><span class="tag">Canada + International</span><span class="tag">Works offline</span></div>
-        <div class="card-actions"><a class="btn" href="news/">Read today's brief</a></div>
+      <button class="car-side next" type="button" aria-label="Next project"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7.5 4l6 6-6 6"/></svg></button>
+    </div>
+    <div class="car-ui">
+      <button class="car-btn prev" type="button" aria-label="Previous project"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12.5 4 6.5 10l6 6"/></svg></button>
+      <div class="car-tabs" role="tablist" aria-label="Projects">
+        <button class="car-tab" role="tab" type="button" data-i="0" aria-controls="song-csi" aria-selected="true"><img src="assets/img/song-csi-icon-64.png?v=5" alt="" width="32" height="32"><span>Song CSI</span></button>
+        <button class="car-tab" role="tab" type="button" data-i="1" aria-controls="coop-radar" aria-selected="false"><img src="assets/img/radar-icon-64.png?v=5" alt="" width="32" height="32"><span>Co-op Radar</span></button>
+        <button class="car-tab" role="tab" type="button" data-i="2" aria-controls="savings-tracker" aria-selected="false"><img src="assets/img/savings-icon-64.png?v=5" alt="" width="32" height="32"><span>Savings Tracker</span></button>
+        <button class="car-tab" role="tab" type="button" data-i="3" aria-controls="brief" aria-selected="false"><img src="assets/img/brief-icon-64.png?v=5" alt="" width="32" height="32"><span>Brief</span></button>
       </div>
-      <a class="shot" href="news/" aria-label="Sustainability Brief"><img src="assets/img/brief-art.webp?v=5" alt="witheringtodeath_ drawn as a cartoon, holding a coffee, with the Sustainability Brief on the table" width="1600" height="1000" loading="lazy"></a>
-    </article>
+      <span class="car-count" aria-hidden="true"><b id="car-n">1</b> / 4</span>
+      <button class="car-btn next" type="button" aria-label="Next project"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7.5 4l6 6-6 6"/></svg></button>
+    </div>
   </section>
 </main>
 
@@ -88,6 +104,48 @@
     <span>Song CSI is an independent project and isn't affiliated with CBS or the CSI television series.</span>
   </div>
 </footer>
-<script src="assets/site.js?v=5"></script>
+<script src="assets/site.js?v=7"></script>
+<script>
+/* Project carousel: swipe, arrows, ← → keys, icon tabs, and links like #brief. Made by witheringtodeath_ · coded with Claude (Anthropic) */
+(function () {
+  var track = document.getElementById('car-track'); if (!track) return;
+  var slides = [].slice.call(track.querySelectorAll('.slide')), tabs = [].slice.call(document.querySelectorAll('.car-tab'));
+  var reduce = matchMedia('(prefers-reduced-motion: reduce)').matches, cur = -1;
+  var car = document.querySelector('.carousel'), touch = function () { car.classList.add('touched'); };
+  ['pointerdown', 'keydown', 'wheel', 'touchstart'].forEach(function (ev) { car.addEventListener(ev, touch, { passive: true, once: true }); });
+  function go(i, smooth) {
+    i = Math.max(0, Math.min(slides.length - 1, i));
+    track.scrollTo({ left: slides[i].offsetLeft - track.offsetLeft, behavior: smooth && !reduce ? 'smooth' : 'auto' });
+    mark(i);
+  }
+  function mark(i) {
+    if (i === cur) return; cur = i;
+    slides.forEach(function (s, k) { s.classList.toggle('is-on', k === i); s.setAttribute('aria-hidden', k === i ? 'false' : 'true'); s.inert = k !== i; });
+    tabs.forEach(function (t, k) { t.setAttribute('aria-selected', k === i ? 'true' : 'false'); t.tabIndex = k === i ? 0 : -1; });
+    var n = document.getElementById('car-n'); if (n) n.textContent = i + 1;
+    document.querySelectorAll('.prev').forEach(function (b) { b.disabled = i === 0; });
+    document.querySelectorAll('.next').forEach(function (b) { b.disabled = i === slides.length - 1; });
+    try { history.replaceState(null, '', i === 0 ? location.pathname + location.search : '#' + slides[i].id); } catch (e) {}
+  }
+  var t; track.addEventListener('scroll', function () { clearTimeout(t); t = setTimeout(function () { mark(Math.round(track.scrollLeft / track.clientWidth)); }, 60); }, { passive: true });
+  document.querySelectorAll('.prev').forEach(function (b) { b.addEventListener('click', function () { go(cur - 1, true); }); });
+  document.querySelectorAll('.next').forEach(function (b) { b.addEventListener('click', function () { go(cur + 1, true); }); });
+  tabs.forEach(function (tb, k) {
+    tb.addEventListener('click', function () { go(k, true); });
+    tb.addEventListener('keydown', function (e) { if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') { e.preventDefault(); var n = cur + (e.key === 'ArrowRight' ? 1 : -1); go(n, true); tabs[Math.max(0, Math.min(tabs.length - 1, n))].focus(); } });
+  });
+  document.addEventListener('keydown', function (e) {
+    var tag = (e.target.tagName || '').toLowerCase();
+    if (e.metaKey || e.ctrlKey || e.altKey || /input|textarea|select/.test(tag) || e.target.closest('.car-tabs')) return;
+    if (e.key === 'ArrowRight') { go(cur + 1, true); } else if (e.key === 'ArrowLeft') { go(cur - 1, true); }
+  });
+  function fromHash() { var id = location.hash.slice(1), k = slides.findIndex(function (s) { return s.id === id; }); return k < 0 ? 0 : k; }
+  addEventListener('hashchange', function () { go(fromHash(), true); });
+  addEventListener('resize', function () { go(cur, false); });
+  go(fromHash(), false);
+  if (location.hash) document.querySelector('.carousel').scrollIntoView({ block: 'start' });
+})();
+</script>
+
 </body>
 </html>
