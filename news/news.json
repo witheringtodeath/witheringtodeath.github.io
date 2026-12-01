@@ -1,6 +1,658 @@
 {
- "updated": null,
- "sources_ok": [],
- "sources_failed": [],
- "items": []
+ "updated": "2026-12-01T03:36+00:00",
+ "sources_ok": [
+  "The Narwhal",
+  "Corporate Knights",
+  "Electric Autonomy Canada",
+  "ESG Today",
+  "Carbon Brief",
+  "Inside Climate News",
+  "Canary Media",
+  "UN News"
+ ],
+ "sources_failed": [
+  "The Energy Mix",
+  "CBC News"
+ ],
+ "items": [
+  {
+   "id": "84d4b807f108",
+   "title": "Global Temperatures Surpass 2 Degrees Above Pre-Industrial Levels for First Consecutive Week on Record",
+   "link": "https://insideclimatenews.org/news/30112026/november-warmest-global-temperatures/",
+   "source": "Inside Climate News",
+   "region": "international",
+   "tags": [
+    "Climate & nature"
+   ],
+   "summary": "Average global temperatures surged to over 2 degrees Celsius above pre-industrial levels for the first consecutive week on record in late November, according to data from the European Union’s Copernicus Climate Change Service. It puts this month on track to…",
+   "published": "2026-11-30T23:40+00:00",
+   "first_seen": "2026-12-01T03:36+00:00"
+  },
+  {
+   "id": "d60a6132bcdd",
+   "title": "GEF Capital Raises $615 Million for New India-Focused Climate Fund",
+   "link": "https://www.esgtoday.com/gef-capital-raises-615-million-for-new-india-focused-climate-fund/?utm_source=rss&utm_medium=rss&utm_campaign=gef-capital-raises-615-million-for-new-india-focused-climate-fund",
+   "source": "ESG Today",
+   "region": "international",
+   "tags": [
+    "Finance",
+    "Business & ESG"
+   ],
+   "summary": "Global sustainability-focused private equity investor GEF Capital Partners announced that it has raised $615 million",
+   "published": "2026-11-30T17:37+00:00",
+   "first_seen": "2026-12-01T03:36+00:00"
+  },
+  {
+   "id": "9d4ed1a8b8a9",
+   "title": "Ottawa is considering lifting its ban on Arctic offshore oil and gas. Here’s what you need to know",
+   "link": "https://thenarwhal.ca/canada-2026-federal-budget-arctic-oil-drilling/?utm_source=rss",
+   "source": "The Narwhal",
+   "region": "canada",
+   "tags": [
+    "Energy & buildings",
+    "Climate & nature"
+   ],
+   "summary": "A line in the federal budget could reopen a decade-old debate. Northern leaders want control of their resources. Others warn of the risks for wildlife and the climate",
+   "published": "2026-11-30T17:08+00:00",
+   "first_seen": "2026-12-01T03:36+00:00"
+  },
+  {
+   "id": "ccb62f839182",
+   "title": "Q&A: What does right-wing victory in Spain mean for climate and energy?",
+   "link": "https://www.carbonbrief.org/qa-what-does-right-wing-victory-in-spain-mean-for-climate-and-energy",
+   "source": "Carbon Brief",
+   "region": "international",
+   "tags": [
+    "Policy",
+    "Energy & buildings"
+   ],
+   "summary": "After a snap election in Spain, the centre-left government of prime minister Pedro Sánchez is set to be replaced by…",
+   "published": "2026-11-30T16:53+00:00",
+   "first_seen": "2026-12-01T03:36+00:00"
+  },
+  {
+   "id": "70f86f2279e5",
+   "title": "How climate change is making its way into video games",
+   "link": "https://corporateknights.com/issues/2026-11-future-issue/how-climate-change-is-making-its-way-into-video-games/",
+   "source": "Corporate Knights",
+   "region": "canada",
+   "tags": [],
+   "summary": "As the video game industry struggles economically, independent developers are experimenting with new ways to make climate action part of play",
+   "published": "2026-11-30T16:52+00:00",
+   "first_seen": "2026-12-01T03:36+00:00"
+  },
+  {
+   "id": "5c8ea9c5b553",
+   "title": "CIP Secures Nearly $1 Billion to Build Major Solar and Battery Storage Project in Mexico",
+   "link": "https://www.esgtoday.com/cip-secures-nearly-1-billion-to-build-major-solar-and-battery-storage-project-in-mexico/?utm_source=rss&utm_medium=rss&utm_campaign=cip-secures-nearly-1-billion-to-build-major-solar-and-battery-storage-project-in-mexico",
+   "source": "ESG Today",
+   "region": "international",
+   "tags": [
+    "Energy & buildings",
+    "Finance"
+   ],
+   "summary": "Energy infrastructure investment manager Copenhagen Infrastructure Partners (CIP) announced today that it has reached financial",
+   "published": "2026-11-30T15:23+00:00",
+   "first_seen": "2026-12-01T03:36+00:00"
+  },
+  {
+   "id": "649d8716c8ff",
+   "title": "Sustainable Investments from $85 Billion EU Green Bond Program “Materially Overstated”: Auditor",
+   "link": "https://www.esgtoday.com/sustainable-investments-from-85-billion-eu-green-bond-program-materially-overstated-auditor/?utm_source=rss&utm_medium=rss&utm_campaign=sustainable-investments-from-85-billion-eu-green-bond-program-materially-overstated-auditor",
+   "source": "ESG Today",
+   "region": "international",
+   "tags": [
+    "Finance"
+   ],
+   "summary": "Green expenditure from proceeds of a European Commission €78.5 billion green bond program was “materially",
+   "published": "2026-11-30T15:06+00:00",
+   "first_seen": "2026-12-01T03:36+00:00"
+  },
+  {
+   "id": "33e6b2119a6c",
+   "title": "TotalEnergies Acquires 450 MW UK Solar and Storage Project from RES",
+   "link": "https://www.esgtoday.com/totalenergies-acquires-450-mw-uk-solar-and-storage-project-from-res/?utm_source=rss&utm_medium=rss&utm_campaign=totalenergies-acquires-450-mw-uk-solar-and-storage-project-from-res",
+   "source": "ESG Today",
+   "region": "international",
+   "tags": [
+    "Energy & buildings",
+    "Policy"
+   ],
+   "summary": "French energy giant TotalEnergies announced an agreement with renewable energy company RES for the acquisition",
+   "published": "2026-11-30T14:27+00:00",
+   "first_seen": "2026-12-01T03:36+00:00"
+  },
+  {
+   "id": "e8b43a79edf3",
+   "title": "ARK Capture Raises $5.9 Million to Scale Industrial Carbon Capture Technology",
+   "link": "https://www.esgtoday.com/ark-capture-raises-5-9-million-to-scale-industrial-carbon-capture-technology/?utm_source=rss&utm_medium=rss&utm_campaign=ark-capture-raises-5-9-million-to-scale-industrial-carbon-capture-technology",
+   "source": "ESG Today",
+   "region": "international",
+   "tags": [],
+   "summary": "Industrial carbon capture technology startup ARK Capture Solutions announced that it has raised €5.4 million",
+   "published": "2026-11-30T12:28+00:00",
+   "first_seen": "2026-12-01T03:36+00:00"
+  },
+  {
+   "id": "1d050a8ad6ef",
+   "title": "Switzerland Moves to Cut Sustainability Reporting Scope Nearly in Half to Align with EU",
+   "link": "https://www.esgtoday.com/switzerland-moves-to-cut-sustainability-reporting-scope-nearly-in-half-to-align-with-eu/?utm_source=rss&utm_medium=rss&utm_campaign=switzerland-moves-to-cut-sustainability-reporting-scope-nearly-in-half-to-align-with-eu",
+   "source": "ESG Today",
+   "region": "international",
+   "tags": [
+    "Policy",
+    "Business & ESG"
+   ],
+   "summary": "Switzerland’s Federal Council announced that it has adopted its legislative proposal for the Federal Act",
+   "published": "2026-11-30T12:03+00:00",
+   "first_seen": "2026-12-01T03:36+00:00"
+  },
+  {
+   "id": "4d68d1577906",
+   "title": "Damaging Rains in Florida Cap One of the Quietest Hurricane Seasons on Record",
+   "link": "https://insideclimatenews.org/news/30112026/florida-quiet-hurricane-season/",
+   "source": "Inside Climate News",
+   "region": "international",
+   "tags": [
+    "Climate & nature"
+   ],
+   "summary": "Damaging back-to-back rain events that swamped Florida this month coincided with the end of one of the quietest hurricane seasons on record, with only one storm, Isaias, reaching hurricane strength—the fewest since 1925. Parts of the state were drenched with…",
+   "published": "2026-11-30T10:00+00:00",
+   "first_seen": "2026-12-01T03:36+00:00"
+  },
+  {
+   "id": "139cc67846e5",
+   "title": "Impax Asset Management Appoints Former HSBC AM UK CEO Stuart White as Deputy CEO",
+   "link": "https://www.esgtoday.com/impax-asset-management-appoints-former-hsbc-am-uk-ceo-stuart-white-as-deputy-ceo/?utm_source=rss&utm_medium=rss&utm_campaign=impax-asset-management-appoints-former-hsbc-am-uk-ceo-stuart-white-as-deputy-ceo",
+   "source": "ESG Today",
+   "region": "international",
+   "tags": [
+    "Business & ESG",
+    "Cities & transport"
+   ],
+   "summary": "Sustainable transition-focused investor Impax Asset Management has appointed former HSBC Asset Management UK CEO Stuart",
+   "published": "2026-11-30T09:34+00:00",
+   "first_seen": "2026-12-01T03:36+00:00"
+  },
+  {
+   "id": "920704104603",
+   "title": "Americans are mad at utilities, but public-power measures keep failing",
+   "link": "https://www.canarymedia.com/articles/utilities/public-power-ballot-measures-challenges",
+   "source": "Canary Media",
+   "region": "international",
+   "tags": [
+    "Policy",
+    "Energy & buildings"
+   ],
+   "summary": "This story was originally published by Grist . Sign up for Grist’s weekly newsletter here . Climate activists around the country saw this month’s midterm elections as a win. From congressional seats to governors’ mansions to local offices, progressive…",
+   "published": "2026-11-30T08:30+00:00",
+   "first_seen": "2026-12-01T03:36+00:00"
+  },
+  {
+   "id": "c57cdc47a9aa",
+   "title": "Record oil prices boost heat pumps in New England",
+   "link": "https://www.canarymedia.com/articles/heat-pumps/record-oil-prices-heat-pumps-new-england",
+   "source": "Canary Media",
+   "region": "international",
+   "tags": [
+    "Energy & buildings"
+   ],
+   "summary": "Four years ago, Kevin Malone and his wife bought a 100-year-old home in Attleboro, Massachusetts. It came with an oil-burning heating system that had years of life left in it. After paying last winter’s skyrocketing heating oil prices, however, the couple…",
+   "published": "2026-11-30T08:30+00:00",
+   "first_seen": "2026-12-01T03:36+00:00"
+  },
+  {
+   "id": "c310e612e223",
+   "title": "Every drop counts: Why the world is gathering in Abu Dhabi to talk about water",
+   "link": "https://news.un.org/feed/view/en/story/2026/11/1168890",
+   "source": "UN News",
+   "region": "international",
+   "tags": [
+    "Climate & nature"
+   ],
+   "summary": "Water is the first thing a newborn baby needs – and the last thing any of us can live without. It is the liquid which hydrates us, it grows the rice and wheat which feeds the world, keeps clinics clean and factories running.",
+   "published": "2026-11-29T12:00+00:00",
+   "first_seen": "2026-12-01T03:36+00:00"
+  },
+  {
+   "id": "eadbefcc7e08",
+   "title": "From Baltimore to Tajikistan: How a young innovator is taking on the global water crisis",
+   "link": "https://news.un.org/feed/view/en/story/2026/11/1168892",
+   "source": "UN News",
+   "region": "international",
+   "tags": [
+    "Climate & nature",
+    "Cities & transport"
+   ],
+   "summary": "In 2020, while volunteering at food and water distribution drives in the historic US city of Baltimore, Noemi Florea witnessed a crisis largely overlooked in one of the world’s wealthiest countries: entire communities lacked access to clean water.",
+   "published": "2026-11-29T12:00+00:00",
+   "first_seen": "2026-12-01T03:36+00:00"
+  },
+  {
+   "id": "63ea1d7cc6e0",
+   "title": "What’s Bringing Tropical Sea Turtle Nests North?",
+   "link": "https://insideclimatenews.org/news/29112026/olive-ridley-sea-turtles-nesting-north/",
+   "source": "Inside Climate News",
+   "region": "international",
+   "tags": [],
+   "summary": "In May, on a dark stretch of beach on the Atlantic coast of Florida, Bo Huff came upon a sea turtle doing something seemingly normal. A moment later, he realized it was actually one of the odder things to happen on this shoreline in years. Huff, a nighttime…",
+   "published": "2026-11-29T10:00+00:00",
+   "first_seen": "2026-12-01T03:36+00:00"
+  },
+  {
+   "id": "45b1210325ce",
+   "title": "ESG Today: Week in Review",
+   "link": "https://www.esgtoday.com/esg-today-week-in-review-285/?utm_source=rss&utm_medium=rss&utm_campaign=esg-today-week-in-review-285",
+   "source": "ESG Today",
+   "region": "international",
+   "tags": [
+    "Policy",
+    "Business & ESG"
+   ],
+   "summary": "This week in ESG news: COP31 ends without a final agreement over failure to address",
+   "published": "2026-11-29T08:57+00:00",
+   "first_seen": "2026-12-01T03:36+00:00"
+  },
+  {
+   "id": "66683e41449f",
+   "title": "Swimming the Strait of Hormuz: Lewis Pugh on war’s overlooked environmental toll",
+   "link": "https://news.un.org/feed/view/en/story/2026/11/1168881",
+   "source": "UN News",
+   "region": "international",
+   "tags": [
+    "Climate & nature"
+   ],
+   "summary": "Last week, endurance swimmer and ocean advocate Lewis Pugh completed a 15-kilometre swim across the Strait of Hormuz over three days to draw attention to the devastating environmental toll of this year’s conflict in the Middle East.",
+   "published": "2026-11-28T12:00+00:00",
+   "first_seen": "2026-12-01T03:36+00:00"
+  },
+  {
+   "id": "83a99506183d",
+   "title": "Some Hawaiian Birds Face Extinction as Mosquitoes Spread Avian Malaria to Higher Forests",
+   "link": "https://insideclimatenews.org/news/28112026/kauai-honeycreepers-mosquito-risk/",
+   "source": "Inside Climate News",
+   "region": "international",
+   "tags": [
+    "Climate & nature"
+   ],
+   "summary": "Deep in the Alaka‘i plateau, 4,000 feet high in the mountains of the remote Hawaiian island of Kaua‘i, the forest is quiet. For conservationists at the Kaua‘i Forest Bird Recovery Project, this silence is both a somber reminder of species already lost, as…",
+   "published": "2026-11-28T10:00+00:00",
+   "first_seen": "2026-12-01T03:36+00:00"
+  },
+  {
+   "id": "78800e619eb4",
+   "title": "The Climate Hero Hiding Beneath the Ocean’s Surface",
+   "link": "https://insideclimatenews.org/news/28112026/kelp-forest-climate-hero/",
+   "source": "Inside Climate News",
+   "region": "international",
+   "tags": [
+    "Climate & nature"
+   ],
+   "summary": "From our collaborating partner “Living on Earth,” public radio’s environmental news magazine, an interview by host Steve Curwood with author David Helvarg. Kelp forests are one of the most productive ecosystems on Earth, and the nearly 1 million square miles…",
+   "published": "2026-11-28T09:55+00:00",
+   "first_seen": "2026-12-01T03:36+00:00"
+  },
+  {
+   "id": "f18b690d71c0",
+   "title": "‘Sinking’ African megacities will expose seven million people to flooding by 2050",
+   "link": "https://www.carbonbrief.org/sinking-african-megacities-will-expose-seven-million-people-to-flooding-by-2050",
+   "source": "Carbon Brief",
+   "region": "international",
+   "tags": [
+    "Climate & nature"
+   ],
+   "summary": "Sinking land and rising seas could expose more than seven million people living in Africa’s coastal “megacities” to flooding by…",
+   "published": "2026-11-27T19:00+00:00",
+   "first_seen": "2026-12-01T03:36+00:00"
+  },
+  {
+   "id": "d66204afa95e",
+   "title": "Reporting forced labour risk is different from eliminating it",
+   "link": "https://corporateknights.com/perspectives/guest-comment/reporting-forced-labour-risk-is-different-from-eliminating-it/",
+   "source": "Corporate Knights",
+   "region": "canada",
+   "tags": [
+    "Business & ESG"
+   ],
+   "summary": "OPINION | Better monitoring tools can help companies find forced labour and support the people looking to eliminate it on the ground",
+   "published": "2026-11-27T16:00+00:00",
+   "first_seen": "2026-12-01T03:36+00:00"
+  },
+  {
+   "id": "f53d36157283",
+   "title": "Gas plants, battery storage and now a data centre: inside Napanee’s unknown energy boom",
+   "link": "https://thenarwhal.ca/napanee-ontario-data-centre-energy/?utm_source=rss",
+   "source": "The Narwhal",
+   "region": "canada",
+   "tags": [
+    "Energy & buildings"
+   ],
+   "summary": "Ontario needs more energy and more places to store it. A buzz of activity in one rural area shows the gulf between those pushing projects — and those who have to live with them",
+   "published": "2026-11-27T13:00+00:00",
+   "first_seen": "2026-12-01T03:36+00:00"
+  },
+  {
+   "id": "e3f868a0e285",
+   "title": "EU Commission Simplifies EU Taxonomy Criteria to Classify Sustainable Activities",
+   "link": "https://www.esgtoday.com/eu-commission-simplifies-eu-taxonomy-criteria-to-classify-sustainable-activities/?utm_source=rss&utm_medium=rss&utm_campaign=eu-commission-simplifies-eu-taxonomy-criteria-to-classify-sustainable-activities",
+   "source": "ESG Today",
+   "region": "international",
+   "tags": [],
+   "summary": "The European Commission announced the adoption of two new delegated acts aimed at simplifying requirements",
+   "published": "2026-11-27T10:20+00:00",
+   "first_seen": "2026-12-01T03:36+00:00"
+  },
+  {
+   "id": "be458c589796",
+   "title": "The Scientist Who Kickstarted Pennsylvania’s Fracking Boom Thought Gas Would Be a ‘Bridge Fuel’",
+   "link": "https://insideclimatenews.org/news/27112026/marcellus-shale-geoscientist-pennsylvania-fracking-boom/",
+   "source": "Inside Climate News",
+   "region": "international",
+   "tags": [],
+   "summary": "Almost 20 years ago, a Penn State University geoscientist named Terry Engelder published an eye-popping estimate of the volume of gas sitting beneath Pennsylvania. That calculation helped trigger the state’s fracking boom. It’s now the second-biggest producer…",
+   "published": "2026-11-27T10:00+00:00",
+   "first_seen": "2026-12-01T03:36+00:00"
+  },
+  {
+   "id": "834f4c2deae7",
+   "title": "How the EPA Let a Key Chemical-Detection Program Unravel",
+   "link": "https://insideclimatenews.org/news/27112026/how-the-epa-let-a-key-chemical-detection-program-unravel/",
+   "source": "Inside Climate News",
+   "region": "international",
+   "tags": [
+    "Climate & nature"
+   ],
+   "summary": "This story is from Floodlight, a nonprofit newsroom that investigates the powers stalling climate action. Sign up for Floodlight’s newsletter here. When an ammonia leak outside a hotel in Weatherford, Okla., injured 74 people last November, the federal…",
+   "published": "2026-11-27T09:55+00:00",
+   "first_seen": "2026-12-01T03:36+00:00"
+  },
+  {
+   "id": "7993600a7521",
+   "title": "Solar is coming for the No. 2 spot on China’s grid",
+   "link": "https://www.canarymedia.com/articles/solar/solar-no-2-china-grid",
+   "source": "Canary Media",
+   "region": "international",
+   "tags": [
+    "Energy & buildings"
+   ],
+   "summary": "See more from Canary Media’s “Chart of the Week” column . Solar energy is poised to become the No. 2 source of electricity in China, capping off a remarkable ascent over the last decade. Hydropower has historically been the runner-up on China’s grid — a…",
+   "published": "2026-11-27T08:30+00:00",
+   "first_seen": "2026-12-01T03:36+00:00"
+  },
+  {
+   "id": "b99bc5fc39fa",
+   "title": "Southern California Endures Historic Coastal Flooding and Devastating Waves Over Thanksgiving",
+   "link": "https://insideclimatenews.org/news/26112026/california-endures-historic-coastal-flooding-waves-thanksgiving/",
+   "source": "Inside Climate News",
+   "region": "international",
+   "tags": [
+    "Climate & nature"
+   ],
+   "summary": "SUNSET BEACH, Calif.—Lara Mitry was prepared to host her first Thanksgiving in the beachside home she recently purchased. Then the combo of historically-high king tides, and a surge in sea levels driven by a super El Niño pummeled California. “We didn’t know…",
+   "published": "2026-11-27T03:25+00:00",
+   "first_seen": "2026-12-01T03:36+00:00"
+  },
+  {
+   "id": "1152a5fc49ed",
+   "title": "Prevost unveils first battery-electric highway coach",
+   "link": "https://electricautonomy.ca/automakers/electric-buses/2026-11-26/prevost-first-electric-coach/",
+   "source": "Electric Autonomy Canada",
+   "region": "canada",
+   "tags": [
+    "Energy & buildings"
+   ],
+   "summary": "Quebec manufacturer targets medium-distance routes and has pilot projects and full production planned for next year",
+   "published": "2026-11-26T20:15+00:00",
+   "first_seen": "2026-12-01T03:36+00:00"
+  },
+  {
+   "id": "08dfe8427ac5",
+   "title": "Should AI shape the future of protest?",
+   "link": "https://corporateknights.com/issues/2026-11-future-issue/should-ai-shape-the-future-of-protest/",
+   "source": "Corporate Knights",
+   "region": "canada",
+   "tags": [],
+   "summary": "Activist Micah Bornfree, creator of the Outcry app, wants protest movements to harness the power of artificial intelligence",
+   "published": "2026-11-26T16:01+00:00",
+   "first_seen": "2026-12-01T03:36+00:00"
+  },
+  {
+   "id": "32ccaf96d27c",
+   "title": "SWTCH project modernizes older MURBs with more than 400 new EV chargers",
+   "link": "https://electricautonomy.ca/charging/multi-unit-buildings/2026-11-26/swtch-modernizes-murbs-400-new-chargers/",
+   "source": "Electric Autonomy Canada",
+   "region": "canada",
+   "tags": [
+    "Energy & buildings",
+    "Policy"
+   ],
+   "summary": "Government incentives paid up to 80 per cent for 21 buildings, where load management software eliminated the need for electrical upgrades",
+   "published": "2026-11-26T14:48+00:00",
+   "first_seen": "2026-12-01T03:36+00:00"
+  },
+  {
+   "id": "8d83ef7b4bb6",
+   "title": "A giant battery storage project moves in next door. What do you do?",
+   "link": "https://thenarwhal.ca/ottawa-battery-storage-project/?utm_source=rss",
+   "source": "The Narwhal",
+   "region": "canada",
+   "tags": [
+    "Energy & buildings"
+   ],
+   "summary": "With growing electricity demand comes the need to find clean energy sources. Battery storage projects, like one being built in Ottawa, offer emissions-free power. But some residents and conservation groups worry about environmental risks",
+   "published": "2026-11-26T13:00+00:00",
+   "first_seen": "2026-12-01T03:36+00:00"
+  },
+  {
+   "id": "adeed853ba4d",
+   "title": "Concrete Flood Walls and an Elevated East River Park Now Protect a Swath of Lower Manhattan",
+   "link": "https://insideclimatenews.org/news/26112026/manhattan-east-river-park-flood-resiliency/",
+   "source": "Inside Climate News",
+   "region": "international",
+   "tags": [
+    "Climate & nature"
+   ],
+   "summary": "The most critical parts of the East Side Coastal Resiliency Project’s flood protection system may be the ones New Yorkers will never see. In the new John V. Lindsay East River Park in lower Manhattan, engineers have been working on an ambitious challenge…",
+   "published": "2026-11-26T10:00+00:00",
+   "first_seen": "2026-12-01T03:36+00:00"
+  },
+  {
+   "id": "fb00aee2d7d3",
+   "title": "EV Truck Producer Harbinger Secures $100 Million Debt Package to Grow Electrification Platform",
+   "link": "https://www.esgtoday.com/ev-truck-producer-harbinger-secures-100-million-debt-to-grow-electrification-platform/?utm_source=rss&utm_medium=rss&utm_campaign=ev-truck-producer-harbinger-secures-100-million-debt-to-grow-electrification-platform",
+   "source": "ESG Today",
+   "region": "international",
+   "tags": [
+    "Energy & buildings"
+   ],
+   "summary": "Electric vehicle producer Harbinger announced that it has secured more than $100 million in debt",
+   "published": "2026-11-26T06:25+00:00",
+   "first_seen": "2026-12-01T03:36+00:00"
+  },
+  {
+   "id": "cd730284eb6a",
+   "title": "After Detonating Five Tons of Lead Explosives in Iowa, Army Says Health Risks Are ‘Close to Zero’",
+   "link": "https://insideclimatenews.org/news/25112026/iowa-lead-explosives-health-risks-close-to-zero/",
+   "source": "Inside Climate News",
+   "region": "international",
+   "tags": [],
+   "summary": "The U.S. Army detonated five tons of degraded lead azide explosives in southeast Iowa this morning, following delays and legal challenges over concerns about toxic dust generated by the blast. Shortly after 9 a.m. local time, a series of explosions ignited…",
+   "published": "2026-11-25T21:24+00:00",
+   "first_seen": "2026-12-01T03:36+00:00"
+  },
+  {
+   "id": "cb71e29cf62a",
+   "title": "Did Alberta just … nationalize natural gas? Here’s what the new legislation means",
+   "link": "https://thenarwhal.ca/alberta-natural-gas-infrastructure-bill-45-explained/?utm_source=rss",
+   "source": "The Narwhal",
+   "region": "canada",
+   "tags": [
+    "Energy & buildings",
+    "Policy"
+   ],
+   "summary": "Alberta could give itself broad powers over gas companies, as it looks to double oil production. What does that mean for Albertans? Could energy giants like TC Energy sue the province? Here’s what you need to know about Bill 45",
+   "published": "2026-11-25T20:35+00:00",
+   "first_seen": "2026-12-01T03:36+00:00"
+  },
+  {
+   "id": "55c2a027b013",
+   "title": "Fixing outdated fast-charging sites — a fireside discussion",
+   "link": "https://electricautonomy.ca/events/2026-11-25/fixing-ev-fast-charging-sites/",
+   "source": "Electric Autonomy Canada",
+   "region": "canada",
+   "tags": [
+    "Energy & buildings"
+   ],
+   "summary": "Join us on December 10 to gain insights on how to make aging EV fast-charging infrastructure new again.",
+   "published": "2026-11-25T16:17+00:00",
+   "first_seen": "2026-12-01T03:36+00:00"
+  },
+  {
+   "id": "c6f6a2998227",
+   "title": "Media reaction: Who is to blame for COP31 ‘failure’?",
+   "link": "https://www.carbonbrief.org/media-reaction-who-is-to-blame-for-cop31-failure",
+   "source": "Carbon Brief",
+   "region": "international",
+   "tags": [
+    "Policy"
+   ],
+   "summary": "COP31 came to a dramatic close last weekend when a coalition of nations rejected the proposed “Antalya pact”, citing its…",
+   "published": "2026-11-25T16:09+00:00",
+   "first_seen": "2026-12-01T03:36+00:00"
+  },
+  {
+   "id": "b5014b47053b",
+   "title": "These Maine heat-pump owners will get discounted power this winter",
+   "link": "https://www.canarymedia.com/articles/heat-pumps/maine-heat-pump-winter-discount",
+   "source": "Canary Media",
+   "region": "international",
+   "tags": [
+    "Energy & buildings",
+    "Policy"
+   ],
+   "summary": "A discount electricity rate for heat pump owners in Maine seemed dead earlier this year. Now, it's been revived as regulators look for ways to encourage households to ditch increasingly pricey heating oil and make winter warming more affordable for those…",
+   "published": "2026-11-25T08:30+00:00",
+   "first_seen": "2026-12-01T03:36+00:00"
+  },
+  {
+   "id": "66ad5c50f85a",
+   "title": "Uber drivers are flocking to EVs amid high gas prices",
+   "link": "https://www.canarymedia.com/articles/electric-vehicles/uber-drivers-flocking-to-evs",
+   "source": "Canary Media",
+   "region": "international",
+   "tags": [
+    "Energy & buildings"
+   ],
+   "summary": "U.S. electric vehicle sales fell off a cliff last year after Republicans deleted the federal EV tax credit. But sky-high gasoline prices are causing EV adoption to soar among one of the populations most exposed to fuel costs: Uber drivers. The ride-hailing…",
+   "published": "2026-11-25T08:30+00:00",
+   "first_seen": "2026-12-01T03:36+00:00"
+  },
+  {
+   "id": "45353970bc46",
+   "title": "The world’s 25 most sustainable private companies for 2026",
+   "link": "https://corporateknights.com/rankings/other-rankings-reports/2026-private-25/the-worlds-25-most-sustainable-private-companies-for-2026/",
+   "source": "Corporate Knights",
+   "region": "canada",
+   "tags": [
+    "Business & ESG"
+   ],
+   "summary": "From families to co-operatives, long-term owners dominate this year’s ranking. Could their ownership models be the key to their success?",
+   "published": "2026-11-25T05:00+00:00",
+   "first_seen": "2026-12-01T03:36+00:00"
+  },
+  {
+   "id": "cad1bf8bb14a",
+   "title": "CB Live: Carbon Brief journalists discuss key COP31 outcomes",
+   "link": "https://www.carbonbrief.org/cb-live-carbon-brief-journalists-discuss-key-cop31-outcomes",
+   "source": "Carbon Brief",
+   "region": "international",
+   "tags": [
+    "Policy"
+   ],
+   "summary": "Following the close of COP31 in Antalya, Turkey, Carbon Brief’s journalists answered a range of questions in a CB Live…",
+   "published": "2026-11-24T17:06+00:00",
+   "first_seen": "2026-12-01T03:36+00:00"
+  },
+  {
+   "id": "2aad6de3cdc8",
+   "title": "COP31 shows that not only do we need to solve climate change, we need to solve it in time",
+   "link": "https://corporateknights.com/perspectives/guest-comment/cop31-shows-that-not-only-do-we-need-to-solve-climate-change-we-need-to-solve-it-in-time/",
+   "source": "Corporate Knights",
+   "region": "canada",
+   "tags": [
+    "Policy"
+   ],
+   "summary": "OPINION | Despite notable progress, the aggregate of contemplated global action still puts us on track for nearly 3°C of warming by the end of the century",
+   "published": "2026-11-24T16:54+00:00",
+   "first_seen": "2026-12-01T03:36+00:00"
+  },
+  {
+   "id": "7855a7b6de8f",
+   "title": "COP31: Key outcomes for food, forests, oceans and nature at the UN climate talks in Antalya",
+   "link": "https://www.carbonbrief.org/cop31-key-outcomes-for-food-forests-oceans-and-nature-at-the-un-climate-talks-in-antalya",
+   "source": "Carbon Brief",
+   "region": "international",
+   "tags": [
+    "Climate & nature",
+    "Policy"
+   ],
+   "summary": "The COP31 climate talks in Antalya, Turkey, failed to agree on a “pact” that – despite making no clear reference…",
+   "published": "2026-11-24T16:33+00:00",
+   "first_seen": "2026-12-01T03:36+00:00"
+  },
+  {
+   "id": "3182953ffb7a",
+   "title": "First Nations eye the federal government’s revival of a slogan tied to the flooding of their homelands",
+   "link": "https://thenarwhal.ca/canada-federal-budget-churchill-falls/?utm_source=rss",
+   "source": "The Narwhal",
+   "region": "canada",
+   "tags": [
+    "Policy",
+    "Energy & buildings"
+   ],
+   "summary": "Hydro-Québec’s big 1960s dams destroyed Innu homelands and kept the Cree in court for years. Similar stories still echo across Canada — including in the electrification plan emphasized in the latest federal budget",
+   "published": "2026-11-24T15:00+00:00",
+   "first_seen": "2026-12-01T03:36+00:00"
+  },
+  {
+   "id": "4582271c972b",
+   "title": "Ottawa urges automakers to stick to North American EV charging protocols",
+   "link": "https://electricautonomy.ca/charging/charging-hardware/2026-11-24/ottawa-automakers-ev-charging-protocols/",
+   "source": "Electric Autonomy Canada",
+   "region": "canada",
+   "tags": [
+    "Energy & buildings"
+   ],
+   "summary": "'Voluntary guidance' points to NACS, CCS1 in an effort to avoid patchwork of technology as Chinese manufacturers are entering the market",
+   "published": "2026-11-24T13:38+00:00",
+   "first_seen": "2026-12-01T03:36+00:00"
+  },
+  {
+   "id": "10b12e4d412e",
+   "title": "‘First Nations are not red tape’: Indigenous leaders call on Ontario government to cancel Bill 140",
+   "link": "https://thenarwhal.ca/ontario-bill-140-indigenous-consultation/?utm_source=rss",
+   "source": "The Narwhal",
+   "region": "canada",
+   "tags": [
+    "Policy"
+   ],
+   "summary": "Dozens of First Nations excluded from a three-hour public hearing on development bill",
+   "published": "2026-11-24T13:00+00:00",
+   "first_seen": "2026-12-01T03:36+00:00"
+  },
+  {
+   "id": "628470626882",
+   "title": "North Carolina utility regulators punt on clean transition tariff — again",
+   "link": "https://www.canarymedia.com/articles/clean-energy/north-carolina-clean-transition-tariff-punt",
+   "source": "Canary Media",
+   "region": "international",
+   "tags": [
+    "Policy",
+    "Energy & buildings"
+   ],
+   "summary": "For big corporations in North Carolina with ambitious climate goals, the clean transition tariff is becoming something of a white whale. Tech firms and other large electricity consumers have long sought this special rate structure because, across most of the…",
+   "published": "2026-11-24T08:30+00:00",
+   "first_seen": "2026-12-01T03:36+00:00"
+  }
+ ]
 }
