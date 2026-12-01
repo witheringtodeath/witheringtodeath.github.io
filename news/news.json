@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T04:50+00:00",
+ "updated": "2026-12-01T12:53+00:00",
  "sources_ok": [
   "The Narwhal",
   "Corporate Knights",
@@ -15,6 +15,125 @@
   "UN News"
  ],
  "items": [
+  {
+   "id": "c0948d92ac07",
+   "title": "IFS Launches New Solution to Manage Sustainability Data for CSRD, ISSB Reporting",
+   "link": "https://www.esgtoday.com/ifs-launches-new-solution-to-track-sustainability-data-for-csrd-issb-reporting/?utm_source=rss&utm_medium=rss&utm_campaign=ifs-launches-new-solution-to-track-sustainability-data-for-csrd-issb-reporting",
+   "source": "ESG Today",
+   "region": "international",
+   "tags": [
+    "Business & ESG"
+   ],
+   "summary": "Industrial software provider IFS announced today the launch of IFS Horizon, a new corporate sustainability",
+   "image": "https://www.esgtoday.com/wp-content/uploads/2026/12/IFS.jpg",
+   "image_checked": false,
+   "published": "2026-12-01T12:18+00:00",
+   "first_seen": "2026-12-01T12:53+00:00"
+  },
+  {
+   "id": "b49ba6299ec6",
+   "title": "IKEA Invests in Mattress Recycling Platform RetourMat",
+   "link": "https://www.esgtoday.com/ikea-invests-in-mattress-recycling-platform-retourmat/?utm_source=rss&utm_medium=rss&utm_campaign=ikea-invests-in-mattress-recycling-platform-retourmat",
+   "source": "ESG Today",
+   "region": "international",
+   "tags": [
+    "Cities & transport"
+   ],
+   "summary": "Ingka Group, the largest IKEA retailer accounting for more than 85% of the chain’s retail",
+   "image": "https://www.esgtoday.com/wp-content/uploads/2026/12/IKEA.jpg",
+   "image_checked": false,
+   "published": "2026-12-01T11:03+00:00",
+   "first_seen": "2026-12-01T12:53+00:00"
+  },
+  {
+   "id": "ae398bb769c6",
+   "title": "EU Reaches Deal to More Than Double CBAM Carbon Tax Scope to €265 Billion in Imports",
+   "link": "https://www.esgtoday.com/eu-reaches-deal-to-expand-cbam-carbon-import-tax-to-more-than-400-downstream-products/?utm_source=rss&utm_medium=rss&utm_campaign=eu-reaches-deal-to-expand-cbam-carbon-import-tax-to-more-than-400-downstream-products",
+   "source": "ESG Today",
+   "region": "international",
+   "tags": [
+    "Policy"
+   ],
+   "summary": "Lawmakers in the European Parliament and EU Member States announced that they have reached a",
+   "image": "https://www.esgtoday.com/wp-content/uploads/2026/12/EU-flags4.jpg",
+   "image_checked": false,
+   "published": "2026-12-01T10:40+00:00",
+   "first_seen": "2026-12-01T12:53+00:00"
+  },
+  {
+   "id": "86b0eb2b9798",
+   "title": "A Dam Outside Birmingham Could Collapse, Experts Have Said. Hundreds of People Are at Risk.",
+   "link": "https://insideclimatenews.org/news/01122026/alabama-lake-purdy-dam-failure-risk/",
+   "source": "Inside Climate News",
+   "region": "international",
+   "tags": [
+    "Climate & nature"
+   ],
+   "summary": "The Dam Next Door: First in a series about structural stability and safety issues at the Lake Purdy Dam in Jefferson County, Alabama. This is how the experts said the dam could fail. It’s a sunny Saturday, and boats and kayaks dot the sparkling waters of Lake…",
+   "image": "https://insideclimatenews.org/wp-content/uploads/2026/11/DJI_20261118162902_0037_D_2-1024x683.jpg",
+   "image_checked": true,
+   "published": "2026-12-01T10:00+00:00",
+   "first_seen": "2026-12-01T12:53+00:00"
+  },
+  {
+   "id": "875f1a4aa935",
+   "title": "EPA Won’t Tell North Carolina What It Knows About a Chemical Polluting Drinking Water in the State",
+   "link": "https://insideclimatenews.org/news/01122026/epa-north-carolina-drinking-water-pollution-forever-chemicals/",
+   "source": "Inside Climate News",
+   "region": "international",
+   "tags": [
+    "Climate & nature"
+   ],
+   "summary": "GARLAND, N.C.—As the crow flies, Wendy Graczyk lives 23 miles east of a Chemours chemical plant, seemingly far enough to avoid the toxic PFAS compounds that have streamed from the site for decades. She wasn’t. Last year, after those “forever chemicals” were…",
+   "image": "https://insideclimatenews.org/wp-content/uploads/2026/11/wendy-PFMOAA-2-1024x682.jpg",
+   "image_checked": true,
+   "published": "2026-12-01T09:55+00:00",
+   "first_seen": "2026-12-01T12:53+00:00"
+  },
+  {
+   "id": "6ad119c56537",
+   "title": "A Lack of Data on Rusting Rivers Means We Don’t Know the Risk to Fish",
+   "link": "https://insideclimatenews.org/news/01122026/alaska-rivers-climate-threats/",
+   "source": "Inside Climate News",
+   "region": "international",
+   "tags": [],
+   "summary": "On her very first day of fieldwork for her doctorate, biogeochemist and graduate student Taylor Evinger was already in a helicopter, flying from her team’s base camp in Kotzebue, Alaska, to sampling sites throughout the nearby Brooks Range. Evinger remembers…",
+   "image": "https://insideclimatenews.org/wp-content/uploads/2026/11/tributaries-enter-Igning-1024x683.jpg",
+   "image_checked": true,
+   "published": "2026-12-01T09:50+00:00",
+   "first_seen": "2026-12-01T12:53+00:00"
+  },
+  {
+   "id": "78e354720fba",
+   "title": "Illinois launches $104M initiative to decarbonize river and lake ports",
+   "link": "https://www.canarymedia.com/articles/sea-transport/illinois-initiative-decarbonize-ports",
+   "source": "Canary Media",
+   "region": "international",
+   "tags": [
+    "Finance"
+   ],
+   "summary": "With a new federally funded initiative, Illinois aims to join the ranks of East and West Coast states that have overhauled their ports to slash emissions from vessels, trains, trucks, and heavy equipment. Illinois lacks sprawling intermodal seaports like…",
+   "image": "https://img.canarymedia.com/content/uploads/Illinois-River-at-Beardstown_vonLiski_Flickr.jpg?auto=compress%2Cformat&crop=focalpoint&fit=crop&fp-x=0.5&fp-y=0.5&h=630&q=82&w=1200&s=049b5970cb814472dad24f460f21e82f",
+   "image_checked": true,
+   "published": "2026-12-01T08:30+00:00",
+   "first_seen": "2026-12-01T12:53+00:00"
+  },
+  {
+   "id": "8a613b7e52eb",
+   "title": "Big-building decarbonization laws are producing results",
+   "link": "https://www.canarymedia.com/articles/carbon-free-buildings/big-building-decarbonization-laws-results",
+   "source": "Canary Media",
+   "region": "international",
+   "tags": [
+    "Energy & buildings",
+    "Policy"
+   ],
+   "summary": "In recent years, more than a dozen U.S. cities and states have set pioneering policies that force existing buildings to ratchet down their energy use or planet-warming pollution. Now, the first enforcement periods for a handful of these building performance…",
+   "image": "https://img.canarymedia.com/content/uploads/NYC-apartment-buildings_Daniel-Foster_Flickr.jpg?auto=compress%2Cformat&crop=focalpoint&fit=crop&fp-x=0.5&fp-y=0.5&h=630&q=82&w=1200&s=2cfb6d8bb5b19f5a70ca6e041b5e49fe",
+   "image_checked": true,
+   "published": "2026-12-01T08:30+00:00",
+   "first_seen": "2026-12-01T12:53+00:00"
+  },
   {
    "id": "84d4b807f108",
    "title": "Global Temperatures Surpass 2 Degrees Above Pre-Industrial Levels for First Consecutive Week on Record",
@@ -734,22 +853,6 @@
    "image": "https://thenarwhal.ca/wp-content/uploads/2026/11/06-02-28-TN-Bill5-Rally-SN-31-1400x933.jpg",
    "image_checked": false,
    "published": "2026-11-24T13:00+00:00",
-   "first_seen": "2026-12-01T03:36+00:00"
-  },
-  {
-   "id": "628470626882",
-   "title": "North Carolina utility regulators punt on clean transition tariff — again",
-   "link": "https://www.canarymedia.com/articles/clean-energy/north-carolina-clean-transition-tariff-punt",
-   "source": "Canary Media",
-   "region": "international",
-   "tags": [
-    "Policy",
-    "Energy & buildings"
-   ],
-   "summary": "For big corporations in North Carolina with ambitious climate goals, the clean transition tariff is becoming something of a white whale. Tech firms and other large electricity consumers have long sought this special rate structure because, across most of the…",
-   "image": "https://img.canarymedia.com/content/uploads/Duke-solar-panels-Stanton-Flickr.jpg?auto=compress%2Cformat&crop=focalpoint&fit=crop&fp-x=0.5&fp-y=0.5&h=630&q=82&w=1200&s=77dbd7b7cd70e029d2c914aab8d4b70c",
-   "image_checked": true,
-   "published": "2026-11-24T08:30+00:00",
    "first_seen": "2026-12-01T03:36+00:00"
   }
  ]
