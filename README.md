@@ -4,6 +4,7 @@ Projects by witheringtodeath_.
 
 - **Song CSI**: a Mac app that finds the beat, the key and every chord in a song, writes out tabs for guitar, bass, piano and drums, and splits it into every instrument so you can play along. See `song-csi/`.
 - **MScSM Co-op Radar**: a board of paid sustainability internships and co-ops in the GTA and remote in Canada, for the May–August 2027 work term. See `coop-radar/`.
+- **Sustainability Brief**: daily sustainability news, Canada and International, updated every morning by a GitHub Action (`.github/workflows/daily-news.yml` runs `scripts/build_news.py`, which reads the feeds in `news/sources.json`). See `news/`.
 - **UTM Building Savings Tracker**: do the energy savings from re-tuning UTM's 12 buildings persist? The NetLogo model, ported to run in the browser, with the Excel tracker and data files to download. See `savings-tracker/`. Model and guide by Nicolas Vargas Gonzalez (Lawson Climate Institute, Campus as a Living Lab); web version coded with Claude (Anthropic).
 
 Song CSI is an independent project and isn't affiliated with CBS or the CSI television series.
@@ -45,3 +46,11 @@ xattr -dr com.apple.quarantine "/Applications/Song CSI.app"
 ## Credits
 
 Song CSI runs these open-source projects on the user's Mac: Demucs (Meta AI Research, MIT), Beat This! (JKU Linz, MIT), BTC chord recognition (Park et al., MIT), Basic Pitch (Spotify, Apache 2.0) and Electron (MIT). Typefaces: Instrument Serif and Geist Mono (SIL Open Font License).
+
+## Sustainability Brief: how the daily update works
+
+- Every morning at 9:30 UTC (before 6 a.m. in Toronto), GitHub runs `.github/workflows/daily-news.yml`. It reads the feeds in `news/sources.json`, writes `news/news.json` and publishes the site. It costs nothing and needs no keys.
+- Settings → Pages → Source must be **GitHub Actions** for this to publish.
+- To run it right away: **Actions → Daily news → Run workflow**.
+- To add or remove a feed, edit `news/sources.json` (any RSS or Atom feed works).
+- GitHub pauses scheduled workflows in repositories with no activity for 60 days. The daily commit of `news/news.json` counts as activity; if GitHub ever emails that it paused the workflow, open **Actions → Daily news → Enable workflow**.

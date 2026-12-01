@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Sustainability Brief">
+  <rect width="120" height="120" rx="26" fill="#10131e"/>
+  <rect x="23" y="65" width="66" height="6" rx="3" fill="#eef0f8"/>
+  <rect x="23" y="77" width="73" height="6" rx="3" fill="#b9c0d4"/>
+  <rect x="23" y="89" width="52" height="6" rx="3" fill="#b9c0d4"/>
+  <g transform="translate(75 39) rotate(-35)">
+    <path d="M-18 0Q0-19 18 0Q0 19-18 0Z" fill="#3ddc97"/>
+    <path d="M-23 0H18" stroke="#10131e" stroke-width="2.2"/>
+    <path d="M-23 0h5" stroke="#3ddc97" stroke-width="2.6"/>
+  </g>
+</svg>

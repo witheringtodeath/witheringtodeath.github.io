@@ -1,0 +1,15 @@
+{
+ "about": "News feeds read every morning. region: canada or international. filter: true keeps only sustainability stories (for general news feeds). enabled: false switches a feed off. Add any RSS or Atom feed the same way.",
+ "sources": [
+  { "name": "The Narwhal", "url": "https://thenarwhal.ca/feed/", "region": "canada", "filter": false },
+  { "name": "Corporate Knights", "url": "https://www.corporateknights.com/feed/", "region": "canada", "filter": false },
+  { "name": "Electric Autonomy Canada", "url": "https://electricautonomy.ca/feed/", "region": "canada", "filter": false },
+  { "name": "The Energy Mix", "url": "https://www.theenergymix.com/feed/", "region": "canada", "filter": false },
+  { "name": "CBC News", "url": "https://www.cbc.ca/webfeed/rss/rss-canada", "region": "canada", "filter": true },
+  { "name": "ESG Today", "url": "https://www.esgtoday.com/feed/", "region": "international", "filter": false },
+  { "name": "Carbon Brief", "url": "https://www.carbonbrief.org/feed/", "region": "international", "filter": false },
+  { "name": "Inside Climate News", "url": "https://insideclimatenews.org/feed/", "region": "international", "filter": false },
+  { "name": "Canary Media", "url": "https://www.canarymedia.com/rss.rss", "region": "international", "filter": false },
+  { "name": "UN News", "url": "https://news.un.org/feed/subscribe/en/news/topic/climate-change/feed/rss.xml", "region": "international", "filter": false }
+ ]
+}
