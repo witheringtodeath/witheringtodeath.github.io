@@ -299,3 +299,8 @@ body.home .nav { background: rgba(10, 10, 12, .88); -webkit-backdrop-filter: blu
 .os-h { font: 400 30px/1 var(--hand); margin: 26px 0 14px; color: var(--ink); }
 .dl-meta a { color: var(--ink-2); }
 .btn.ghost-link { background: none; border-color: transparent; padding-left: 6px; padding-right: 6px; text-decoration: underline; text-underline-offset: 4px; }
+.card-actions .dl-pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; flex: 1 1 100%; max-width: 520px; container-type: inline-size; }
+.card-actions .dl-pair .btn { min-width: 0; padding-left: 14px; padding-right: 14px; }
+.card-actions .dl-pair + .ghost-link { padding-left: 0; }
+.dl-for { white-space: pre; }
+@container (max-width: 400px) { .dl-pair .dl-for { display: none; } }
