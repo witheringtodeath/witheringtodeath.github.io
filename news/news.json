@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T13:05+00:00",
+ "updated": "2026-12-01T21:36+00:00",
  "sources_ok": [
   "The Narwhal",
   "Corporate Knights",
@@ -15,6 +15,107 @@
   "UN News"
  ],
  "items": [
+  {
+   "id": "ffd15a017a0a",
+   "title": "27 pollutants found downstream of B.C. coal mines in major international investigation",
+   "link": "https://thenarwhal.ca/international-joint-commission-draft-report/?utm_source=rss",
+   "source": "The Narwhal",
+   "region": "canada",
+   "tags": [
+    "Climate & nature"
+   ],
+   "summary": "A highly anticipated report by the International Joint Commission draws on 10 million data points and nearly 1,000 water-quality datasets to paint a clearer picture of the Elk Valley and Kootenay watersheds' health",
+   "image": "https://thenarwhal.ca/wp-content/uploads/2024/02/Jesse-Winter-Kootenay-River-Teck-Elk-Valley-mines-selenium-55-1400x934.jpg",
+   "image_checked": false,
+   "published": "2026-12-01T18:20+00:00",
+   "first_seen": "2026-12-01T21:36+00:00"
+  },
+  {
+   "id": "56c158290608",
+   "title": "Canada is on a grim path toward 5°C of warming",
+   "link": "https://corporateknights.com/climate/canada-is-on-a-grim-path-toward-5c-of-warming/",
+   "source": "Corporate Knights",
+   "region": "canada",
+   "tags": [],
+   "summary": "A suite of recent reports shows planet-warming emissions staying higher for longer and climate impacts worsening",
+   "image": "https://corporateknights.com/wp-content/uploads/2026/12/CKweb_CanadaFuture_1000x700_Credit_Melanie-Lambrick.jpg",
+   "image_checked": true,
+   "published": "2026-12-01T17:05+00:00",
+   "first_seen": "2026-12-01T21:36+00:00"
+  },
+  {
+   "id": "41ad7448a2d8",
+   "title": "Eiffel Acquires U.S. Sustainable Infrastructure Investment Platform GDEV Management",
+   "link": "https://www.esgtoday.com/eiffel-acquires-gdev-to-expand-into-north-american-sustainable-infrastructure-market/?utm_source=rss&utm_medium=rss&utm_campaign=eiffel-acquires-gdev-to-expand-into-north-american-sustainable-infrastructure-market",
+   "source": "ESG Today",
+   "region": "international",
+   "tags": [
+    "Finance"
+   ],
+   "summary": "Paris-based sustainability and impact-focused asset manager Eiffel Investment Group announced Tuesday the acquisition of GDEV",
+   "image": "https://www.esgtoday.com/wp-content/uploads/2026/12/Eiffel-NA.jpg",
+   "image_checked": false,
+   "published": "2026-12-01T16:04+00:00",
+   "first_seen": "2026-12-01T21:36+00:00"
+  },
+  {
+   "id": "a80b45d95fb0",
+   "title": "Meet the First Nation Chief pushing for a massive LNG project in Quebec",
+   "link": "https://thenarwhal.ca/baie-comeau-atikamekw-grand-chief-interview/?utm_source=rss",
+   "source": "The Narwhal",
+   "region": "canada",
+   "tags": [
+    "Energy & buildings"
+   ],
+   "summary": "Grand Chief Constant Awashish says the US$23-billion gas export project is a rare chance to secure a future for Atikamekw youth. For Innu leaders, it raises the same questions as GNL Québec",
+   "image": "https://thenarwhal.ca/wp-content/uploads/2026/12/LNGKitimatUpdate-1-WEB-1400x933.jpg",
+   "image_checked": false,
+   "published": "2026-12-01T15:54+00:00",
+   "first_seen": "2026-12-01T21:36+00:00"
+  },
+  {
+   "id": "02be63ccc78d",
+   "title": "Mars Signs 15-Year California Renewables Deal to Expand Clean Energy Across the Value Chain",
+   "link": "https://www.esgtoday.com/mars-signs-15-year-u-s-renewables-deal-to-expand-clean-energy-across-the-value-chain/?utm_source=rss&utm_medium=rss&utm_campaign=mars-signs-15-year-u-s-renewables-deal-to-expand-clean-energy-across-the-value-chain",
+   "source": "ESG Today",
+   "region": "international",
+   "tags": [
+    "Energy & buildings"
+   ],
+   "summary": "Snacking, food, and pet care products provider Mars announced today that it has signed a",
+   "image": "https://www.esgtoday.com/wp-content/uploads/2026/12/Mars2.jpg",
+   "image_checked": false,
+   "published": "2026-12-01T14:58+00:00",
+   "first_seen": "2026-12-01T21:36+00:00"
+  },
+  {
+   "id": "3415a4ab2c81",
+   "title": "$10.5 Trillion Asset Owner Alliance Retains Net Zero Portfolio Commitment",
+   "link": "https://www.esgtoday.com/10-5-trillion-asset-owner-alliance-retains-net-zero-portfolio-commitment/?utm_source=rss&utm_medium=rss&utm_campaign=10-5-trillion-asset-owner-alliance-retains-net-zero-portfolio-commitment",
+   "source": "ESG Today",
+   "region": "international",
+   "tags": [],
+   "summary": "The Net-Zero Asset Owner Alliance announced the adoption by its signatories of a series of",
+   "image": "https://www.esgtoday.com/wp-content/uploads/2026/12/Skyscrapers-nyc.jpg",
+   "image_checked": false,
+   "published": "2026-12-01T14:10+00:00",
+   "first_seen": "2026-12-01T21:36+00:00"
+  },
+  {
+   "id": "694e00cd86d7",
+   "title": "Climate change has made powerful El Niño ‘6.5 times more likely’",
+   "link": "https://www.carbonbrief.org/climate-change-has-made-powerful-el-nino-6-5-times-more-likely",
+   "source": "Carbon Brief",
+   "region": "international",
+   "tags": [
+    "Climate & nature"
+   ],
+   "summary": "The “super El Niño” currently underway in the Pacific Ocean has been made stronger and more likely by human-caused climate…",
+   "image": "https://www.carbonbrief.org/wp-content/uploads/2026/10/cb-plus-banner-scaled.png",
+   "image_checked": false,
+   "published": "2026-12-01T13:12+00:00",
+   "first_seen": "2026-12-01T21:36+00:00"
+  },
   {
    "id": "c0948d92ac07",
    "title": "IFS Launches New Solution to Manage Sustainability Data for CSRD, ISSB Reporting",
@@ -761,83 +862,6 @@
    "image": "https://corporateknights.com/wp-content/uploads/2026/11/CK_Public25_1000x700-scaled.jpg",
    "image_checked": true,
    "published": "2026-11-25T05:00+00:00",
-   "first_seen": "2026-12-01T03:36+00:00"
-  },
-  {
-   "id": "cad1bf8bb14a",
-   "title": "CB Live: Carbon Brief journalists discuss key COP31 outcomes",
-   "link": "https://www.carbonbrief.org/cb-live-carbon-brief-journalists-discuss-key-cop31-outcomes",
-   "source": "Carbon Brief",
-   "region": "international",
-   "tags": [
-    "Policy"
-   ],
-   "summary": "Following the close of COP31 in Antalya, Turkey, Carbon Brief’s journalists answered a range of questions in a CB Live…",
-   "image": "https://www.carbonbrief.org/wp-content/uploads/2026/11/media-reax-china-768x512.jpg",
-   "image_checked": false,
-   "published": "2026-11-24T17:06+00:00",
-   "first_seen": "2026-12-01T03:36+00:00"
-  },
-  {
-   "id": "2aad6de3cdc8",
-   "title": "COP31 shows that not only do we need to solve climate change, we need to solve it in time",
-   "link": "https://corporateknights.com/perspectives/guest-comment/cop31-shows-that-not-only-do-we-need-to-solve-climate-change-we-need-to-solve-it-in-time/",
-   "source": "Corporate Knights",
-   "region": "canada",
-   "tags": [
-    "Policy"
-   ],
-   "summary": "OPINION | Despite notable progress, the aggregate of contemplated global action still puts us on track for nearly 3°C of warming by the end of the century",
-   "image": "https://corporateknights.com/wp-content/uploads/2026/11/Cop31-Youth.png",
-   "image_checked": true,
-   "published": "2026-11-24T16:54+00:00",
-   "first_seen": "2026-12-01T03:36+00:00"
-  },
-  {
-   "id": "7855a7b6de8f",
-   "title": "COP31: Key outcomes for food, forests, oceans and nature at the UN climate talks in Antalya",
-   "link": "https://www.carbonbrief.org/cop31-key-outcomes-for-food-forests-oceans-and-nature-at-the-un-climate-talks-in-antalya",
-   "source": "Carbon Brief",
-   "region": "international",
-   "tags": [
-    "Climate & nature",
-    "Policy"
-   ],
-   "summary": "The COP31 climate talks in Antalya, Turkey, failed to agree on a “pact” that – despite making no clear reference…",
-   "image": "https://www.carbonbrief.org/wp-content/uploads/2026/11/UNFCCC-COP31-5816.jpg",
-   "image_checked": false,
-   "published": "2026-11-24T16:33+00:00",
-   "first_seen": "2026-12-01T03:36+00:00"
-  },
-  {
-   "id": "3182953ffb7a",
-   "title": "First Nations eye the federal government’s revival of a slogan tied to the flooding of their homelands",
-   "link": "https://thenarwhal.ca/canada-federal-budget-churchill-falls/?utm_source=rss",
-   "source": "The Narwhal",
-   "region": "canada",
-   "tags": [
-    "Policy",
-    "Energy & buildings"
-   ],
-   "summary": "Hydro-Québec’s big 1960s dams destroyed Innu homelands and kept the Cree in court for years. Similar stories still echo across Canada — including in the electrification plan emphasized in the latest federal budget",
-   "image": "https://thenarwhal.ca/wp-content/uploads/2026/11/CP-Fed-Budget-Electricity2-2026-WEB-1400x876.jpg",
-   "image_checked": false,
-   "published": "2026-11-24T15:00+00:00",
-   "first_seen": "2026-12-01T03:36+00:00"
-  },
-  {
-   "id": "4582271c972b",
-   "title": "Ottawa urges automakers to stick to North American EV charging protocols",
-   "link": "https://electricautonomy.ca/charging/charging-hardware/2026-11-24/ottawa-automakers-ev-charging-protocols/",
-   "source": "Electric Autonomy Canada",
-   "region": "canada",
-   "tags": [
-    "Energy & buildings"
-   ],
-   "summary": "'Voluntary guidance' points to NACS, CCS1 in an effort to avoid patchwork of technology as Chinese manufacturers are entering the market",
-   "image": "https://cms.electricautonomy.ca/wp-content/uploads/2026/11/NACS-port.jpeg",
-   "image_checked": true,
-   "published": "2026-11-24T13:38+00:00",
    "first_seen": "2026-12-01T03:36+00:00"
   }
  ]
