@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T02:05+00:00",
+ "updated": "2026-12-02T04:47+00:00",
  "sources_ok": [
   "The Narwhal",
   "Corporate Knights",
@@ -7,12 +7,12 @@
   "ESG Today",
   "Carbon Brief",
   "Inside Climate News",
-  "Canary Media"
+  "Canary Media",
+  "UN News"
  ],
  "sources_failed": [
   "The Energy Mix",
-  "CBC News",
-  "UN News"
+  "CBC News"
  ],
  "items": [
   {
