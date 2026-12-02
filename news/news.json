@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T21:44+00:00",
+ "updated": "2026-12-02T02:05+00:00",
  "sources_ok": [
   "The Narwhal",
   "Corporate Knights",
@@ -15,6 +15,38 @@
   "UN News"
  ],
  "items": [
+  {
+   "id": "9714ecb2cb70",
+   "title": "Permitting Bill Clears Congress Amid Deep Divisions",
+   "link": "https://insideclimatenews.org/news/01122026/bipartisan-permitting-bill-moves-through-congress/",
+   "source": "Inside Climate News",
+   "region": "international",
+   "tags": [
+    "Policy",
+    "Energy & buildings"
+   ],
+   "summary": "Congress cleared the way Tuesday for a monumental build-out of energy infrastructure, with the U.S. House passing bipartisan legislation that makes it easier for projects to obtain federal permits. President Donald Trump is expected to sign the bill into law.…",
+   "image": "https://insideclimatenews.org/wp-content/uploads/2026/12/GettyImages-2307079926.jpg",
+   "image_checked": true,
+   "published": "2026-12-01T23:43+00:00",
+   "first_seen": "2026-12-02T02:05+00:00"
+  },
+  {
+   "id": "a5416959ab6e",
+   "title": "Major energy permitting reform bill clears Congress",
+   "link": "https://www.canarymedia.com/articles/policy-regulation/major-energy-permitting-reform-bill-clears-congress",
+   "source": "Canary Media",
+   "region": "international",
+   "tags": [
+    "Policy",
+    "Energy & buildings"
+   ],
+   "summary": "After years of failed attempts, a major energy permitting bill has finally cleared both chambers of Congress. President Donald Trump has praised the controversial legislation and is expected to sign it into law, just weeks before Democrats take control of…",
+   "image": "https://img.canarymedia.com/content/uploads/GettyImages-2307239934.jpg?auto=compress%2Cformat&crop=focalpoint&fit=crop&fp-x=0.5&fp-y=0.5&h=630&q=82&w=1200&s=73037c9bfc1b4e0276bf7aa20ab110ef",
+   "image_checked": true,
+   "published": "2026-12-01T23:20+00:00",
+   "first_seen": "2026-12-02T02:05+00:00"
+  },
   {
    "id": "ffd15a017a0a",
    "title": "27 pollutants found downstream of B.C. coal mines in major international investigation",
