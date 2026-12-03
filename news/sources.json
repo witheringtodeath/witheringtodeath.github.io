@@ -1,15 +1,23 @@
 {
- "about": "News feeds read every morning. region: canada or international. filter: true keeps only sustainability stories (for general news feeds). enabled: false switches a feed off. Add any RSS or Atom feed the same way.",
+ "about": "News feeds read every morning. region: canada or international. filter: true keeps only sustainability stories (for general news feeds). enabled: false switches a feed off. Add any RSS or Atom feed the same way. If a feed stops working, news/news.json says why under sources_errors.",
  "sources": [
-  { "name": "The Narwhal", "url": "https://thenarwhal.ca/feed/", "region": "canada", "filter": false },
-  { "name": "Corporate Knights", "url": "https://www.corporateknights.com/feed/", "region": "canada", "filter": false },
-  { "name": "Electric Autonomy Canada", "url": "https://electricautonomy.ca/feed/", "region": "canada", "filter": false },
-  { "name": "The Energy Mix", "url": "https://www.theenergymix.com/feed/", "region": "canada", "filter": false },
-  { "name": "CBC News", "url": "https://www.cbc.ca/webfeed/rss/rss-canada", "region": "canada", "filter": true },
-  { "name": "ESG Today", "url": "https://www.esgtoday.com/feed/", "region": "international", "filter": false },
-  { "name": "Carbon Brief", "url": "https://www.carbonbrief.org/feed/", "region": "international", "filter": false },
-  { "name": "Inside Climate News", "url": "https://insideclimatenews.org/feed/", "region": "international", "filter": false },
-  { "name": "Canary Media", "url": "https://www.canarymedia.com/rss.rss", "region": "international", "filter": false },
-  { "name": "UN News", "url": "https://news.un.org/feed/subscribe/en/news/topic/climate-change/feed/rss.xml", "region": "international", "filter": false }
+  {"name": "The Narwhal", "url": "https://thenarwhal.ca/feed/", "region": "canada", "filter": false},
+  {"name": "Corporate Knights", "url": "https://www.corporateknights.com/feed/", "region": "canada", "filter": false},
+  {"name": "Electric Autonomy Canada", "url": "https://electricautonomy.ca/feed/", "region": "canada", "filter": false},
+  {"name": "The Energy Mix", "url": "https://www.theenergymix.com/feed/", "region": "canada", "filter": false},
+  {"name": "CBC News", "url": "https://www.cbc.ca/webfeed/rss/rss-canada", "region": "canada", "filter": true},
+  {"name": "Canada's National Observer", "url": "https://www.nationalobserver.com/front/rss", "region": "canada", "filter": true},
+  {"name": "Canadian Climate Institute", "url": "https://climateinstitute.ca/feed/", "region": "canada", "filter": false},
+  {"name": "Clean Energy Canada", "url": "https://cleanenergycanada.org/feed/", "region": "canada", "filter": false},
+  {"name": "Global News", "url": "https://globalnews.ca/environment/feed/", "region": "canada", "filter": true},
+  {"name": "Environment and Climate Change Canada", "url": "https://api.io.canada.ca/io-server/gc/news/en/v2?dept=departmentoftheenvironment&sort=publishedDate&orderBy=desc&publishedDate%3E=2021-07-23&pick=30&format=atom&atomtitle=Environment%20and%20Climate%20Change%20Canada", "region": "canada", "filter": false},
+  {"name": "ESG Today", "url": "https://www.esgtoday.com/feed/", "region": "international", "filter": false},
+  {"name": "Carbon Brief", "url": "https://www.carbonbrief.org/feed/", "region": "international", "filter": false},
+  {"name": "Inside Climate News", "url": "https://insideclimatenews.org/feed/", "region": "international", "filter": false},
+  {"name": "Canary Media", "url": "https://www.canarymedia.com/rss.rss", "region": "international", "filter": false},
+  {"name": "UN News", "url": "https://news.un.org/feed/subscribe/en/news/topic/climate-change/feed/rss.xml", "region": "international", "filter": false},
+  {"name": "ESG Dive", "url": "https://www.esgdive.com/feeds/news/", "region": "international", "filter": false},
+  {"name": "Carbon Herald", "url": "https://carbonherald.com/feed/", "region": "international", "filter": false},
+  {"name": "Supply Chain Dive", "url": "https://www.supplychaindive.com/feeds/news/", "region": "international", "filter": true}
  ]
 }
