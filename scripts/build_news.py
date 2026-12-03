@@ -17,11 +17,19 @@ import email.utils
 import hashlib
 import html
 import json
+import math
 import os
 import re
 import sys
 import urllib.request
 import xml.etree.ElementTree as ET
+from collections import Counter
+
+try:
+    from zoneinfo import ZoneInfo
+    TORONTO = ZoneInfo('America/Toronto')
+except Exception:  # no time zone data: Toronto standard time is close enough
+    TORONTO = dt.timezone(dt.timedelta(hours=-5))
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SOURCES = os.path.join(ROOT, 'news', 'sources.json')
@@ -45,17 +53,25 @@ CANADA = re.compile(r"\b(Canada|Canadian|Canadians|Ottawa|Ontario|Toronto|Missis
 
 # Topic tags, in the order they're shown. A story gets up to two.
 TOPICS = [
+    ('Reporting & standards', r"\bISSB\b|\bCSSB\b|\bCSRD\b|\bESRS\b|\bSASB\b|\bGRI\b|\bTCFD\b|\bTNFD\b|IFRS S[12]|disclos|"
+                              r"sustainability report|climate report|reporting (rule|standard|requirement)|assurance|greenwash|taxonomy|"
+                              r"\bESG (rating|data|report)|omnibus|net[- ]zero (target|pledge|commitment|plan|portfolio)|science[- ]based target|\bSBTi\b"),
+    ('Carbon markets', r"carbon (market|credit|offset|price|pricing|tax|levy|removal|border)|cap[- ]and[- ]trade|emissions? trading|\bETS\b|"
+                       r"\bCBAM\b|\bOBPS\b|output[- ]based pricing|voluntary carbon|\bVerra\b|Article 6|direct air capture|carbon capture|\bCCS\b"),
+    ('Buildings & energy', r"energy|electric(?!.vehicle)|\bgrid\b|solar|\bwind\b|renewabl|batter|heat pump|building|retrofit|efficien|nuclear|"
+                           r"hydro|utilit|natural gas|\bLNG\b|\boil\b|hydrogen|power plant|\bIESO\b"),
+    ('Supply chain & procurement', r"procure|supply chain|supplier|sourcing|scope 3|purchas|value chain|circular|recycl|packaging|"
+                                   r"deforestation|\bEUDR\b|due diligence|\bCSDDD\b|forced labou?r|critical mineral"),
     ('Policy', r"\bpolic(y|ies)\b|regulat|legislat|\bbill\b|\blaw\b|government|minister|parliament|congress|\bCOP ?\d|treaty|"
-               r"agreement|mandate|carbon (tax|price|pricing)|\btariff|election|court|lawsuit"),
-    ('Business & ESG', r"\bESG\b|disclos|reporting|ISSB|CSRD|\bSEC\b|investor|shareholder|greenwash|corporat|compan(y|ies)|"
-                       r"supply chain|scope 3|net[- ]zero (target|pledge|commitment)|\bCEO\b|brand"),
-    ('Energy & buildings', r"energy|electric|\bgrid\b|solar|wind|renewabl|batter|heat pump|building|retrofit|efficien|nuclear|"
-                           r"hydro|\bEVs?\b|charging|utilit|natural gas|\boil\b|\bLNG\b|hydrogen"),
-    ('Finance', r"financ|\bbank|\bbond|investment|\bfund|insur|capital|carbon (market|credit|offset)|pension|\bloan"),
-    ('Climate & nature', r"biodivers|wildfire|flood|drought|heat ?wave|temperature|ocean|forest|species|wildlife|nature|"
-                         r"adaptation|glacier|\bice\b|storm|hurricane|extreme weather|ecosystem|water"),
-    ('Cities & transport', r"\bcit(y|ies)\b|urban|transit|transport|cycling|\bbike|housing|municipal|mayor|commut"),
+               r"agreement|mandate|\btariff|election|court|lawsuit|\bEPA\b|federal|provincial"),
+    ('Finance', r"financ|\bbank|\bbond|investment|\binvestors?\b|\bfund|insur|capital|pension|\bloan|asset (owner|manager)|shareholder"),
+    ('Climate & nature', r"biodivers|wildfire|flood|drought|heat ?wave|temperature|warming|ocean|forest|species|wildlife|nature|"
+                         r"adaptation|glacier|\bice\b|storm|hurricane|extreme weather|ecosystem|water|pollut|El Ni[nñ]o"),
+    ('Transport & cities', r"\bcit(y|ies)\b|urban|transit|transport|\bcycling|\bbike|housing|municipal|mayor|commut|\bEVs?\b|"
+                           r"electric vehicle|charging|aviation|airline|shipping|truck"),
 ]
+# The topics closest to the course work: they count extra when picking the 5 to know.
+PRIORITY = {'Reporting & standards', 'Carbon markets', 'Buildings & energy', 'Supply chain & procurement'}
 TOPICS = [(name, re.compile(rx, re.I)) for name, rx in TOPICS]
 
 NS = {
@@ -202,11 +218,149 @@ def norm_title(t):
     return re.sub(r'[^a-z0-9]+', ' ', t.lower()).strip()
 
 
+# ---------- the same story from several outlets ----------
+
+STOP = set("""a an the and or of to in on for with by at from as is are was were be been being it its this that these those
+new says say said after over into about up out more than will can could would should how why what who when where which while amid
+just not no but has have had we our you your they their he she his her them us also report reports here there now gets get make
+makes made one two first last year years day week could may might under amid among back down off still
+climate change study finds find canada canadian global world government people plan plans big top key""".split())  # too common to tell stories apart
+
+
+def words(title):
+    out = set()
+    for w in re.findall(r"[^\W_]+(?:'[^\W_]+)?", title.lower().replace('’', "'")):
+        w = re.sub(r"'s$", '', w)
+        if len(w) < 3 or w in STOP or w.isdigit():
+            continue
+        if len(w) > 4 and w.endswith('s') and not w.endswith('ss'):
+            w = w[:-1]
+        out.add(w)
+    return out
+
+
+def group_same_stories(items):
+    """Stories from different outlets about the same news become one, with the others listed under it."""
+    for it in items:
+        it.pop('also', None)
+        it.pop('dup_of', None)
+    n = len(items)
+    toks = [words(it['title']) for it in items]
+    df = Counter(w for t in toks for w in t)
+    idf = {w: math.log((n + 1) / (c + 0.5)) for w, c in df.items()}
+    when = [parse_date(it['published']) for it in items]
+    parent = list(range(n))
+
+    def root(x):
+        while parent[x] != x:
+            parent[x] = parent[parent[x]]
+            x = parent[x]
+        return x
+
+    for a in range(n):
+        for b in range(a + 1, n):
+            if items[a]['source'] == items[b]['source'] or abs((when[a] - when[b]).total_seconds()) > 72 * 3600:
+                continue
+            shared = toks[a] & toks[b]
+            if len(shared) < 2 or not any(df[w] <= 4 for w in shared):
+                continue
+            wa, wb, ws = (sum(idf[w] for w in t) for t in (toks[a], toks[b], shared))
+            if ws / max(math.sqrt(wa * wb), 1e-9) >= 0.42:
+                parent[root(b)] = root(a)
+
+    groups = {}
+    for i in range(n):
+        groups.setdefault(root(i), []).append(i)
+    for members in groups.values():
+        if len(members) < 2:
+            continue
+        # the one shown: has a picture, has a real excerpt, came out first
+        lead = max(members, key=lambda i: (bool(items[i].get('image')), len(items[i].get('summary', '')) > 80, -when[i].timestamp()))
+        others = sorted((i for i in members if i != lead), key=lambda i: when[i])
+        items[lead]['also'] = [{'source': items[i]['source'], 'link': items[i]['link']} for i in others]
+        if any(CANADA.search(items[i]['title'] + ' ' + items[i].get('summary', '')) for i in members):
+            items[lead]['region'] = 'canada'
+        for i in others:
+            items[i]['dup_of'] = items[lead]['id']
+
+
+# ---------- the 5 to know ----------
+
+def pick_five(items, now, history):
+    """Five stories for today: widely covered, close to the course topics, fresh, and a mix of Canada and International."""
+    today = now.astimezone(TORONTO).date().isoformat()
+    by_id = {i['id']: i for i in items}
+    lead_of = lambda i: by_id.get(by_id[i].get('dup_of'), by_id[i]) if i in by_id else None
+
+    # once today's five are picked they stay put, so everyone sees the same list all day
+    kept = [lead_of(i) for i in history.get(today, [])]
+    if len(kept) == 5 and all(kept) and len({k['id'] for k in kept}) == 5:
+        return today, [k['id'] for k in kept]
+
+    earlier = {i for d, ids in history.items() if d != today for i in ids}
+    leads = [i for i in items if not i.get('dup_of') and i['id'] not in earlier]
+    age = lambda i: max(0.0, (now - parse_date(i['published'])).total_seconds() / 3600)
+    for window in (36, 72, 24 * 7):
+        cand = [i for i in leads if age(i) <= window]
+        if len(cand) >= 10:
+            break
+
+    def score(i):
+        pri = sum(1 for t in i.get('tags', []) if t in PRIORITY)
+        return (2.5 * min(len(i.get('also', [])), 4) + (2 if pri else 0) + 0.75 * max(pri - 1, 0)
+                + 3 * max(0.0, 1 - age(i) / 36) + (0.5 if i.get('image') else 0)
+                + (0.3 if len(i.get('summary', '')) > 80 else 0) + (0.5 if i['region'] == 'canada' else 0)
+                - (0.5 if not i.get('tags') else 0))
+
+    ranked = sorted(cand, key=score, reverse=True)
+    picks, per_src, per_topic = [], Counter(), Counter()
+    for i in ranked:                       # at most two from one outlet or one topic
+        topic = (i.get('tags') or ['-'])[0]
+        if len(picks) < 5 and per_src[i['source']] < 2 and per_topic[topic] < 2:
+            picks.append(i)
+            per_src[i['source']] += 1
+            per_topic[topic] += 1
+    for i in ranked:                       # a slow week: fill up anyway
+        if len(picks) < 5 and i not in picks:
+            picks.append(i)
+    for want in ('canada', 'international'):   # at least two of each when there are
+        spare = [i for i in ranked if i['region'] == want and i not in picks]
+        while sum(p['region'] == want for p in picks) < 2 and spare:
+            others = [p for p in picks if p['region'] != want]
+            if len(others) <= 2:
+                break
+            picks[picks.index(min(others, key=score))] = spare.pop(0)
+    picks.sort(key=score, reverse=True)
+    return today, [p['id'] for p in picks]
+
+
+def finish(items, now, cutoff, old):
+    """Tidy the week's stories, group repeats, pick the 5 to know."""
+    fresh, seen = [], set()
+    for it in sorted(items.values(), key=lambda i: i['published'], reverse=True):
+        if parse_date(it['published']) < cutoff:
+            continue
+        key = norm_title(it['title'])
+        if key in seen:
+            continue
+        seen.add(key)
+        it['tags'] = tags_for(it['title'] + ' ' + it.get('summary', ''))
+        fresh.append(it)
+    fresh = fresh[:MAX_ITEMS]
+    group_same_stories(fresh)
+    history = {d: ids for d, ids in (old.get('top_history') or {}).items()}
+    today, ids = pick_five(fresh, now, history)
+    history[today] = ids
+    history = dict(sorted(history.items())[-4:])
+    return fresh, {'date': today, 'ids': ids}, history
+
+
 def main():
+    offline = '--offline' in sys.argv     # re-sort the saved stories without reading the feeds (for testing)
     now = dt.datetime.now(dt.timezone.utc)
     cutoff = now - dt.timedelta(days=KEEP_DAYS)
     with open(SOURCES, encoding='utf-8') as f:
-        sources = [s for s in json.load(f)['sources'] if s.get('enabled', True)]
+        sources = [] if offline else [s for s in json.load(f)['sources'] if s.get('enabled', True)]
 
     old = {'items': []}
     if os.path.exists(OUT):
@@ -217,12 +371,13 @@ def main():
             pass
     items = {i['id']: i for i in old.get('items', [])}
 
-    ok, failed = [], []
+    ok, failed, why = [], [], {}
     for src in sources:
         try:
             raw = entries(fetch(src['url']))
         except Exception as e:  # one bad feed never stops the others
             failed.append(src['name'])
+            why[src['name']] = str(e)[:160]
             print(f"  skipped {src['name']}: {e}", file=sys.stderr)
             continue
         ok.append(src['name'])
@@ -257,7 +412,7 @@ def main():
     # stories whose feed had no picture: use the one the article shares (a few per run)
     tries = 0
     for it in sorted(items.values(), key=lambda i: i['published'], reverse=True):
-        if it.get('image') or it.get('image_checked') or tries >= 40:
+        if offline or it.get('image') or it.get('image_checked') or tries >= 40:
             continue
         tries += 1
         try:
@@ -266,30 +421,28 @@ def main():
             it['image'] = ''
         it['image_checked'] = True
 
-    if not ok and old.get('items'):
+    if not ok and not offline and old.get('items'):
         print('No feed responded; keeping yesterday\'s page as it is.', file=sys.stderr)
         return
+    if offline:
+        ok, failed, why = old.get('sources_ok', []), old.get('sources_failed', []), old.get('sources_errors', {})
 
-    # drop old stories and duplicates of the same headline
-    fresh, seen = [], set()
-    for it in sorted(items.values(), key=lambda i: i['published'], reverse=True):
-        if parse_date(it['published']) < cutoff:
-            continue
-        key = norm_title(it['title'])
-        if key in seen:
-            continue
-        seen.add(key)
-        fresh.append(it)
-
+    fresh, top, history = finish(items, now, cutoff, old)
     data = {
-        'updated': now.isoformat(timespec='minutes'),
+        'updated': old.get('updated') if offline else now.isoformat(timespec='minutes'),
         'sources_ok': ok,
         'sources_failed': failed,
-        'items': fresh[:MAX_ITEMS],
+        'sources_errors': why,
+        'topics': [name for name, _ in TOPICS],
+        'top': top,
+        'top_history': history,
+        'items': fresh,
     }
     with open(OUT, 'w', encoding='utf-8') as f:
         json.dump(data, f, ensure_ascii=False, indent=1)
-    print(f"Wrote {len(data['items'])} stories from {len(ok)} sources ({len(failed)} unavailable).")
+    grouped = sum(1 for i in fresh if i.get('dup_of'))
+    print(f"Wrote {len(fresh)} stories ({grouped} grouped under another outlet's) from {len(ok)} sources ({len(failed)} unavailable).")
+    print('5 to know:', *[next(i['title'] for i in fresh if i['id'] == t) for t in top['ids']], sep='\n  ')
 
 
 if __name__ == '__main__':
