@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T06:00+00:00",
+ "updated": "2026-12-03T06:05+00:00",
  "sources_ok": [
   "The Narwhal",
   "Corporate Knights",
@@ -14,6 +14,39 @@
   "The Energy Mix",
   "CBC News"
  ],
+ "sources_errors": {
+  "The Energy Mix": "Remote end closed connection without response",
+  "CBC News": "The read operation timed out"
+ },
+ "topics": [
+  "Reporting & standards",
+  "Carbon markets",
+  "Buildings & energy",
+  "Supply chain & procurement",
+  "Policy",
+  "Finance",
+  "Climate & nature",
+  "Transport & cities"
+ ],
+ "top": {
+  "date": "2026-12-03",
+  "ids": [
+   "a5416959ab6e",
+   "289f7354a98c",
+   "442761532f82",
+   "8c4d68a4478e",
+   "b65bc0a95f5e"
+  ]
+ },
+ "top_history": {
+  "2026-12-03": [
+   "a5416959ab6e",
+   "289f7354a98c",
+   "442761532f82",
+   "8c4d68a4478e",
+   "b65bc0a95f5e"
+  ]
+ },
  "items": [
   {
    "id": "42c94d837ff9",
@@ -22,7 +55,7 @@
    "source": "Electric Autonomy Canada",
    "region": "canada",
    "tags": [
-    "Energy & buildings"
+    "Transport & cities"
    ],
    "summary": "Pétroles Cadeko's Sprint charging network will stretch from Abitibi-Témiscamingue region to the Gaspé Peninsula",
    "image": "https://cms.electricautonomy.ca/wp-content/uploads/2026/12/Kempower-Quebec-Recharge-Sprint-hero.jpg",
@@ -37,8 +70,8 @@
    "source": "Inside Climate News",
    "region": "international",
    "tags": [
-    "Policy",
-    "Energy & buildings"
+    "Buildings & energy",
+    "Policy"
    ],
    "summary": "Outside New York Gov. Kathy Hochul’s Manhattan office, a couple dozen protesters gathered Wednesday to call for passage of a state law they say would better protect residents from the environmental impacts of data centers as well as from rising utility rates.…",
    "image": "https://insideclimatenews.org/wp-content/uploads/2026/12/IMG_4182-1024x683.jpg",
@@ -66,7 +99,7 @@
    "source": "Canary Media",
    "region": "international",
    "tags": [
-    "Energy & buildings"
+    "Buildings & energy"
    ],
    "summary": "A trio of Republican commissioners voted unanimously to overturn a nearly three-year-old ban on utility-scale renewables in rural Bannock County, Idaho, marking a rare example of a community opening up to clean power after shunning it. The Tuesday vote came…",
    "image": "https://img.canarymedia.com/content/uploads/image_2026-12-02-215756_wcec.png?auto=compress%2Cformat&crop=focalpoint&fit=crop&fp-x=0.5&fp-y=0.5&h=630&q=80&w=1200&s=83f650136b07962318c3fcf06b49238b",
@@ -82,7 +115,7 @@
    "region": "international",
    "tags": [
     "Policy",
-    "Energy & buildings"
+    "Buildings & energy"
    ],
    "summary": "The massive energy permitting reform bill passed by Congress on Tuesday has driven a wedge between traditional allies in the environmental and clean energy fields. But both sides agree that a lack of high-voltage power lines is the chief barrier to unleashing…",
    "image": "https://img.canarymedia.com/content/uploads/BAAJA_four-senators-and-sign_AP26273622276202.jpg?auto=compress%2Cformat&crop=focalpoint&fit=crop&fp-x=0.5&fp-y=0.5&h=630&q=82&w=1200&s=169325b2a4ca61c32b1340efa58841c4",
@@ -97,7 +130,7 @@
    "source": "ESG Today",
    "region": "international",
    "tags": [
-    "Energy & buildings",
+    "Buildings & energy",
     "Finance"
    ],
    "summary": "Solar technology developer Active Surfaces announced that it has raised $8 million in funding, with",
@@ -126,8 +159,7 @@
    "source": "ESG Today",
    "region": "international",
    "tags": [
-    "Finance",
-    "Business & ESG"
+    "Finance"
    ],
    "summary": "The European Investment Bank (EIB) Group announced the launch of ClimateSET, a new tool aimed",
    "image": "https://www.esgtoday.com/wp-content/uploads/2026/12/EIB-Climateset.jpg",
@@ -142,7 +174,8 @@
    "source": "The Narwhal",
    "region": "canada",
    "tags": [
-    "Policy"
+    "Policy",
+    "Reporting & standards"
    ],
    "summary": "The Ford government’s Bill 155 introduces steeper fines for people occupying or blocking access to public land, which critics say could hinder people from exercising their rights",
    "image": "https://thenarwhal.ca/wp-content/uploads/2026/12/43-ON-RoF-Jackson-WEB-1400x933.jpg",
@@ -157,8 +190,8 @@
    "source": "ESG Today",
    "region": "international",
    "tags": [
-    "Policy",
-    "Energy & buildings"
+    "Buildings & energy",
+    "Policy"
    ],
    "summary": "TotalEnergies announced that it has signed an agreement to acquire the assets of Enerparc, Germany’s",
    "image": "https://www.esgtoday.com/wp-content/uploads/2026/11/TotalEnergies.jpg",
@@ -173,7 +206,7 @@
    "source": "ESG Today",
    "region": "international",
    "tags": [
-    "Business & ESG",
+    "Reporting & standards",
     "Finance"
    ],
    "summary": "The European Financial Reporting Advisory Group (EFRAG) is considering significant changes to its proposed sustainability",
@@ -202,7 +235,7 @@
    "source": "The Narwhal",
    "region": "canada",
    "tags": [
-    "Energy & buildings"
+    "Buildings & energy"
    ],
    "summary": "Sayisi Dene First Nation in northern Manitoba is poised to start generating electricity through its new microgrid — a partnership with Manitoba Hydro — this month",
    "image": "https://thenarwhal.ca/wp-content/uploads/2026/12/MB-Tadoule-Lake-Solar-Franklin-3-1400x933.jpg",
@@ -217,7 +250,7 @@
    "source": "Canary Media",
    "region": "canada",
    "tags": [
-    "Energy & buildings"
+    "Buildings & energy"
    ],
    "summary": "The holiday cards and cardboard packages now traveling to our mailboxes began their journeys at paper mills. These facilities burn lots of fossil fuels and woody waste to generate heat and electricity for draining, drying, and pressing pulp into sheets and…",
    "image": "https://img.canarymedia.com/content/uploads/Kruger_-Exterior-Mantel-system_2.jpg?auto=compress%2Cformat&crop=focalpoint&fit=crop&fp-x=0.5&fp-y=0.5&h=630&q=82&w=1200&s=ab059a0de14d3eb61f742ad671fec14f",
@@ -233,7 +266,7 @@
    "region": "international",
    "tags": [
     "Climate & nature",
-    "Business & ESG"
+    "Carbon markets"
    ],
    "summary": "Electrochemical technology and carbon removal company Captura announced that it has raised $20 million in",
    "image": "https://www.esgtoday.com/wp-content/uploads/2026/12/Captura.jpg",
@@ -276,7 +309,7 @@
    "source": "Canary Media",
    "region": "international",
    "tags": [
-    "Energy & buildings"
+    "Buildings & energy"
    ],
    "summary": "Sluggish interconnection queues may be the single biggest barrier to bringing clean energy onto the U.S. power grid. AI tools could help pick up the pace. In the past few months, a major grid operator and a large utility have shared promising results from…",
    "image": "https://img.canarymedia.com/content/uploads/West-Palm-Beach-power-lines_GettyImages-2153308849.jpg?auto=compress%2Cformat&crop=focalpoint&fit=crop&fp-x=0.5&fp-y=0.5&h=630&q=82&w=1200&s=45e24d9d1e74a877cea2378e6e52c09c",
@@ -291,7 +324,7 @@
    "source": "Canary Media",
    "region": "international",
    "tags": [
-    "Energy & buildings",
+    "Buildings & energy",
     "Policy"
    ],
    "summary": "The clock is ticking for Massachusetts lawmakers to finalize a sprawling energy affordability package meant to help offset the state’s steep utility bills. Both the House and the Senate passed separate versions of the bill earlier this year, but after months…",
@@ -308,13 +341,14 @@
    "region": "international",
    "tags": [
     "Policy",
-    "Energy & buildings"
+    "Buildings & energy"
    ],
    "summary": "Congress cleared the way Tuesday for a monumental build-out of energy infrastructure, with the U.S. House passing bipartisan legislation that makes it easier for projects to obtain federal permits. President Donald Trump is expected to sign the bill into law.…",
    "image": "https://insideclimatenews.org/wp-content/uploads/2026/12/GettyImages-2307079926.jpg",
    "image_checked": true,
    "published": "2026-12-01T23:43+00:00",
-   "first_seen": "2026-12-02T02:05+00:00"
+   "first_seen": "2026-12-02T02:05+00:00",
+   "dup_of": "a5416959ab6e"
   },
   {
    "id": "a5416959ab6e",
@@ -324,13 +358,19 @@
    "region": "international",
    "tags": [
     "Policy",
-    "Energy & buildings"
+    "Buildings & energy"
    ],
    "summary": "After years of failed attempts, a major energy permitting bill has finally cleared both chambers of Congress. President Donald Trump has praised the controversial legislation and is expected to sign it into law, just weeks before Democrats take control of…",
    "image": "https://img.canarymedia.com/content/uploads/GettyImages-2307239934.jpg?auto=compress%2Cformat&crop=focalpoint&fit=crop&fp-x=0.5&fp-y=0.5&h=630&q=82&w=1200&s=73037c9bfc1b4e0276bf7aa20ab110ef",
    "image_checked": true,
    "published": "2026-12-01T23:20+00:00",
-   "first_seen": "2026-12-02T02:05+00:00"
+   "first_seen": "2026-12-02T02:05+00:00",
+   "also": [
+    {
+     "source": "Inside Climate News",
+     "link": "https://insideclimatenews.org/news/01122026/bipartisan-permitting-bill-moves-through-congress/"
+    }
+   ]
   },
   {
    "id": "ffd15a017a0a",
@@ -353,7 +393,9 @@
    "link": "https://corporateknights.com/climate/canada-is-on-a-grim-path-toward-5c-of-warming/",
    "source": "Corporate Knights",
    "region": "canada",
-   "tags": [],
+   "tags": [
+    "Climate & nature"
+   ],
    "summary": "A suite of recent reports shows planet-warming emissions staying higher for longer and climate impacts worsening",
    "image": "https://corporateknights.com/wp-content/uploads/2026/12/CKweb_CanadaFuture_1000x700_Credit_Melanie-Lambrick.jpg",
    "image_checked": true,
@@ -382,7 +424,7 @@
    "source": "The Narwhal",
    "region": "canada",
    "tags": [
-    "Energy & buildings"
+    "Buildings & energy"
    ],
    "summary": "Grand Chief Constant Awashish says the US$23-billion gas export project is a rare chance to secure a future for Atikamekw youth. For Innu leaders, it raises the same questions as GNL Québec",
    "image": "https://thenarwhal.ca/wp-content/uploads/2026/12/LNGKitimatUpdate-1-WEB-1400x933.jpg",
@@ -397,7 +439,8 @@
    "source": "ESG Today",
    "region": "international",
    "tags": [
-    "Energy & buildings"
+    "Buildings & energy",
+    "Supply chain & procurement"
    ],
    "summary": "Snacking, food, and pet care products provider Mars announced today that it has signed a",
    "image": "https://www.esgtoday.com/wp-content/uploads/2026/12/Mars2.jpg",
@@ -411,7 +454,10 @@
    "link": "https://www.esgtoday.com/10-5-trillion-asset-owner-alliance-retains-net-zero-portfolio-commitment/?utm_source=rss&utm_medium=rss&utm_campaign=10-5-trillion-asset-owner-alliance-retains-net-zero-portfolio-commitment",
    "source": "ESG Today",
    "region": "international",
-   "tags": [],
+   "tags": [
+    "Finance",
+    "Reporting & standards"
+   ],
    "summary": "The Net-Zero Asset Owner Alliance announced the adoption by its signatories of a series of",
    "image": "https://www.esgtoday.com/wp-content/uploads/2026/12/Skyscrapers-nyc.jpg",
    "image_checked": false,
@@ -440,7 +486,7 @@
    "source": "ESG Today",
    "region": "international",
    "tags": [
-    "Business & ESG"
+    "Reporting & standards"
    ],
    "summary": "Industrial software provider IFS announced today the launch of IFS Horizon, a new corporate sustainability",
    "image": "https://www.esgtoday.com/wp-content/uploads/2026/12/IFS.jpg",
@@ -455,7 +501,7 @@
    "source": "ESG Today",
    "region": "international",
    "tags": [
-    "Cities & transport"
+    "Supply chain & procurement"
    ],
    "summary": "Ingka Group, the largest IKEA retailer accounting for more than 85% of the chain’s retail",
    "image": "https://www.esgtoday.com/wp-content/uploads/2026/12/IKEA.jpg",
@@ -470,6 +516,7 @@
    "source": "ESG Today",
    "region": "international",
    "tags": [
+    "Carbon markets",
     "Policy"
    ],
    "summary": "Lawmakers in the European Parliament and EU Member States announced that they have reached a",
@@ -500,7 +547,8 @@
    "source": "Inside Climate News",
    "region": "international",
    "tags": [
-    "Climate & nature"
+    "Climate & nature",
+    "Policy"
    ],
    "summary": "Unprotected: Eighth in a series about the Trump administration’s dismantling of environmental safeguards—and the consequences for public health. GARLAND, N.C.—As the crow flies, Wendy Graczyk lives 23 miles east of a Chemours chemical plant, seemingly far…",
    "image": "https://insideclimatenews.org/wp-content/uploads/2026/11/wendy-PFMOAA-2-1024x682.jpg",
@@ -528,6 +576,7 @@
    "source": "Canary Media",
    "region": "international",
    "tags": [
+    "Policy",
     "Finance"
    ],
    "summary": "With a new federally funded initiative, Illinois aims to join the ranks of East and West Coast states that have overhauled their ports to slash emissions from vessels, trains, trucks, and heavy equipment. Illinois lacks sprawling intermodal seaports like…",
@@ -543,8 +592,8 @@
    "source": "Canary Media",
    "region": "international",
    "tags": [
-    "Energy & buildings",
-    "Policy"
+    "Buildings & energy",
+    "Climate & nature"
    ],
    "summary": "In recent years, more than a dozen U.S. cities and states have set pioneering policies that force existing buildings to ratchet down their energy use or planet-warming pollution. Now, the first enforcement periods for a handful of these building performance…",
    "image": "https://img.canarymedia.com/content/uploads/NYC-apartment-buildings_Daniel-Foster_Flickr.jpg?auto=compress%2Cformat&crop=focalpoint&fit=crop&fp-x=0.5&fp-y=0.5&h=630&q=82&w=1200&s=2cfb6d8bb5b19f5a70ca6e041b5e49fe",
@@ -574,8 +623,7 @@
    "source": "ESG Today",
    "region": "international",
    "tags": [
-    "Finance",
-    "Business & ESG"
+    "Finance"
    ],
    "summary": "Global sustainability-focused private equity investor GEF Capital Partners announced that it has raised $615 million",
    "image": "https://www.esgtoday.com/wp-content/uploads/2026/11/GEF-Capital-Pai.jpg",
@@ -590,8 +638,8 @@
    "source": "The Narwhal",
    "region": "canada",
    "tags": [
-    "Energy & buildings",
-    "Climate & nature"
+    "Buildings & energy",
+    "Policy"
    ],
    "summary": "A line in the federal budget could reopen a decade-old debate. Northern leaders want control of their resources. Others warn of the risks for wildlife and the climate",
    "image": "https://thenarwhal.ca/wp-content/uploads/2026/11/AP-Kulluk-Drill-Ship-1983-Paulin-WEB-1400x968.jpg",
@@ -607,7 +655,7 @@
    "region": "international",
    "tags": [
     "Policy",
-    "Energy & buildings"
+    "Buildings & energy"
    ],
    "summary": "After a snap election in Spain, the centre-left government of prime minister Pedro Sánchez is set to be replaced by…",
    "image": "https://www.carbonbrief.org/wp-content/uploads/2026/11/span-stylefont-size0_2-2500x1542.webp",
@@ -635,7 +683,7 @@
    "source": "ESG Today",
    "region": "international",
    "tags": [
-    "Energy & buildings",
+    "Buildings & energy",
     "Finance"
    ],
    "summary": "Energy infrastructure investment manager Copenhagen Infrastructure Partners (CIP) announced today that it has reached financial",
@@ -666,7 +714,7 @@
    "source": "ESG Today",
    "region": "international",
    "tags": [
-    "Energy & buildings",
+    "Buildings & energy",
     "Policy"
    ],
    "summary": "French energy giant TotalEnergies announced an agreement with renewable energy company RES for the acquisition",
@@ -681,7 +729,9 @@
    "link": "https://www.esgtoday.com/ark-capture-raises-5-9-million-to-scale-industrial-carbon-capture-technology/?utm_source=rss&utm_medium=rss&utm_campaign=ark-capture-raises-5-9-million-to-scale-industrial-carbon-capture-technology",
    "source": "ESG Today",
    "region": "international",
-   "tags": [],
+   "tags": [
+    "Carbon markets"
+   ],
    "summary": "Industrial carbon capture technology startup ARK Capture Solutions announced that it has raised €5.4 million",
    "image": "https://www.esgtoday.com/wp-content/uploads/2026/11/ARK-Capture.jpg",
    "image_checked": false,
@@ -696,7 +746,7 @@
    "region": "international",
    "tags": [
     "Policy",
-    "Business & ESG"
+    "Reporting & standards"
    ],
    "summary": "Switzerland’s Federal Council announced that it has adopted its legislative proposal for the Federal Act",
    "image": "https://www.esgtoday.com/wp-content/uploads/2026/11/Swiss-parliament.jpg",
@@ -726,8 +776,8 @@
    "source": "ESG Today",
    "region": "international",
    "tags": [
-    "Business & ESG",
-    "Cities & transport"
+    "Finance",
+    "Transport & cities"
    ],
    "summary": "Sustainable transition-focused investor Impax Asset Management has appointed former HSBC Asset Management UK CEO Stuart",
    "image": "https://www.esgtoday.com/wp-content/uploads/2026/11/Impax-White2.jpg",
@@ -743,7 +793,7 @@
    "region": "international",
    "tags": [
     "Policy",
-    "Energy & buildings"
+    "Buildings & energy"
    ],
    "summary": "This story was originally published by Grist . Sign up for Grist’s weekly newsletter here . Climate activists around the country saw this month’s midterm elections as a win. From congressional seats to governors’ mansions to local offices, progressive…",
    "image": "https://img.canarymedia.com/content/uploads/FranKorten.jpg?auto=compress%2Cformat&crop=focalpoint&fit=crop&fp-x=0.5&fp-y=0.5&h=630&q=82&w=1200&s=284f1aa68c43b2c1449270bb6f9ce97a",
@@ -758,7 +808,7 @@
    "source": "Canary Media",
    "region": "international",
    "tags": [
-    "Energy & buildings"
+    "Buildings & energy"
    ],
    "summary": "Four years ago, Kevin Malone and his wife bought a 100-year-old home in Attleboro, Massachusetts. It came with an oil-burning heating system that had years of life left in it. After paying last winter’s skyrocketing heating oil prices, however, the couple…",
    "image": "https://img.canarymedia.com/content/uploads/Heat-pump-on-yellow-wall-Seattle_Flickr.jpg?auto=compress%2Cformat&crop=focalpoint&fit=crop&fp-x=0.5&fp-y=0.5&h=630&q=82&w=1200&s=2ec387434bd079d4a99183ade3535bf3",
@@ -789,7 +839,7 @@
    "region": "international",
    "tags": [
     "Climate & nature",
-    "Cities & transport"
+    "Transport & cities"
    ],
    "summary": "In 2020, while volunteering at food and water distribution drives in the historic US city of Baltimore, Noemi Florea witnessed a crisis largely overlooked in one of the world’s wealthiest countries: entire communities lacked access to clean water.",
    "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/11/25-11-2026-Cycleau-Tajikistan.jpg/image560x340cropped.jpg",
@@ -817,8 +867,7 @@
    "source": "ESG Today",
    "region": "international",
    "tags": [
-    "Policy",
-    "Business & ESG"
+    "Policy"
    ],
    "summary": "This week in ESG news: COP31 ends without a final agreement over failure to address",
    "image": "https://www.esgtoday.com/wp-content/uploads/2026/11/Wind-Austria-1.jpg",
@@ -893,7 +942,7 @@
    "source": "Corporate Knights",
    "region": "canada",
    "tags": [
-    "Business & ESG"
+    "Supply chain & procurement"
    ],
    "summary": "OPINION | Better monitoring tools can help companies find forced labour and support the people looking to eliminate it on the ground",
    "image": "https://corporateknights.com/wp-content/uploads/2026/11/CK_SupplyChain_1000x700.jpg",
@@ -908,7 +957,7 @@
    "source": "The Narwhal",
    "region": "canada",
    "tags": [
-    "Energy & buildings"
+    "Buildings & energy"
    ],
    "summary": "Ontario needs more energy and more places to store it. A buzz of activity in one rural area shows the gulf between those pushing projects — and those who have to live with them",
    "image": "https://thenarwhal.ca/wp-content/uploads/2026/11/ON-Napanee-Energy-Boom-Lisk-58-WEB-1400x933.jpg",
@@ -922,7 +971,9 @@
    "link": "https://www.esgtoday.com/eu-commission-simplifies-eu-taxonomy-criteria-to-classify-sustainable-activities/?utm_source=rss&utm_medium=rss&utm_campaign=eu-commission-simplifies-eu-taxonomy-criteria-to-classify-sustainable-activities",
    "source": "ESG Today",
    "region": "international",
-   "tags": [],
+   "tags": [
+    "Reporting & standards"
+   ],
    "summary": "The European Commission announced the adoption of two new delegated acts aimed at simplifying requirements",
    "image": "https://www.esgtoday.com/wp-content/uploads/2026/11/EU-flags3-3.jpg",
    "image_checked": false,
@@ -949,6 +1000,7 @@
    "source": "Inside Climate News",
    "region": "international",
    "tags": [
+    "Policy",
     "Climate & nature"
    ],
    "summary": "This story is from Floodlight, a nonprofit newsroom that investigates the powers stalling climate action. Sign up for Floodlight’s newsletter here. When an ammonia leak outside a hotel in Weatherford, Okla., injured 74 people last November, the federal…",
@@ -964,7 +1016,7 @@
    "source": "Canary Media",
    "region": "international",
    "tags": [
-    "Energy & buildings"
+    "Buildings & energy"
    ],
    "summary": "See more from Canary Media’s “Chart of the Week” column . Solar energy is poised to become the No. 2 source of electricity in China, capping off a remarkable ascent over the last decade. Hydropower has historically been the runner-up on China’s grid — a…",
    "image": "https://img.canarymedia.com/content/uploads/COTW-china-solar-1.png?auto=compress%2Cformat&crop=focalpoint&fit=crop&fp-x=0.5&fp-y=0.5&h=630&q=80&w=1200&s=071bb0a4d89329918f3e0caa9cfa707c",
@@ -979,7 +1031,8 @@
    "source": "Inside Climate News",
    "region": "international",
    "tags": [
-    "Climate & nature"
+    "Climate & nature",
+    "Supply chain & procurement"
    ],
    "summary": "SUNSET BEACH, Calif.—Lara Mitry was prepared to host her first Thanksgiving in the beachside home she recently purchased. Then the combo of historically-high king tides, and a surge in sea levels driven by a super El Niño pummeled California. “We didn’t know…",
    "image": "https://insideclimatenews.org/wp-content/uploads/2026/11/GettyImages-2307034678-1024x648.jpg",
@@ -994,7 +1047,7 @@
    "source": "Electric Autonomy Canada",
    "region": "canada",
    "tags": [
-    "Energy & buildings"
+    "Buildings & energy"
    ],
    "summary": "Quebec manufacturer targets medium-distance routes and has pilot projects and full production planned for next year",
    "image": "https://cms.electricautonomy.ca/wp-content/uploads/2026/11/Prevost-coach.jpg",
@@ -1022,7 +1075,7 @@
    "source": "Electric Autonomy Canada",
    "region": "canada",
    "tags": [
-    "Energy & buildings",
+    "Buildings & energy",
     "Policy"
    ],
    "summary": "Government incentives paid up to 80 per cent for 21 buildings, where load management software eliminated the need for electrical upgrades",
@@ -1038,7 +1091,7 @@
    "source": "The Narwhal",
    "region": "canada",
    "tags": [
-    "Energy & buildings"
+    "Buildings & energy"
    ],
    "summary": "With growing electricity demand comes the need to find clean energy sources. Battery storage projects, like one being built in Ottawa, offer emissions-free power. But some residents and conservation groups worry about environmental risks",
    "image": "https://thenarwhal.ca/wp-content/uploads/2026/11/ON-Ottawa-BESS-Newman-24-WEB-1400x933.jpg",
@@ -1068,7 +1121,7 @@
    "source": "ESG Today",
    "region": "international",
    "tags": [
-    "Energy & buildings"
+    "Transport & cities"
    ],
    "summary": "Electric vehicle producer Harbinger announced that it has secured more than $100 million in debt",
    "image": "https://www.esgtoday.com/wp-content/uploads/2026/11/Harbinger2-1.jpg",
