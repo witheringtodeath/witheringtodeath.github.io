@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T07:09+00:00",
+ "updated": "2026-12-03T05:56+00:00",
  "sources_ok": [
   "The Narwhal",
   "Corporate Knights",
@@ -15,6 +15,291 @@
   "CBC News"
  ],
  "items": [
+  {
+   "id": "42c94d837ff9",
+   "title": "Belt of 68 new Kempower EV fast chargers headed for Quebec",
+   "link": "https://electricautonomy.ca/charging/charging-networks/2026-12-02/kempower-quebec-recharge-sprint-network/",
+   "source": "Electric Autonomy Canada",
+   "region": "canada",
+   "tags": [
+    "Energy & buildings"
+   ],
+   "summary": "Pétroles Cadeko's Sprint charging network will stretch from Abitibi-Témiscamingue region to the Gaspé Peninsula",
+   "image": "https://cms.electricautonomy.ca/wp-content/uploads/2026/12/Kempower-Quebec-Recharge-Sprint-hero.jpg",
+   "image_checked": true,
+   "published": "2026-12-03T02:21+00:00",
+   "first_seen": "2026-12-03T05:56+00:00"
+  },
+  {
+   "id": "289f7354a98c",
+   "title": "New York Lawmakers Say the State’s Data Center Moratorium Doesn’t Go Far Enough",
+   "link": "https://insideclimatenews.org/news/02122026/new-york-data-center-moratorium-legislation/",
+   "source": "Inside Climate News",
+   "region": "international",
+   "tags": [
+    "Policy",
+    "Energy & buildings"
+   ],
+   "summary": "Outside New York Gov. Kathy Hochul’s Manhattan office, a couple dozen protesters gathered Wednesday to call for passage of a state law they say would better protect residents from the environmental impacts of data centers as well as from rising utility rates.…",
+   "image": "https://insideclimatenews.org/wp-content/uploads/2026/12/IMG_4182-1024x683.jpg",
+   "image_checked": true,
+   "published": "2026-12-03T00:18+00:00",
+   "first_seen": "2026-12-03T05:56+00:00"
+  },
+  {
+   "id": "91632217e187",
+   "title": "Iowa Detonation Produced No Offsite Lead Contamination, Independent Researchers Say",
+   "link": "https://insideclimatenews.org/news/02122026/no-lead-contamination-after-iowa-detonation/",
+   "source": "Inside Climate News",
+   "region": "international",
+   "tags": [],
+   "summary": "Scientists at the University of Iowa say they’ve detected no airborne lead plume or deposited lead particles following a controversial detonation of nearly five tons of degraded explosives in southeast Iowa last week. The findings corroborate those released…",
+   "image": "https://insideclimatenews.org/wp-content/uploads/2026/12/GettyImages-2306851839-1024x683.jpg",
+   "image_checked": true,
+   "published": "2026-12-03T00:09+00:00",
+   "first_seen": "2026-12-03T05:56+00:00"
+  },
+  {
+   "id": "442761532f82",
+   "title": "In rare reversal, Idaho county overturns ban on clean energy",
+   "link": "https://www.canarymedia.com/articles/clean-energy/idaho-county-overturns-clean-energy-ban",
+   "source": "Canary Media",
+   "region": "international",
+   "tags": [
+    "Energy & buildings"
+   ],
+   "summary": "A trio of Republican commissioners voted unanimously to overturn a nearly three-year-old ban on utility-scale renewables in rural Bannock County, Idaho, marking a rare example of a community opening up to clean power after shunning it. The Tuesday vote came…",
+   "image": "https://img.canarymedia.com/content/uploads/image_2026-12-02-215756_wcec.png?auto=compress%2Cformat&crop=focalpoint&fit=crop&fp-x=0.5&fp-y=0.5&h=630&q=80&w=1200&s=83f650136b07962318c3fcf06b49238b",
+   "image_checked": true,
+   "published": "2026-12-02T22:00+00:00",
+   "first_seen": "2026-12-03T05:56+00:00"
+  },
+  {
+   "id": "9b89b917664e",
+   "title": "Transmission lines are the big winner of new permitting reform bill",
+   "link": "https://www.canarymedia.com/articles/transmission/transmission-lines-winner-permitting-reform-bill",
+   "source": "Canary Media",
+   "region": "international",
+   "tags": [
+    "Policy",
+    "Energy & buildings"
+   ],
+   "summary": "The massive energy permitting reform bill passed by Congress on Tuesday has driven a wedge between traditional allies in the environmental and clean energy fields. But both sides agree that a lack of high-voltage power lines is the chief barrier to unleashing…",
+   "image": "https://img.canarymedia.com/content/uploads/BAAJA_four-senators-and-sign_AP26273622276202.jpg?auto=compress%2Cformat&crop=focalpoint&fit=crop&fp-x=0.5&fp-y=0.5&h=630&q=82&w=1200&s=169325b2a4ca61c32b1340efa58841c4",
+   "image_checked": true,
+   "published": "2026-12-02T21:00+00:00",
+   "first_seen": "2026-12-03T05:56+00:00"
+  },
+  {
+   "id": "cd73626be9c8",
+   "title": "Active Surfaces Raises $8 Million to Build Flexible, Ultralight Solar Modules",
+   "link": "https://www.esgtoday.com/active-surfaces-raises-8-million-to-build-flexible-ultralight-solar-modules/?utm_source=rss&utm_medium=rss&utm_campaign=active-surfaces-raises-8-million-to-build-flexible-ultralight-solar-modules",
+   "source": "ESG Today",
+   "region": "international",
+   "tags": [
+    "Energy & buildings",
+    "Finance"
+   ],
+   "summary": "Solar technology developer Active Surfaces announced that it has raised $8 million in funding, with",
+   "image": "https://www.esgtoday.com/wp-content/uploads/2026/12/Active-Surfaces.jpg",
+   "image_checked": false,
+   "published": "2026-12-02T16:26+00:00",
+   "first_seen": "2026-12-03T05:56+00:00"
+  },
+  {
+   "id": "0ae4fd1210fe",
+   "title": "Precision agriculture is transforming the lives of farmers and pastoralists in Africa",
+   "link": "https://corporateknights.com/clean-technology/precision-agriculture-is-transforming-the-lives-of-farmers-and-pastoralists-in-africa/",
+   "source": "Corporate Knights",
+   "region": "canada",
+   "tags": [],
+   "summary": "The challenges from climate change faced by African agriculturists are manifold, but new technologies are offering real solutions",
+   "image": "https://corporateknights.com/wp-content/uploads/2026/12/FemiAdekoya_FlyingFarmer-1-1024x962-1.jpg",
+   "image_checked": false,
+   "published": "2026-12-02T15:49+00:00",
+   "first_seen": "2026-12-03T05:56+00:00"
+  },
+  {
+   "id": "a9cfffec7699",
+   "title": "EIB Launches Free Physical Climate Risk Assessment Solution for Investors",
+   "link": "https://www.esgtoday.com/eib-launches-free-physical-climate-risk-assessment-solution-for-investors/?utm_source=rss&utm_medium=rss&utm_campaign=eib-launches-free-physical-climate-risk-assessment-solution-for-investors",
+   "source": "ESG Today",
+   "region": "international",
+   "tags": [
+    "Finance",
+    "Business & ESG"
+   ],
+   "summary": "The European Investment Bank (EIB) Group announced the launch of ClimateSET, a new tool aimed",
+   "image": "https://www.esgtoday.com/wp-content/uploads/2026/12/EIB-Climateset.jpg",
+   "image_checked": false,
+   "published": "2026-12-02T15:36+00:00",
+   "first_seen": "2026-12-03T05:56+00:00"
+  },
+  {
+   "id": "8c4d68a4478e",
+   "title": "Ontario’s latest omnibus bill could criminalize a First Nations Ring of Fire road blockade",
+   "link": "https://thenarwhal.ca/ontario-bill-155-public-lands-act/?utm_source=rss",
+   "source": "The Narwhal",
+   "region": "canada",
+   "tags": [
+    "Policy"
+   ],
+   "summary": "The Ford government’s Bill 155 introduces steeper fines for people occupying or blocking access to public land, which critics say could hinder people from exercising their rights",
+   "image": "https://thenarwhal.ca/wp-content/uploads/2026/12/43-ON-RoF-Jackson-WEB-1400x933.jpg",
+   "image_checked": false,
+   "published": "2026-12-02T15:00+00:00",
+   "first_seen": "2026-12-03T05:56+00:00"
+  },
+  {
+   "id": "11190b9af67b",
+   "title": "TotalEnergies Acquires 7 GW Solar Portfolio from Enerparc",
+   "link": "https://www.esgtoday.com/totalenergies-acquires-7-gw-solar-portfolio-from-enerparc/?utm_source=rss&utm_medium=rss&utm_campaign=totalenergies-acquires-7-gw-solar-portfolio-from-enerparc",
+   "source": "ESG Today",
+   "region": "international",
+   "tags": [
+    "Policy",
+    "Energy & buildings"
+   ],
+   "summary": "TotalEnergies announced that it has signed an agreement to acquire the assets of Enerparc, Germany’s",
+   "image": "https://www.esgtoday.com/wp-content/uploads/2026/11/TotalEnergies.jpg",
+   "image_checked": false,
+   "published": "2026-12-02T14:08+00:00",
+   "first_seen": "2026-12-03T05:56+00:00"
+  },
+  {
+   "id": "c5afaa26bada",
+   "title": "EFRAG Reconsiders Lighter CSRD Sustainability Reporting Rules for Non-EU Companies",
+   "link": "https://www.esgtoday.com/efrag-reconsiders-lighter-csrd-sustainability-reporting-rules-for-non-eu-companies/?utm_source=rss&utm_medium=rss&utm_campaign=efrag-reconsiders-lighter-csrd-sustainability-reporting-rules-for-non-eu-companies",
+   "source": "ESG Today",
+   "region": "international",
+   "tags": [
+    "Business & ESG",
+    "Finance"
+   ],
+   "summary": "The European Financial Reporting Advisory Group (EFRAG) is considering significant changes to its proposed sustainability",
+   "image": "https://www.esgtoday.com/wp-content/uploads/2026/12/Writing2.jpg",
+   "image_checked": false,
+   "published": "2026-12-02T13:58+00:00",
+   "first_seen": "2026-12-03T05:56+00:00"
+  },
+  {
+   "id": "183672ff25ff",
+   "title": "Is Grand Theft Auto’s Florida Accurate?",
+   "link": "https://insideclimatenews.org/news/02122026/is-grand-theft-autos-florida-accurate/",
+   "source": "Inside Climate News",
+   "region": "international",
+   "tags": [],
+   "summary": "This week, I’m back in my home state of Florida both physically and virtually. Yes, that’s right, I spent the holiday week playing Grand Theft Auto VI, which is modeled after South Florida—called “Leonida” in the game. This is a multi-faceted world; there are…",
+   "image": "https://insideclimatenews.org/wp-content/uploads/2026/12/GettyImages-2307167918-1024x683.jpg",
+   "image_checked": true,
+   "published": "2026-12-02T13:30+00:00",
+   "first_seen": "2026-12-03T05:56+00:00"
+  },
+  {
+   "id": "b65bc0a95f5e",
+   "title": "A diesel-dependant First Nation in the North switches on 1,000 solar panels",
+   "link": "https://thenarwhal.ca/manitoba-hydro-sayisi-dene-first-nation-solar/?utm_source=rss",
+   "source": "The Narwhal",
+   "region": "canada",
+   "tags": [
+    "Energy & buildings"
+   ],
+   "summary": "Sayisi Dene First Nation in northern Manitoba is poised to start generating electricity through its new microgrid — a partnership with Manitoba Hydro — this month",
+   "image": "https://thenarwhal.ca/wp-content/uploads/2026/12/MB-Tadoule-Lake-Solar-Franklin-3-1400x933.jpg",
+   "image_checked": false,
+   "published": "2026-12-02T13:00+00:00",
+   "first_seen": "2026-12-03T05:56+00:00"
+  },
+  {
+   "id": "bee8239fc8e5",
+   "title": "This US startup is testing its novel carbon-capture system in Canada",
+   "link": "https://www.canarymedia.com/articles/carbon-capture/startup-testing-carbon-capture-in-canada",
+   "source": "Canary Media",
+   "region": "canada",
+   "tags": [
+    "Energy & buildings"
+   ],
+   "summary": "The holiday cards and cardboard packages now traveling to our mailboxes began their journeys at paper mills. These facilities burn lots of fossil fuels and woody waste to generate heat and electricity for draining, drying, and pressing pulp into sheets and…",
+   "image": "https://img.canarymedia.com/content/uploads/Kruger_-Exterior-Mantel-system_2.jpg?auto=compress%2Cformat&crop=focalpoint&fit=crop&fp-x=0.5&fp-y=0.5&h=630&q=82&w=1200&s=ab059a0de14d3eb61f742ad671fec14f",
+   "image_checked": true,
+   "published": "2026-12-02T13:00+00:00",
+   "first_seen": "2026-12-03T05:56+00:00"
+  },
+  {
+   "id": "3ea0581f5311",
+   "title": "Captura Raises $20 Million to Remove CO2 from Ocean Water",
+   "link": "https://www.esgtoday.com/captura-raises-20-million-to-remove-co2-from-ocean-water/?utm_source=rss&utm_medium=rss&utm_campaign=captura-raises-20-million-to-remove-co2-from-ocean-water",
+   "source": "ESG Today",
+   "region": "international",
+   "tags": [
+    "Climate & nature",
+    "Business & ESG"
+   ],
+   "summary": "Electrochemical technology and carbon removal company Captura announced that it has raised $20 million in",
+   "image": "https://www.esgtoday.com/wp-content/uploads/2026/12/Captura.jpg",
+   "image_checked": false,
+   "published": "2026-12-02T11:12+00:00",
+   "first_seen": "2026-12-03T05:56+00:00"
+  },
+  {
+   "id": "2090a8f81db6",
+   "title": "West Point Professor Says Academy Fired Him for Wanting to Teach the Truth About Climate Change",
+   "link": "https://insideclimatenews.org/news/02122026/west-point-military-academy-professor-lawsuit/",
+   "source": "Inside Climate News",
+   "region": "international",
+   "tags": [],
+   "summary": "In the 17 years Adam Kalkstein was a professor at the U.S. Military Academy, he said, his teaching evaluations always said the same thing: His performance was exemplary and his character just as strong. What lost him his job teaching climate science this year…",
+   "image": "https://insideclimatenews.org/wp-content/uploads/2026/12/55301470983_67a99ffd86_o-1024x682.jpg",
+   "image_checked": true,
+   "published": "2026-12-02T10:00+00:00",
+   "first_seen": "2026-12-03T05:56+00:00"
+  },
+  {
+   "id": "05855e534a6a",
+   "title": "Ambienta Raises Over €2.5 Billion for European “Environmental Champions” Private Equity Fund",
+   "link": "https://www.esgtoday.com/ambienta-raises-over-e2-5-billion-for-european-sustainable-champions-private-equity-fund/?utm_source=rss&utm_medium=rss&utm_campaign=ambienta-raises-over-e2-5-billion-for-european-sustainable-champions-private-equity-fund",
+   "source": "ESG Today",
+   "region": "international",
+   "tags": [
+    "Finance"
+   ],
+   "summary": "Sustainability-focused European asset manager Ambienta announced that it has raised €2.5 billion (USD$2.7 billion) in",
+   "image": "https://www.esgtoday.com/wp-content/uploads/2026/12/Ambienta.jpg",
+   "image_checked": false,
+   "published": "2026-12-02T09:46+00:00",
+   "first_seen": "2026-12-03T05:56+00:00"
+  },
+  {
+   "id": "eac862664ca5",
+   "title": "These AI tools could help get clean power onto the grid faster",
+   "link": "https://www.canarymedia.com/articles/transmission/ai-tools-clean-power-grid",
+   "source": "Canary Media",
+   "region": "international",
+   "tags": [
+    "Energy & buildings"
+   ],
+   "summary": "Sluggish interconnection queues may be the single biggest barrier to bringing clean energy onto the U.S. power grid. AI tools could help pick up the pace. In the past few months, a major grid operator and a large utility have shared promising results from…",
+   "image": "https://img.canarymedia.com/content/uploads/West-Palm-Beach-power-lines_GettyImages-2153308849.jpg?auto=compress%2Cformat&crop=focalpoint&fit=crop&fp-x=0.5&fp-y=0.5&h=630&q=82&w=1200&s=45e24d9d1e74a877cea2378e6e52c09c",
+   "image_checked": true,
+   "published": "2026-12-02T08:30+00:00",
+   "first_seen": "2026-12-03T05:56+00:00"
+  },
+  {
+   "id": "3b6af9af38a5",
+   "title": "Time is running out for Massachusetts’ big energy affordability bill",
+   "link": "https://www.canarymedia.com/articles/affordability/time-running-out-massachusetts-energy-affordability-bill",
+   "source": "Canary Media",
+   "region": "international",
+   "tags": [
+    "Energy & buildings",
+    "Policy"
+   ],
+   "summary": "The clock is ticking for Massachusetts lawmakers to finalize a sprawling energy affordability package meant to help offset the state’s steep utility bills. Both the House and the Senate passed separate versions of the bill earlier this year, but after months…",
+   "image": "https://img.canarymedia.com/content/uploads/Bruce-Tarr-and-Maura-Healey_GettyImages-2193744916.jpg?auto=compress%2Cformat&crop=focalpoint&fit=crop&fp-x=0.5&fp-y=0.5&h=630&q=82&w=1200&s=7066207a0e427b091f96a90989adab86",
+   "image_checked": true,
+   "published": "2026-12-02T08:30+00:00",
+   "first_seen": "2026-12-03T05:56+00:00"
+  },
   {
    "id": "9714ecb2cb70",
    "title": "Permitting Bill Clears Congress Amid Deep Divisions",
@@ -217,7 +502,7 @@
    "tags": [
     "Climate & nature"
    ],
-   "summary": "GARLAND, N.C.—As the crow flies, Wendy Graczyk lives 23 miles east of a Chemours chemical plant, seemingly far enough to avoid the toxic PFAS compounds that have streamed from the site for decades. She wasn’t. Last year, after those “forever chemicals” were…",
+   "summary": "Unprotected: Eighth in a series about the Trump administration’s dismantling of environmental safeguards—and the consequences for public health. GARLAND, N.C.—As the crow flies, Wendy Graczyk lives 23 miles east of a Chemours chemical plant, seemingly far…",
    "image": "https://insideclimatenews.org/wp-content/uploads/2026/11/wendy-PFMOAA-2-1024x682.jpg",
    "image_checked": true,
    "published": "2026-12-01T09:55+00:00",
@@ -789,96 +1074,6 @@
    "image": "https://www.esgtoday.com/wp-content/uploads/2026/11/Harbinger2-1.jpg",
    "image_checked": false,
    "published": "2026-11-26T06:25+00:00",
-   "first_seen": "2026-12-01T03:36+00:00"
-  },
-  {
-   "id": "cd730284eb6a",
-   "title": "After Detonating Five Tons of Lead Explosives in Iowa, Army Says Health Risks Are ‘Close to Zero’",
-   "link": "https://insideclimatenews.org/news/25112026/iowa-lead-explosives-health-risks-close-to-zero/",
-   "source": "Inside Climate News",
-   "region": "international",
-   "tags": [],
-   "summary": "The U.S. Army detonated five tons of degraded lead azide explosives in southeast Iowa this morning, following delays and legal challenges over concerns about toxic dust generated by the blast. Shortly after 9 a.m. local time, a series of explosions ignited…",
-   "image": "https://insideclimatenews.org/wp-content/uploads/2026/11/GettyImages-2306835116-1024x683.jpg",
-   "image_checked": true,
-   "published": "2026-11-25T21:24+00:00",
-   "first_seen": "2026-12-01T03:36+00:00"
-  },
-  {
-   "id": "cb71e29cf62a",
-   "title": "Did Alberta just … nationalize natural gas? Here’s what the new legislation means",
-   "link": "https://thenarwhal.ca/alberta-natural-gas-infrastructure-bill-45-explained/?utm_source=rss",
-   "source": "The Narwhal",
-   "region": "canada",
-   "tags": [
-    "Energy & buildings",
-    "Policy"
-   ],
-   "summary": "Alberta could give itself broad powers over gas companies, as it looks to double oil production. What does that mean for Albertans? Could energy giants like TC Energy sue the province? Here’s what you need to know about Bill 45",
-   "image": "https://thenarwhal.ca/wp-content/uploads/2026/11/Oil-Gas-Amber-Braken-The-Narwhal-WEB-1400x933.jpg",
-   "image_checked": false,
-   "published": "2026-11-25T20:35+00:00",
-   "first_seen": "2026-12-01T03:36+00:00"
-  },
-  {
-   "id": "55c2a027b013",
-   "title": "Fixing outdated fast-charging sites — a fireside discussion",
-   "link": "https://electricautonomy.ca/events/2026-11-25/fixing-ev-fast-charging-sites/",
-   "source": "Electric Autonomy Canada",
-   "region": "canada",
-   "tags": [
-    "Energy & buildings"
-   ],
-   "summary": "Join us on December 10 to gain insights on how to make aging EV fast-charging infrastructure new again.",
-   "image": "https://cms.electricautonomy.ca/wp-content/uploads/2024/04/Electric-Autonomy-Media-logo.png",
-   "image_checked": true,
-   "published": "2026-11-25T16:17+00:00",
-   "first_seen": "2026-12-01T03:36+00:00"
-  },
-  {
-   "id": "c6f6a2998227",
-   "title": "Media reaction: Who is to blame for COP31 ‘failure’?",
-   "link": "https://www.carbonbrief.org/media-reaction-who-is-to-blame-for-cop31-failure",
-   "source": "Carbon Brief",
-   "region": "international",
-   "tags": [
-    "Policy"
-   ],
-   "summary": "COP31 came to a dramatic close last weekend when a coalition of nations rejected the proposed “Antalya pact”, citing its…",
-   "image": "https://www.carbonbrief.org/wp-content/uploads/2026/10/cb-plus-banner-scaled.png",
-   "image_checked": false,
-   "published": "2026-11-25T16:09+00:00",
-   "first_seen": "2026-12-01T03:36+00:00"
-  },
-  {
-   "id": "b5014b47053b",
-   "title": "These Maine heat-pump owners will get discounted power this winter",
-   "link": "https://www.canarymedia.com/articles/heat-pumps/maine-heat-pump-winter-discount",
-   "source": "Canary Media",
-   "region": "international",
-   "tags": [
-    "Energy & buildings",
-    "Policy"
-   ],
-   "summary": "A discount electricity rate for heat pump owners in Maine seemed dead earlier this year. Now, it's been revived as regulators look for ways to encourage households to ditch increasingly pricey heating oil and make winter warming more affordable for those…",
-   "image": "https://img.canarymedia.com/content/uploads/Heat-pump-snow-Freeport-Maine_2026-11-24-224936_mnsu_2026-11-24-225029_rkcj.jpg?auto=compress%2Cformat&crop=focalpoint&fit=crop&fp-x=0.5&fp-y=0.5&h=630&q=82&w=1200&s=43ac8f22f460c943ecf0a15f8f7cc7d3",
-   "image_checked": true,
-   "published": "2026-11-25T08:30+00:00",
-   "first_seen": "2026-12-01T03:36+00:00"
-  },
-  {
-   "id": "66ad5c50f85a",
-   "title": "Uber drivers are flocking to EVs amid high gas prices",
-   "link": "https://www.canarymedia.com/articles/electric-vehicles/uber-drivers-flocking-to-evs",
-   "source": "Canary Media",
-   "region": "international",
-   "tags": [
-    "Energy & buildings"
-   ],
-   "summary": "U.S. electric vehicle sales fell off a cliff last year after Republicans deleted the federal EV tax credit. But sky-high gasoline prices are causing EV adoption to soar among one of the populations most exposed to fuel costs: Uber drivers. The ride-hailing…",
-   "image": "https://img.canarymedia.com/content/uploads/Tesla-Ubrer-driver-Toronto_GettyImages-1540973132.jpg?auto=compress%2Cformat&crop=focalpoint&fit=crop&fp-x=0.5&fp-y=0.5&h=630&q=82&w=1200&s=add3ba14128ca6e4108ddd64ebf853af",
-   "image_checked": true,
-   "published": "2026-11-25T08:30+00:00",
    "first_seen": "2026-12-01T03:36+00:00"
   }
  ]
