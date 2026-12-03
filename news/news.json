@@ -1,22 +1,32 @@
 {
- "updated": "2026-12-03T06:05+00:00",
+ "updated": "2026-12-03T15:19+00:00",
  "sources_ok": [
   "The Narwhal",
   "Corporate Knights",
   "Electric Autonomy Canada",
+  "Canada's National Observer",
+  "Clean Energy Canada",
+  "Global News",
+  "Environment and Climate Change Canada",
   "ESG Today",
   "Carbon Brief",
   "Inside Climate News",
   "Canary Media",
-  "UN News"
+  "UN News",
+  "ESG Dive",
+  "Supply Chain Dive"
  ],
  "sources_failed": [
   "The Energy Mix",
-  "CBC News"
+  "CBC News",
+  "Canadian Climate Institute",
+  "Carbon Herald"
  ],
  "sources_errors": {
   "The Energy Mix": "Remote end closed connection without response",
-  "CBC News": "The read operation timed out"
+  "CBC News": "The read operation timed out",
+  "Canadian Climate Institute": "XML or text declaration not at start of entity: line 4, column 0",
+  "Carbon Herald": "Remote end closed connection without response"
  },
  "topics": [
   "Reporting & standards",
@@ -48,6 +58,235 @@
   ]
  },
  "items": [
+  {
+   "id": "c96089b8a12d",
+   "title": "EU Facilitates €120 Million Carbon Removal Investments from Buyers Including Deloitte, Salesforce",
+   "link": "https://www.esgtoday.com/eu-facilitates-e120-million-carbon-removal-investments-from-buyers-including-deloitte-salesforce/?utm_source=rss&utm_medium=rss&utm_campaign=eu-facilitates-e120-million-carbon-removal-investments-from-buyers-including-deloitte-salesforce",
+   "source": "ESG Today",
+   "region": "international",
+   "tags": [
+    "Carbon markets",
+    "Policy"
+   ],
+   "summary": "The European Commission announced the first wave of signed and planned offtake agreements by corporate",
+   "image": "https://www.esgtoday.com/wp-content/uploads/2026/12/EU-flags.jpg",
+   "image_checked": false,
+   "published": "2026-12-03T15:15+00:00",
+   "first_seen": "2026-12-03T15:19+00:00"
+  },
+  {
+   "id": "2799fec02f9d",
+   "title": "Canada’s new net-zero agenda rightly focuses on action, but catching up with our allies will require sustained effort",
+   "link": "https://cleanenergycanada.org/canadas-new-net-zero-agenda-rightly-focuses-on-action-but-catching-up-with-our-allies-will-require-sustained-effort/",
+   "source": "Clean Energy Canada",
+   "region": "canada",
+   "tags": [
+    "Policy",
+    "Buildings & energy"
+   ],
+   "summary": "TORONTO — Rachel Doran, executive director at Clean Energy Canada, made the following statement in response to the release of the federal government’s new net-zero climate action agenda: “Directionally, the federal government’s new net-zero action agenda is…",
+   "image": "https://cleanenergycanada.org/wp-content/uploads/2026/12/Postcards_ElectricWorld10-2-1024x533.jpg",
+   "image_checked": false,
+   "published": "2026-12-03T14:50+00:00",
+   "first_seen": "2026-12-03T15:19+00:00"
+  },
+  {
+   "id": "37564f80fc12",
+   "title": "SEC Says Investment Advisers Not Required to Vote Proxies if Clients Agree",
+   "link": "https://www.esgtoday.com/sec-says-investment-advisers-not-required-to-vote-proxies-if-clients-agree/?utm_source=rss&utm_medium=rss&utm_campaign=sec-says-investment-advisers-not-required-to-vote-proxies-if-clients-agree",
+   "source": "ESG Today",
+   "region": "international",
+   "tags": [
+    "Finance"
+   ],
+   "summary": "The U.S. Securities and Exchange Commission announced the release of new guidance for investment advisers",
+   "image": "https://www.esgtoday.com/wp-content/uploads/2026/12/SEC4.jpg",
+   "image_checked": false,
+   "published": "2026-12-03T14:07+00:00",
+   "first_seen": "2026-12-03T15:19+00:00"
+  },
+  {
+   "id": "e9876deaf09d",
+   "title": "Could Hot Bricks Make Data Centers Cleaner?",
+   "link": "https://insideclimatenews.org/news/03122026/inside-clean-energy-thermal-batteries-data-centers/",
+   "source": "Inside Climate News",
+   "region": "international",
+   "tags": [
+    "Buildings & energy"
+   ],
+   "summary": "Data centers’ ravenous appetite for electricity could create an opportunity to showcase a new kind of battery that stores energy as heat rather than electricity, according to recent research. The technology converts electricity into thermal energy by heating…",
+   "image": "https://insideclimatenews.org/wp-content/uploads/2026/12/Antora_Project-Big-Stone_Low-1024x683.jpg",
+   "image_checked": true,
+   "published": "2026-12-03T14:00+00:00",
+   "first_seen": "2026-12-03T15:19+00:00"
+  },
+  {
+   "id": "627915ca2a3f",
+   "title": "CDP Reports 18% Increase in Companies Receiving Top Sustainability Reporting Scores in 2026",
+   "link": "https://www.esgtoday.com/cdp-reports-18-increase-in-companies-receiving-top-sustainability-reporting-scores/?utm_source=rss&utm_medium=rss&utm_campaign=cdp-reports-18-increase-in-companies-receiving-top-sustainability-reporting-scores",
+   "source": "ESG Today",
+   "region": "international",
+   "tags": [
+    "Reporting & standards"
+   ],
+   "summary": "Environmental sustainability reporting platform CDP announced the release of its “A List” of top performers",
+   "image": "https://www.esgtoday.com/wp-content/uploads/2026/12/CDP.jpg",
+   "image_checked": false,
+   "published": "2026-12-03T12:59+00:00",
+   "first_seen": "2026-12-03T15:19+00:00"
+  },
+  {
+   "id": "0f2193527e16",
+   "title": "Strongest El Niño on record pushes temperatures into uncharted territory, UN warns",
+   "link": "https://news.un.org/feed/view/en/story/2026/12/1168922",
+   "source": "UN News",
+   "region": "international",
+   "tags": [
+    "Climate & nature"
+   ],
+   "summary": "The strongest El Niño on record is already taking its toll on communities worldwide and the worst may be yet to come, the UN weather agency warned on Thursday.",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/08/21-08-2026-UNICEF-Viet-Nam-02.jpg/image560x340cropped.jpg",
+   "image_checked": false,
+   "published": "2026-12-03T12:00+00:00",
+   "first_seen": "2026-12-03T15:19+00:00"
+  },
+  {
+   "id": "60e3cfbead84",
+   "title": "Carney's climate plan coming in video address today is more of a framework: source",
+   "link": "https://www.nationalobserver.com/2026/12/03/news/carneys-climate-plan-coming-video-address-today-more-framework-source",
+   "source": "Canada's National Observer",
+   "region": "canada",
+   "tags": [],
+   "summary": "",
+   "image": "",
+   "image_checked": true,
+   "published": "2026-12-03T11:59+00:00",
+   "first_seen": "2026-12-03T15:19+00:00"
+  },
+  {
+   "id": "2bdaaa735561",
+   "title": "HSBC Launches $1 Billion Energy Transition Finance Facility for Mexican Companies",
+   "link": "https://www.esgtoday.com/hsbc-launches-1-billion-energy-transition-finance-facility-for-mexican-companies/?utm_source=rss&utm_medium=rss&utm_campaign=hsbc-launches-1-billion-energy-transition-finance-facility-for-mexican-companies",
+   "source": "ESG Today",
+   "region": "international",
+   "tags": [
+    "Transport & cities",
+    "Buildings & energy"
+   ],
+   "summary": "HSBC announced the launch of its Plan México Sustainability & Transition Credit Facility, a new",
+   "image": "https://www.esgtoday.com/wp-content/uploads/2026/12/HSBC.jpg",
+   "image_checked": false,
+   "published": "2026-12-03T11:53+00:00",
+   "first_seen": "2026-12-03T15:19+00:00"
+  },
+  {
+   "id": "b913452556f1",
+   "title": "UN weather agency says El Niño expected to last through March as effects spur drought and floods",
+   "link": "https://www.nationalobserver.com/2026/12/03/news/weather-agency-says-el-nino-expected-last-through-march-effects-spur-drought-floods",
+   "source": "Canada's National Observer",
+   "region": "canada",
+   "tags": [
+    "Climate & nature"
+   ],
+   "summary": "",
+   "image": "",
+   "image_checked": true,
+   "published": "2026-12-03T11:39+00:00",
+   "first_seen": "2026-12-03T15:19+00:00"
+  },
+  {
+   "id": "0d4c3547790a",
+   "title": "NatWest Launches Transition Loans to Fund Decarbonization Projects that Can’t Access Green Financing",
+   "link": "https://www.esgtoday.com/natwest-launches-transition-loans-to-fund-decarbonization-projects-that-cant-access-green-financing/?utm_source=rss&utm_medium=rss&utm_campaign=natwest-launches-transition-loans-to-fund-decarbonization-projects-that-cant-access-green-financing",
+   "source": "ESG Today",
+   "region": "international",
+   "tags": [
+    "Finance",
+    "Transport & cities"
+   ],
+   "summary": "UK-based financial services company NatWest Group announced the launch of its first labeled transition loan",
+   "image": "https://www.esgtoday.com/wp-content/uploads/2026/12/NatWest2.jpg",
+   "image_checked": false,
+   "published": "2026-12-03T10:49+00:00",
+   "first_seen": "2026-12-03T15:19+00:00"
+  },
+  {
+   "id": "7d20138f983d",
+   "title": "A $485 Million Gas Deal Could Lock Utah Into Fossil Fuels for Decades",
+   "link": "https://insideclimatenews.org/news/03122026/utah-natural-gas-deal-extends-fossil-fuel-use/",
+   "source": "Inside Climate News",
+   "region": "international",
+   "tags": [
+    "Buildings & energy"
+   ],
+   "summary": "The $485 million acquisition last month of nearly all of Laramie Energy’s oil and gas assets in western Colorado by Wexpro Co., the gas production subsidiary of Enbridge, could tie customers in Utah to natural gas for decades, raising concerns about methane…",
+   "image": "https://insideclimatenews.org/wp-content/uploads/2026/12/GettyImages-2205675943-1024x683.jpg",
+   "image_checked": true,
+   "published": "2026-12-03T10:00+00:00",
+   "first_seen": "2026-12-03T15:19+00:00"
+  },
+  {
+   "id": "0c735676a953",
+   "title": "LEGO Launches Battery Storage System to Expand Use of Solar Energy at New Plant",
+   "link": "https://www.esgtoday.com/lego-launches-battery-storage-system-to-expand-use-of-solar-energy-at-new-plant/?utm_source=rss&utm_medium=rss&utm_campaign=lego-launches-battery-storage-system-to-expand-use-of-solar-energy-at-new-plant",
+   "source": "ESG Today",
+   "region": "international",
+   "tags": [
+    "Buildings & energy"
+   ],
+   "summary": "The LEGO Group announced the official operation of a battery energy storage system at its",
+   "image": "https://www.esgtoday.com/wp-content/uploads/2026/12/LEGO-vietnam2.jpg",
+   "image_checked": false,
+   "published": "2026-12-03T09:42+00:00",
+   "first_seen": "2026-12-03T15:19+00:00"
+  },
+  {
+   "id": "06873c86cb48",
+   "title": "Washington will push homeowners to install heat pumps when ACs break",
+   "link": "https://www.canarymedia.com/articles/heat-pumps/washington-will-push-homeowners-to-install-heat-pumps-when-acs-break",
+   "source": "Canary Media",
+   "region": "international",
+   "tags": [
+    "Buildings & energy"
+   ],
+   "summary": "Washington just became the first state to push homeowners toward uber-efficient heat pumps when their central air conditioners conk out. On Monday, the state building council greenlit a landmark provision that will encourage homeowners to replace ACs with…",
+   "image": "https://img.canarymedia.com/content/uploads/GettyImages-2220805038-c.jpeg?auto=compress%2Cformat&crop=focalpoint&fit=crop&fp-x=0.5&fp-y=0.5&h=630&q=82&w=1200&s=e599a52aae2a9b3d64bfea42a737376e",
+   "image_checked": true,
+   "published": "2026-12-03T09:00+00:00",
+   "first_seen": "2026-12-03T15:19+00:00"
+  },
+  {
+   "id": "94e396c3b2c5",
+   "title": "Near-record tides put Richmond, BC’s flood protections to the test",
+   "link": "https://www.nationalobserver.com/2026/12/01/news/richmond-bc-flood-protection",
+   "source": "Canada's National Observer",
+   "region": "canada",
+   "tags": [
+    "Climate & nature",
+    "Transport & cities"
+   ],
+   "summary": "Last week’s king tides showed how far a city south of Vancouver that relies on 49 kilometres of dikes has come in protecting itself from flooding and the challenges that lie ahead.",
+   "image": "",
+   "image_checked": true,
+   "published": "2026-12-03T08:55+00:00",
+   "first_seen": "2026-12-03T15:19+00:00"
+  },
+  {
+   "id": "52b2de0fde8d",
+   "title": "Greens move to bring plug-in solar to Ontario homes",
+   "link": "https://www.nationalobserver.com/2026/12/02/news/ontario-plug-home-solar-legislation",
+   "source": "Canada's National Observer",
+   "region": "canada",
+   "tags": [
+    "Buildings & energy",
+    "Policy"
+   ],
+   "summary": "Proposed legislation would make plug-in solar devices legal for renters and homeowners. The change could save residents up to 20 per cent on their energy bills at a fraction of the cost of rooftop solar, said Green Party Leader Mike Schreiner.",
+   "image": "",
+   "image_checked": true,
+   "published": "2026-12-03T08:55+00:00",
+   "first_seen": "2026-12-03T15:19+00:00"
+  },
   {
    "id": "42c94d837ff9",
    "title": "Belt of 68 new Kempower EV fast chargers headed for Quebec",
@@ -122,6 +361,51 @@
    "image_checked": true,
    "published": "2026-12-02T21:00+00:00",
    "first_seen": "2026-12-03T05:56+00:00"
+  },
+  {
+   "id": "68b04f48eebb",
+   "title": "Is Mark Carney a climate denier? A debate that put our readers to the test",
+   "link": "https://www.nationalobserver.com/2026/12/02/opinion/mark-carney-climate-denier-debate-put-our-readers-test",
+   "source": "Canada's National Observer",
+   "region": "canada",
+   "tags": [
+    "Policy"
+   ],
+   "summary": "A realist, a delayer or a deceiver? Finding the right word to describe Prime Minister Mark Carney’s approach to climate change proved no easy task.",
+   "image": "",
+   "image_checked": true,
+   "published": "2026-12-02T19:45+00:00",
+   "first_seen": "2026-12-03T15:19+00:00"
+  },
+  {
+   "id": "c9eadf6b9778",
+   "title": "Lego invests over $1B in renewable-powered factory in Portugal",
+   "link": "https://www.esgdive.com/news/lego-invests-over-1b-into-renewable-powered-factory-in-portugal/876167/",
+   "source": "ESG Dive",
+   "region": "international",
+   "tags": [
+    "Buildings & energy"
+   ],
+   "summary": "The Danish toymaker said it plans to source 100% renewable energy for the new factory and expects 80% of its annual energy needs to be met through sustainable onsite infrastructure like solar panels.",
+   "image": "https://imgproxy.divecdn.com/SAo0UXWRu4texXSZHiHve9Qoq-chRof8s3FxpWjje_s/g:nowe:0:0/c:5415:3059/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy02MjM4MTM0NTQuanBn.webp",
+   "image_checked": false,
+   "published": "2026-12-02T17:38+00:00",
+   "first_seen": "2026-12-03T15:19+00:00"
+  },
+  {
+   "id": "5714e22a962d",
+   "title": "Anthropic doubles down on calls for federal regulation of AI",
+   "link": "https://www.esgdive.com/news/anthropic-doubles-down-AI-legislation/876134/",
+   "source": "ESG Dive",
+   "region": "international",
+   "tags": [
+    "Policy"
+   ],
+   "summary": "The CEOs of two of the most prominent frontier AI companies this week again called for more technology safeguards.",
+   "image": "https://imgproxy.divecdn.com/VAe48NTN3seaX3QZ16KSJfU6lRGnLDwLVB5gGL12rfs/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9BbnRocm9waWMtQ0VPLURhcmlvLUFtb2RlaS5qcGc=.webp",
+   "image_checked": false,
+   "published": "2026-12-02T16:29+00:00",
+   "first_seen": "2026-12-03T15:19+00:00"
   },
   {
    "id": "cd73626be9c8",
@@ -259,6 +543,36 @@
    "first_seen": "2026-12-03T05:56+00:00"
   },
   {
+   "id": "d541d9537aaa",
+   "title": "Communities in Mexico tackle climate change ‘for our children and grandchildren’",
+   "link": "https://news.un.org/feed/view/en/story/2026/12/1168912",
+   "source": "UN News",
+   "region": "international",
+   "tags": [
+    "Climate & nature"
+   ],
+   "summary": "In Tabasco, Mexico, local communities are restoring coastal ecosystems to strengthen resilience and reduce the risk of disasters.",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/11/11-11-2026_UNESCO_Mexico-01.jpg/image560x340cropped.jpg",
+   "image_checked": false,
+   "published": "2026-12-02T12:00+00:00",
+   "first_seen": "2026-12-03T15:19+00:00"
+  },
+  {
+   "id": "1eb2505b85c7",
+   "title": "Joint Canada-US report outlines mining pollution in Elk Valley, Kootenay watershed",
+   "link": "https://www.nationalobserver.com/2026/12/02/news/joint-canada-us-report-outlines-mining-pollution-elk-valley-kootenay-watershed",
+   "source": "Canada's National Observer",
+   "region": "canada",
+   "tags": [
+    "Climate & nature"
+   ],
+   "summary": "",
+   "image": "",
+   "image_checked": true,
+   "published": "2026-12-02T11:29+00:00",
+   "first_seen": "2026-12-03T15:19+00:00"
+  },
+  {
    "id": "3ea0581f5311",
    "title": "Captura Raises $20 Million to Remove CO2 from Ocean Water",
    "link": "https://www.esgtoday.com/captura-raises-20-million-to-remove-co2-from-ocean-water/?utm_source=rss&utm_medium=rss&utm_campaign=captura-raises-20-million-to-remove-co2-from-ocean-water",
@@ -303,6 +617,54 @@
    "first_seen": "2026-12-03T05:56+00:00"
   },
   {
+   "id": "4030d904895e",
+   "title": "Environment minister denies that ads praising LNG terminal promote fossil fuels",
+   "link": "https://www.nationalobserver.com/2026/12/01/news/environment-minister-denies-ads-praising-lng-terminal-promote-fossil-fuels",
+   "source": "Canada's National Observer",
+   "region": "canada",
+   "tags": [
+    "Buildings & energy",
+    "Policy"
+   ],
+   "summary": "When asked about critics' concerns that the ads blur the lines between renewables and fossil fuels by featuring both in ads promoting “clean energy,” Environment Minister Julie Dabrusin said that she disagreed with the premise.",
+   "image": "",
+   "image_checked": true,
+   "published": "2026-12-02T08:55+00:00",
+   "first_seen": "2026-12-03T15:19+00:00"
+  },
+  {
+   "id": "36f2c0e30683",
+   "title": "Dabrusin defends major projects bill as Carney government tries to stop a backbench rebellion",
+   "link": "https://www.nationalobserver.com/2026/12/01/news/dabrusin-defends-major-projects-bill-carney-government-tries-stop-backbench",
+   "source": "Canada's National Observer",
+   "region": "canada",
+   "tags": [
+    "Policy",
+    "Climate & nature"
+   ],
+   "summary": "In an exclusive interview, Environment, Climate Change and Nature Minister Julie Dabrusin defends the government’s economic agenda despite mounting concerns among MPs.",
+   "image": "",
+   "image_checked": true,
+   "published": "2026-12-02T08:55+00:00",
+   "first_seen": "2026-12-03T15:19+00:00"
+  },
+  {
+   "id": "4d4f06c84ffc",
+   "title": "Canada’s climate ministry has turned into a gas lobbyist",
+   "link": "https://www.nationalobserver.com/2026/12/01/opinion/climate-ministry-facebook-ads-gas-lobbyist",
+   "source": "Canada's National Observer",
+   "region": "canada",
+   "tags": [
+    "Policy",
+    "Climate & nature"
+   ],
+   "summary": "It would be one thing for our federal government to admit it is ignoring the pollution problem and holding its nose to chase fossil fuel dollars during a time of economic precarity. It’s quite another to deliberately gaslight young Canadians by equating…",
+   "image": "",
+   "image_checked": true,
+   "published": "2026-12-02T08:55+00:00",
+   "first_seen": "2026-12-03T15:19+00:00"
+  },
+  {
    "id": "eac862664ca5",
    "title": "These AI tools could help get clean power onto the grid faster",
    "link": "https://www.canarymedia.com/articles/transmission/ai-tools-clean-power-grid",
@@ -332,6 +694,22 @@
    "image_checked": true,
    "published": "2026-12-02T08:30+00:00",
    "first_seen": "2026-12-03T05:56+00:00"
+  },
+  {
+   "id": "a3fa82548957",
+   "title": "The federal government wants Canada to be a ‘clean energy superpower’ in an increasingly electrified world, yet we’re falling behind on almost every metric of success: report",
+   "link": "https://cleanenergycanada.org/the-federal-government-wants-canada-to-be-a-clean-energy-superpower-in-an-increasingly-electrified-world-yet-were-falling-behind-on-almost-every-metric-of-success-report/",
+   "source": "Clean Energy Canada",
+   "region": "canada",
+   "tags": [
+    "Policy",
+    "Buildings & energy"
+   ],
+   "summary": "VANCOUVER — Canada’s climate record is being called into question following COP31, with Prime Minister Mark Carney under international fire for a lack of climate leadership. At home, however, the government is publicly touting a vision less focused on…",
+   "image": "https://cleanenergycanada.org/wp-content/uploads/2026/11/image-2-1024x534.png",
+   "image_checked": false,
+   "published": "2026-12-02T05:01+00:00",
+   "first_seen": "2026-12-03T15:19+00:00"
   },
   {
    "id": "9714ecb2cb70",
@@ -403,6 +781,35 @@
    "first_seen": "2026-12-01T21:36+00:00"
   },
   {
+   "id": "83dbafca8fa4",
+   "title": "UNFI cuts distribution center energy use in decarbonization push",
+   "link": "https://www.esgdive.com/news/unfi-cuts-distribution-center-energy-use-to-decarbonize/875987/",
+   "source": "ESG Dive",
+   "region": "international",
+   "tags": [
+    "Buildings & energy",
+    "Supply chain & procurement"
+   ],
+   "summary": "Despite efforts, including solar power and an electric fleet, the food distributor said it’s behind on its goal to reduce scope 3 emissions.",
+   "image": "https://imgproxy.divecdn.com/e1n-v3cAZt8EI0hg0vx2OteMiIHfdXpXAfb1X48YUSs/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9VTkZJX1JpdmVyc2lkZV9EQy5qcGc=.webp",
+   "image_checked": false,
+   "published": "2026-12-01T17:00+00:00",
+   "first_seen": "2026-12-03T15:19+00:00"
+  },
+  {
+   "id": "72234ccae3eb",
+   "title": "Doug Ford and Unifor have made a confounding fumble on Stellantis",
+   "link": "https://cleanenergycanada.org/doug-ford-and-unifor-have-made-a-confounding-fumble-on-stellantis/",
+   "source": "Clean Energy Canada",
+   "region": "canada",
+   "tags": [],
+   "summary": "It’s been tough to make heads or tails of recent grievances aired by Stellantis, Ontario Premier Doug Ford and Unifor in response to the sale of the automaker’s Brampton, Ont., plant to defence contractor Roshel Inc. First, the Premier blamed an industrial…",
+   "image": "https://cleanenergycanada.org/wp-content/uploads/2026/04/Pollution-shutterstock_2461703019-scaled.jpg",
+   "image_checked": true,
+   "published": "2026-12-01T16:54+00:00",
+   "first_seen": "2026-12-03T15:19+00:00"
+  },
+  {
    "id": "41ad7448a2d8",
    "title": "Eiffel Acquires U.S. Sustainable Infrastructure Investment Platform GDEV Management",
    "link": "https://www.esgtoday.com/eiffel-acquires-gdev-to-expand-into-north-american-sustainable-infrastructure-market/?utm_source=rss&utm_medium=rss&utm_campaign=eiffel-acquires-gdev-to-expand-into-north-american-sustainable-infrastructure-market",
@@ -447,6 +854,36 @@
    "image_checked": false,
    "published": "2026-12-01T14:58+00:00",
    "first_seen": "2026-12-01T21:36+00:00"
+  },
+  {
+   "id": "eba6a7e7299e",
+   "title": "What Jensen Huang’s return as Nvidia CEO means for corporate governance",
+   "link": "https://www.esgdive.com/news/what-jensen-huangs-return-as-nvidia-ceo-means-for-corporate-governance/875929/",
+   "source": "ESG Dive",
+   "region": "international",
+   "tags": [
+    "Policy"
+   ],
+   "summary": "Experts say the whirlwind CEO ouster-to-return has takeaways that can help companies and boards better prepare their corporate governance and succession planning policies.",
+   "image": "https://imgproxy.divecdn.com/iHqJ3inFVw9IqVpmvD3WQK01uBZFnfi50O5V77iZn0k/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9KSF9UcnVtcC5qcGc=.webp",
+   "image_checked": false,
+   "published": "2026-12-01T14:30+00:00",
+   "first_seen": "2026-12-03T15:19+00:00"
+  },
+  {
+   "id": "2c7420d4ac11",
+   "title": "Los Angeles pounded by storm with heavy rains risking flash floods",
+   "link": "https://globalnews.ca/news/12173252/california-los-angeles-storm-flood/",
+   "source": "Global News",
+   "region": "canada",
+   "tags": [
+    "Climate & nature"
+   ],
+   "summary": "A powerful storm moving into Southern California has prompted a flood watch along hundreds of miles of coastline, with the greatest risk in the Los Angeles area.",
+   "image": "https://globalnews.ca/wp-content/uploads/2026/12/semi-truck-california-storm.jpg?quality=65&strip=all",
+   "image_checked": false,
+   "published": "2026-12-01T14:18+00:00",
+   "first_seen": "2026-12-03T15:19+00:00"
   },
   {
    "id": "3415a4ab2c81",
@@ -617,6 +1054,21 @@
    "first_seen": "2026-12-01T03:36+00:00"
   },
   {
+   "id": "6004fe455a6a",
+   "title": "Trudeau emissions plan not ‘built to last’ due to costs on public: minister",
+   "link": "https://globalnews.ca/news/12171944/trudeau-emissions-plan-not-built-to-last/",
+   "source": "Global News",
+   "region": "canada",
+   "tags": [
+    "Policy"
+   ],
+   "summary": "Environment Minister Julie Dabrusin said in her speech that while targets matter, Canadians will judge the government's new climate plan on its outcomes.",
+   "image": "https://globalnews.ca/wp-content/uploads/2026/11/051c6315418a34992afafe22bae5b456c544aeb9e773965088d7a8b4e168e97f.jpg?quality=65&strip=all",
+   "image_checked": false,
+   "published": "2026-11-30T20:14+00:00",
+   "first_seen": "2026-12-03T15:19+00:00"
+  },
+  {
    "id": "d60a6132bcdd",
    "title": "GEF Capital Raises $615 Million for New India-Focused Climate Fund",
    "link": "https://www.esgtoday.com/gef-capital-raises-615-million-for-new-india-focused-climate-fund/?utm_source=rss&utm_medium=rss&utm_campaign=gef-capital-raises-615-million-for-new-india-focused-climate-fund",
@@ -630,6 +1082,21 @@
    "image_checked": false,
    "published": "2026-11-30T17:37+00:00",
    "first_seen": "2026-12-01T03:36+00:00"
+  },
+  {
+   "id": "fbda834759dc",
+   "title": "Former Uber worker alleges disability bias after termination over accommodation",
+   "link": "https://www.esgdive.com/news/former-uber-worker-disability-bias-termination-work-from-home/875872/",
+   "source": "ESG Dive",
+   "region": "international",
+   "tags": [
+    "Policy"
+   ],
+   "summary": "The worker was fired a couple weeks into her new work-from-home arrangement, but Uber relied on her not following a policy she’d never been trained on, she said.",
+   "image": "https://imgproxy.divecdn.com/sBEpJIAPajMmRlNuMkEGd0Fey0DdRH2jmQ_KHpwv0Go/g:nowe:0:0/c:3200:1807/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjY1ODEzMjgwLmpwZw==.webp",
+   "image_checked": false,
+   "published": "2026-11-30T17:15+00:00",
+   "first_seen": "2026-12-03T15:19+00:00"
   },
   {
    "id": "9d4ed1a8b8a9",
@@ -646,6 +1113,22 @@
    "image_checked": false,
    "published": "2026-11-30T17:08+00:00",
    "first_seen": "2026-12-01T03:36+00:00"
+  },
+  {
+   "id": "c130df1df23e",
+   "title": "Global carbon capture development jumps 13% as US leads growth",
+   "link": "https://www.esgdive.com/news/global-carbon-capture-development-jumps-as-us-leads-growth-global-ccs-institute/875884/",
+   "source": "ESG Dive",
+   "region": "international",
+   "tags": [
+    "Carbon markets",
+    "Policy"
+   ],
+   "summary": "The United States has the most operational carbon capture and storage projects of any country, with state legislation looking favorable for expansion.",
+   "image": "https://imgproxy.divecdn.com/2B0qYva3LMMuELXaEGvuPU1YzfD-hhea5GuMdqxJFuQ/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjYxMTY2NTM4LmpwZw==.webp",
+   "image_checked": false,
+   "published": "2026-11-30T17:04+00:00",
+   "first_seen": "2026-12-03T15:19+00:00"
   },
   {
    "id": "ccb62f839182",
@@ -1041,6 +1524,19 @@
    "first_seen": "2026-12-01T03:36+00:00"
   },
   {
+   "id": "5c6e65346180",
+   "title": "15 birds euthanized in Manitoba over avian flu concerns, carcasses left overnight",
+   "link": "https://globalnews.ca/news/12167885/birds-avian-flu-euthanized-manitoba/",
+   "source": "Global News",
+   "region": "canada",
+   "tags": [],
+   "summary": "Conservation officials in Manitoba have euthanized 15 wild birds suspected of having avian flu, though some could not be immediately removed from the area.",
+   "image": "https://globalnews.ca/wp-content/uploads/2026/11/manitoba-bird-flu-killed.jpg?quality=65&strip=all",
+   "image_checked": false,
+   "published": "2026-11-26T22:36+00:00",
+   "first_seen": "2026-12-03T15:19+00:00"
+  },
+  {
    "id": "1152a5fc49ed",
    "title": "Prevost unveils first battery-electric highway coach",
    "link": "https://electricautonomy.ca/automakers/electric-buses/2026-11-26/prevost-first-electric-coach/",
@@ -1066,67 +1562,6 @@
    "image": "https://corporateknights.com/wp-content/uploads/2026/11/CK_Micah-Bornfree_1000x700.jpg",
    "image_checked": true,
    "published": "2026-11-26T16:01+00:00",
-   "first_seen": "2026-12-01T03:36+00:00"
-  },
-  {
-   "id": "32ccaf96d27c",
-   "title": "SWTCH project modernizes older MURBs with more than 400 new EV chargers",
-   "link": "https://electricautonomy.ca/charging/multi-unit-buildings/2026-11-26/swtch-modernizes-murbs-400-new-chargers/",
-   "source": "Electric Autonomy Canada",
-   "region": "canada",
-   "tags": [
-    "Buildings & energy",
-    "Policy"
-   ],
-   "summary": "Government incentives paid up to 80 per cent for 21 buildings, where load management software eliminated the need for electrical upgrades",
-   "image": "https://cms.electricautonomy.ca/wp-content/uploads/2022/05/hero-murb-regulations-1024x640.jpg",
-   "image_checked": false,
-   "published": "2026-11-26T14:48+00:00",
-   "first_seen": "2026-12-01T03:36+00:00"
-  },
-  {
-   "id": "8d83ef7b4bb6",
-   "title": "A giant battery storage project moves in next door. What do you do?",
-   "link": "https://thenarwhal.ca/ottawa-battery-storage-project/?utm_source=rss",
-   "source": "The Narwhal",
-   "region": "canada",
-   "tags": [
-    "Buildings & energy"
-   ],
-   "summary": "With growing electricity demand comes the need to find clean energy sources. Battery storage projects, like one being built in Ottawa, offer emissions-free power. But some residents and conservation groups worry about environmental risks",
-   "image": "https://thenarwhal.ca/wp-content/uploads/2026/11/ON-Ottawa-BESS-Newman-24-WEB-1400x933.jpg",
-   "image_checked": false,
-   "published": "2026-11-26T13:00+00:00",
-   "first_seen": "2026-12-01T03:36+00:00"
-  },
-  {
-   "id": "adeed853ba4d",
-   "title": "Concrete Flood Walls and an Elevated East River Park Now Protect a Swath of Lower Manhattan",
-   "link": "https://insideclimatenews.org/news/26112026/manhattan-east-river-park-flood-resiliency/",
-   "source": "Inside Climate News",
-   "region": "international",
-   "tags": [
-    "Climate & nature"
-   ],
-   "summary": "The most critical parts of the East Side Coastal Resiliency Project’s flood protection system may be the ones New Yorkers will never see. In the new John V. Lindsay East River Park in lower Manhattan, engineers have been working on an ambitious challenge…",
-   "image": "https://insideclimatenews.org/wp-content/uploads/2026/11/9_barges_to_the_north-1024x683.jpg",
-   "image_checked": true,
-   "published": "2026-11-26T10:00+00:00",
-   "first_seen": "2026-12-01T03:36+00:00"
-  },
-  {
-   "id": "fb00aee2d7d3",
-   "title": "EV Truck Producer Harbinger Secures $100 Million Debt Package to Grow Electrification Platform",
-   "link": "https://www.esgtoday.com/ev-truck-producer-harbinger-secures-100-million-debt-to-grow-electrification-platform/?utm_source=rss&utm_medium=rss&utm_campaign=ev-truck-producer-harbinger-secures-100-million-debt-to-grow-electrification-platform",
-   "source": "ESG Today",
-   "region": "international",
-   "tags": [
-    "Transport & cities"
-   ],
-   "summary": "Electric vehicle producer Harbinger announced that it has secured more than $100 million in debt",
-   "image": "https://www.esgtoday.com/wp-content/uploads/2026/11/Harbinger2-1.jpg",
-   "image_checked": false,
-   "published": "2026-11-26T06:25+00:00",
    "first_seen": "2026-12-01T03:36+00:00"
   }
  ]
