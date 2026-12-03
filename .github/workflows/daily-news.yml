@@ -1,14 +1,17 @@
 # Sustainability Brief: fetches the news every morning and publishes the whole site.
 # Made by witheringtodeath_ · coded with Claude (Anthropic)
 #
-# Runs at 9:30 UTC: 4:30 a.m. Toronto time in winter, 5:30 a.m. in summer.
-# GitHub sometimes starts scheduled runs late, so this leaves room to be ready by 6.
-# It also runs whenever you upload files, and from Actions > Daily news > Run workflow.
+# Runs three times each morning, at 9:17, 9:41 and 9:58 UTC (4:17 to 4:58 a.m. Toronto time in winter,
+# an hour later in summer). GitHub sometimes starts scheduled runs late or skips them when it's busy,
+# so the extra times make sure the brief is fresh by 6. It also runs whenever you upload files,
+# and from Actions > Daily news > Run workflow.
 name: Daily news
 
 on:
   schedule:
-    - cron: '30 9 * * *'
+    - cron: '17 9 * * *'
+    - cron: '41 9 * * *'
+    - cron: '58 9 * * *'
   workflow_dispatch:
   push:
     branches: [main]
@@ -50,9 +53,13 @@ jobs:
 
       - uses: actions/configure-pages@v5
 
+      # one artifact name per attempt, so a "Re-run" never trips over the first try's copy
       - uses: actions/upload-pages-artifact@v3
         with:
           path: '.'
+          name: github-pages-${{ github.run_attempt }}
 
       - id: deploy
         uses: actions/deploy-pages@v4
+        with:
+          artifact_name: github-pages-${{ github.run_attempt }}
