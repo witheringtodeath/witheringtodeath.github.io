@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T07:01+00:00",
+ "updated": "2026-12-04T14:08+00:00",
  "sources_ok": [
   "The Narwhal",
   "Corporate Knights",
@@ -13,8 +13,10 @@
   "Carbon Brief",
   "Inside Climate News",
   "Canary Media",
+  "UN News",
   "ESG Dive",
   "Supply Chain Dive",
+  "Noticias ONU",
   "El País América Futura",
   "País Circular (Chile)",
   "CIPER Chile"
@@ -22,16 +24,12 @@
  "sources_failed": [
   "The Energy Mix",
   "CBC News",
-  "UN News",
-  "Carbon Herald",
-  "Noticias ONU"
+  "Carbon Herald"
  ],
  "sources_errors": {
   "The Energy Mix": "Remote end closed connection without response",
   "CBC News": "The read operation timed out",
-  "UN News": "not well-formed (invalid token): line 1, column 0",
-  "Carbon Herald": "Remote end closed connection without response",
-  "Noticias ONU": "not well-formed (invalid token): line 1, column 0"
+  "Carbon Herald": "Remote end closed connection without response"
  },
  "topics": [
   "Reporting & standards",
@@ -70,6 +68,112 @@
   ]
  },
  "items": [
+  {
+   "id": "5d6c32be4723",
+   "title": "EU Commission Greenlights €2.1 Billion State Aid for Synthetic Sustainable Aviation Fuel Production",
+   "link": "https://www.esgtoday.com/eu-commission-greenlights-e2-1-billion-state-aid-for-synthetic-sustainable-aviation-fuel-production/?utm_source=rss&utm_medium=rss&utm_campaign=eu-commission-greenlights-e2-1-billion-state-aid-for-synthetic-sustainable-aviation-fuel-production",
+   "source": "ESG Today",
+   "region": "international",
+   "tags": [
+    "Transport & cities"
+   ],
+   "summary": "The European Commission announced that it has approved a €2.1 billion state aid program by",
+   "image": "https://www.esgtoday.com/wp-content/uploads/2026/12/Airplane.jpg",
+   "image_checked": false,
+   "published": "2026-12-04T13:11+00:00",
+   "first_seen": "2026-12-04T14:08+00:00"
+  },
+  {
+   "id": "7aec62bf3e45",
+   "title": "Renewable energy is still growing globally, despite collapse of UN climate talks",
+   "link": "https://www.nationalobserver.com/2026/12/04/news/renewable-energy-still-growing-globally-despite-collapse-climate-talks",
+   "source": "Canada's National Observer",
+   "region": "canada",
+   "tags": [
+    "Buildings & energy"
+   ],
+   "summary": "",
+   "image": "",
+   "image_checked": 2,
+   "published": "2026-12-04T11:44+00:00",
+   "first_seen": "2026-12-04T14:08+00:00"
+  },
+  {
+   "id": "47da5972789c",
+   "title": "DNCA Finance Appoints Andrea Sekularac as Head of Responsible Investment",
+   "link": "https://www.esgtoday.com/dnca-finance-appoints-andrea-sekularac-as-head-of-responsible-investment/?utm_source=rss&utm_medium=rss&utm_campaign=dnca-finance-appoints-andrea-sekularac-as-head-of-responsible-investment",
+   "source": "ESG Today",
+   "region": "international",
+   "tags": [
+    "Finance"
+   ],
+   "summary": "Natixis Investment Managers affiliate asset management company DNCA Finance announced the appointment of Andrea Sekularac",
+   "image": "https://www.esgtoday.com/wp-content/uploads/2026/12/DNCA-Sekularac.jpg",
+   "image_checked": false,
+   "published": "2026-12-04T10:27+00:00",
+   "first_seen": "2026-12-04T14:08+00:00"
+  },
+  {
+   "id": "ac6ad43803c2",
+   "title": "Line 5 Pipeline Permit Challenges Continue Across the Great Lakes",
+   "link": "https://insideclimatenews.org/news/04122026/line-5-pipeline-permit-challenges/",
+   "source": "Inside Climate News",
+   "region": "international",
+   "tags": [
+    "Buildings & energy"
+   ],
+   "summary": "Groups on both sides of Lake Michigan are continuing to challenge construction projects associated with Enbridge Energy’s Line 5 oil pipeline, arguing that the projects violate several state environmental statutes. State agencies have approved permits for…",
+   "image": "https://insideclimatenews.org/wp-content/uploads/2026/12/GettyImages-1233117731-1024x683.jpg",
+   "image_checked": 2,
+   "published": "2026-12-04T10:00+00:00",
+   "first_seen": "2026-12-04T14:08+00:00"
+  },
+  {
+   "id": "3b2c065b097d",
+   "title": "Acuáticas OM: un joven TENS cambió el hospital por el cultivo de plantas en el agua",
+   "link": "https://www.paiscircular.cl/agua/acuaticas-om/",
+   "source": "País Circular (Chile)",
+   "region": "latam",
+   "tags": [
+    "Climate & nature"
+   ],
+   "summary": "Ignacio Matteo, técnico en enfermería de nivel superior, cambió su vida en los hospitales por un emprendimiento de cultivo de plantas acuáticas, la crianza de peces ornamentales y a los cultivos verticales con sistema acuapónico en Talagantes. Con el apoyo…",
+   "image": "https://www.paiscircular.cl/wp-content/uploads/2026/12/96bb378a-c5b7-437d-8f8b-2221b9dfa026.jpg",
+   "image_checked": false,
+   "published": "2026-12-04T09:00+00:00",
+   "first_seen": "2026-12-04T14:08+00:00"
+  },
+  {
+   "id": "099c17215ae0",
+   "title": "A.P. Moller Capital Launches India-Focused Clean Energy Infrastructure Platform with 5GW Target",
+   "link": "https://www.esgtoday.com/a-p-moller-launches-india-focused-clean-energy-platform-with-5gw-target/?utm_source=rss&utm_medium=rss&utm_campaign=a-p-moller-launches-india-focused-clean-energy-platform-with-5gw-target",
+   "source": "ESG Today",
+   "region": "international",
+   "tags": [
+    "Finance",
+    "Buildings & energy"
+   ],
+   "summary": "A.P. Moller Group’s infrastructure investment arm A.P. Moller Capital announced the launch of Aften Energy,",
+   "image": "https://www.esgtoday.com/wp-content/uploads/2026/12/Wind-AP-Moller.jpg",
+   "image_checked": false,
+   "published": "2026-12-04T08:46+00:00",
+   "first_seen": "2026-12-04T14:08+00:00"
+  },
+  {
+   "id": "fffab905e721",
+   "title": "The US is bad at building big power lines. That might change.",
+   "link": "https://www.canarymedia.com/articles/transmission/us-bad-building-power-lines-permitting-reforms-baaja",
+   "source": "Canary Media",
+   "region": "international",
+   "tags": [
+    "Buildings & energy"
+   ],
+   "summary": "See more from Canary Media’s ​“Chart of the Week” column . The U.S. has a transmission problem: It’s not building high-voltage power lines fast enough to keep up with soaring electricity demand and make the grid cleaner. For the past decade, construction of…",
+   "image": "https://img.canarymedia.com/content/uploads/transmission-COTW.png?auto=compress%2Cformat&crop=focalpoint&fit=crop&fp-x=0.5&fp-y=0.5&h=630&q=80&w=1200&s=547b3ead77286b0ec6818951bbc4a6e1",
+   "image_checked": 2,
+   "published": "2026-12-04T08:30+00:00",
+   "first_seen": "2026-12-04T14:08+00:00"
+  },
   {
    "id": "26a68f047eab",
    "title": "New Bills Could Entrench ‘False Solutions’ to Plastic Pollution",
@@ -1933,111 +2037,6 @@
    "image": "https://corporateknights.com/wp-content/uploads/2026/11/CK_SupplyChain_1000x700.jpg",
    "image_checked": false,
    "published": "2026-11-27T16:00+00:00",
-   "first_seen": "2026-12-01T03:36+00:00"
-  },
-  {
-   "id": "f53d36157283",
-   "title": "Gas plants, battery storage and now a data centre: inside Napanee’s unknown energy boom",
-   "link": "https://thenarwhal.ca/napanee-ontario-data-centre-energy/?utm_source=rss",
-   "source": "The Narwhal",
-   "region": "canada",
-   "tags": [
-    "Buildings & energy"
-   ],
-   "summary": "Ontario needs more energy and more places to store it. A buzz of activity in one rural area shows the gulf between those pushing projects — and those who have to live with them",
-   "image": "https://thenarwhal.ca/wp-content/uploads/2026/11/ON-Napanee-Energy-Boom-Lisk-58-WEB-1400x933.jpg",
-   "image_checked": false,
-   "published": "2026-11-27T13:00+00:00",
-   "first_seen": "2026-12-01T03:36+00:00"
-  },
-  {
-   "id": "26bd819a6d64",
-   "title": "El Corredor Seco de América Central entra en la lista de focos de hambre por El Niño",
-   "link": "https://news.un.org/feed/view/es/story/2026/11/1542219",
-   "source": "Noticias ONU",
-   "region": "international",
-   "tags": [
-    "Climate & nature"
-   ],
-   "summary": "El fenómeno de El Niño ha situado al Corredor Seco de América Central y a África austral entre los nuevos focos de hambre del mundo. En total, 16 zonas podrían sufrir un deterioro significativo de la inseguridad alimentaria aguda entre diciembre de 2026 y…",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/13-03-2026_WFP_Haiti-03.jpg/image560x340cropped.jpg",
-   "image_checked": false,
-   "published": "2026-11-27T12:00+00:00",
-   "first_seen": "2026-12-04T01:28+00:00"
-  },
-  {
-   "id": "e3f868a0e285",
-   "title": "EU Commission Simplifies EU Taxonomy Criteria to Classify Sustainable Activities",
-   "link": "https://www.esgtoday.com/eu-commission-simplifies-eu-taxonomy-criteria-to-classify-sustainable-activities/?utm_source=rss&utm_medium=rss&utm_campaign=eu-commission-simplifies-eu-taxonomy-criteria-to-classify-sustainable-activities",
-   "source": "ESG Today",
-   "region": "international",
-   "tags": [
-    "Reporting & standards"
-   ],
-   "summary": "The European Commission announced the adoption of two new delegated acts aimed at simplifying requirements",
-   "image": "https://www.esgtoday.com/wp-content/uploads/2026/11/EU-flags3-3.jpg",
-   "image_checked": false,
-   "published": "2026-11-27T10:20+00:00",
-   "first_seen": "2026-12-01T03:36+00:00"
-  },
-  {
-   "id": "be458c589796",
-   "title": "The Scientist Who Kickstarted Pennsylvania’s Fracking Boom Thought Gas Would Be a ‘Bridge Fuel’",
-   "link": "https://insideclimatenews.org/news/27112026/marcellus-shale-geoscientist-pennsylvania-fracking-boom/",
-   "source": "Inside Climate News",
-   "region": "international",
-   "tags": [],
-   "summary": "Almost 20 years ago, a Penn State University geoscientist named Terry Engelder published an eye-popping estimate of the volume of gas sitting beneath Pennsylvania. That calculation helped trigger the state’s fracking boom. It’s now the second-biggest producer…",
-   "image": "https://insideclimatenews.org/wp-content/uploads/2026/11/GettyImages-452089747.jpg",
-   "image_checked": true,
-   "published": "2026-11-27T10:00+00:00",
-   "first_seen": "2026-12-01T03:36+00:00"
-  },
-  {
-   "id": "834f4c2deae7",
-   "title": "How the EPA Let a Key Chemical-Detection Program Unravel",
-   "link": "https://insideclimatenews.org/news/27112026/how-the-epa-let-a-key-chemical-detection-program-unravel/",
-   "source": "Inside Climate News",
-   "region": "international",
-   "tags": [
-    "Policy",
-    "Climate & nature"
-   ],
-   "summary": "This story is from Floodlight, a nonprofit newsroom that investigates the powers stalling climate action. Sign up for Floodlight’s newsletter here. When an ammonia leak outside a hotel in Weatherford, Okla., injured 74 people last November, the federal…",
-   "image": "https://insideclimatenews.org/wp-content/uploads/2026/11/Sequence-01.00_00_04_16.Still001.jpg",
-   "image_checked": true,
-   "published": "2026-11-27T09:55+00:00",
-   "first_seen": "2026-12-01T03:36+00:00"
-  },
-  {
-   "id": "a440a349018d",
-   "title": "Las crisis no transforman los sistemas energéticos: lo hacen las políticas y Uruguay es un ejemplo",
-   "link": "https://elpais.com/america-futura/2026-11-27/las-crisis-no-transforman-los-sistemas-energeticos-lo-hacen-las-politicas-y-uruguay-es-un-ejemplo.html",
-   "source": "El País América Futura",
-   "region": "latam",
-   "tags": [
-    "Buildings & energy",
-    "Policy"
-   ],
-   "summary": "El cierre del estrecho de Ormuz no provocó un auge de las energías renovables. Pero el país sudamericano, que por voluntad tiene una electricidad renovable hasta en un 98%, se ha blindado de los cambios de precio del petróleo",
-   "image": "https://imagenes.elpais.com/resizer/v2/A4YJZVERPRAJNKLC4Z7TK45AFY.jpg?auth=4ef3f25c7aa692e7d94dedf6714d4bd8f2a279c2e1c7a0982b13bb1463c52436",
-   "image_checked": false,
-   "published": "2026-11-27T09:30+00:00",
-   "first_seen": "2026-12-04T01:48+00:00"
-  },
-  {
-   "id": "7993600a7521",
-   "title": "Solar is coming for the No. 2 spot on China’s grid",
-   "link": "https://www.canarymedia.com/articles/solar/solar-no-2-china-grid",
-   "source": "Canary Media",
-   "region": "international",
-   "tags": [
-    "Buildings & energy"
-   ],
-   "summary": "See more from Canary Media’s “Chart of the Week” column . Solar energy is poised to become the No. 2 source of electricity in China, capping off a remarkable ascent over the last decade. Hydropower has historically been the runner-up on China’s grid — a…",
-   "image": "https://img.canarymedia.com/content/uploads/COTW-china-solar-1.png?auto=compress%2Cformat&crop=focalpoint&fit=crop&fp-x=0.5&fp-y=0.5&h=630&q=80&w=1200&s=071bb0a4d89329918f3e0caa9cfa707c",
-   "image_checked": false,
-   "published": "2026-11-27T08:30+00:00",
    "first_seen": "2026-12-01T03:36+00:00"
   }
  ]
