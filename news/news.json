@@ -1,10 +1,11 @@
 {
- "updated": "2026-12-03T15:19+00:00",
+ "updated": "2026-12-04T01:10+00:00",
  "sources_ok": [
   "The Narwhal",
   "Corporate Knights",
   "Electric Autonomy Canada",
   "Canada's National Observer",
+  "Canadian Climate Institute",
   "Clean Energy Canada",
   "Global News",
   "Environment and Climate Change Canada",
@@ -19,13 +20,11 @@
  "sources_failed": [
   "The Energy Mix",
   "CBC News",
-  "Canadian Climate Institute",
   "Carbon Herald"
  ],
  "sources_errors": {
   "The Energy Mix": "Remote end closed connection without response",
   "CBC News": "The read operation timed out",
-  "Canadian Climate Institute": "XML or text declaration not at start of entity: line 4, column 0",
   "Carbon Herald": "Remote end closed connection without response"
  },
  "topics": [
@@ -59,6 +58,221 @@
  },
  "items": [
   {
+   "id": "26a68f047eab",
+   "title": "New Bills Could Entrench ‘False Solutions’ to Plastic Pollution",
+   "link": "https://insideclimatenews.org/news/03122026/congress-plastic-bills-promote-greenwashing/",
+   "source": "Inside Climate News",
+   "region": "international",
+   "tags": [
+    "Policy",
+    "Supply chain & procurement"
+   ],
+   "summary": "Congress may soon consider legislation that would lock in unsustainable rates of plastic production by promoting false claims about recycling, environmental advocates warn. Legislators could act on two “terrible anti-environmental bills,” said former regional…",
+   "image": "https://insideclimatenews.org/wp-content/uploads/2026/12/GettyImages-1860796675-1024x681.jpg",
+   "image_checked": 2,
+   "published": "2026-12-03T22:24+00:00",
+   "first_seen": "2026-12-04T01:10+00:00"
+  },
+  {
+   "id": "659b7b319e4b",
+   "title": "New permitting reform law could boost geothermal power plants",
+   "link": "https://www.canarymedia.com/articles/geothermal/new-permitting-reform-geothermal-projects",
+   "source": "Canary Media",
+   "region": "international",
+   "tags": [
+    "Buildings & energy",
+    "Policy"
+   ],
+   "summary": "Geothermal energy is poised to play a greater role on the U.S. grid, thanks to emerging technology that can extract earth’s heat in more parts of the country. But developers still face major hurdles when it comes to building next-generation projects that…",
+   "image": "https://img.canarymedia.com/content/uploads/Calipatria-geothermal-energy-plant_GettyImages-95806216.jpg?auto=compress%2Cformat&crop=focalpoint&fit=crop&fp-x=0.5&fp-y=0.5&h=630&q=82&w=1200&s=cffa3f072743e21101606e5ff51e9a4e",
+   "image_checked": 2,
+   "published": "2026-12-03T22:00+00:00",
+   "first_seen": "2026-12-04T01:10+00:00"
+  },
+  {
+   "id": "77abdb616555",
+   "title": "How America’s solar industry is reacting as big new tariffs set in",
+   "link": "https://www.canarymedia.com/articles/solar/america-solar-industry-new-tariffs",
+   "source": "Canary Media",
+   "region": "international",
+   "tags": [
+    "Buildings & energy",
+    "Policy"
+   ],
+   "summary": "Friday kicks off a new era for the U.S. solar market. Trade protections known as Section 232 tariffs are taking effect, enforcing price floors for imported solar panels and their key precursor materials — plus an additional 15% tariff in most cases. The U.S.…",
+   "image": "https://img.canarymedia.com/content/uploads/Two-workers-at-Elin-Energy-solar-panel-facility_GettyImages-2214710588.jpg?auto=compress%2Cformat&crop=focalpoint&fit=crop&fp-x=0.5&fp-y=0.5&h=630&q=82&w=1200&s=e0d5ab5d684615e1b33592f568044feb",
+   "image_checked": 2,
+   "published": "2026-12-03T22:00+00:00",
+   "first_seen": "2026-12-04T01:10+00:00"
+  },
+  {
+   "id": "e15589d84d8c",
+   "title": "Bill C-39 is a test of our resolve. It’s not the one you think",
+   "link": "https://www.nationalobserver.com/2026/12/03/opinion/bill-c-39-test-our-resolve-",
+   "source": "Canada's National Observer",
+   "region": "canada",
+   "tags": [
+    "Policy",
+    "Buildings & energy"
+   ],
+   "summary": "Critics described the Carney government's \"Building Canada Strong Act\" as a giveaway to corporate interests and fossil fuel projects — and an attack on due process, labour rights and the environment. Here's what they missed, and why it matters.",
+   "image": "",
+   "image_checked": 2,
+   "published": "2026-12-03T21:45+00:00",
+   "first_seen": "2026-12-04T01:10+00:00"
+  },
+  {
+   "id": "850f7bc5ba40",
+   "title": "UN Climate Chief Says Global Talks Need a Reset",
+   "link": "https://insideclimatenews.org/news/03122026/un-climate-chief-cop-reform/",
+   "source": "Inside Climate News",
+   "region": "international",
+   "tags": [
+    "Climate & nature"
+   ],
+   "summary": "As global warming accelerates and impacts intensify, calls to reform the United Nations framework for climate negotiations are growing louder. In separate statements published Thursday, Simon Stiell, executive secretary of the United Nations Framework…",
+   "image": "https://insideclimatenews.org/wp-content/uploads/2026/12/GettyImages-2304538405.jpg",
+   "image_checked": 2,
+   "published": "2026-12-03T21:31+00:00",
+   "first_seen": "2026-12-04T01:10+00:00"
+  },
+  {
+   "id": "21e5443b980c",
+   "title": "Effects of the Strongest El Niño on Record Will Last Well Into 2027",
+   "link": "https://insideclimatenews.org/news/03122026/el-nino-weather-extremes/",
+   "source": "Inside Climate News",
+   "region": "international",
+   "tags": [
+    "Climate & nature"
+   ],
+   "summary": "The World Meteorological Organization said Thursday that the record-breaking “super” El Niño, which has already stoked temperatures and natural disasters around the world, will continue well into next year, longer than previously projected. The weather…",
+   "image": "https://insideclimatenews.org/wp-content/uploads/2026/12/GettyImages-2294970467-1024x683.jpg",
+   "image_checked": 2,
+   "published": "2026-12-03T20:46+00:00",
+   "first_seen": "2026-12-04T01:10+00:00"
+  },
+  {
+   "id": "55391ebd78a2",
+   "title": "Carney unveils climate plan as major projects bill passes House",
+   "link": "https://www.nationalobserver.com/2026/12/03/news/carney-climate-plan-bill-c-39",
+   "source": "Canada's National Observer",
+   "region": "canada",
+   "tags": [
+    "Policy"
+   ],
+   "summary": "Prime Minister Mark Carney announced a new climate action plan ahead of the vote for Bill C-39. Climate advocacy groups claim it is a distraction from the controversial bill.",
+   "image": "",
+   "image_checked": 2,
+   "published": "2026-12-03T20:41+00:00",
+   "first_seen": "2026-12-04T01:10+00:00",
+   "dup_of": "230838b73011"
+  },
+  {
+   "id": "baa50b49352f",
+   "title": "Why are California regulators rubber-stamping utility rate hikes?",
+   "link": "https://www.canarymedia.com/articles/utilities/california-regulators-rubberstamping-rate-hikes",
+   "source": "Canary Media",
+   "region": "international",
+   "tags": [
+    "Buildings & energy",
+    "Policy"
+   ],
+   "summary": "Welcome to this week’s California Wire. I hope you all had a pleasant Thanksgiving. Now it’s time to return to a less pleasant, but unavoidable, topic: California’s ongoing electricity crisis. Gov.-elect Xavier Becerra has pledged to freeze utility rates and…",
+   "image": "https://img.canarymedia.com/content/uploads/CW-risingutility-16.9.png?auto=compress%2Cformat&crop=focalpoint&fit=crop&fp-x=0.5&fp-y=0.5&h=630&q=80&w=1200&s=5f19ec60a7d7f31f08e0bfab29731205",
+   "image_checked": 2,
+   "published": "2026-12-03T18:00+00:00",
+   "first_seen": "2026-12-04T01:10+00:00"
+  },
+  {
+   "id": "ae2656c63d6d",
+   "title": "Meta rethinks 2030 net-zero goal as data center carbon footprint climbs",
+   "link": "https://www.esgdive.com/news/meta-rethinks-2030-net-zero-goal-as-data-center-carbon-footprint-climbs/876305/",
+   "source": "ESG Dive",
+   "region": "international",
+   "tags": [],
+   "summary": "The tech and social media conglomerate said its net-zero “ambitions haven’t changed,” but the “operating environment has.” It said it will consider changing its target date and associated interim goals.",
+   "image": "https://imgproxy.divecdn.com/E8IuBvUO8r8LzGPVAuE5dj6DlgeOFbEw61jB-8fkLYY/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xMzk0MjcxMjE4LmpwZw==.webp",
+   "image_checked": false,
+   "published": "2026-12-03T17:46+00:00",
+   "first_seen": "2026-12-04T01:10+00:00"
+  },
+  {
+   "id": "f08550c7ad96",
+   "title": "Permitting bill heads to Trump’s desk as Democrats eye additional reforms",
+   "link": "https://www.esgdive.com/news/permitting-bill-heads-to-trumps-desk-as-democrats-eye-additional-reforms/876174/",
+   "source": "ESG Dive",
+   "region": "international",
+   "tags": [
+    "Buildings & energy",
+    "Policy"
+   ],
+   "summary": "“The administration is going to pay a very high price if they try to do what they've done over the last couple years and have a political vendetta against solar and wind projects,” Rep. Josh Harder, D-Calif., said.",
+   "image": "https://imgproxy.divecdn.com/a7tkc_muze7zPcayr9iB2g1_2wd5eijkPbB_Vy7DOgs/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMzA3MTA5MzMzLmpwZw==.webp",
+   "image_checked": false,
+   "published": "2026-12-03T17:09+00:00",
+   "first_seen": "2026-12-04T01:10+00:00"
+  },
+  {
+   "id": "285da0daa9a0",
+   "title": "EcoVadis Launches New Framework to Calculate ROI of Sustainable Procurement",
+   "link": "https://www.esgtoday.com/ecovadis-launched-new-framework-to-calculate-roi-of-sustainable-procurement/?utm_source=rss&utm_medium=rss&utm_campaign=ecovadis-launched-new-framework-to-calculate-roi-of-sustainable-procurement",
+   "source": "ESG Today",
+   "region": "international",
+   "tags": [
+    "Supply chain & procurement"
+   ],
+   "summary": "Sustainability ratings and solutions provider EcoVadis announced the release of the Value Framework, a new",
+   "image": "https://www.esgtoday.com/wp-content/uploads/2026/12/EcoVadis3.jpg",
+   "image_checked": false,
+   "published": "2026-12-03T16:18+00:00",
+   "first_seen": "2026-12-04T01:10+00:00"
+  },
+  {
+   "id": "09cfe175da7e",
+   "title": "Federal government unveils $60-million Atlantic salmon conservation fund",
+   "link": "https://globalnews.ca/news/12177165/atlantic-salmon-conservation-fund/",
+   "source": "Global News",
+   "region": "canada",
+   "tags": [
+    "Policy",
+    "Finance"
+   ],
+   "summary": "Ottawa has announced a $60-million fund aimed at supporting the restoration of wild Atlantic salmon on Canada's East Coast and in Quebec.",
+   "image": "https://globalnews.ca/wp-content/uploads/2026/12/7e30ee94d3fa3f1e5a2e9dbb6a16aee44a1317b9ddc17f555704a12b39a9b44c.jpg?quality=65&strip=all",
+   "image_checked": false,
+   "published": "2026-12-03T16:11+00:00",
+   "first_seen": "2026-12-04T01:10+00:00"
+  },
+  {
+   "id": "3cd32ac2fe4d",
+   "title": "Carney says Canada \"won't meet\" climate targets in his latest video address",
+   "link": "https://www.nationalobserver.com/2026/12/03/news/carney-says-canada-wont-meet-climate-targets-his-latest-video-address",
+   "source": "Canada's National Observer",
+   "region": "canada",
+   "tags": [],
+   "summary": "In his latest \"forward guidance\" video released today, Carney says Canada's climate plan for the last decade was \"well-intentioned.\"",
+   "image": "",
+   "image_checked": 2,
+   "published": "2026-12-03T15:59+00:00",
+   "first_seen": "2026-12-04T01:10+00:00"
+  },
+  {
+   "id": "6e108d09b69c",
+   "title": "Congress passed a clean energy bill that erodes environmental laws",
+   "link": "https://corporateknights.com/energy/congress-passed-a-clean-energy-bill-that-erodes-environmental-laws/",
+   "source": "Corporate Knights",
+   "region": "canada",
+   "tags": [
+    "Buildings & energy",
+    "Policy"
+   ],
+   "summary": "Clean energy companies and labour unions support the Trump-backed Bipartisan American Affordability and Jobs Act but many environmental groups don't",
+   "image": "https://corporateknights.com/wp-content/uploads/2026/12/US-capitol.png",
+   "image_checked": 2,
+   "published": "2026-12-03T15:53+00:00",
+   "first_seen": "2026-12-04T01:10+00:00"
+  },
+  {
    "id": "c96089b8a12d",
    "title": "EU Facilitates €120 Million Carbon Removal Investments from Buyers Including Deloitte, Salesforce",
    "link": "https://www.esgtoday.com/eu-facilitates-e120-million-carbon-removal-investments-from-buyers-including-deloitte-salesforce/?utm_source=rss&utm_medium=rss&utm_campaign=eu-facilitates-e120-million-carbon-removal-investments-from-buyers-including-deloitte-salesforce",
@@ -73,6 +287,28 @@
    "image_checked": false,
    "published": "2026-12-03T15:15+00:00",
    "first_seen": "2026-12-03T15:19+00:00"
+  },
+  {
+   "id": "230838b73011",
+   "title": "Protested by scientists, Bill C-39 passes in House. What is it — and why is it so controversial?",
+   "link": "https://thenarwhal.ca/canada-bill-c-39-explainer/?utm_source=rss",
+   "source": "The Narwhal",
+   "region": "canada",
+   "tags": [
+    "Policy",
+    "Buildings & energy"
+   ],
+   "summary": "The Building Canada Strong Act, now awaiting Senate consideration, has been dubbed the ‘most important’ economic bill and a ‘dire threat’ to human rights and the environment. Here’s what you need to know",
+   "image": "https://thenarwhal.ca/wp-content/uploads/2026/12/CP-C-39-explainer-protest-Justin-Tang-1400x955.jpg",
+   "image_checked": false,
+   "published": "2026-12-03T14:58+00:00",
+   "first_seen": "2026-12-04T01:10+00:00",
+   "also": [
+    {
+     "source": "Canada's National Observer",
+     "link": "https://www.nationalobserver.com/2026/12/03/news/carney-climate-plan-bill-c-39"
+    }
+   ]
   },
   {
    "id": "2799fec02f9d",
@@ -116,13 +352,13 @@
    ],
    "summary": "Data centers’ ravenous appetite for electricity could create an opportunity to showcase a new kind of battery that stores energy as heat rather than electricity, according to recent research. The technology converts electricity into thermal energy by heating…",
    "image": "https://insideclimatenews.org/wp-content/uploads/2026/12/Antora_Project-Big-Stone_Low-1024x683.jpg",
-   "image_checked": true,
+   "image_checked": false,
    "published": "2026-12-03T14:00+00:00",
    "first_seen": "2026-12-03T15:19+00:00"
   },
   {
    "id": "627915ca2a3f",
-   "title": "CDP Reports 18% Increase in Companies Receiving Top Sustainability Reporting Scores in 2026",
+   "title": "CDP Reports 18% Increase in Companies Awarded Top Sustainability Reporting Scores in 2026",
    "link": "https://www.esgtoday.com/cdp-reports-18-increase-in-companies-receiving-top-sustainability-reporting-scores/?utm_source=rss&utm_medium=rss&utm_campaign=cdp-reports-18-increase-in-companies-receiving-top-sustainability-reporting-scores",
    "source": "ESG Today",
    "region": "international",
@@ -159,7 +395,7 @@
    "tags": [],
    "summary": "",
    "image": "",
-   "image_checked": true,
+   "image_checked": 2,
    "published": "2026-12-03T11:59+00:00",
    "first_seen": "2026-12-03T15:19+00:00"
   },
@@ -190,7 +426,7 @@
    ],
    "summary": "",
    "image": "",
-   "image_checked": true,
+   "image_checked": 2,
    "published": "2026-12-03T11:39+00:00",
    "first_seen": "2026-12-03T15:19+00:00"
   },
@@ -221,7 +457,7 @@
    ],
    "summary": "The $485 million acquisition last month of nearly all of Laramie Energy’s oil and gas assets in western Colorado by Wexpro Co., the gas production subsidiary of Enbridge, could tie customers in Utah to natural gas for decades, raising concerns about methane…",
    "image": "https://insideclimatenews.org/wp-content/uploads/2026/12/GettyImages-2205675943-1024x683.jpg",
-   "image_checked": true,
+   "image_checked": false,
    "published": "2026-12-03T10:00+00:00",
    "first_seen": "2026-12-03T15:19+00:00"
   },
@@ -251,7 +487,7 @@
    ],
    "summary": "Washington just became the first state to push homeowners toward uber-efficient heat pumps when their central air conditioners conk out. On Monday, the state building council greenlit a landmark provision that will encourage homeowners to replace ACs with…",
    "image": "https://img.canarymedia.com/content/uploads/GettyImages-2220805038-c.jpeg?auto=compress%2Cformat&crop=focalpoint&fit=crop&fp-x=0.5&fp-y=0.5&h=630&q=82&w=1200&s=e599a52aae2a9b3d64bfea42a737376e",
-   "image_checked": true,
+   "image_checked": false,
    "published": "2026-12-03T09:00+00:00",
    "first_seen": "2026-12-03T15:19+00:00"
   },
@@ -267,7 +503,7 @@
    ],
    "summary": "Last week’s king tides showed how far a city south of Vancouver that relies on 49 kilometres of dikes has come in protecting itself from flooding and the challenges that lie ahead.",
    "image": "",
-   "image_checked": true,
+   "image_checked": 2,
    "published": "2026-12-03T08:55+00:00",
    "first_seen": "2026-12-03T15:19+00:00"
   },
@@ -283,7 +519,7 @@
    ],
    "summary": "Proposed legislation would make plug-in solar devices legal for renters and homeowners. The change could save residents up to 20 per cent on their energy bills at a fraction of the cost of rooftop solar, said Green Party Leader Mike Schreiner.",
    "image": "",
-   "image_checked": true,
+   "image_checked": 2,
    "published": "2026-12-03T08:55+00:00",
    "first_seen": "2026-12-03T15:19+00:00"
   },
@@ -298,7 +534,7 @@
    ],
    "summary": "Pétroles Cadeko's Sprint charging network will stretch from Abitibi-Témiscamingue region to the Gaspé Peninsula",
    "image": "https://cms.electricautonomy.ca/wp-content/uploads/2026/12/Kempower-Quebec-Recharge-Sprint-hero.jpg",
-   "image_checked": true,
+   "image_checked": false,
    "published": "2026-12-03T02:21+00:00",
    "first_seen": "2026-12-03T05:56+00:00"
   },
@@ -314,7 +550,7 @@
    ],
    "summary": "Outside New York Gov. Kathy Hochul’s Manhattan office, a couple dozen protesters gathered Wednesday to call for passage of a state law they say would better protect residents from the environmental impacts of data centers as well as from rising utility rates.…",
    "image": "https://insideclimatenews.org/wp-content/uploads/2026/12/IMG_4182-1024x683.jpg",
-   "image_checked": true,
+   "image_checked": false,
    "published": "2026-12-03T00:18+00:00",
    "first_seen": "2026-12-03T05:56+00:00"
   },
@@ -327,7 +563,7 @@
    "tags": [],
    "summary": "Scientists at the University of Iowa say they’ve detected no airborne lead plume or deposited lead particles following a controversial detonation of nearly five tons of degraded explosives in southeast Iowa last week. The findings corroborate those released…",
    "image": "https://insideclimatenews.org/wp-content/uploads/2026/12/GettyImages-2306851839-1024x683.jpg",
-   "image_checked": true,
+   "image_checked": false,
    "published": "2026-12-03T00:09+00:00",
    "first_seen": "2026-12-03T05:56+00:00"
   },
@@ -342,7 +578,7 @@
    ],
    "summary": "A trio of Republican commissioners voted unanimously to overturn a nearly three-year-old ban on utility-scale renewables in rural Bannock County, Idaho, marking a rare example of a community opening up to clean power after shunning it. The Tuesday vote came…",
    "image": "https://img.canarymedia.com/content/uploads/image_2026-12-02-215756_wcec.png?auto=compress%2Cformat&crop=focalpoint&fit=crop&fp-x=0.5&fp-y=0.5&h=630&q=80&w=1200&s=83f650136b07962318c3fcf06b49238b",
-   "image_checked": true,
+   "image_checked": false,
    "published": "2026-12-02T22:00+00:00",
    "first_seen": "2026-12-03T05:56+00:00"
   },
@@ -358,7 +594,7 @@
    ],
    "summary": "The massive energy permitting reform bill passed by Congress on Tuesday has driven a wedge between traditional allies in the environmental and clean energy fields. But both sides agree that a lack of high-voltage power lines is the chief barrier to unleashing…",
    "image": "https://img.canarymedia.com/content/uploads/BAAJA_four-senators-and-sign_AP26273622276202.jpg?auto=compress%2Cformat&crop=focalpoint&fit=crop&fp-x=0.5&fp-y=0.5&h=630&q=82&w=1200&s=169325b2a4ca61c32b1340efa58841c4",
-   "image_checked": true,
+   "image_checked": false,
    "published": "2026-12-02T21:00+00:00",
    "first_seen": "2026-12-03T05:56+00:00"
   },
@@ -373,7 +609,7 @@
    ],
    "summary": "A realist, a delayer or a deceiver? Finding the right word to describe Prime Minister Mark Carney’s approach to climate change proved no easy task.",
    "image": "",
-   "image_checked": true,
+   "image_checked": 2,
    "published": "2026-12-02T19:45+00:00",
    "first_seen": "2026-12-03T15:19+00:00"
   },
@@ -508,7 +744,7 @@
    "tags": [],
    "summary": "This week, I’m back in my home state of Florida both physically and virtually. Yes, that’s right, I spent the holiday week playing Grand Theft Auto VI, which is modeled after South Florida—called “Leonida” in the game. This is a multi-faceted world; there are…",
    "image": "https://insideclimatenews.org/wp-content/uploads/2026/12/GettyImages-2307167918-1024x683.jpg",
-   "image_checked": true,
+   "image_checked": false,
    "published": "2026-12-02T13:30+00:00",
    "first_seen": "2026-12-03T05:56+00:00"
   },
@@ -538,9 +774,25 @@
    ],
    "summary": "The holiday cards and cardboard packages now traveling to our mailboxes began their journeys at paper mills. These facilities burn lots of fossil fuels and woody waste to generate heat and electricity for draining, drying, and pressing pulp into sheets and…",
    "image": "https://img.canarymedia.com/content/uploads/Kruger_-Exterior-Mantel-system_2.jpg?auto=compress%2Cformat&crop=focalpoint&fit=crop&fp-x=0.5&fp-y=0.5&h=630&q=82&w=1200&s=ab059a0de14d3eb61f742ad671fec14f",
-   "image_checked": true,
+   "image_checked": false,
    "published": "2026-12-02T13:00+00:00",
    "first_seen": "2026-12-03T05:56+00:00"
+  },
+  {
+   "id": "e1a2df3be5bd",
+   "title": "How Canada can help finance the coal-to-clean energy transition with international carbon credits",
+   "link": "https://climateinstitute.ca/finance-coal-to-clean-energy-transition-international-carbon-credits/",
+   "source": "Canadian Climate Institute",
+   "region": "canada",
+   "tags": [
+    "Transport & cities",
+    "Carbon markets"
+   ],
+   "summary": "Transition credits can help reduce global emissions, grow the clean economy, and strengthen international partnerships at a critical time of global disruption.",
+   "image": "https://institutclimatique.ca/wp-content/uploads/2026/11/Coal-to-clean-energy-transition.jpg",
+   "image_checked": 2,
+   "published": "2026-12-02T13:00+00:00",
+   "first_seen": "2026-12-04T01:10+00:00"
   },
   {
    "id": "d541d9537aaa",
@@ -568,7 +820,7 @@
    ],
    "summary": "",
    "image": "",
-   "image_checked": true,
+   "image_checked": 2,
    "published": "2026-12-02T11:29+00:00",
    "first_seen": "2026-12-03T15:19+00:00"
   },
@@ -597,7 +849,7 @@
    "tags": [],
    "summary": "In the 17 years Adam Kalkstein was a professor at the U.S. Military Academy, he said, his teaching evaluations always said the same thing: His performance was exemplary and his character just as strong. What lost him his job teaching climate science this year…",
    "image": "https://insideclimatenews.org/wp-content/uploads/2026/12/55301470983_67a99ffd86_o-1024x682.jpg",
-   "image_checked": true,
+   "image_checked": false,
    "published": "2026-12-02T10:00+00:00",
    "first_seen": "2026-12-03T05:56+00:00"
   },
@@ -628,7 +880,7 @@
    ],
    "summary": "When asked about critics' concerns that the ads blur the lines between renewables and fossil fuels by featuring both in ads promoting “clean energy,” Environment Minister Julie Dabrusin said that she disagreed with the premise.",
    "image": "",
-   "image_checked": true,
+   "image_checked": 2,
    "published": "2026-12-02T08:55+00:00",
    "first_seen": "2026-12-03T15:19+00:00"
   },
@@ -644,7 +896,7 @@
    ],
    "summary": "In an exclusive interview, Environment, Climate Change and Nature Minister Julie Dabrusin defends the government’s economic agenda despite mounting concerns among MPs.",
    "image": "",
-   "image_checked": true,
+   "image_checked": 2,
    "published": "2026-12-02T08:55+00:00",
    "first_seen": "2026-12-03T15:19+00:00"
   },
@@ -660,7 +912,7 @@
    ],
    "summary": "It would be one thing for our federal government to admit it is ignoring the pollution problem and holding its nose to chase fossil fuel dollars during a time of economic precarity. It’s quite another to deliberately gaslight young Canadians by equating…",
    "image": "",
-   "image_checked": true,
+   "image_checked": 2,
    "published": "2026-12-02T08:55+00:00",
    "first_seen": "2026-12-03T15:19+00:00"
   },
@@ -675,7 +927,7 @@
    ],
    "summary": "Sluggish interconnection queues may be the single biggest barrier to bringing clean energy onto the U.S. power grid. AI tools could help pick up the pace. In the past few months, a major grid operator and a large utility have shared promising results from…",
    "image": "https://img.canarymedia.com/content/uploads/West-Palm-Beach-power-lines_GettyImages-2153308849.jpg?auto=compress%2Cformat&crop=focalpoint&fit=crop&fp-x=0.5&fp-y=0.5&h=630&q=82&w=1200&s=45e24d9d1e74a877cea2378e6e52c09c",
-   "image_checked": true,
+   "image_checked": false,
    "published": "2026-12-02T08:30+00:00",
    "first_seen": "2026-12-03T05:56+00:00"
   },
@@ -691,7 +943,7 @@
    ],
    "summary": "The clock is ticking for Massachusetts lawmakers to finalize a sprawling energy affordability package meant to help offset the state’s steep utility bills. Both the House and the Senate passed separate versions of the bill earlier this year, but after months…",
    "image": "https://img.canarymedia.com/content/uploads/Bruce-Tarr-and-Maura-Healey_GettyImages-2193744916.jpg?auto=compress%2Cformat&crop=focalpoint&fit=crop&fp-x=0.5&fp-y=0.5&h=630&q=82&w=1200&s=7066207a0e427b091f96a90989adab86",
-   "image_checked": true,
+   "image_checked": false,
    "published": "2026-12-02T08:30+00:00",
    "first_seen": "2026-12-03T05:56+00:00"
   },
@@ -723,7 +975,7 @@
    ],
    "summary": "Congress cleared the way Tuesday for a monumental build-out of energy infrastructure, with the U.S. House passing bipartisan legislation that makes it easier for projects to obtain federal permits. President Donald Trump is expected to sign the bill into law.…",
    "image": "https://insideclimatenews.org/wp-content/uploads/2026/12/GettyImages-2307079926.jpg",
-   "image_checked": true,
+   "image_checked": false,
    "published": "2026-12-01T23:43+00:00",
    "first_seen": "2026-12-02T02:05+00:00",
    "dup_of": "a5416959ab6e"
@@ -740,7 +992,7 @@
    ],
    "summary": "After years of failed attempts, a major energy permitting bill has finally cleared both chambers of Congress. President Donald Trump has praised the controversial legislation and is expected to sign it into law, just weeks before Democrats take control of…",
    "image": "https://img.canarymedia.com/content/uploads/GettyImages-2307239934.jpg?auto=compress%2Cformat&crop=focalpoint&fit=crop&fp-x=0.5&fp-y=0.5&h=630&q=82&w=1200&s=73037c9bfc1b4e0276bf7aa20ab110ef",
-   "image_checked": true,
+   "image_checked": false,
    "published": "2026-12-01T23:20+00:00",
    "first_seen": "2026-12-02T02:05+00:00",
    "also": [
@@ -776,7 +1028,7 @@
    ],
    "summary": "A suite of recent reports shows planet-warming emissions staying higher for longer and climate impacts worsening",
    "image": "https://corporateknights.com/wp-content/uploads/2026/12/CKweb_CanadaFuture_1000x700_Credit_Melanie-Lambrick.jpg",
-   "image_checked": true,
+   "image_checked": false,
    "published": "2026-12-01T17:05+00:00",
    "first_seen": "2026-12-01T21:36+00:00"
   },
@@ -805,7 +1057,7 @@
    "tags": [],
    "summary": "It’s been tough to make heads or tails of recent grievances aired by Stellantis, Ontario Premier Doug Ford and Unifor in response to the sale of the automaker’s Brampton, Ont., plant to defence contractor Roshel Inc. First, the Premier blamed an industrial…",
    "image": "https://cleanenergycanada.org/wp-content/uploads/2026/04/Pollution-shutterstock_2461703019-scaled.jpg",
-   "image_checked": true,
+   "image_checked": false,
    "published": "2026-12-01T16:54+00:00",
    "first_seen": "2026-12-03T15:19+00:00"
   },
@@ -1018,7 +1270,7 @@
    ],
    "summary": "With a new federally funded initiative, Illinois aims to join the ranks of East and West Coast states that have overhauled their ports to slash emissions from vessels, trains, trucks, and heavy equipment. Illinois lacks sprawling intermodal seaports like…",
    "image": "https://img.canarymedia.com/content/uploads/Illinois-River-at-Beardstown_vonLiski_Flickr.jpg?auto=compress%2Cformat&crop=focalpoint&fit=crop&fp-x=0.5&fp-y=0.5&h=630&q=82&w=1200&s=049b5970cb814472dad24f460f21e82f",
-   "image_checked": true,
+   "image_checked": false,
    "published": "2026-12-01T08:30+00:00",
    "first_seen": "2026-12-01T12:53+00:00"
   },
@@ -1034,7 +1286,7 @@
    ],
    "summary": "In recent years, more than a dozen U.S. cities and states have set pioneering policies that force existing buildings to ratchet down their energy use or planet-warming pollution. Now, the first enforcement periods for a handful of these building performance…",
    "image": "https://img.canarymedia.com/content/uploads/NYC-apartment-buildings_Daniel-Foster_Flickr.jpg?auto=compress%2Cformat&crop=focalpoint&fit=crop&fp-x=0.5&fp-y=0.5&h=630&q=82&w=1200&s=2cfb6d8bb5b19f5a70ca6e041b5e49fe",
-   "image_checked": true,
+   "image_checked": false,
    "published": "2026-12-01T08:30+00:00",
    "first_seen": "2026-12-01T12:53+00:00"
   },
@@ -1155,7 +1407,7 @@
    "tags": [],
    "summary": "As the video game industry struggles economically, independent developers are experimenting with new ways to make climate action part of play",
    "image": "https://corporateknights.com/wp-content/uploads/2026/11/CK_ClimateVideoGame_900x900.jpg",
-   "image_checked": true,
+   "image_checked": false,
    "published": "2026-11-30T16:52+00:00",
    "first_seen": "2026-12-01T03:36+00:00"
   },
@@ -1280,7 +1532,7 @@
    ],
    "summary": "This story was originally published by Grist . Sign up for Grist’s weekly newsletter here . Climate activists around the country saw this month’s midterm elections as a win. From congressional seats to governors’ mansions to local offices, progressive…",
    "image": "https://img.canarymedia.com/content/uploads/FranKorten.jpg?auto=compress%2Cformat&crop=focalpoint&fit=crop&fp-x=0.5&fp-y=0.5&h=630&q=82&w=1200&s=284f1aa68c43b2c1449270bb6f9ce97a",
-   "image_checked": true,
+   "image_checked": false,
    "published": "2026-11-30T08:30+00:00",
    "first_seen": "2026-12-01T03:36+00:00"
   },
@@ -1295,7 +1547,7 @@
    ],
    "summary": "Four years ago, Kevin Malone and his wife bought a 100-year-old home in Attleboro, Massachusetts. It came with an oil-burning heating system that had years of life left in it. After paying last winter’s skyrocketing heating oil prices, however, the couple…",
    "image": "https://img.canarymedia.com/content/uploads/Heat-pump-on-yellow-wall-Seattle_Flickr.jpg?auto=compress%2Cformat&crop=focalpoint&fit=crop&fp-x=0.5&fp-y=0.5&h=630&q=82&w=1200&s=2ec387434bd079d4a99183ade3535bf3",
-   "image_checked": true,
+   "image_checked": false,
    "published": "2026-11-30T08:30+00:00",
    "first_seen": "2026-12-01T03:36+00:00"
   },
@@ -1310,7 +1562,7 @@
    ],
    "summary": "Water is the first thing a newborn baby needs – and the last thing any of us can live without. It is the liquid which hydrates us, it grows the rice and wheat which feeds the world, keeps clinics clean and factories running.",
    "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/11/05-11-2026-UNICEF-Afghanistan.jpg/image560x340cropped.jpg",
-   "image_checked": true,
+   "image_checked": false,
    "published": "2026-11-29T12:00+00:00",
    "first_seen": "2026-12-01T03:36+00:00"
   },
@@ -1326,7 +1578,7 @@
    ],
    "summary": "In 2020, while volunteering at food and water distribution drives in the historic US city of Baltimore, Noemi Florea witnessed a crisis largely overlooked in one of the world’s wealthiest countries: entire communities lacked access to clean water.",
    "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/11/25-11-2026-Cycleau-Tajikistan.jpg/image560x340cropped.jpg",
-   "image_checked": true,
+   "image_checked": false,
    "published": "2026-11-29T12:00+00:00",
    "first_seen": "2026-12-01T03:36+00:00"
   },
@@ -1369,7 +1621,7 @@
    ],
    "summary": "Last week, endurance swimmer and ocean advocate Lewis Pugh completed a 15-kilometre swim across the Strait of Hormuz over three days to draw attention to the devastating environmental toll of this year’s conflict in the Middle East.",
    "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/11/25-11-2026-UNEP-Lewis-Pugh-01.jpg/image560x340cropped.jpg",
-   "image_checked": true,
+   "image_checked": false,
    "published": "2026-11-28T12:00+00:00",
    "first_seen": "2026-12-01T03:36+00:00"
   },
@@ -1429,7 +1681,7 @@
    ],
    "summary": "OPINION | Better monitoring tools can help companies find forced labour and support the people looking to eliminate it on the ground",
    "image": "https://corporateknights.com/wp-content/uploads/2026/11/CK_SupplyChain_1000x700.jpg",
-   "image_checked": true,
+   "image_checked": false,
    "published": "2026-11-27T16:00+00:00",
    "first_seen": "2026-12-01T03:36+00:00"
   },
@@ -1503,7 +1755,7 @@
    ],
    "summary": "See more from Canary Media’s “Chart of the Week” column . Solar energy is poised to become the No. 2 source of electricity in China, capping off a remarkable ascent over the last decade. Hydropower has historically been the runner-up on China’s grid — a…",
    "image": "https://img.canarymedia.com/content/uploads/COTW-china-solar-1.png?auto=compress%2Cformat&crop=focalpoint&fit=crop&fp-x=0.5&fp-y=0.5&h=630&q=80&w=1200&s=071bb0a4d89329918f3e0caa9cfa707c",
-   "image_checked": true,
+   "image_checked": false,
    "published": "2026-11-27T08:30+00:00",
    "first_seen": "2026-12-01T03:36+00:00"
   },
@@ -1521,47 +1773,6 @@
    "image": "https://insideclimatenews.org/wp-content/uploads/2026/11/GettyImages-2307034678-1024x648.jpg",
    "image_checked": true,
    "published": "2026-11-27T03:25+00:00",
-   "first_seen": "2026-12-01T03:36+00:00"
-  },
-  {
-   "id": "5c6e65346180",
-   "title": "15 birds euthanized in Manitoba over avian flu concerns, carcasses left overnight",
-   "link": "https://globalnews.ca/news/12167885/birds-avian-flu-euthanized-manitoba/",
-   "source": "Global News",
-   "region": "canada",
-   "tags": [],
-   "summary": "Conservation officials in Manitoba have euthanized 15 wild birds suspected of having avian flu, though some could not be immediately removed from the area.",
-   "image": "https://globalnews.ca/wp-content/uploads/2026/11/manitoba-bird-flu-killed.jpg?quality=65&strip=all",
-   "image_checked": false,
-   "published": "2026-11-26T22:36+00:00",
-   "first_seen": "2026-12-03T15:19+00:00"
-  },
-  {
-   "id": "1152a5fc49ed",
-   "title": "Prevost unveils first battery-electric highway coach",
-   "link": "https://electricautonomy.ca/automakers/electric-buses/2026-11-26/prevost-first-electric-coach/",
-   "source": "Electric Autonomy Canada",
-   "region": "canada",
-   "tags": [
-    "Buildings & energy"
-   ],
-   "summary": "Quebec manufacturer targets medium-distance routes and has pilot projects and full production planned for next year",
-   "image": "https://cms.electricautonomy.ca/wp-content/uploads/2026/11/Prevost-coach.jpg",
-   "image_checked": true,
-   "published": "2026-11-26T20:15+00:00",
-   "first_seen": "2026-12-01T03:36+00:00"
-  },
-  {
-   "id": "08dfe8427ac5",
-   "title": "Should AI shape the future of protest?",
-   "link": "https://corporateknights.com/issues/2026-11-future-issue/should-ai-shape-the-future-of-protest/",
-   "source": "Corporate Knights",
-   "region": "canada",
-   "tags": [],
-   "summary": "Activist Micah Bornfree, creator of the Outcry app, wants protest movements to harness the power of artificial intelligence",
-   "image": "https://corporateknights.com/wp-content/uploads/2026/11/CK_Micah-Bornfree_1000x700.jpg",
-   "image_checked": true,
-   "published": "2026-11-26T16:01+00:00",
    "first_seen": "2026-12-01T03:36+00:00"
   }
  ]
