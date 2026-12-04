@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T01:28+00:00",
+ "updated": "2026-12-04T01:48+00:00",
  "sources_ok": [
   "The Narwhal",
   "Corporate Knights",
@@ -17,6 +17,7 @@
   "ESG Dive",
   "Supply Chain Dive",
   "Noticias ONU",
+  "PNUMA (ONU Medio Ambiente)",
   "Mongabay Latam",
   "El País América Futura"
  ],
@@ -25,7 +26,6 @@
   "CBC News",
   "Carbon Herald",
   "CEPAL",
-  "PNUMA (ONU Medio Ambiente)",
   "BID Sostenibilidad",
   "BID Energía"
  ],
@@ -33,8 +33,7 @@
   "The Energy Mix": "Remote end closed connection without response",
   "CBC News": "The read operation timed out",
   "Carbon Herald": "Remote end closed connection without response",
-  "CEPAL": "HTTP Error 403: Forbidden",
-  "PNUMA (ONU Medio Ambiente)": "not well-formed (invalid token): line 105, column 231",
+  "CEPAL": "the site asks robots not to read this page",
   "BID Sostenibilidad": "HTTP Error 503: Service Unavailable",
   "BID Energía": "HTTP Error 503: Service Unavailable"
  },
@@ -73,8 +72,10 @@
    "title": "La pesquería de kril antártico recibe certificación de sostenibilidad pese a las objeciones de organizaciones conservacionistas",
    "link": "https://es.mongabay.com/short-article/2026/12/pesqueria-kril-antartico-recibe-certificacion-sostenibilidad-pese-objeciones-organizaciones-conservacionistas/",
    "source": "Mongabay Latam",
-   "region": "international",
-   "tags": [],
+   "region": "latam",
+   "tags": [
+    "Climate & nature"
+   ],
    "summary": "El Marine Stewardship Council (MSC) renovó la certificación de la pesquería de kril antártico pese a las objeciones de organizaciones conservacionistas, que sostienen que la decisión ignora la creciente presión pesquera en el océano Austral y sus…",
    "image": "https://imgs.mongabay.com/wp-content/uploads/sites/25/2026/12/03175213/OceanImageBank_KimNesbitt_29-scaled-1-768x512.jpg",
    "image_checked": false,
@@ -86,7 +87,7 @@
    "title": "Los lobos grises aceleran y favorecen la germinación de arándanos silvestres | ESTUDIO",
    "link": "https://es.mongabay.com/short-article/2026/12/lobos-grises-favorecen-germinacion-arandanos-silvestres-estados-unidos-estudio/",
    "source": "Mongabay Latam",
-   "region": "international",
+   "region": "latam",
    "tags": [],
    "summary": "Cada verano, en el norte de Minnesota, Estados Unidos, los lobos grises se alimentan principalmente de frutas. Durante la temporada alta de bayas, en julio y agosto, estas constituyen hasta el 83 % de la dieta semanal de los lobos adultos en el Gran…",
    "image": "https://imgs.mongabay.com/wp-content/uploads/sites/25/2026/12/03180540/Los-lobos-grises-aceleran-y-favorecen-la-germinacion-de-los-arandanos-silvestres-en-Estados-Unidos-ESTUDIO-768x512.jpg",
@@ -99,7 +100,7 @@
    "title": "Colombia: agresiones contra defensores de derechos humanos aumentaron 12 % en el tercer trimestre de 2026",
    "link": "https://es.mongabay.com/short-article/2026/12/colombia-agresiones-defensores-aumentaron-tercer-trimestre-2026/",
    "source": "Mongabay Latam",
-   "region": "international",
+   "region": "latam",
    "tags": [],
    "summary": "En Colombia se registraron 173 agresiones contra 162 personas defensoras de derechos humanos entre julio y septiembre de 2026, un incremento del 12 % respecto al mismo periodo de 2025, cuando se documentaron 154 hechos. La información fue reportada por el…",
    "image": "https://imgs.mongabay.com/wp-content/uploads/sites/25/2026/12/03111143/mujeres-defensoras-de-colombia-bajo-amenaza-programa-somos-defensores-768x512.jpg",
@@ -112,8 +113,10 @@
    "title": "Desterrados por el oro: el invisible desplazamiento forzado de comunidades en la Amazonía en Ecuador",
    "link": "https://es.mongabay.com/2026/12/desterrados-oro-invisible-desplazamiento-forzado-comunidades-amazonia-ecuador/",
    "source": "Mongabay Latam",
-   "region": "international",
-   "tags": [],
+   "region": "latam",
+   "tags": [
+    "Climate & nature"
+   ],
    "summary": "“Yo no quiero irme de aquí, esta es mi casa, aquí nací”, dice Lucía Andi ―este no es su nombre real, protegemos su nombre por seguridad―, en las riberas de uno de los esteros del río Tuyano, una de las vertientes del Napo. A pocos kilómetros, Luis Pérez, a…",
    "image": "https://imgs.mongabay.com/wp-content/uploads/sites/25/2026/11/24140725/Desterrados-por-el-oro-el-invisible-desplazamiento-forzado-de-comunidades-en-la-Amazonia-ecuatoriana-Foto-Jose-Moreno-768x512.jpg",
    "image_checked": false,
@@ -125,7 +128,7 @@
    "title": "La violencia del oro: minería ilegal desplaza de sus territorios a comunidades de Colombia, Ecuador y Perú",
    "link": "https://es.mongabay.com/2026/12/violencia-oro-mineria-ilegal-desplaza-comunidades-colombia-ecuador-peru/",
    "source": "Mongabay Latam",
-   "region": "international",
+   "region": "latam",
    "tags": [],
    "summary": "Desde una avioneta sobre Quibdó, en el Chocó colombiano, se puede ver cómo la selva se quiebra en cráteres de lodo y piscinas de sedimentación. La cicatriz extractiva se repite en el río Pintuyacu, afluente del Pachitea, en Perú, y en el piedemonte de Napo…",
    "image": "https://imgs.mongabay.com/wp-content/uploads/sites/25/2026/12/01174249/20260930_110656-768x512.jpg",
@@ -138,8 +141,10 @@
    "title": "Mujeres campesinas de Perú crean un herbolario para proteger sus plantas medicinales amenazadas por la minería",
    "link": "https://es.mongabay.com/2026/12/mujeres-campesinas-peru-crean-herbolario-proteger-plantas-medicinales-amenazadas-mineria/",
    "source": "Mongabay Latam",
-   "region": "international",
-   "tags": [],
+   "region": "latam",
+   "tags": [
+    "Climate & nature"
+   ],
    "summary": "Yolanda Polo Campo recorre el páramo con facilidad. En este ecosistema de alta montaña, ubicado a más de 4200 metros sobre el nivel del mar, en la Sierra Norte de Perú, camina con rapidez mientras observa la tierra. Puede reconocer las hojas de una planta…",
    "image": "https://imgs.mongabay.com/wp-content/uploads/sites/25/2026/12/01213049/Mongabay-Huamachuco-12-768x512.jpg",
    "image_checked": false,
@@ -151,8 +156,10 @@
    "title": "La rareza de toparse con un perro de monte: es 100 veces más probable ver un jaguar",
    "link": "https://es.mongabay.com/short-article/2026/12/rareza-toparse-perro-monte-100-veces-mas-probable-ver-jaguar/",
    "source": "Mongabay Latam",
-   "region": "international",
-   "tags": [],
+   "region": "latam",
+   "tags": [
+    "Climate & nature"
+   ],
    "summary": "Los biólogos pueden pasar décadas trabajando en la Amazonía sin llegar a observar un perro de monte (Speothos venaticus), también conocido como perro venadero​. Un nuevo estudio cuantifica qué tan raros son estos cánidos silvestres. En un artículo publicado…",
    "image": "https://imgs.mongabay.com/wp-content/uploads/sites/25/2026/12/02214555/bush-dog-sharp-768x512.jpg",
    "image_checked": false,
@@ -164,8 +171,11 @@
    "title": "El plan para verter residuos petroleros en una fuente de agua choca con la oposición de comunidades indígenas de Canadá",
    "link": "https://es.mongabay.com/short-article/2026/12/plan-residuos-petroleros-agua-oposicion-comunidades-indigenas-canada/",
    "source": "Mongabay Latam",
-   "region": "international",
-   "tags": [],
+   "region": "latam",
+   "tags": [
+    "Buildings & energy",
+    "Climate & nature"
+   ],
    "summary": "Suncor, la segunda compañía petrolera más grande de Canadá, quiere verter aguas residuales tratadas de la extracción de petróleo en una fuente de agua potable de la comunidad de Fort Chipewyan. “Esta historia no trata sobre estar a favor o en contra del…",
    "image": "https://imgs.mongabay.com/wp-content/uploads/sites/25/2026/12/02180144/Canada-comunidad-indigena-rechaza-vertimiento-de-residuos-toxicos-de-la-industria-petrolera-en-fuente-de-agua-potable-768x512.jpg",
    "image_checked": false,
@@ -177,8 +187,10 @@
    "title": "Venezuela: plantan más de 17 mil árboles nativos para recuperar el bosque seco degradado por la minería de arena en la península de Macanao",
    "link": "https://es.mongabay.com/2026/12/venezuela-plantan-miles-arboles-nativos-recuperar-bosque-seco-degradado-mineria/",
    "source": "Mongabay Latam",
-   "region": "international",
-   "tags": [],
+   "region": "latam",
+   "tags": [
+    "Climate & nature"
+   ],
    "summary": "“Lo que cuenta mi abuela es que en sus tiempos era un paraíso, todo frondoso”, narra Eusebio Millán, un joven artista plástico del pueblo San Francisco, en la península de Macanao, para describir la zona que ha sido devastada por la extracción de tierra y…",
    "image": "https://imgs.mongabay.com/wp-content/uploads/sites/25/2026/12/01154526/Portada-Macanao-768x512.jpg",
    "image_checked": false,
@@ -190,8 +202,10 @@
    "title": "El regreso de la Hidrovía Amazónica: Perú relanza el proyecto con otro nombre, pero manteniendo el cuestionado dragado de los ríos",
    "link": "https://es.mongabay.com/2026/12/regreso-hidrovia-amazonica-peru-relanza-proyecto-otro-nombre-cuestionado-dragado-rios/",
    "source": "Mongabay Latam",
-   "region": "international",
-   "tags": [],
+   "region": "latam",
+   "tags": [
+    "Climate & nature"
+   ],
    "summary": "“El Estado tiene la obligación de proteger nuestra naturaleza, nuestros recursos hídricos, nuestros territorios, nuestros bosques. Ese debe ser el rol principal del Estado peruano. Sin embargo, está haciendo trabajos que perjudican nuestros recursos…",
    "image": "https://imgs.mongabay.com/wp-content/uploads/sites/25/2026/12/02151417/Portada-Hidrovias-2-768x512.jpg",
    "image_checked": false,
@@ -203,7 +217,7 @@
    "title": "Venezuela: la expansión de la palma aceitera rodea al Parque Nacional Ciénagas de Juan Manuel y a los indígenas barí",
    "link": "https://es.mongabay.com/2026/12/venezuela-expansion-palma-aceitera-rodea-parque-nacional-cienagas-juan-manuel-indigenas-bari/",
    "source": "Mongabay Latam",
-   "region": "international",
+   "region": "latam",
    "tags": [
     "Climate & nature"
    ],
@@ -218,8 +232,11 @@
    "title": "Balance ambiental de México 2026: defensores y océanos quedan relegados, mientras Sheinbaum apuesta por el gas y el petróleo",
    "link": "https://es.mongabay.com/2026/12/balance-ambiental-mexico-2026-defensores-oceanos-gas-petroleo/",
    "source": "Mongabay Latam",
-   "region": "international",
-   "tags": [],
+   "region": "latam",
+   "tags": [
+    "Buildings & energy",
+    "Climate & nature"
+   ],
    "summary": "El conflicto, la contradicción y la falta de presupuesto han marcado el balance ambiental de México durante 2026. Este año el país profundizó su dependencia a los combustibles fósiles, la violencia contra personas defensoras del territorio mostró la presión…",
    "image": "https://imgs.mongabay.com/wp-content/uploads/sites/25/2026/05/16015729/pemex-deuda-ambiental-mexico-remediacion-estudio-2-768x512.jpg",
    "image_checked": false,
@@ -231,7 +248,7 @@
    "title": "Mujeres agricultoras recuperan plantas medicinales del Himalaya en peligro de extinción",
    "link": "https://es.mongabay.com/short-article/2026/12/mujeres-agricultoras-recuperan-plantas-medicinales-himalaya-peligro-extincion/",
    "source": "Mongabay Latam",
-   "region": "international",
+   "region": "latam",
    "tags": [
     "Transport & cities"
    ],
@@ -246,8 +263,9 @@
    "title": "El plan para criar gatos dorados asiáticos como mascotas preocupa a los conservacionistas",
    "link": "https://es.mongabay.com/short-article/2026/12/plan-criar-gatos-dorados-asiaticos-mascotas-preocupa-conservacionistas/",
    "source": "Mongabay Latam",
-   "region": "international",
+   "region": "latam",
    "tags": [
+    "Policy",
     "Climate & nature"
    ],
    "summary": "Una empresa de Indonesia solicitó registrar ante la Secretaría de la CITES, el tratado internacional que regula el comercio de especies silvestres, un centro de reproducción en cautiverio para criar y exportar comercialmente gatos dorados asiáticos como…",
@@ -261,8 +279,11 @@
    "title": "Lula avanza en el reconocimiento del territorio del cacique indígena Raoni, amenazado por la ganadería y los cultivos de soja en Brasil",
    "link": "https://es.mongabay.com/short-article/2026/12/lula-avanza-reconocimiento-territorio-cacique-indigena-raoni-amenazado-ganaderia-soja-brasil/",
    "source": "Mongabay Latam",
-   "region": "international",
-   "tags": [],
+   "region": "latam",
+   "tags": [
+    "Policy",
+    "Climate & nature"
+   ],
    "summary": "El gobierno del presidente Luiz Inácio Lula da Silva en Brasil avanza hacia el reconocimiento formal del territorio indígena donde nació uno de los defensores de la Amazonía más conocidos del mundo: el líder indígena Raoni Metuktire. Los pueblos Mẽbêngôkre…",
    "image": "https://imgs.mongabay.com/wp-content/uploads/sites/25/2026/11/30203304/55662565031_da9889dee7_k-768x512.jpg",
    "image_checked": false,
@@ -376,7 +397,8 @@
    "image": "",
    "image_checked": 2,
    "published": "2026-12-03T20:41+00:00",
-   "first_seen": "2026-12-04T01:10+00:00"
+   "first_seen": "2026-12-04T01:10+00:00",
+   "dup_of": "230838b73011"
   },
   {
    "id": "baa50b49352f",
@@ -414,8 +436,8 @@
    "source": "ESG Dive",
    "region": "international",
    "tags": [
-    "Buildings & energy",
-    "Policy"
+    "Policy",
+    "Buildings & energy"
    ],
    "summary": "“The administration is going to pay a very high price if they try to do what they've done over the last couple years and have a political vendetta against solar and wind projects,” Rep. Josh Harder, D-Calif., said.",
    "image": "https://imgproxy.divecdn.com/a7tkc_muze7zPcayr9iB2g1_2wd5eijkPbB_Vy7DOgs/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMzA3MTA5MzMzLmpwZw==.webp",
@@ -501,7 +523,7 @@
   },
   {
    "id": "230838b73011",
-   "title": "Scientists are rallying against Carney’s development push. What is Bill C-39 — and why is it so controversial?",
+   "title": "Protested by scientists, Bill C-39 passes in House. What is it — and why is it so controversial?",
    "link": "https://thenarwhal.ca/canada-bill-c-39-explainer/?utm_source=rss",
    "source": "The Narwhal",
    "region": "canada",
@@ -509,11 +531,17 @@
     "Policy",
     "Buildings & energy"
    ],
-   "summary": "The Building Canada Strong Act has been dubbed the ‘most important’ economic bill and a ‘dire threat’ to the environment and human rights. Here’s what you need to know",
+   "summary": "The Building Canada Strong Act, now awaiting Senate consideration, has been dubbed the ‘most important’ economic bill and a ‘dire threat’ to human rights and the environment. Here’s what you need to know",
    "image": "https://thenarwhal.ca/wp-content/uploads/2026/12/CP-C-39-explainer-protest-Justin-Tang-1400x955.jpg",
    "image_checked": false,
    "published": "2026-12-03T14:58+00:00",
-   "first_seen": "2026-12-04T01:10+00:00"
+   "first_seen": "2026-12-04T01:10+00:00",
+   "also": [
+    {
+     "source": "Canada's National Observer",
+     "link": "https://www.nationalobserver.com/2026/12/03/news/carney-climate-plan-bill-c-39"
+    }
+   ]
   },
   {
    "id": "2799fec02f9d",
@@ -598,7 +626,8 @@
    "source": "Noticias ONU",
    "region": "international",
    "tags": [
-    "Climate & nature"
+    "Climate & nature",
+    "Buildings & energy"
    ],
    "summary": "El Niño más fuerte de la historia amenaza con elevar aún más las temperaturas en 2027. Cisjordania: Un abuelo muere tiroteado en su casa por un soldado israelí. Al menos 33 muertos y 217 heridos en tres días de ataques rusos con drones en Ucrania. El 43% de…",
    "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/11-07-2025-UNDP-Peru-agrobiodiversity-06.jpg/image560x340cropped.jpg",
@@ -611,7 +640,7 @@
    "title": "El Niño más fuerte de la historia amenaza con elevar aún más las temperaturas en 2027",
    "link": "https://news.un.org/feed/view/es/story/2026/12/1542241",
    "source": "Noticias ONU",
-   "region": "international",
+   "region": "latam",
    "tags": [
     "Climate & nature"
    ],
@@ -1437,7 +1466,9 @@
    "link": "https://news.un.org/feed/view/es/story/2026/12/1542230",
    "source": "Noticias ONU",
    "region": "international",
-   "tags": [],
+   "tags": [
+    "Climate & nature"
+   ],
    "summary": "El deterioro de la naturaleza y la ruptura de los vínculos entre las personas amenazan las posibilidades de desarrollo de la humanidad. En un mundo cada vez más polarizado, desigual y afectado por el cambio climático, un nuevo informe de la ONU propone…",
    "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/08/19-08-2026-Beira-Cyclone-Moz.jpg/image560x340cropped.jpg",
    "image_checked": false,
@@ -1497,8 +1528,8 @@
    "source": "Inside Climate News",
    "region": "international",
    "tags": [
-    "Climate & nature",
-    "Policy"
+    "Policy",
+    "Climate & nature"
    ],
    "summary": "Unprotected: Eighth in a series about the Trump administration’s dismantling of environmental safeguards—and the consequences for public health. GARLAND, N.C.—As the crow flies, Wendy Graczyk lives 23 miles east of a Chemours chemical plant, seemingly far…",
    "image": "https://insideclimatenews.org/wp-content/uploads/2026/11/wendy-PFMOAA-2-1024x682.jpg",
@@ -1917,6 +1948,19 @@
    "first_seen": "2026-12-01T03:36+00:00"
   },
   {
+   "id": "77df791d8d68",
+   "title": "De Belém a Antalya, ¿qué pueden enseñar las diferencias entre los pueblos a la cooperación climática?",
+   "link": "https://elpais.com/america-futura/2026-11-28/de-belem-a-antalya-que-pueden-ensenar-las-diferencias-entre-los-pueblos-a-la-cooperacion-climatica.html",
+   "source": "El País América Futura",
+   "region": "latam",
+   "tags": [],
+   "summary": "Ante el auge de los nacionalismos y una creciente desconfianza hacia el multilateralismo, la tentación de que cada país se proteja por su cuenta es comprensible. Pero los fenómenos climáticos extremos no se detienen en las fronteras",
+   "image": "https://imagenes.elpais.com/resizer/v2/KABDFPULTJIEZA2P3LJWI6YVAU.jpg?auth=2db2ab1331201704c5da6dde40f6eef20cd560c181b2a9097ddefab0b3bd5c7f",
+   "image_checked": false,
+   "published": "2026-11-28T09:30+00:00",
+   "first_seen": "2026-12-04T01:48+00:00"
+  },
+  {
    "id": "f18b690d71c0",
    "title": "‘Sinking’ African megacities will expose seven million people to flooding by 2050",
    "link": "https://www.carbonbrief.org/sinking-african-megacities-will-expose-seven-million-people-to-flooding-by-2050",
@@ -2019,6 +2063,22 @@
    "image_checked": true,
    "published": "2026-11-27T09:55+00:00",
    "first_seen": "2026-12-01T03:36+00:00"
+  },
+  {
+   "id": "a440a349018d",
+   "title": "Las crisis no transforman los sistemas energéticos: lo hacen las políticas y Uruguay es un ejemplo",
+   "link": "https://elpais.com/america-futura/2026-11-27/las-crisis-no-transforman-los-sistemas-energeticos-lo-hacen-las-politicas-y-uruguay-es-un-ejemplo.html",
+   "source": "El País América Futura",
+   "region": "latam",
+   "tags": [
+    "Buildings & energy",
+    "Policy"
+   ],
+   "summary": "El cierre del estrecho de Ormuz no provocó un auge de las energías renovables. Pero el país sudamericano, que por voluntad tiene una electricidad renovable hasta en un 98%, se ha blindado de los cambios de precio del petróleo",
+   "image": "https://imagenes.elpais.com/resizer/v2/A4YJZVERPRAJNKLC4Z7TK45AFY.jpg?auth=4ef3f25c7aa692e7d94dedf6714d4bd8f2a279c2e1c7a0982b13bb1463c52436",
+   "image_checked": false,
+   "published": "2026-11-27T09:30+00:00",
+   "first_seen": "2026-12-04T01:48+00:00"
   },
   {
    "id": "7993600a7521",
