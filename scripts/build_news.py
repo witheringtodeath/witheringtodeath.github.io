@@ -21,7 +21,9 @@ import math
 import os
 import re
 import sys
+import urllib.parse
 import urllib.request
+import urllib.robotparser
 import xml.etree.ElementTree as ET
 from collections import Counter
 
@@ -37,6 +39,7 @@ OUT = os.path.join(ROOT, 'news', 'news.json')
 KEEP_DAYS = 7
 MAX_ITEMS = 220
 PER_SOURCE = 15
+IMAGE_CHECK = 2          # bump to look again for pictures on stories already checked
 EXCERPT = 260
 UA = 'Mozilla/5.0 (compatible; SustainabilityBrief/1.0; +https://witheringtodeath.github.io/news/)'
 
@@ -139,25 +142,28 @@ def first(el, *paths):
 IMG_IN_HTML = re.compile(r'<img[^>]+src=["\']([^"\']+)["\']', re.I)
 
 
-def image_of(it):
+def image_of(it, base=''):
     """The story's picture, from the feed: media tags, an image enclosure, or the first <img>."""
     for tag in ('media:content', 'media:thumbnail', 'media:group/media:content'):
         for el in it.findall(tag, NS):
             url, kind = el.get('url', ''), (el.get('medium', '') + el.get('type', ''))
+            url = urllib.parse.urljoin(base, url) if url else ''
             if url.startswith('http') and ('image' in kind or not kind or re.search(r'\.(jpe?g|png|webp)', url, re.I)):
                 return url
     for el in it.findall('enclosure'):
-        if el.get('url', '').startswith('http') and el.get('type', '').startswith('image'):
-            return el.get('url')
+        u = urllib.parse.urljoin(base, el.get('url', ''))
+        if u.startswith('http') and el.get('type', '').startswith('image'):
+            return u
     for el in it.findall('atom:link', NS):
         if el.get('rel') == 'enclosure' and el.get('type', '').startswith('image'):
-            return el.get('href')
+            return urllib.parse.urljoin(base, el.get('href', ''))
     for path in ('content:encoded', 'description', 'atom:content', 'atom:summary'):
         x = it.find(path, NS)
         if x is not None and x.text:
             m = IMG_IN_HTML.search(x.text)
-            if m and m.group(1).startswith('http') and not re.search(r'(pixel|tracker|feedburner|1x1|gravatar|emoji)', m.group(1), re.I):
-                return html.unescape(m.group(1))
+            u = urllib.parse.urljoin(base, html.unescape(m.group(1))) if m else ''
+            if u.startswith('http') and not re.search(r'(pixel|tracker|feedburner|1x1|gravatar|emoji)', u, re.I):
+                return u
     return ''
 
 
@@ -165,18 +171,40 @@ OG = re.compile(r'<meta[^>]+(?:property|name)=["\'](?:og:image|twitter:image)["\
                 r'<meta[^>]+content=["\']([^"\']+)["\'][^>]*(?:property|name)=["\'](?:og:image|twitter:image)', re.I)
 
 
+ROBOTS = {}
+
+
+def allowed(url):
+    """Respect each site's robots.txt before opening an article page."""
+    host = urllib.parse.urlsplit(url); key = f'{host.scheme}://{host.netloc}'
+    if key not in ROBOTS:
+        rp = urllib.robotparser.RobotFileParser(key + '/robots.txt')
+        try:
+            req = urllib.request.Request(key + '/robots.txt', headers={'User-Agent': UA})
+            with urllib.request.urlopen(req, timeout=10) as r:
+                rp.parse(r.read(200_000).decode('utf-8', 'ignore').splitlines())
+        except urllib.error.HTTPError as e:
+            rp.disallow_all = e.code in (401, 403); rp.allow_all = not rp.disallow_all
+        except Exception:
+            rp.allow_all = True
+        ROBOTS[key] = rp
+    return ROBOTS[key].can_fetch(UA, url)
+
+
 def page_image(url):
-    """Fallback: the picture the article itself shares (og:image)."""
+    """Fallback: the picture the article itself shares (og:image), where the site allows robots to look."""
+    if not allowed(url):
+        return ''
     req = urllib.request.Request(url, headers={'User-Agent': UA, 'Accept': 'text/html'})
     with urllib.request.urlopen(req, timeout=10) as r:
         head = r.read(400_000).decode('utf-8', 'ignore')
     m = OG.search(head)
-    u = html.unescape((m.group(1) or m.group(2)) if m else '')
+    u = urllib.parse.urljoin(url, html.unescape((m.group(1) or m.group(2)) if m else ''))
     return u if u.startswith('http') else ''
 
 
 def entries(xml_bytes):
-    root = ET.fromstring(xml_bytes)
+    root = ET.fromstring(xml_bytes.lstrip())
     out = []
     if root.tag.endswith('rss') or root.find('channel') is not None:
         for it in root.iter('item'):
@@ -185,7 +213,7 @@ def entries(xml_bytes):
                 'link': first(it, 'link', 'guid'),
                 'summary': first(it, 'description', 'content:encoded'),
                 'date': first(it, 'pubDate', 'dc:date'),
-                'image': image_of(it),
+                'image': image_of(it, first(it, 'link', 'guid')),
             })
     else:  # Atom
         for it in root.iter('{%s}entry' % NS['atom']):
@@ -199,7 +227,7 @@ def entries(xml_bytes):
                 'link': link,
                 'summary': first(it, 'atom:summary', 'atom:content'),
                 'date': first(it, 'atom:published', 'atom:updated'),
-                'image': image_of(it),
+                'image': image_of(it, link),
             })
     return out
 
@@ -400,7 +428,7 @@ def main():
                 'id': iid, 'title': title, 'link': link, 'source': src['name'], 'region': region,
                 'tags': tags_for(text), 'summary': summary,
                 'image': e.get('image') or prev.get('image', ''),
-                'image_checked': prev.get('image_checked', False),
+                'image_checked': IMAGE_CHECK if prev.get('image_checked') == IMAGE_CHECK else False,
                 'published': (published or now).isoformat(timespec='minutes'),
                 'first_seen': prev.get('first_seen') or now.isoformat(timespec='minutes'),
             }
@@ -412,14 +440,14 @@ def main():
     # stories whose feed had no picture: use the one the article shares (a few per run)
     tries = 0
     for it in sorted(items.values(), key=lambda i: i['published'], reverse=True):
-        if offline or it.get('image') or it.get('image_checked') or tries >= 40:
+        if offline or it.get('image') or it.get('image_checked') == IMAGE_CHECK or tries >= 40:
             continue
         tries += 1
         try:
             it['image'] = page_image(it['link'])
         except Exception:
             it['image'] = ''
-        it['image_checked'] = True
+        it['image_checked'] = IMAGE_CHECK
 
     if not ok and not offline and old.get('items'):
         print('No feed responded; keeping yesterday\'s page as it is.', file=sys.stderr)
