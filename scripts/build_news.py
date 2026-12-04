@@ -421,6 +421,9 @@ def main():
         except ValueError:
             pass
     items = {i['id']: i for i in old.get('items', [])}
+    if not offline:   # a source taken off the list takes its stories with it
+        keep = {x['name'] for x in sources}
+        items = {k: v for k, v in items.items() if v.get('source') in keep}
 
     ok, failed, why = [], [], {}
     for src in sources:
