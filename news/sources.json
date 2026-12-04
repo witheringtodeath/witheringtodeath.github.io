@@ -1,5 +1,5 @@
 {
- "about": "News feeds read every morning. region: canada or international. filter: true keeps only sustainability stories (for general news feeds). enabled: false switches a feed off. Add any RSS or Atom feed the same way. If a feed stops working, news/news.json says why under sources_errors.",
+ "about": "News feeds read every morning. region: canada, international or latam (Spanish-language Latin America and Mexico). latam_only: true keeps only stories about Latin America (for Spanish sources that also cover Spain or the world). type: page reads the story links on a news page for official sites without a feed; link is the part of the address their stories share. filter: true keeps only sustainability stories (for general news feeds). enabled: false switches a feed off. Add any RSS or Atom feed the same way. If a feed stops working, news/news.json says why under sources_errors.",
  "sources": [
   {"name": "The Narwhal", "url": "https://thenarwhal.ca/feed/", "region": "canada", "filter": false},
   {"name": "Corporate Knights", "url": "https://www.corporateknights.com/feed/", "region": "canada", "filter": false},
@@ -18,6 +18,13 @@
   {"name": "UN News", "url": "https://news.un.org/feed/subscribe/en/news/topic/climate-change/feed/rss.xml", "region": "international", "filter": false},
   {"name": "ESG Dive", "url": "https://www.esgdive.com/feeds/news/", "region": "international", "filter": false},
   {"name": "Carbon Herald", "url": "https://carbonherald.com/feed/", "region": "international", "filter": false},
-  {"name": "Supply Chain Dive", "url": "https://www.supplychaindive.com/feeds/news/", "region": "international", "filter": true}
+  {"name": "Supply Chain Dive", "url": "https://www.supplychaindive.com/feeds/news/", "region": "international", "filter": true},
+  {"name": "Noticias ONU", "url": "https://news.un.org/feed/subscribe/es/news/topic/climate-change/feed/rss.xml", "region": "latam", "filter": false, "latam_only": true},
+  {"name": "CEPAL", "url": "https://www.cepal.org/es/listado/cepal_news", "region": "latam", "type": "page", "link": "/es/noticias/", "filter": true},
+  {"name": "PNUMA (ONU Medio Ambiente)", "url": "https://www.unep.org/es/noticias-y-reportajes?region=14", "region": "latam", "type": "page", "link": "/es/noticias-y-reportajes/", "filter": false, "latam_only": true},
+  {"name": "BID Sostenibilidad", "url": "https://blogs.iadb.org/sostenibilidad/es/feed/", "region": "latam", "filter": false},
+  {"name": "BID Energía", "url": "https://blogs.iadb.org/energia/es/feed/", "region": "latam", "filter": false},
+  {"name": "Mongabay Latam", "url": "https://es.mongabay.com/feed/", "region": "latam", "filter": false},
+  {"name": "El País América Futura", "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/america-futura/portada", "region": "latam", "filter": true}
  ]
 }

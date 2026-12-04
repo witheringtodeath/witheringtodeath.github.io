@@ -9,7 +9,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Sustainability Brief</title>
-<meta name="description" content="Daily sustainability news for the commute, sorted into Canada and International, with the 5 stories to know each morning: reporting and standards, carbon markets, buildings and energy, supply chains, policy, finance, climate and nature.">
+<meta name="description" content="Daily sustainability news for the commute, sorted into Canada, International and Latinoamérica (in Spanish), with the 5 stories to know each morning: reporting and standards, carbon markets, buildings and energy, supply chains, policy, finance, climate and nature.">
 <meta property="og:title" content="Sustainability Brief">
 <meta property="og:description" content="Daily sustainability news, Canada and International. Updated every morning.">
 <meta name="theme-color" content="#060d0a">
@@ -57,9 +57,11 @@
   .home { font-size: 13px; color: var(--muted); text-decoration: none; }
 
   .bar { position: sticky; top: 0; z-index: 5; background: rgba(6, 13, 10, .9); -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); padding: 10px 0 0; border-bottom: 1px solid var(--line); }
-  .tabs { max-width: 560px; display: flex; gap: 4px; padding: 3px; border-radius: 10px; background: var(--panel); border: 1px solid var(--line); }
+  .tabs { max-width: 700px; display: flex; gap: 4px; padding: 3px; border-radius: 10px; background: var(--panel); border: 1px solid var(--line); }
   .tabs button { flex: 1; border: 0; background: none; padding: 8px 6px; border-radius: 7px; font-size: 14.5px; font-weight: 600; color: var(--muted); cursor: pointer; }
   .tabs button[aria-selected="true"] { background: var(--raised); color: var(--ink); box-shadow: inset 0 0 0 1px var(--mala-2), inset 0 -2px 0 var(--mala); }
+  .tabs .lbl-s { display: none; }
+  @media (max-width: 520px) { .tabs .lbl-l { display: none; } .tabs .lbl-s { display: inline; } .tabs button { font-size: 14px; padding: 8px 2px; } .tabs .n { margin-left: 3px; font-size: 11.5px; } }
   .tabs .n { font-weight: 500; font-size: 12.5px; color: var(--muted); margin-left: 4px; font-variant-numeric: tabular-nums; }
   .chips { display: flex; gap: 6px; overflow-x: auto; padding: 10px 0 10px; scrollbar-width: none; }
   .chips::-webkit-scrollbar { display: none; }
@@ -92,8 +94,9 @@
   .story { min-width: 0; display: flex; flex-direction: column; }
   .pic { display: block; aspect-ratio: 16 / 9; border-radius: 10px; overflow: hidden; background: var(--panel); border: 1px solid var(--line); margin-bottom: 12px; }
   .pic img { width: 100%; height: 100%; object-fit: cover; display: block; }
-  .pic.none { display: grid; place-items: center; text-decoration: none; }
-  .pic.none span { font: 800 clamp(18px, 2.4vw, 26px) var(--sans); font-stretch: 118%; letter-spacing: -.02em; color: var(--muted); text-align: center; padding: 0 20px; }
+  .story.nopic { border-left: 3px solid var(--mala-2); padding: 2px 0 0 16px; align-self: start; }
+  .story.nopic h2 { font-size: 21px; }
+  .story.nopic p { -webkit-line-clamp: 5; }
   .meta { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 8px; font-size: 13px; color: var(--muted); margin-bottom: 5px; }
   .meta .src { color: var(--ink-2); font-weight: 600; }
   .meta .new { width: 8px; height: 8px; border-radius: 50%; background: var(--mala); box-shadow: 0 0 0 3px rgba(31, 191, 132, .18); }
@@ -167,7 +170,8 @@
     <div class="tabs" role="tablist" aria-label="Region">
       <button role="tab" data-r="all" aria-selected="true">All<span class="n" id="n-all"></span></button>
       <button role="tab" data-r="canada" aria-selected="false">Canada<span class="n" id="n-canada"></span></button>
-      <button role="tab" data-r="international" aria-selected="false">International<span class="n" id="n-international"></span></button>
+      <button role="tab" data-r="international" aria-selected="false"><span class="lbl-l">International</span><span class="lbl-s">World</span><span class="n" id="n-international"></span></button>
+      <button role="tab" data-r="latam" aria-selected="false" lang="es"><span class="lbl-l">Latinoamérica</span><span class="lbl-s">Latam</span><span class="n" id="n-latam"></span></button>
     </div>
     <div class="chips" id="chips" role="group" aria-label="Topic"></div>
   </div>
@@ -235,7 +239,7 @@
     store('brief.region', state.region); render();
   });
   var savedRegion = store('brief.region');
-  if (savedRegion && /^(all|canada|international)$/.test(savedRegion)) { state.region = savedRegion; Array.prototype.forEach.call(document.querySelectorAll('.tabs button'), function (x) { x.setAttribute('aria-selected', x.getAttribute('data-r') === savedRegion ? 'true' : 'false'); }); }
+  if (savedRegion && /^(all|canada|international|latam)$/.test(savedRegion)) { state.region = savedRegion; Array.prototype.forEach.call(document.querySelectorAll('.tabs button'), function (x) { x.setAttribute('aria-selected', x.getAttribute('data-r') === savedRegion ? 'true' : 'false'); }); }
 
   function share(title, url) {
     if (navigator.share) { navigator.share({ title: title, url: url }).catch(function () {}); return; }
@@ -244,13 +248,14 @@
   }
   $('share-page').addEventListener('click', function () { share('Sustainability Brief', location.href.split('#')[0]); });
 
+  function regionName(r) { return r === 'canada' ? 'Canada' : r === 'latam' ? 'Latinoamérica' : 'International'; }
   var SHARE_ICO = '<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13V3M6.5 6.5 10 3l3.5 3.5"/><path d="M4 11v4.5A1.5 1.5 0 0 0 5.5 17h9a1.5 1.5 0 0 0 1.5-1.5V11"/></svg>';
   function render() {
     var d = state.data, list = $('list');
     if (!d) return;
     var items = (d.items || []).filter(function (i) { return !i.dup_of; });   // the same news from several outlets shows once
     five(d, items);
-    ['all', 'canada', 'international'].forEach(function (r) { $('n-' + r).textContent = items.filter(function (i) { return r === 'all' || i.region === r; }).length || ''; });
+    ['all', 'canada', 'international', 'latam'].forEach(function (r) { $('n-' + r).textContent = items.filter(function (i) { return r === 'all' || i.region === r; }).length || ''; });
     var shown = items.filter(function (i) { return (state.region === 'all' || i.region === state.region) && (!state.topic || (i.tags || []).indexOf(state.topic) >= 0); });
     if (!items.length) { list.innerHTML = '<div class="empty"><b>No stories yet.</b>The first ones arrive with the next morning update.</div>'; return; }
     if (!shown.length) { list.innerHTML = '<div class="empty"><b>Nothing here this week.</b>Try another topic or region.</div>'; return; }
@@ -260,9 +265,9 @@
       if (day !== lastDay) { if (lastDay !== null) out.push('</div>'); out.push('<div class="day">' + esc(day) + '</div><div class="grid">'); lastDay = day; }
       var isNew = lastVisit && Date.parse(i.first_seen) > lastVisit && !read[i.id];
       var pic = i.image ? '<a class="pic" href="' + esc(i.link) + '" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="' + esc(i.image) + '" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer"></a>'
-        : '<a class="pic none" href="' + esc(i.link) + '" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><span>' + esc(i.source) + '</span></a>';
-      out.push('<article class="story' + (read[i.id] ? ' read' : '') + '" data-id="' + esc(i.id) + '">' + pic +
-        '<div class="meta">' + (isNew ? '<span class="new" title="New since your last visit"></span>' : '') + '<span class="src">' + esc(i.source) + '</span><span>' + (i.region === 'canada' ? 'Canada' : 'International') + '</span><span>' + esc(ago(p)) + '</span></div>' +
+        : '';   // no photo: a text card (some sites don't let robots fetch their photos)
+      out.push('<article class="story' + (i.image ? '' : ' nopic') + (read[i.id] ? ' read' : '') + '" data-id="' + esc(i.id) + '"' + (i.region === 'latam' ? ' lang="es"' : '') + '>' + pic +
+        '<div class="meta">' + (isNew ? '<span class="new" title="New since your last visit"></span>' : '') + '<span class="src">' + esc(i.source) + '</span><span>' + regionName(i.region) + '</span><span>' + esc(ago(p)) + '</span></div>' +
         '<h2><a href="' + esc(i.link) + '" target="_blank" rel="noopener">' + esc(i.title) + '</a></h2>' +
         (i.summary ? '<p>' + esc(i.summary) + '</p>' : '') +
         (i.also && i.also.length ? '<div class="also">Also in ' + i.also.map(function (a) { return '<a href="' + esc(a.link) + '" target="_blank" rel="noopener">' + esc(a.source) + '</a>'; }).join(', ') + '</div>' : '') +
@@ -271,7 +276,7 @@
     });
     if (lastDay !== null) out.push('</div>');
     list.innerHTML = out.join('');
-    Array.prototype.forEach.call(list.querySelectorAll('.pic img'), function (img) { img.addEventListener('error', function () { var a = img.parentNode, st = a.closest('.story'); a.classList.add('none'); a.innerHTML = '<span>' + esc(st.querySelector('.src').textContent) + '</span>'; }); });
+    Array.prototype.forEach.call(list.querySelectorAll('.pic img'), function (img) { img.addEventListener('error', function () { var a = img.parentNode, st = a.closest('.story'); a.remove(); st.classList.add('nopic'); }); });
   }
   // the 5 to know: picked every morning on GitHub (scripts/build_news.py), shown on the All view
   var dateFmt = new Intl.DateTimeFormat('en-CA', { weekday: 'long', month: 'long', day: 'numeric' });
@@ -286,7 +291,7 @@
         var more = (i.also || []).length;
         return '<li' + (read[i.id] ? ' class="read"' : '') + ' data-id="' + esc(i.id) + '"><span class="num" aria-hidden="true">' + (n + 1) + '</span>' +
           '<div><a class="t" href="' + esc(i.link) + '" target="_blank" rel="noopener">' + esc(i.title) + '</a>' +
-          '<div class="m"><span class="src">' + esc(i.source) + '</span><span>' + (i.region === 'canada' ? 'Canada' : 'International') + '</span>' +
+          '<div class="m"><span class="src">' + esc(i.source) + '</span><span>' + regionName(i.region) + '</span>' +
           (more ? '<span class="more">+' + more + ' more source' + (more > 1 ? 's' : '') + '</span>' : '') + '</div></div>' +
           (i.image ? '<a class="th" href="' + esc(i.link) + '" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="' + esc(i.image) + '" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer"></a>' : '') + '</li>';
       }).join('') + '</ol>';
