@@ -44,10 +44,19 @@ EXCERPT = 260
 UA = 'Mozilla/5.0 (compatible; SustainabilityBrief/1.0; +https://witheringtodeath.github.io/news/)'
 
 # A story from a general feed is kept only if it matches one of these.
-SUSTAINABILITY = re.compile(r"climat|emission|carbon|sustainab|renewabl|\bESG\b|net[- ]zero|biodivers|pollut|environment|"
+SUSTAINABILITY = re.compile(r"clim[aá]t|emisi|carbono|sostenib|sustentab|renovable|medio ?ambient|ambiental|biodiversidad|contamina|"
+                            r"energ[ií]a limpia|incendios? forestal|amazon[ií]a|selva|recicla|econom[ií]a circular|efecto invernadero|descarboniz|e[oó]lic|"
+                            r"deforest|sequ[ií]a|inundaci|ola de calor|combustibles? f[oó]sil|metano|eficiencia energ|litio|cero neto|"
+                            r"climat|emission|carbon|sustainab|renewabl|\bESG\b|net[- ]zero|biodivers|pollut|environment|"
                             r"clean energy|clean tech|wildfire|recycl|circular economy|greenhouse|decarboni|solar|wind (farm|power|energy)|"
                             r"heat pump|electric vehicle|\bEVs?\b|conservation|deforest|drought|flood|heat ?wave|fossil fuel|methane|"
                             r"energy efficien|energy storage|batter(y|ies)|power grid|electricity grid|green (bond|finance|building)|ISSB|CSRD|disclosure", re.I)
+
+# Latin America and Mexico: Spanish-language sources that also cover Spain or the world keep only these stories
+LATAM = re.compile(r"\b(M[eé]xico|mexican[oa]s?|CDMX|Argentin[ao]|Brasil|brasileñ[oa]|Chile|chilen[oa]|Colombia|colombian[oa]|Per[uú]|peruan[oa]|"
+                   r"Ecuador|Bolivia|Venezuela|Uruguay|Paraguay|Guatemala|Honduras|El Salvador|Nicaragua|Costa Rica|Panam[aá]|Cuba|"
+                   r"Rep[uú]blica Dominicana|Puerto Rico|Latinoam[eé]rica|latinoamerican[oa]s?|Am[eé]rica Latina|Amazon[ií]a|amaz[oó]nic[oa]|"
+                   r"Caribe|Centroam[eé]rica|Mesoam[eé]rica|Andes|andin[oa]|Patagonia|Yucat[aá]n|Oaxaca|Chiapas|Monterrey|Guadalajara)\b", re.I)
 
 CANADA = re.compile(r"\b(Canada|Canadian|Canadians|Ottawa|Ontario|Toronto|Mississauga|Québec|Quebec|Montréal|Montreal|Alberta|"
                     r"British Columbia|B\.C\.|Vancouver|Victoria, B|Manitoba|Winnipeg|Saskatchewan|Regina|Nova Scotia|Halifax|"
@@ -56,21 +65,21 @@ CANADA = re.compile(r"\b(Canada|Canadian|Canadians|Ottawa|Ontario|Toronto|Missis
 
 # Topic tags, in the order they're shown. A story gets up to two.
 TOPICS = [
-    ('Reporting & standards', r"\bISSB\b|\bCSSB\b|\bCSRD\b|\bESRS\b|\bSASB\b|\bGRI\b|\bTCFD\b|\bTNFD\b|IFRS S[12]|disclos|"
+    ('Reporting & standards', r"divulgaci|reporte de sosten|informe de sosten|lavado verde|taxonom[ií]a|NIIF S[12]|criterios ASG|\bASG\b|\bISSB\b|\bCSSB\b|\bCSRD\b|\bESRS\b|\bSASB\b|\bGRI\b|\bTCFD\b|\bTNFD\b|IFRS S[12]|disclos|"
                               r"sustainability report|climate report|reporting (rule|standard|requirement)|assurance|greenwash|taxonomy|"
                               r"\bESG (rating|data|report)|omnibus|net[- ]zero (target|pledge|commitment|plan|portfolio)|science[- ]based target|\bSBTi\b"),
-    ('Carbon markets', r"carbon (market|credit|offset|price|pricing|tax|levy|removal|border)|cap[- ]and[- ]trade|emissions? trading|\bETS\b|"
+    ('Carbon markets', r"mercados? de carbono|bonos de carbono|cr[eé]ditos de carbono|impuesto al carbono|precio al carbono|captura de carbono|carbon (market|credit|offset|price|pricing|tax|levy|removal|border)|cap[- ]and[- ]trade|emissions? trading|\bETS\b|"
                        r"\bCBAM\b|\bOBPS\b|output[- ]based pricing|voluntary carbon|\bVerra\b|Article 6|direct air capture|carbon capture|\bCCS\b"),
-    ('Buildings & energy', r"energy|electric(?!.vehicle)|\bgrid\b|solar|\bwind\b|renewabl|batter|heat pump|building|retrofit|efficien|nuclear|"
+    ('Buildings & energy', r"energ[ií]a|el[eé]ctric|e[oó]lic|renovable|bater[ií]a|edific|eficiencia|hidr[oó]geno|petr[oó]le|gas natural|litio|energy|electric(?!.vehicle)|\bgrid\b|solar|\bwind\b|renewabl|batter|heat pump|building|retrofit|efficien|nuclear|"
                            r"hydro|utilit|natural gas|\bLNG\b|\boil\b|hydrogen|power plant|\bIESO\b"),
-    ('Supply chain & procurement', r"procure|supply chain|supplier|sourcing|scope 3|purchas|value chain|circular|recycl|packaging|"
+    ('Supply chain & procurement', r"cadena de suministro|proveedor|compras|reciclaj|econom[ií]a circular|empaque|deforestaci|debida diligencia|minerales cr[ií]ticos|procure|supply chain|supplier|sourcing|scope 3|purchas|value chain|circular|recycl|packaging|"
                                    r"deforestation|\bEUDR\b|due diligence|\bCSDDD\b|forced labou?r|critical mineral"),
-    ('Policy', r"\bpolic(y|ies)\b|regulat|legislat|\bbill\b|\blaw\b|government|minister|parliament|congress|\bCOP ?\d|treaty|"
+    ('Policy', r"pol[ií]tica|regulaci|\bley\b|gobierno|ministr|congreso|senado|tratado|acuerdo|decreto|arancel|elecci|tribunal|demanda|\bpolic(y|ies)\b|regulat|legislat|\bbill\b|\blaw\b|government|minister|parliament|congress|\bCOP ?\d|treaty|"
                r"agreement|mandate|\btariff|election|court|lawsuit|\bEPA\b|federal|provincial"),
-    ('Finance', r"financ|\bbank|\bbond|investment|\binvestors?\b|\bfund|insur|capital|pension|\bloan|asset (owner|manager)|shareholder"),
-    ('Climate & nature', r"biodivers|wildfire|flood|drought|heat ?wave|temperature|warming|ocean|forest|species|wildlife|nature|"
+    ('Finance', r"financ|\bbanco|\bbono|inversi|\bfondo|aseguradora|pensi|cr[eé]dito|financ|\bbank|\bbond|investment|\binvestors?\b|\bfund|insur|capital|pension|\bloan|asset (owner|manager)|shareholder"),
+    ('Climate & nature', r"biodiversidad|incendio|inundaci|sequ[ií]a|ola de calor|temperatura|calentamiento|oc[eé]ano|bosque|especie|fauna|naturaleza|adaptaci|glaciar|tormenta|hurac[aá]n|ecosistema|\bagua\b|contaminaci|Amazon|biodivers|wildfire|flood|drought|heat ?wave|temperature|warming|ocean|forest|species|wildlife|nature|"
                          r"adaptation|glacier|\bice\b|storm|hurricane|extreme weather|ecosystem|water|pollut|El Ni[nñ]o"),
-    ('Transport & cities', r"\bcit(y|ies)\b|urban|transit|transport|\bcycling|\bbike|housing|municipal|mayor|commut|\bEVs?\b|"
+    ('Transport & cities', r"ciudad|urban|transporte|bicicleta|vivienda|municipi|alcald|veh[ií]culos? el[eé]ctric|movilidad|aviaci|cami[oó]n|\bcit(y|ies)\b|urban|transit|transport|\bcycling|\bbike|housing|municipal|mayor|commut|\bEVs?\b|"
                            r"electric vehicle|charging|aviation|airline|shipping|truck"),
 ]
 # The topics closest to the course work: they count extra when picking the 5 to know.
@@ -201,6 +210,19 @@ def page_image(url):
     m = OG.search(head)
     u = urllib.parse.urljoin(url, html.unescape((m.group(1) or m.group(2)) if m else ''))
     return u if u.startswith('http') else ''
+
+
+def page_entries(raw, base, pattern):
+    """For official sites without a news feed: the story links on their news page (links whose address contains
+    `pattern`). No dates or excerpts there, so a story counts from the morning it first appears."""
+    text = raw.decode('utf-8', 'ignore'); out, seen = [], set()
+    for m in re.finditer(r'<a\b[^>]*href=["\']([^"\']+)["\'][^>]*>(.*?)</a>', text, re.S | re.I):
+        href = urllib.parse.urljoin(base, html.unescape(m.group(1))).split('#')[0]
+        title = clean(m.group(2))
+        if pattern not in urllib.parse.urlsplit(href).path or len(title) < 25 or href in seen:
+            continue                      # menus, "read more" links and repeats
+        seen.add(href); out.append({'title': title, 'link': href, 'summary': '', 'date': '', 'image': ''})
+    return out[:20]
 
 
 def entries(xml_bytes):
@@ -351,10 +373,11 @@ def pick_five(items, now, history):
     for i in ranked:                       # a slow week: fill up anyway
         if len(picks) < 5 and i not in picks:
             picks.append(i)
+    side = lambda i: 'canada' if i['region'] == 'canada' else 'international'   # Latin America counts as International here
     for want in ('canada', 'international'):   # at least two of each when there are
-        spare = [i for i in ranked if i['region'] == want and i not in picks]
-        while sum(p['region'] == want for p in picks) < 2 and spare:
-            others = [p for p in picks if p['region'] != want]
+        spare = [i for i in ranked if side(i) == want and i not in picks]
+        while sum(side(p) == want for p in picks) < 2 and spare:
+            others = [p for p in picks if side(p) != want]
             if len(others) <= 2:
                 break
             picks[picks.index(min(others, key=score))] = spare.pop(0)
@@ -402,7 +425,11 @@ def main():
     ok, failed, why = [], [], {}
     for src in sources:
         try:
-            raw = entries(fetch(src['url']))
+            if src.get('type') == 'page':
+                if not allowed(src['url']): raise RuntimeError('the site asks robots not to read this page')
+                raw = page_entries(fetch(src['url']), src['url'], src['link'])
+            else:
+                raw = entries(fetch(src['url']))
         except Exception as e:  # one bad feed never stops the others
             failed.append(src['name'])
             why[src['name']] = str(e)[:160]
@@ -418,18 +445,20 @@ def main():
             text = title + ' ' + summary
             if src.get('filter') and not SUSTAINABILITY.search(text):
                 continue
+            if src.get('latam_only') and not LATAM.search(text):
+                continue
             published = parse_date(e['date'])
             if published and published < cutoff:
                 continue
             iid = hashlib.sha1(link.encode()).hexdigest()[:12]
-            region = 'canada' if src['region'] == 'canada' or CANADA.search(text) else 'international'
+            region = 'latam' if src['region'] == 'latam' else 'canada' if src['region'] == 'canada' or CANADA.search(text) else 'international'
             prev = items.get(iid, {})
             items[iid] = {
                 'id': iid, 'title': title, 'link': link, 'source': src['name'], 'region': region,
                 'tags': tags_for(text), 'summary': summary,
                 'image': e.get('image') or prev.get('image', ''),
                 'image_checked': IMAGE_CHECK if prev.get('image_checked') == IMAGE_CHECK else False,
-                'published': (published or now).isoformat(timespec='minutes'),
+                'published': (published or (parse_date(prev['published']) if prev.get('published') else now)).isoformat(timespec='minutes'),
                 'first_seen': prev.get('first_seen') or now.isoformat(timespec='minutes'),
             }
             kept += 1
