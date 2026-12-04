@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T01:48+00:00",
+ "updated": "2026-12-04T03:06+00:00",
  "sources_ok": [
   "The Narwhal",
   "Corporate Knights",
@@ -16,26 +16,21 @@
   "UN News",
   "ESG Dive",
   "Supply Chain Dive",
-  "Noticias ONU",
-  "PNUMA (ONU Medio Ambiente)",
-  "Mongabay Latam",
-  "El País América Futura"
+  "El País América Futura",
+  "País Circular (Chile)",
+  "CIPER Chile"
  ],
  "sources_failed": [
   "The Energy Mix",
   "CBC News",
   "Carbon Herald",
-  "CEPAL",
-  "BID Sostenibilidad",
-  "BID Energía"
+  "Noticias ONU"
  ],
  "sources_errors": {
   "The Energy Mix": "Remote end closed connection without response",
   "CBC News": "The read operation timed out",
   "Carbon Herald": "Remote end closed connection without response",
-  "CEPAL": "the site asks robots not to read this page",
-  "BID Sostenibilidad": "HTTP Error 503: Service Unavailable",
-  "BID Energía": "HTTP Error 503: Service Unavailable"
+  "Noticias ONU": "not well-formed (invalid token): line 1, column 0"
  },
  "topics": [
   "Reporting & standards",
@@ -522,6 +517,22 @@
    "first_seen": "2026-12-03T15:19+00:00"
   },
   {
+   "id": "a31886b84c80",
+   "title": "Quiborax: minera que firmó trato directo bajo el gobierno de Boric para explotar litio fue sancionada por daño ambiental en Salar de Surire",
+   "link": "https://www.ciperchile.cl/2026/12/03/quiborax-minera-que-firmo-trato-directo-bajo-el-gobierno-de-boric-para-explotar-litio-fue-sancionada-por-dano-ambiental-en-salar-de-surire/?utm_source=rss&utm_medium=rss&utm_campaign=quiborax-minera-que-firmo-trato-directo-bajo-el-gobierno-de-boric-para-explotar-litio-fue-sancionada-por-dano-ambiental-en-salar-de-surire",
+   "source": "CIPER Chile",
+   "region": "latam",
+   "tags": [
+    "Buildings & energy",
+    "Policy"
+   ],
+   "summary": "La entrada Quiborax: minera que firmó trato directo bajo el gobierno de Boric para explotar litio fue sancionada por daño ambiental en Salar de Surire se publicó primero en CIPER Chile .",
+   "image": "https://www.ciperchile.cl/wp-content/uploads/QUIBORAX_WEB.png",
+   "image_checked": 2,
+   "published": "2026-12-03T15:11+00:00",
+   "first_seen": "2026-12-04T03:06+00:00"
+  },
+  {
    "id": "230838b73011",
    "title": "Protested by scientists, Bill C-39 passes in House. What is it — and why is it so controversial?",
    "link": "https://thenarwhal.ca/canada-bill-c-39-explainer/?utm_source=rss",
@@ -756,6 +767,19 @@
    "first_seen": "2026-12-03T15:19+00:00"
   },
   {
+   "id": "fbe06b5c3a8d",
+   "title": "SMA dicta medidas urgentes a Anglo American por descargas en afluente del río Mapocho y cita a declarar a representantes de la empresa",
+   "link": "https://www.paiscircular.cl/agua/sma-dicta-medidas-urgentes-a-anglo-american-por-descargas-en-afluente-del-rio-mapocho-y-cita-a-declarar-a-representantes-de-la-empresa/",
+   "source": "País Circular (Chile)",
+   "region": "latam",
+   "tags": [],
+   "summary": "Tres ejecutivos de la compañía deberán declarar hoy, jueves 3 de diciembre, ante la Superintendencia del Medio Ambiente para determinar si cumplieron con las obligaciones ambientales exigibles. La autoridad ordenó a la minera reducir de inmediato las…",
+   "image": "https://www.paiscircular.cl/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-02-at-16.43.41.jpeg",
+   "image_checked": false,
+   "published": "2026-12-03T09:00+00:00",
+   "first_seen": "2026-12-04T03:06+00:00"
+  },
+  {
    "id": "94e396c3b2c5",
    "title": "Near-record tides put Richmond, BC’s flood protections to the test",
    "link": "https://www.nationalobserver.com/2026/12/01/news/richmond-bc-flood-protection",
@@ -968,6 +992,22 @@
    "first_seen": "2026-12-03T05:56+00:00"
   },
   {
+   "id": "ac0949ccf1f9",
+   "title": "Seguridad hídrica en Chile: el balance de una década construyendo acuerdos e impulsando soluciones",
+   "link": "https://www.paiscircular.cl/agua/seguridad-hidrica-en-chile-el-balance-de-una-decada-construyendo-acuerdos-e-impulsando-soluciones/",
+   "source": "País Circular (Chile)",
+   "region": "latam",
+   "tags": [
+    "Finance",
+    "Policy"
+   ],
+   "summary": "Escenarios Hídricos 2030, iniciativa impulsada por Fundación Chile, Fundación Avina y Fundación Futuro Latinoamericano, cumple diez años de trayectoria, período en el que ha articulado a más de 470 organizaciones, trabajado estrategias en 8 regiones y 17…",
+   "image": "https://www.paiscircular.cl/wp-content/uploads/2026/12/portada-e1796222936584.jpeg",
+   "image_checked": false,
+   "published": "2026-12-02T14:50+00:00",
+   "first_seen": "2026-12-04T03:06+00:00"
+  },
+  {
    "id": "11190b9af67b",
    "title": "TotalEnergies Acquires 7 GW Solar Portfolio from Enerparc",
    "link": "https://www.esgtoday.com/totalenergies-acquires-7-gw-solar-portfolio-from-enerparc/?utm_source=rss&utm_medium=rss&utm_campaign=totalenergies-acquires-7-gw-solar-portfolio-from-enerparc",
@@ -1059,6 +1099,21 @@
    "first_seen": "2026-12-04T01:10+00:00"
   },
   {
+   "id": "80acb11c1ba7",
+   "title": "Primer Tribunal Ambiental condena a Quiborax a reparar daño ambiental en el Salar de Surire y ordena cese definitivo de actividad minera en el Monumento Natural",
+   "link": "https://www.paiscircular.cl/radar-legal/primer-tribunal-ambiental-condena-a-quiborax-a-reparar-dano-ambiental-en-el-salar-de-surire-y-ordena-cese-definitivo-de-actividad-minera-en-el-monumento-natural/",
+   "source": "País Circular (Chile)",
+   "region": "latam",
+   "tags": [
+    "Policy"
+   ],
+   "summary": "El Primer Tribunal Ambiental acogió la demanda de reparación por daño ambiental presentada por el Consejo de Defensa del Estado (CDE) en contra de Quiborax S.A., al determinar que la operación de la faena minera “Mina Surire” ocasionó daños significativos en…",
+   "image": "https://www.paiscircular.cl/wp-content/uploads/2026/12/MN-Salar-de-Surire-Nidos-de-flamenco-1536x1152-1.jpg",
+   "image_checked": false,
+   "published": "2026-12-02T12:59+00:00",
+   "first_seen": "2026-12-04T03:06+00:00"
+  },
+  {
    "id": "d541d9537aaa",
    "title": "Communities in Mexico tackle climate change ‘for our children and grandchildren’",
    "link": "https://news.un.org/feed/view/en/story/2026/12/1168912",
@@ -1144,6 +1199,22 @@
    "image_checked": false,
    "published": "2026-12-02T09:46+00:00",
    "first_seen": "2026-12-03T05:56+00:00"
+  },
+  {
+   "id": "125beb159a6d",
+   "title": "Más del 30% de la cifra del registro oficial de residuos municipales de 2025 son solo estimaciones",
+   "link": "https://www.paiscircular.cl/ciudad/mas-del-30-de-la-cifra-del-registro-oficial-de-residuos-municipales-de-2025-son-estimaciones/",
+   "source": "País Circular (Chile)",
+   "region": "latam",
+   "tags": [
+    "Policy",
+    "Transport & cities"
+   ],
+   "summary": "De los 8,45 millones de toneladas de residuos municipales contabilizados para 2025, el Ministerio del Medio Ambiente estimó 2,86 (33,8%) para completar el registro. En 2024, las toneladas estimadas fueron el 6%. Si bien previamente el ministerio ha debido…",
+   "image": "https://www.paiscircular.cl/wp-content/uploads/2026/12/rect-residuos-municipales.jpg",
+   "image_checked": false,
+   "published": "2026-12-02T09:00+00:00",
+   "first_seen": "2026-12-04T03:06+00:00"
   },
   {
    "id": "4030d904895e",
@@ -1431,6 +1502,21 @@
    "first_seen": "2026-12-01T21:36+00:00"
   },
   {
+   "id": "4fbcd8ed5218",
+   "title": "84% de los ejecutivos considera que ESG es clave para la reputación empresarial, pero persisten brechas en su gestión",
+   "link": "https://www.paiscircular.cl/empresa-e-innovacion/84-de-los-ejecutivos-considera-que-esg-es-clave-para-la-reputacion-empresarial-pero-persisten-brechas-en-su-gestion/",
+   "source": "País Circular (Chile)",
+   "region": "latam",
+   "tags": [
+    "Finance"
+   ],
+   "summary": "La cuarta medición del Estudio ESG y Reputación, de Acción Empresas, la Cámara de Comercio de Santiago y Azerta, revela que las empresas con directorios más involucrados en ESG presentan más del doble de prácticas de medición del retorno financiero y…",
+   "image": "https://www.paiscircular.cl/wp-content/uploads/2026/12/Panel.png",
+   "image_checked": false,
+   "published": "2026-12-01T13:38+00:00",
+   "first_seen": "2026-12-04T03:06+00:00"
+  },
+  {
    "id": "694e00cd86d7",
    "title": "Climate change has made powerful El Niño ‘6.5 times more likely’",
    "link": "https://www.carbonbrief.org/climate-change-has-made-powerful-el-nino-6-5-times-more-likely",
@@ -1549,6 +1635,21 @@
    "image_checked": true,
    "published": "2026-12-01T09:50+00:00",
    "first_seen": "2026-12-01T12:53+00:00"
+  },
+  {
+   "id": "734ed0f8ff61",
+   "title": "Emanuel Ibarra, Superintendente del Medio Ambiente: “Siempre se puede avanzar en energías renovables, pero con prevención y fiscalización”",
+   "link": "https://www.paiscircular.cl/transicion-energetica/emanuel-ibarra-superintendente-del-medio-ambiente-siempre-se-puede-avanzar-en-energias-renovables-pero-con-prevencion-y-fiscalizacion/",
+   "source": "País Circular (Chile)",
+   "region": "latam",
+   "tags": [
+    "Buildings & energy"
+   ],
+   "summary": "Un completo diagnóstico al estado de parques eólicos, parques solares y centrales geotérmicas, en materia de denuncias, fiscalización y sanción, realizó el jefe de la Superintendencia del Medio Ambiente (SMA), Emanuel Ibarra Soto, en el marco del VII Foro…",
+   "image": "https://www.paiscircular.cl/wp-content/uploads/2026/11/emanuel2-scaled.jpg",
+   "image_checked": false,
+   "published": "2026-12-01T09:00+00:00",
+   "first_seen": "2026-12-04T03:06+00:00"
   },
   {
    "id": "78e354720fba",
@@ -1751,6 +1852,21 @@
    "first_seen": "2026-12-01T03:36+00:00"
   },
   {
+   "id": "6b284d9e4103",
+   "title": "Municipios de la costa de Valparaíso firman Alianza por la Costa para proteger sus territorios",
+   "link": "https://www.paiscircular.cl/medio-ambiente/municipios-de-la-costa-de-valparaiso-firman-alianza-por-la-costa-para-proteger-sus-territorios/",
+   "source": "País Circular (Chile)",
+   "region": "latam",
+   "tags": [
+    "Transport & cities"
+   ],
+   "summary": "El compromiso promueve el diálogo, el intercambio de experiencias y la colaboración intermunicipal para la protección y gestión sostenible de la zona costera y las bahías de la región. La iniciativa es impulsada por el gobernador regional de Valparaíso…",
+   "image": "https://www.paiscircular.cl/wp-content/uploads/2026/11/alianza-firma-3.jpg",
+   "image_checked": false,
+   "published": "2026-11-30T13:34+00:00",
+   "first_seen": "2026-12-04T03:06+00:00"
+  },
+  {
    "id": "e8b43a79edf3",
    "title": "ARK Capture Raises $5.9 Million to Scale Industrial Carbon Capture Technology",
    "link": "https://www.esgtoday.com/ark-capture-raises-5-9-million-to-scale-industrial-carbon-capture-technology/?utm_source=rss&utm_medium=rss&utm_campaign=ark-capture-raises-5-9-million-to-scale-industrial-carbon-capture-technology",
@@ -1811,6 +1927,22 @@
    "image_checked": false,
    "published": "2026-11-30T09:34+00:00",
    "first_seen": "2026-12-01T03:36+00:00"
+  },
+  {
+   "id": "c5c503d75fb3",
+   "title": "Vecinos de la población Exequiel González Cortés y las villas Frei, Olímpica y Yugoslavia ya cuentan con un Punto Verde Móvil para facilitar el reciclaje",
+   "link": "https://www.paiscircular.cl/economia-circular/vecinos-de-la-poblacion-exequiel-gonzalez-cortes-y-las-villas-frei-olimpica-y-yugoslavia-ya-cuentan-con-un-punto-verde-movil-para-facilitar-el-reciclaje/",
+   "source": "País Circular (Chile)",
+   "region": "latam",
+   "tags": [
+    "Supply chain & procurement",
+    "Policy"
+   ],
+   "summary": "Ñuñoa es una de las 65 comunas donde el sistema de gestión ReSimple está desplegado para el cumplimiento de la Ley REP, con camiones recolectores y campanas para el retiro de envases y embalajes para su valorización. Sin embargo, detectaron que en algunos…",
+   "image": "https://www.paiscircular.cl/wp-content/uploads/2026/11/resimple-nunoa-1.jpeg",
+   "image_checked": false,
+   "published": "2026-11-30T09:00+00:00",
+   "first_seen": "2026-12-04T03:06+00:00"
   },
   {
    "id": "920704104603",
@@ -1959,6 +2091,34 @@
    "image_checked": false,
    "published": "2026-11-28T09:30+00:00",
    "first_seen": "2026-12-04T01:48+00:00"
+  },
+  {
+   "id": "6176077b256f",
+   "title": "EtMDay 2026: Transforma Cambio Climático y Climatech conectaron tecnologías innovadoras con desafíos productivos",
+   "link": "https://www.paiscircular.cl/empresa-e-innovacion/etmday-transforma-cambio-climatico-y-climatech-conectaron-tecnologias-con-desafios-productivos/",
+   "source": "País Circular (Chile)",
+   "region": "latam",
+   "tags": [
+    "Finance"
+   ],
+   "summary": "Ambas entidades llegaron al Encuentro Internacional de Innovación, Emprendimiento e Inversión con un stand que reunió a startups climáticas con grandes empresas, las que juntas exploraron nuevas oportunidades de negocios sostenibles durante su participación…",
+   "image": "https://www.paiscircular.cl/wp-content/uploads/2026/11/EtM-3.jpeg",
+   "image_checked": false,
+   "published": "2026-11-27T21:10+00:00",
+   "first_seen": "2026-12-04T03:06+00:00"
+  },
+  {
+   "id": "50726204e1a6",
+   "title": "La gestión energética se vuelve clave para la competitividad de las empresas en Chile",
+   "link": "https://www.paiscircular.cl/tendencias/la-gestion-energetica-se-vuelve-clave-para-la-competitividad-de-las-empresas-en-chile/",
+   "source": "País Circular (Chile)",
+   "region": "latam",
+   "tags": [],
+   "summary": "Gestión energética en Chile: cómo los datos, el estado de los activos y la planificación ayudan a la competitividad de las empresas industriales.",
+   "image": "https://www.paiscircular.cl/wp-content/uploads/2026/11/gestion-energetica-empresas-chile.jpg",
+   "image_checked": 2,
+   "published": "2026-11-27T21:10+00:00",
+   "first_seen": "2026-12-04T03:06+00:00"
   },
   {
    "id": "f18b690d71c0",
