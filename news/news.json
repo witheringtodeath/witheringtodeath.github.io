@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T14:08+00:00",
+ "updated": "2026-12-04T18:08+00:00",
  "sources_ok": [
   "The Narwhal",
   "Corporate Knights",
@@ -69,6 +69,143 @@
  },
  "items": [
   {
+   "id": "908e8f773a89",
+   "title": "Trump signed the permitting bill into law. Here’s what’s next.",
+   "link": "https://www.canarymedia.com/articles/politics/permitting-bill-baaja-federal-regulation",
+   "source": "Canary Media",
+   "region": "international",
+   "tags": [
+    "Policy",
+    "Buildings & energy"
+   ],
+   "summary": "This analysis and news roundup come from the Canary Media Weekly newsletter. Sign up to get it every Friday. After years of failed attempts to speed up the energy permitting process, Congress has finally gotten a law on the books. It took a whole lot of…",
+   "image": "https://img.canarymedia.com/content/uploads/GettyImages-2308125096.jpg?auto=compress%2Cformat&crop=focalpoint&fit=crop&fp-x=0.5&fp-y=0.5&h=630&q=82&w=1200&s=5a63a6d3f7e96ff8cbc7c72f87836e63",
+   "image_checked": 2,
+   "published": "2026-12-04T17:31+00:00",
+   "first_seen": "2026-12-04T18:08+00:00"
+  },
+  {
+   "id": "ecd496426bf8",
+   "title": "Mars inks California solar deal to cut supply chain emissions",
+   "link": "https://www.esgdive.com/news/mars-terra-gen-deal-to-boost-renewable-energy-capacity-in-california-decarbonize-supply-chain/876456/",
+   "source": "ESG Dive",
+   "region": "international",
+   "tags": [
+    "Buildings & energy",
+    "Supply chain & procurement"
+   ],
+   "summary": "The Snickers maker is backing two solar projects totaling 203 MW through an agreement with renewable energy developer Terra-Gen to help cut its supply chain emissions.",
+   "image": "https://imgproxy.divecdn.com/6ufF1q3sJGkg17VrW3KT08JGseFcx0mh-QtF9_1HrHo/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy01MTE4MzU0NzguanBn.webp",
+   "image_checked": false,
+   "published": "2026-12-04T17:30+00:00",
+   "first_seen": "2026-12-04T18:08+00:00"
+  },
+  {
+   "id": "076f0e01d6c0",
+   "title": "Ottawa maintains $5,000 EV rebate for 2027. But where does Canada stand in the decarbonization race?",
+   "link": "https://electricautonomy.ca/policy-regulations/2026-12-04/federal-ev-rebate-5000-2027/",
+   "source": "Electric Autonomy Canada",
+   "region": "canada",
+   "tags": [
+    "Buildings & energy",
+    "Transport & cities"
+   ],
+   "summary": "Despite the electric vehicle rebate extension, a new report suggests Canada is not yet a global leader when it comes to being “a clean energy superpower”",
+   "image": "https://cms.electricautonomy.ca/wp-content/uploads/2026/12/EV-market-share-passsenger-vehicles.-Source-Clean-Energy-Canada-1024x576.jpg",
+   "image_checked": false,
+   "published": "2026-12-04T17:23+00:00",
+   "first_seen": "2026-12-04T18:08+00:00"
+  },
+  {
+   "id": "54ff814203e3",
+   "title": "Inside Amazon’s latest interim carbon intensity goal",
+   "link": "https://www.esgdive.com/news/inside-amazons-latest-interim-carbon-intensity-goal/876439/",
+   "source": "ESG Dive",
+   "region": "international",
+   "tags": [
+    "Climate & nature"
+   ],
+   "summary": "The tech and e-commerce giant sees its new carbon intensity target as a way to show “growth and responsibility can go together,” Chris Roe, Amazon’s director of sustainable operations told ESG Dive.",
+   "image": "https://imgproxy.divecdn.com/RrwCNThupX5SCSUk1uLEQ7gH08KBz47Wgv11GpU8KPw/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xMzIxNDk2NzQyXzFyN2dFaGIuanBn.webp",
+   "image_checked": false,
+   "published": "2026-12-04T16:40+00:00",
+   "first_seen": "2026-12-04T18:08+00:00"
+  },
+  {
+   "id": "6136a4406066",
+   "title": "Target to pay $13M, reduce plastic packaging after violating NY bag law",
+   "link": "https://www.esgdive.com/news/target-to-pay-13m-reduce-plastic-packaging-after-violating-ny-bag-law/876425/",
+   "source": "ESG Dive",
+   "region": "international",
+   "tags": [
+    "Supply chain & procurement",
+    "Policy"
+   ],
+   "summary": "A New York attorney general investigation found “widespread violations” of the state’s six-year-old plastic carryout bags ban. The retailer agreed to lower plastic in store-brand packaging by 4,000 metric tons in the next few years.",
+   "image": "https://imgproxy.divecdn.com/-cDYbZjNd4Bg_2u8GgfY1-EibriwIcDr1_5vBoXYFhM/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9Ib2xpZGF5LUYtQl9DUy1IZXJvLnBuZw==.webp",
+   "image_checked": false,
+   "published": "2026-12-04T16:30+00:00",
+   "first_seen": "2026-12-04T18:08+00:00"
+  },
+  {
+   "id": "79be37a8288b",
+   "title": "Who will own Canada’s companies when the founders retire?",
+   "link": "https://corporateknights.com/workplace/who-will-own-canadas-companies-when-the-founders-retire/",
+   "source": "Corporate Knights",
+   "region": "canada",
+   "tags": [],
+   "summary": "The next 10 years will see a massive ownership transfer of Canadian businesses. Ottawa could make it fairer for employees.",
+   "image": "https://corporateknights.com/wp-content/uploads/2026/12/employee-ownership-web-art.png",
+   "image_checked": 2,
+   "published": "2026-12-04T16:21+00:00",
+   "first_seen": "2026-12-04T18:08+00:00"
+  },
+  {
+   "id": "ea07bb1f8329",
+   "title": "IEA: ‘Largest energy shock in history’ is ‘turbocharging’ electrification",
+   "link": "https://www.carbonbrief.org/iea-largest-energy-shock-in-history-is-turbocharging-electrification",
+   "source": "Carbon Brief",
+   "region": "international",
+   "tags": [
+    "Buildings & energy",
+    "Transport & cities"
+   ],
+   "summary": "The ongoing Hormuz crisis has triggered the “largest energy shock in history”, according to the International Energy Agency (IEA). Dr…",
+   "image": "https://www.carbonbrief.org/wp-content/uploads/2026/10/cb-plus-banner-scaled.png",
+   "image_checked": false,
+   "published": "2026-12-04T15:13+00:00",
+   "first_seen": "2026-12-04T18:08+00:00"
+  },
+  {
+   "id": "5323f4dfd6f8",
+   "title": "In Saskatchewan, First Nation communities are helping one another bring bison home",
+   "link": "https://thenarwhal.ca/saskatchewan-bison-return-prairies/?utm_source=rss",
+   "source": "The Narwhal",
+   "region": "canada",
+   "tags": [],
+   "summary": "As more Indigenous nations restore paskwâwi-mostos to their territories, our communities are helping one another grow their herds",
+   "image": "https://thenarwhal.ca/wp-content/uploads/2026/12/Mistawasis-33-1-1400x933.jpg",
+   "image_checked": false,
+   "published": "2026-12-04T15:00+00:00",
+   "first_seen": "2026-12-04T18:08+00:00"
+  },
+  {
+   "id": "153150ba4f4e",
+   "title": "Ministerio del Medio Ambiente abre periodo de información pública en el marco de proceso de homologación de Santuarios de la Naturaleza",
+   "link": "https://www.paiscircular.cl/biodiversidad/ministerio-del-medio-ambiente-abre-periodo-de-informacion-publica-en-el-marco-de-proceso-de-homologacion-de-santuarios-de-la-naturaleza/",
+   "source": "País Circular (Chile)",
+   "region": "latam",
+   "tags": [
+    "Policy",
+    "Climate & nature"
+   ],
+   "summary": "Se trata de Horcón de Piedra en la Región Metropolitana, El Natri en la Región del Biobío e Isla Kaikué - Lagartija, en la Región de Los Lagos. Los aportes servirán de base para proponer la nueva categoría de protección de cada área, según lo establecido en…",
+   "image": "https://www.paiscircular.cl/wp-content/uploads/2026/02/PaisCircular_biodiversidad-3-1024x822-1.jpg",
+   "image_checked": false,
+   "published": "2026-12-04T14:24+00:00",
+   "first_seen": "2026-12-04T18:08+00:00"
+  },
+  {
    "id": "5d6c32be4723",
    "title": "EU Commission Greenlights €2.1 Billion State Aid for Synthetic Sustainable Aviation Fuel Production",
    "link": "https://www.esgtoday.com/eu-commission-greenlights-e2-1-billion-state-aid-for-synthetic-sustainable-aviation-fuel-production/?utm_source=rss&utm_medium=rss&utm_campaign=eu-commission-greenlights-e2-1-billion-state-aid-for-synthetic-sustainable-aviation-fuel-production",
@@ -82,6 +219,22 @@
    "image_checked": false,
    "published": "2026-12-04T13:11+00:00",
    "first_seen": "2026-12-04T14:08+00:00"
+  },
+  {
+   "id": "4bf729031aef",
+   "title": "Everything the Ford government is doing to power Ontario — and AI data centres",
+   "link": "https://thenarwhal.ca/ontario-electricity-demand-nuclear-energy-expansion/?utm_source=rss",
+   "source": "The Narwhal",
+   "region": "canada",
+   "tags": [
+    "Buildings & energy",
+    "Policy"
+   ],
+   "summary": "From nuclear expansion to cracking the door open to renewables, Premier Doug Ford’s government is betting big on a massive spike in electricity demand",
+   "image": "https://thenarwhal.ca/wp-content/uploads/2026/12/ON-Napanee-Energy-Boom-Lisk-19-WEB-1400x933.jpg",
+   "image_checked": false,
+   "published": "2026-12-04T13:00+00:00",
+   "first_seen": "2026-12-04T18:08+00:00"
   },
   {
    "id": "7aec62bf3e45",
@@ -127,6 +280,21 @@
    "image_checked": 2,
    "published": "2026-12-04T10:00+00:00",
    "first_seen": "2026-12-04T14:08+00:00"
+  },
+  {
+   "id": "77d12250e8c8",
+   "title": "Los animalistas entorpecen el plan de eutanasia de 10 hipopótamos en Colombia",
+   "link": "https://elpais.com/america-colombia/2026-12-04/los-animalistas-entorpecen-el-plan-de-eutanasia-de-10-hipopotamos-en-colombia.html",
+   "source": "El País América Futura",
+   "region": "latam",
+   "tags": [
+    "Policy"
+   ],
+   "summary": "Días después del anuncio del Ministerio de Ambiente, una autoridad ambiental recibió cinco tutelas. Algunos activistas buscan incluso recolectar firmas",
+   "image": "https://imagenes.elpais.com/resizer/v2/SKPC2MWI3JHN5OBP4X5CACUCIM.jpg?auth=7cf8c231feec35bd6179c530ee6386c4acb6b1b8c6c4428916f4bae337675273",
+   "image_checked": false,
+   "published": "2026-12-04T09:30+00:00",
+   "first_seen": "2026-12-04T18:08+00:00"
   },
   {
    "id": "3b2c065b097d",
@@ -2022,21 +2190,6 @@
    "image": "https://www.carbonbrief.org/wp-content/uploads/2026/11/span-stylefont-size1-2-1024x428.png",
    "image_checked": false,
    "published": "2026-11-27T19:00+00:00",
-   "first_seen": "2026-12-01T03:36+00:00"
-  },
-  {
-   "id": "d66204afa95e",
-   "title": "Reporting forced labour risk is different from eliminating it",
-   "link": "https://corporateknights.com/perspectives/guest-comment/reporting-forced-labour-risk-is-different-from-eliminating-it/",
-   "source": "Corporate Knights",
-   "region": "canada",
-   "tags": [
-    "Supply chain & procurement"
-   ],
-   "summary": "OPINION | Better monitoring tools can help companies find forced labour and support the people looking to eliminate it on the ground",
-   "image": "https://corporateknights.com/wp-content/uploads/2026/11/CK_SupplyChain_1000x700.jpg",
-   "image_checked": false,
-   "published": "2026-11-27T16:00+00:00",
    "first_seen": "2026-12-01T03:36+00:00"
   }
  ]
