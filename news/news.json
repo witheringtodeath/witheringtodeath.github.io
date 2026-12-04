@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T03:10+00:00",
+ "updated": "2026-12-04T06:58+00:00",
  "sources_ok": [
   "The Narwhal",
   "Corporate Knights",
@@ -13,7 +13,6 @@
   "Carbon Brief",
   "Inside Climate News",
   "Canary Media",
-  "UN News",
   "ESG Dive",
   "Supply Chain Dive",
   "El País América Futura",
@@ -23,12 +22,14 @@
  "sources_failed": [
   "The Energy Mix",
   "CBC News",
+  "UN News",
   "Carbon Herald",
   "Noticias ONU"
  ],
  "sources_errors": {
   "The Energy Mix": "Remote end closed connection without response",
   "CBC News": "The read operation timed out",
+  "UN News": "not well-formed (invalid token): line 1, column 0",
   "Carbon Herald": "Remote end closed connection without response",
   "Noticias ONU": "not well-formed (invalid token): line 1, column 0"
  },
@@ -43,13 +44,13 @@
   "Transport & cities"
  ],
  "top": {
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "ids": [
-   "a5416959ab6e",
-   "289f7354a98c",
-   "442761532f82",
-   "8c4d68a4478e",
-   "b65bc0a95f5e"
+   "230838b73011",
+   "26a68f047eab",
+   "659b7b319e4b",
+   "77abdb616555",
+   "6e108d09b69c"
   ]
  },
  "top_history": {
@@ -59,6 +60,13 @@
    "442761532f82",
    "8c4d68a4478e",
    "b65bc0a95f5e"
+  ],
+  "2026-12-04": [
+   "230838b73011",
+   "26a68f047eab",
+   "659b7b319e4b",
+   "77abdb616555",
+   "6e108d09b69c"
   ]
  },
  "items": [
@@ -2030,22 +2038,6 @@
    "image": "https://img.canarymedia.com/content/uploads/COTW-china-solar-1.png?auto=compress%2Cformat&crop=focalpoint&fit=crop&fp-x=0.5&fp-y=0.5&h=630&q=80&w=1200&s=071bb0a4d89329918f3e0caa9cfa707c",
    "image_checked": false,
    "published": "2026-11-27T08:30+00:00",
-   "first_seen": "2026-12-01T03:36+00:00"
-  },
-  {
-   "id": "b99bc5fc39fa",
-   "title": "Southern California Endures Historic Coastal Flooding and Devastating Waves Over Thanksgiving",
-   "link": "https://insideclimatenews.org/news/26112026/california-endures-historic-coastal-flooding-waves-thanksgiving/",
-   "source": "Inside Climate News",
-   "region": "international",
-   "tags": [
-    "Climate & nature",
-    "Supply chain & procurement"
-   ],
-   "summary": "SUNSET BEACH, Calif.—Lara Mitry was prepared to host her first Thanksgiving in the beachside home she recently purchased. Then the combo of historically-high king tides, and a surge in sea levels driven by a super El Niño pummeled California. “We didn’t know…",
-   "image": "https://insideclimatenews.org/wp-content/uploads/2026/11/GettyImages-2307034678-1024x648.jpg",
-   "image_checked": true,
-   "published": "2026-11-27T03:25+00:00",
    "first_seen": "2026-12-01T03:36+00:00"
   }
  ]
