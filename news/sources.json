@@ -20,11 +20,8 @@
   {"name": "Carbon Herald", "url": "https://carbonherald.com/feed/", "region": "international", "filter": false},
   {"name": "Supply Chain Dive", "url": "https://www.supplychaindive.com/feeds/news/", "region": "international", "filter": true},
   {"name": "Noticias ONU", "url": "https://news.un.org/feed/subscribe/es/news/topic/climate-change/feed/rss.xml", "region": "latam", "filter": false, "latam_only": true},
-  {"name": "CEPAL", "url": "https://www.cepal.org/es/listado/cepal_news", "region": "latam", "type": "page", "link": "/es/noticias/", "filter": true},
-  {"name": "PNUMA (ONU Medio Ambiente)", "url": "https://www.unep.org/es/noticias-y-reportajes?region=14", "region": "latam", "type": "page", "link": "/es/noticias-y-reportajes/", "filter": false, "latam_only": true},
-  {"name": "BID Sostenibilidad", "url": "https://blogs.iadb.org/sostenibilidad/es/feed/", "region": "latam", "filter": false},
-  {"name": "BID Energía", "url": "https://blogs.iadb.org/energia/es/feed/", "region": "latam", "filter": false},
-  {"name": "Mongabay Latam", "url": "https://es.mongabay.com/feed/", "region": "latam", "filter": false},
-  {"name": "El País América Futura", "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/america-futura/portada", "region": "latam", "filter": true}
+  {"name": "El País América Futura", "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/america-futura/portada", "region": "latam", "filter": true},
+  {"name": "País Circular (Chile)", "url": "https://www.paiscircular.cl/feed/", "region": "latam", "filter": false},
+  {"name": "CIPER Chile", "url": "https://www.ciperchile.cl/feed/", "region": "latam", "filter": true}
  ]
 }
