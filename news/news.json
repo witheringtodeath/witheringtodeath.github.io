@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T18:28+00:00",
+ "updated": "2026-12-05T18:09+00:00",
  "sources_ok": [
   "The Narwhal",
   "Corporate Knights",
@@ -43,13 +43,13 @@
   "Transport & cities"
  ],
  "top": {
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "ids": [
-   "230838b73011",
-   "26a68f047eab",
-   "659b7b319e4b",
-   "77abdb616555",
-   "6e108d09b69c"
+   "9252de576817",
+   "ecd496426bf8",
+   "076f0e01d6c0",
+   "63191d6e00af",
+   "908e8f773a89"
   ]
  },
  "top_history": {
@@ -66,9 +66,140 @@
    "659b7b319e4b",
    "77abdb616555",
    "6e108d09b69c"
+  ],
+  "2026-12-05": [
+   "9252de576817",
+   "ecd496426bf8",
+   "076f0e01d6c0",
+   "63191d6e00af",
+   "908e8f773a89"
   ]
  },
  "items": [
+  {
+   "id": "88da3c1be6d8",
+   "title": "Federal Agency Pauses Controversial Dam Project on the Edge of Zion National Park",
+   "link": "https://insideclimatenews.org/news/05122026/utah-cove-reservoir-dam-project-paused/",
+   "source": "Inside Climate News",
+   "region": "international",
+   "tags": [
+    "Climate & nature",
+    "Policy"
+   ],
+   "summary": "ZION NATIONAL PARK, Utah—On the east fork of the Virgin River, just outside this renowned national park, two water conservancy districts have long advocated for the construction of a dam and reservoir that would divert water destined for the Colorado River to…",
+   "image": "https://insideclimatenews.org/wp-content/uploads/2026/12/IMG_6741-1024x683.jpg",
+   "image_checked": 2,
+   "published": "2026-12-05T10:00+00:00",
+   "first_seen": "2026-12-05T18:09+00:00"
+  },
+  {
+   "id": "9252de576817",
+   "title": "Environment Canada ran 'lower emissions' ads featuring LNG despite concerns from watchdog",
+   "link": "https://www.nationalobserver.com/2026/12/04/investigations/environment-canada-emissions-ads-lng-accuracy",
+   "source": "Canada's National Observer",
+   "region": "canada",
+   "tags": [
+    "Buildings & energy",
+    "Policy"
+   ],
+   "summary": "Government records reveal that Environment and Climate Change Canada (ECCC) was warned about accuracy issues in its recent ads promoting Canada’s energy buildout — and it chose to launch the ads anyway. Concerns about the accuracy of the ads were raised…",
+   "image": "",
+   "image_checked": 2,
+   "published": "2026-12-05T09:55+00:00",
+   "first_seen": "2026-12-05T18:09+00:00"
+  },
+  {
+   "id": "0cd0dea6efcd",
+   "title": "Humans Once Rallied to Save Ospreys From DDT—but Fresh Challenges Loom",
+   "link": "https://insideclimatenews.org/news/05122026/osprey-population-challenges/",
+   "source": "Inside Climate News",
+   "region": "international",
+   "tags": [],
+   "summary": "From our collaborating partner “Living on Earth,” public radio’s environmental news magazine, an interview by Jenni Doering with author David Gessner. Humans have created many messes on this planet, but there are bright spots in history when we cleaned up our…",
+   "image": "https://insideclimatenews.org/wp-content/uploads/2026/12/GettyImages-2286267915-1024x682.jpg",
+   "image_checked": 2,
+   "published": "2026-12-05T09:55+00:00",
+   "first_seen": "2026-12-05T18:09+00:00"
+  },
+  {
+   "id": "fa1b444f58e7",
+   "title": "Negotiations Over Illinois Data Center Regulations Stall",
+   "link": "https://insideclimatenews.org/news/04122026/illinois-power-act-stalls/",
+   "source": "Inside Climate News",
+   "region": "international",
+   "tags": [
+    "Policy"
+   ],
+   "summary": "Illinois lawmakers failed to pass legislation to regulate hyperscale data centers this week after negotiations stalled during the state’s veto session. The main bill in question, dubbed the POWER Act, seeks to curb massive data centers’ impacts on the…",
+   "image": "https://insideclimatenews.org/wp-content/uploads/2026/12/11.18.26-ICJC-Lobby-Day-05-1024x683.jpg",
+   "image_checked": 2,
+   "published": "2026-12-05T00:07+00:00",
+   "first_seen": "2026-12-05T18:09+00:00"
+  },
+  {
+   "id": "e96ada29856c",
+   "title": "Decision on new international rules for shipping emissions punted to next year",
+   "link": "https://www.nationalobserver.com/2026/12/04/news/decision-new-international-rules-shipping-emissions-punted-next-year",
+   "source": "Canada's National Observer",
+   "region": "canada",
+   "tags": [
+    "Policy",
+    "Transport & cities"
+   ],
+   "summary": "Regulations aimed at cutting emissions would put a global fee on carbon.",
+   "image": "",
+   "image_checked": 2,
+   "published": "2026-12-04T23:40+00:00",
+   "first_seen": "2026-12-05T18:09+00:00"
+  },
+  {
+   "id": "086f23bed09f",
+   "title": "Why Warren Buffett bet on Alberta wind and big oil",
+   "link": "https://www.nationalobserver.com/2026/12/04/analysis/warren-buffett-alberta-wind-oil",
+   "source": "Canada's National Observer",
+   "region": "canada",
+   "tags": [
+    "Buildings & energy",
+    "Finance"
+   ],
+   "summary": "An Alberta wind farm with buyers lined up through 2042 helps explain how Warren Buffett's Berkshire Hathaway could invest US$38 billion in renewable power and energy storage while remaining a major investor in one of America's largest oil companies.",
+   "image": "",
+   "image_checked": 2,
+   "published": "2026-12-04T21:54+00:00",
+   "first_seen": "2026-12-05T18:09+00:00"
+  },
+  {
+   "id": "dcce5399faba",
+   "title": "Toronto to consider a one-year pause on hyperscale data centres",
+   "link": "https://www.nationalobserver.com/2026/12/04/news/toronto-pause-hyperscale-data-centres",
+   "source": "Canada's National Observer",
+   "region": "canada",
+   "tags": [
+    "Buildings & energy",
+    "Climate & nature"
+   ],
+   "summary": "Newly reelected Coun. Alejandra Bravo is bringing forward the motion next week because she says the city should understand how large data centres could affect energy rates, water, jobs, land and the environment before approving them.",
+   "image": "",
+   "image_checked": 2,
+   "published": "2026-12-04T19:18+00:00",
+   "first_seen": "2026-12-05T18:09+00:00"
+  },
+  {
+   "id": "63191d6e00af",
+   "title": "Cuando las paralelas convergen: Juan Fernández enseña a Chile sobre conservación",
+   "link": "https://www.paiscircular.cl/opinion/cuando-las-paralelas-convergen-juan-fernandez-ensena-a-chile-sobre-conservacion/",
+   "source": "País Circular (Chile)",
+   "region": "latam",
+   "tags": [
+    "Finance",
+    "Buildings & energy"
+   ],
+   "summary": "\"La energía que hoy trae Fondo Naturaleza Chile no reemplaza lo que la isla construyó: lo confirma. Demuestra que Juan Fernández hizo bien las cosas y que cuando una comunidad organizada, un Estado que comparte la gobernanza y un financiamiento estable se…",
+   "image": "https://www.paiscircular.cl/wp-content/uploads/2026/12/Barbara-Saavedra_Juan-Fernandez-1-scaled.jpg",
+   "image_checked": false,
+   "published": "2026-12-04T18:39+00:00",
+   "first_seen": "2026-12-05T18:09+00:00"
+  },
   {
    "id": "908e8f773a89",
    "title": "Trump signed the permitting bill into law. Here’s what’s next.",
@@ -116,6 +247,21 @@
    "image_checked": false,
    "published": "2026-12-04T17:23+00:00",
    "first_seen": "2026-12-04T18:08+00:00"
+  },
+  {
+   "id": "aaa278f39734",
+   "title": "Siltech Corporation fined $400,000 for violating the Canadian Environmental Protection Act, 1999",
+   "link": "https://www.canada.ca/en/environment-climate-change/news/2026/12/siltech-corporation-fined-400000-for-violating-the-canadian-environmental-protection-act-1999.html",
+   "source": "Environment and Climate Change Canada",
+   "region": "canada",
+   "tags": [
+    "Policy"
+   ],
+   "summary": "On December 3, 2026, at the Ontario Court of Justice in Toronto, Siltech Corporation, a specialty chemical manufacturer, was fined $400,000 after pleading guilty to two offences under the Canadian Environmental Protection Act, 1999. The offences relate to…",
+   "image": "https://www.canada.ca/en/environment-climate-change/news/2026/12/siltech-corporation-fined-400000-for-violating-the-canadian-environmental-protection-act-1999.html",
+   "image_checked": 2,
+   "published": "2026-12-04T17:13+00:00",
+   "first_seen": "2026-12-05T18:09+00:00"
   },
   {
    "id": "54ff814203e3",
@@ -2090,107 +2236,6 @@
    "image": "https://www.esgtoday.com/wp-content/uploads/2026/11/Wind-Austria-1.jpg",
    "image_checked": false,
    "published": "2026-11-29T08:57+00:00",
-   "first_seen": "2026-12-01T03:36+00:00"
-  },
-  {
-   "id": "66683e41449f",
-   "title": "Swimming the Strait of Hormuz: Lewis Pugh on war’s overlooked environmental toll",
-   "link": "https://news.un.org/feed/view/en/story/2026/11/1168881",
-   "source": "UN News",
-   "region": "international",
-   "tags": [
-    "Climate & nature"
-   ],
-   "summary": "Last week, endurance swimmer and ocean advocate Lewis Pugh completed a 15-kilometre swim across the Strait of Hormuz over three days to draw attention to the devastating environmental toll of this year’s conflict in the Middle East.",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/11/25-11-2026-UNEP-Lewis-Pugh-01.jpg/image560x340cropped.jpg",
-   "image_checked": false,
-   "published": "2026-11-28T12:00+00:00",
-   "first_seen": "2026-12-01T03:36+00:00"
-  },
-  {
-   "id": "83a99506183d",
-   "title": "Some Hawaiian Birds Face Extinction as Mosquitoes Spread Avian Malaria to Higher Forests",
-   "link": "https://insideclimatenews.org/news/28112026/kauai-honeycreepers-mosquito-risk/",
-   "source": "Inside Climate News",
-   "region": "international",
-   "tags": [
-    "Climate & nature"
-   ],
-   "summary": "Deep in the Alaka‘i plateau, 4,000 feet high in the mountains of the remote Hawaiian island of Kaua‘i, the forest is quiet. For conservationists at the Kaua‘i Forest Bird Recovery Project, this silence is both a somber reminder of species already lost, as…",
-   "image": "https://insideclimatenews.org/wp-content/uploads/2026/11/jMatt_KFBRP-28-1024x682.jpg",
-   "image_checked": true,
-   "published": "2026-11-28T10:00+00:00",
-   "first_seen": "2026-12-01T03:36+00:00"
-  },
-  {
-   "id": "78800e619eb4",
-   "title": "The Climate Hero Hiding Beneath the Ocean’s Surface",
-   "link": "https://insideclimatenews.org/news/28112026/kelp-forest-climate-hero/",
-   "source": "Inside Climate News",
-   "region": "international",
-   "tags": [
-    "Climate & nature"
-   ],
-   "summary": "From our collaborating partner “Living on Earth,” public radio’s environmental news magazine, an interview by host Steve Curwood with author David Helvarg. Kelp forests are one of the most productive ecosystems on Earth, and the nearly 1 million square miles…",
-   "image": "https://insideclimatenews.org/wp-content/uploads/2026/11/GettyImages-1253442903-1024x682.jpg",
-   "image_checked": true,
-   "published": "2026-11-28T09:55+00:00",
-   "first_seen": "2026-12-01T03:36+00:00"
-  },
-  {
-   "id": "77df791d8d68",
-   "title": "De Belém a Antalya, ¿qué pueden enseñar las diferencias entre los pueblos a la cooperación climática?",
-   "link": "https://elpais.com/america-futura/2026-11-28/de-belem-a-antalya-que-pueden-ensenar-las-diferencias-entre-los-pueblos-a-la-cooperacion-climatica.html",
-   "source": "El País América Futura",
-   "region": "latam",
-   "tags": [],
-   "summary": "Ante el auge de los nacionalismos y una creciente desconfianza hacia el multilateralismo, la tentación de que cada país se proteja por su cuenta es comprensible. Pero los fenómenos climáticos extremos no se detienen en las fronteras",
-   "image": "https://imagenes.elpais.com/resizer/v2/KABDFPULTJIEZA2P3LJWI6YVAU.jpg?auth=2db2ab1331201704c5da6dde40f6eef20cd560c181b2a9097ddefab0b3bd5c7f",
-   "image_checked": false,
-   "published": "2026-11-28T09:30+00:00",
-   "first_seen": "2026-12-04T01:48+00:00"
-  },
-  {
-   "id": "6176077b256f",
-   "title": "EtMDay 2026: Transforma Cambio Climático y Climatech conectaron tecnologías innovadoras con desafíos productivos",
-   "link": "https://www.paiscircular.cl/empresa-e-innovacion/etmday-transforma-cambio-climatico-y-climatech-conectaron-tecnologias-con-desafios-productivos/",
-   "source": "País Circular (Chile)",
-   "region": "latam",
-   "tags": [
-    "Finance"
-   ],
-   "summary": "Ambas entidades llegaron al Encuentro Internacional de Innovación, Emprendimiento e Inversión con un stand que reunió a startups climáticas con grandes empresas, las que juntas exploraron nuevas oportunidades de negocios sostenibles durante su participación…",
-   "image": "https://www.paiscircular.cl/wp-content/uploads/2026/11/EtM-3.jpeg",
-   "image_checked": false,
-   "published": "2026-11-27T21:10+00:00",
-   "first_seen": "2026-12-04T03:06+00:00"
-  },
-  {
-   "id": "50726204e1a6",
-   "title": "La gestión energética se vuelve clave para la competitividad de las empresas en Chile",
-   "link": "https://www.paiscircular.cl/tendencias/la-gestion-energetica-se-vuelve-clave-para-la-competitividad-de-las-empresas-en-chile/",
-   "source": "País Circular (Chile)",
-   "region": "latam",
-   "tags": [],
-   "summary": "Gestión energética en Chile: cómo los datos, el estado de los activos y la planificación ayudan a la competitividad de las empresas industriales.",
-   "image": "https://www.paiscircular.cl/wp-content/uploads/2026/11/gestion-energetica-empresas-chile.jpg",
-   "image_checked": 2,
-   "published": "2026-11-27T21:10+00:00",
-   "first_seen": "2026-12-04T03:06+00:00"
-  },
-  {
-   "id": "f18b690d71c0",
-   "title": "‘Sinking’ African megacities will expose seven million people to flooding by 2050",
-   "link": "https://www.carbonbrief.org/sinking-african-megacities-will-expose-seven-million-people-to-flooding-by-2050",
-   "source": "Carbon Brief",
-   "region": "international",
-   "tags": [
-    "Climate & nature"
-   ],
-   "summary": "Sinking land and rising seas could expose more than seven million people living in Africa’s coastal “megacities” to flooding by…",
-   "image": "https://www.carbonbrief.org/wp-content/uploads/2026/11/span-stylefont-size1-2-1024x428.png",
-   "image_checked": false,
-   "published": "2026-11-27T19:00+00:00",
    "first_seen": "2026-12-01T03:36+00:00"
   }
  ]
