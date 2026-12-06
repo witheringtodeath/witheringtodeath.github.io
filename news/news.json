@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T18:28+00:00",
+ "updated": "2026-12-06T05:26+00:00",
  "sources_ok": [
   "The Narwhal",
   "Corporate Knights",
@@ -13,7 +13,6 @@
   "Carbon Brief",
   "Inside Climate News",
   "Canary Media",
-  "UN News",
   "ESG Dive",
   "Supply Chain Dive",
   "El País América Futura",
@@ -23,12 +22,14 @@
  "sources_failed": [
   "The Energy Mix",
   "CBC News",
+  "UN News",
   "Carbon Herald",
   "Noticias ONU"
  ],
  "sources_errors": {
   "The Energy Mix": "Remote end closed connection without response",
   "CBC News": "The read operation timed out",
+  "UN News": "not well-formed (invalid token): line 1, column 0",
   "Carbon Herald": "Remote end closed connection without response",
   "Noticias ONU": "not well-formed (invalid token): line 1, column 0"
  },
@@ -43,13 +44,13 @@
   "Transport & cities"
  ],
  "top": {
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "ids": [
-   "9252de576817",
-   "ecd496426bf8",
-   "076f0e01d6c0",
-   "63191d6e00af",
-   "908e8f773a89"
+   "4bf729031aef",
+   "2799fec02f9d",
+   "086f23bed09f",
+   "6136a4406066",
+   "099c17215ae0"
   ]
  },
  "top_history": {
@@ -73,6 +74,13 @@
    "076f0e01d6c0",
    "63191d6e00af",
    "908e8f773a89"
+  ],
+  "2026-12-06": [
+   "4bf729031aef",
+   "2799fec02f9d",
+   "086f23bed09f",
+   "6136a4406066",
+   "099c17215ae0"
   ]
  },
  "items": [
