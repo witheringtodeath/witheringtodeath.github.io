@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T17:58+00:00",
+ "updated": "2026-12-06T18:14+00:00",
  "sources_ok": [
   "The Narwhal",
   "Corporate Knights",
@@ -27,10 +27,10 @@
   "Noticias ONU"
  ],
  "sources_errors": {
-  "The Energy Mix": "not well-formed (invalid token): line 1, column 119",
+  "The Energy Mix": "Remote end closed connection without response",
   "CBC News": "The read operation timed out",
   "UN News": "not well-formed (invalid token): line 1, column 0",
-  "Carbon Herald": "not well-formed (invalid token): line 1, column 119",
+  "Carbon Herald": "Remote end closed connection without response",
   "Noticias ONU": "not well-formed (invalid token): line 1, column 0"
  },
  "topics": [
