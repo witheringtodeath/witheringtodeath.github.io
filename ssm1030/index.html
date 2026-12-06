@@ -1,0 +1,1764 @@
+<!DOCTYPE html>
+<!--
+  SSM1030 Final Prep: practice for the SSM1030 Environmental Science final (Dec 9, 2026).
+  Made by witheringtodeath_ (Nicolas Vargas Gonzalez) · coded with Claude (Anthropic)
+  Mascot drawn by witheringtodeath_.
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SSM1030 Final Prep</title>
+<meta name="description" content="Practice for the SSM1030 Environmental Science final: multiple choice, fill-ins, short answers with marking points, flashcards and a timed mock exam, coached by a hand-drawn character.">
+<meta property="og:title" content="SSM1030 Final Prep">
+<meta property="og:description" content="Practice questions, flashcards and a timed mock exam for the SSM1030 final.">
+<meta property="og:image" content="https://witheringtodeath.github.io/assets/img/ssm1030-share.jpg?v=1">
+<meta property="og:url" content="https://witheringtodeath.github.io/ssm1030/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f6f2e8">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="SSM1030">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="../assets/img/ssm1030-icon-64.png?v=1">
+<link rel="apple-touch-icon" href="icon-180.png?v=1">
+<style>
+:root{
+  --paper:#f6f2e8; --card:#fffdf8; --ink:#151515; --ink2:#3a3835; --muted:#6f6a61;
+  --hl:#ffd93b; --hl-soft:#fff1a8; --red:#d63a1f; --red-soft:#fbe3dc; --line:#151515;
+  --marker:"Comic Sans MS","Comic Sans","Comic Relief","Chalkboard SE",cursive;
+  --hand:"Comic Sans MS","Comic Sans","Comic Relief","Chalkboard SE",cursive;
+  --body:"Comic Sans MS","Comic Sans","Comic Relief","Chalkboard SE",cursive;
+  color-scheme: light;
+}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{
+  font-family:var(--body); color:var(--ink); background:var(--paper);
+  background-image:radial-gradient(rgba(21,21,21,.09) 1px, transparent 1.2px);
+  background-size:22px 22px; font-size:16px; line-height:1.45; min-height:100vh;
+}
+button{font:inherit;color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:22px 20px 60px}
+
+/* hand-drawn border helper: the border is drawn on a pseudo element with a wobble filter so text stays crisp */
+.ink{position:relative;background:var(--card)}
+.ink::before{content:"";position:absolute;inset:0;border:2.5px solid var(--line);border-radius:inherit;filter:url(#rough);pointer-events:none}
+.shadow{box-shadow:5px 5px 0 var(--ink)}
+
+/* top bar */
+.top{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-bottom:18px}
+.brand{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
+.brand h1{font-family:var(--marker);font-weight:700;font-size:clamp(28px,4vw,40px);margin:0;letter-spacing:.3px;line-height:1}
+.brand h1 .hl{background:linear-gradient(100deg,transparent 2%,var(--hl) 4%,var(--hl) 94%,transparent 97%);padding:0 6px;border-radius:3px}
+.brand .sub{font-family:var(--hand);color:var(--muted);font-size:15px}
+.pills{display:flex;gap:10px;flex-wrap:wrap}
+.pill{font-family:var(--hand);font-size:14px;padding:6px 12px;border-radius:999px;display:inline-flex;gap:6px;align-items:center}
+.pill b{font-family:var(--marker);font-weight:400;font-size:18px}
+
+/* layout */
+.layout{display:grid;grid-template-columns:290px minmax(0,1fr);gap:26px;align-items:start}
+@media (max-width:860px){.layout{grid-template-columns:1fr}}
+
+/* coach */
+.coach{position:sticky;top:16px;display:flex;flex-direction:column;align-items:center;gap:0}
+@media (max-width:860px){.coach{position:static;flex-direction:row;align-items:flex-end;gap:12px}}
+.bubble{font-family:var(--hand);font-size:17px;line-height:1.35;padding:14px 16px;border-radius:18px;width:100%;min-height:72px;position:relative}
+.tail{display:block;width:44px;height:26px;margin:-5px 0 4px 40px;position:relative;z-index:2;overflow:visible}
+@media (max-width:860px){.bubble{order:2;margin-bottom:24px}.tail{display:none}}
+.bubble .em{background:var(--hl-soft);padding:0 3px;border-radius:3px}
+.fig{position:relative;width:200px;height:297px;flex:none}
+@media (max-width:860px){.fig{width:120px;height:178px}}
+.fig img{width:100%;height:100%;display:block;transform-origin:50% 90%;animation:bob 3.2s ease-in-out infinite;user-select:none;-webkit-user-drag:none}
+.fig.hop img{animation:hop .62s cubic-bezier(.3,1.6,.5,1)}
+.fig.shake img{animation:shake .5s ease}
+.fig.cheer img{animation:cheer .9s ease}
+@keyframes bob{0%,100%{transform:translateY(0) rotate(0)}50%{transform:translateY(-4px) rotate(-1deg)}}
+@keyframes hop{0%{transform:translateY(0) scale(1,1)}30%{transform:translateY(-26px) rotate(-5deg) scale(.97,1.04)}60%{transform:translateY(0) scale(1.04,.96)}100%{transform:translateY(0)}}
+@keyframes shake{0%,100%{transform:rotate(0)}20%{transform:rotate(-6deg)}40%{transform:rotate(5deg)}60%{transform:rotate(-4deg)}80%{transform:rotate(2deg)}}
+@keyframes cheer{0%{transform:rotate(0) scale(1)}25%{transform:rotate(-8deg) scale(1.06)}50%{transform:rotate(8deg) scale(1.06)}75%{transform:rotate(-4deg) scale(1.03)}100%{transform:rotate(0) scale(1)}}
+.fx{position:absolute;inset:0;pointer-events:none;opacity:0}
+.fx.on{animation:fxin .9s ease forwards}
+@keyframes fxin{0%{opacity:0;transform:scale(.6)}25%{opacity:1;transform:scale(1.05)}70%{opacity:1}100%{opacity:0;transform:scale(1)}}
+.stats{width:100%;margin-top:14px;padding:12px 14px;border-radius:12px;font-size:13px}
+@media (max-width:860px){.stats{display:none}}
+.stats h3{font-family:var(--marker);font-weight:400;font-size:18px;margin:0 0 8px}
+.bar{display:grid;grid-template-columns:96px 1fr 38px;gap:8px;align-items:center;margin:5px 0}
+.bar .tr{height:10px;border:2px solid var(--ink);border-radius:6px;overflow:hidden;background:#fff}
+.bar .tr i{display:block;height:100%;background:var(--hl)}
+.bar span:last-child{text-align:right;font-variant-numeric:tabular-nums;color:var(--muted)}
+.stats .tiny{color:var(--muted);margin-top:8px}
+.linkbtn{background:none;border:none;padding:0;text-decoration:underline;cursor:pointer;color:var(--muted);font-size:12px}
+
+/* tabs + filters */
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}
+.tab{cursor:pointer;border:none;padding:9px 15px;border-radius:12px;font-family:var(--marker);font-weight:700;font-size:16px;background:var(--card);position:relative}
+.tab::before{content:"";position:absolute;inset:0;border:2.5px solid var(--line);border-radius:inherit;filter:url(#rough)}
+.tab[aria-selected="true"]{background:var(--ink);color:var(--paper)}
+.tab .n{font-family:var(--body);font-size:12px;opacity:.7;margin-left:4px}
+.filters{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:16px;align-items:center}
+.filters .lbl{font-family:var(--hand);color:var(--muted);font-size:14px;margin-right:4px}
+.chip{cursor:pointer;border:2px solid var(--ink);background:var(--card);border-radius:999px;padding:4px 11px;font-size:14px}
+.chip[aria-pressed="true"]{background:var(--hl);font-weight:600}
+.chip:focus-visible,.tab:focus-visible,.opt:focus-visible,.btn:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+
+/* main card */
+.card{border-radius:16px;padding:clamp(18px,3vw,30px);min-height:360px}
+.meta{display:flex;gap:10px 16px;flex-wrap:wrap;align-items:center;font-size:13px;color:var(--muted);margin-bottom:6px}
+.tag{font-family:var(--hand);font-size:13px;border:2px solid var(--ink);border-radius:6px;padding:1px 8px;color:var(--ink);background:var(--hl-soft)}
+.q{font-size:clamp(18px,2.2vw,21px);font-weight:600;line-height:1.4;margin:10px 0 18px;max-width:70ch}
+.blank{display:inline-block;min-width:4.5em;border-bottom:3px solid var(--ink);transform:translateY(-3px);margin:0 4px}
+.opts{display:grid;gap:10px}
+.opt{display:flex;gap:12px;align-items:flex-start;text-align:left;width:100%;cursor:pointer;background:var(--card);border:2px solid var(--ink);border-radius:10px;padding:11px 14px;font-size:16px;transition:transform .08s}
+.opt:hover:not(:disabled){transform:translate(-1px,-1px);box-shadow:3px 3px 0 var(--ink)}
+.opt:disabled{cursor:default}
+.opt .k{font-family:var(--marker);font-size:17px;width:28px;height:28px;flex:none;display:grid;place-items:center;border:2px solid var(--ink);border-radius:50%;line-height:1}
+.opt.correct{background:linear-gradient(100deg,transparent 0,var(--hl) 1%,var(--hl) 98%,transparent 100%)}
+.opt.correct .k{background:var(--ink);color:var(--hl)}
+.opt.wrong{background:var(--red-soft);border-color:var(--red)}
+.opt.wrong .txt{text-decoration:line-through;text-decoration-color:var(--red);text-decoration-thickness:2.5px}
+.opt.wrong .k{border-color:var(--red);color:var(--red)}
+.opt.dim{opacity:.55}
+.why{margin-top:16px;padding:12px 14px;border-radius:10px;border-left:6px solid var(--ink);background:#fff;font-size:15.5px}
+.why b{font-family:var(--marker);font-weight:400;font-size:18px;margin-right:6px}
+.why.good{border-left-color:#1f1f1f;background:var(--hl-soft)}
+.why.bad{border-left-color:var(--red);background:var(--red-soft)}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-top:18px}
+.btn{cursor:pointer;border:2.5px solid var(--ink);background:var(--ink);color:var(--paper);border-radius:10px;padding:9px 18px;font-family:var(--marker);font-weight:700;font-size:16px;box-shadow:3px 3px 0 var(--hl);transition:transform .08s}
+.btn:hover{transform:translate(-1px,-1px)}
+.btn.ghost{background:var(--card);color:var(--ink);box-shadow:3px 3px 0 var(--ink)}
+.btn.small{font-size:15px;padding:6px 12px}
+.btn:disabled{opacity:.4;cursor:default}
+.hint{font-size:13px;color:var(--muted)}
+.prog{height:8px;border:2px solid var(--ink);border-radius:6px;overflow:hidden;background:#fff;margin:8px 0 2px}
+.prog i{display:block;height:100%;background:var(--ink)}
+input.fill,textarea{width:100%;font:inherit;font-size:17px;border:2.5px solid var(--ink);border-radius:10px;padding:11px 13px;background:#fff;color:var(--ink)}
+textarea{min-height:170px;resize:vertical;line-height:1.5}
+input.fill:focus,textarea:focus{outline:3px solid var(--hl);outline-offset:1px}
+.pts{list-style:none;padding:0;margin:12px 0 0;display:grid;gap:8px}
+.pts label{display:flex;gap:10px;align-items:flex-start;cursor:pointer;padding:8px 10px;border:2px solid var(--ink);border-radius:8px;background:#fff}
+.pts input{width:20px;height:20px;accent-color:#151515;margin-top:2px;flex:none}
+.pts label.on{background:var(--hl-soft)}
+.score{font-family:var(--marker);font-size:34px;line-height:1}
+.flip{perspective:1200px;cursor:pointer;margin:6px 0 4px}
+.flip .inner{position:relative;min-height:230px;transition:transform .5s;transform-style:preserve-3d}
+.flip.on .inner{transform:rotateY(180deg)}
+.face{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;border-radius:14px;padding:26px;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;border:2.5px solid var(--ink);background:#fff}
+.face.front .term{font-family:var(--marker);font-size:clamp(28px,4vw,40px);line-height:1.1}
+.face.back{transform:rotateY(180deg);background:var(--hl-soft);font-size:18px}
+.timer{font-family:var(--marker);font-size:22px;padding:3px 12px;border:2.5px solid var(--ink);border-radius:10px;background:#fff}
+.timer.low{background:var(--red);color:#fff}
+.review{display:grid;gap:10px;margin-top:14px}
+.ritem{border:2px solid var(--ink);border-radius:10px;padding:10px 12px;background:#fff;font-size:15px}
+.ritem.ok{background:var(--hl-soft)}
+.ritem.no{background:var(--red-soft);border-color:var(--red)}
+.ritem .qq{font-weight:600;margin-bottom:4px}
+.setup{display:grid;gap:12px;max-width:520px}
+.setup label{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.setup select{font:inherit;border:2px solid var(--ink);border-radius:8px;padding:5px 8px;background:#fff}
+.empty{font-family:var(--hand);font-size:19px;color:var(--ink2);padding:20px 0}
+.mlist{display:grid;gap:8px;margin-top:10px}
+.kbd{font-family:ui-monospace,Menlo,monospace;font-size:12px;border:1.5px solid var(--muted);border-bottom-width:3px;border-radius:5px;padding:0 5px;color:var(--ink2);background:#fff}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <filter id="rough"><feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="2" seed="4" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="3.2" xChannelSelector="R" yChannelSelector="G"/></filter>
+</svg>
+
+<div class="wrap">
+  <header class="top">
+    <div class="brand">
+      <h1><span class="hl">SSM1030</span> Final · Practice</h1>
+      <span class="sub">Energy · Contaminants · Oceans · + the stuff they lean on</span>
+    </div>
+    <div class="pills">
+      <span class="pill ink" id="pillCountdown">⏳ <b id="cd">–</b></span>
+      <span class="pill ink">🔥 streak <b id="streak">0</b></span>
+      <span class="pill ink">✓ <b id="acc">–</b></span>
+    </div>
+  </header>
+
+  <div class="layout">
+    <aside class="coach" aria-live="polite">
+      <div class="bubble ink" id="bubble">Loading…</div>
+      <svg class="tail" viewBox="0 0 44 26" aria-hidden="true"><path d="M2 0 H34 V5 L24 24 Z" fill="#fffdf8"/><path d="M6 4 L24 24 L30 4" fill="none" stroke="#151515" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" filter="url(#rough)"/></svg>
+      <div class="fig" id="fig">
+        <img src="data:image/png;base64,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" alt="Your study coach, a hand-drawn character waving">
+        <svg class="fx" id="fxGood" viewBox="0 0 200 297" aria-hidden="true">
+          <g stroke="#151515" stroke-width="5" stroke-linecap="round" fill="none">
+            <path d="M18 70 L4 58"/><path d="M14 92 L-2 92"/><path d="M28 50 L20 34"/>
+            <path d="M178 40 L190 26"/><path d="M186 64 L200 60"/>
+          </g>
+          <path d="M160 18 l6 12 13 2 -10 9 3 13 -12 -7 -12 7 3 -13 -10 -9 13 -2z" fill="#ffd93b" stroke="#151515" stroke-width="4" stroke-linejoin="round"/>
+        </svg>
+        <svg class="fx" id="fxBad" viewBox="0 0 200 297" aria-hidden="true">
+          <path d="M176 92 C168 106 166 114 174 118 C182 122 188 112 176 92 Z" fill="#bfe3ff" stroke="#151515" stroke-width="4" stroke-linejoin="round"/>
+          <g stroke="#151515" stroke-width="4" stroke-linecap="round"><path d="M150 40 l12 -14"/><path d="M160 46 l16 -8"/></g>
+        </svg>
+      </div>
+      <div class="stats ink" id="stats"></div>
+    </aside>
+
+    <main>
+      <nav class="tabs" role="tablist" id="tabs"></nav>
+      <div class="filters" id="filters"></div>
+      <section class="card ink shadow" id="card" aria-live="polite"></section>
+      <p class="hint" style="margin-top:14px">Keys: <span class="kbd">1</span>–<span class="kbd">4</span> or <span class="kbd">A</span>–<span class="kbd">D</span> answer · <span class="kbd">Enter</span> check / next · <span class="kbd">Space</span> flip card · Progress saves in this browser. · <a href="../" style="color:inherit">More by witheringtodeath_</a></p>
+    </main>
+  </div>
+</div>
+
+<script>
+// Question bank: SSM1030 Final (Fall 2026). Built from Weeks 1–11 lectures, readings and group decks.
+// t = topic: energy | contam | oceans | fund | reading | pres
+const TOPICS = {
+  energy:  "Energy",
+  contam:  "Contaminants",
+  oceans:  "Oceans",
+  fund:    "Fundamentals",
+  reading: "Reading",
+  pres:    "Presentations"
+};
+
+const MC = [
+// ---------- ENERGY ----------
+{t:"energy", q:"In 2025, natural gas was ~28% of Ontario's grid capacity but only ~19% of generation. Best explanation?",
+ o:["Gas plants are less efficient than nuclear","Gas is mainly used for peaking and backup, so it sits idle much of the time","Gas plants are being decommissioned","Gas plants only run in summer"], a:1,
+ e:"Capacity = max MW available; production = TWh actually made. Peakers wait on standby, so their capacity share is bigger than their generation share."},
+{t:"energy", q:"Which pair provides baseload generation in Ontario?",
+ o:["Natural gas + hydro dams","Nuclear + run-of-the-river hydro","Wind + solar","Natural gas + nuclear"], a:1,
+ e:"Baseload = constant 24/7 output, changes slowly. Gas and dam hydro are the flexible peaking/intermediate sources."},
+{t:"energy", q:"What was the largest source of Ontario's electricity GENERATION in 2025?",
+ o:["Hydro","Natural gas","Nuclear (~48%)","Wind"], a:2,
+ e:"Nuclear 48.2%, hydro 23.1%, gas/oil 19.3%, wind 8.7%. Don't answer a production question with the capacity chart."},
+{t:"energy", q:"The main purpose of Time-of-Use pricing is to:",
+ o:["Raise government revenue","Subsidize renewables","Even out daily demand and avoid large peaks","Encourage exports"], a:2,
+ e:"Off-peak 9.1, mid-peak 14.6, on-peak 18.9 ¢/kWh. Shifting use off-peak means less peaking capacity (usually gas) is needed."},
+{t:"energy", q:"A 2 kW kettle runs 15 min/day for 30 days. Energy used?",
+ o:["1.5 kWh","15 kWh","60 kWh","900 kWh"], a:1,
+ e:"kWh = kW × h → 2 × 0.25 × 30 = 15 kWh (≈ $2.25 at $0.15/kWh)."},
+{t:"energy", q:"Why can adding wind and solar INCREASE Ontario's short-term reliance on natural gas?",
+ o:["Turbines are built with gas","Gas peakers ramp quickly to cover drops in wind/sun; nuclear and hydro can't ramp that fast","Wind and solar peak at peak demand","The CER requires gas backup"], a:1,
+ e:"The peaker paradox. Intermittent supply has to be firmed up by something dispatchable: gas, until storage scales."},
+{t:"energy", q:"Wind generation in Ontario tends to be highest:",
+ o:["At midday in summer","At night, when demand is low","During the evening peak","Only in spring"], a:1,
+ e:"A supply–demand mismatch: wind peaks at night while demand peaks in the day. Solar is low in winter, when demand is high."},
+{t:"energy", q:"Lecture's main reason biofuels aren't a long-term electricity solution:",
+ o:["They emit more CO₂ than coal","Photosynthesis captures ~1% of sunlight vs 15–20% for PV, so land yields far less energy","They can't be stored","They're banned in Canada"], a:1,
+ e:"~2% of world electricity uses ~32 Mha of cropland; the same land under solar → ~23× more energy (~all global electricity)."},
+{t:"energy", q:"Natural gas is called the 'cleanest' fossil fuel because it emits roughly:",
+ o:["10% less CO₂ than coal","30% less CO₂ than oil and 50% less than coal","No CO₂","The same CO₂ as coal but less SO₂"], a:1,
+ e:"Plus very little SO₂/PM/Hg. But it's still fossil carbon, and methane leaks (GWP ~28) erode the advantage."},
+{t:"energy", q:"Renewable natural gas (RNG) is produced from:",
+ o:["Fracked shale","Anaerobic decomposition of organic waste (landfills, manure, sewage sludge)","Deep conventional wells","Coal gasification"], a:1,
+ e:"No drilling or fracking. It turns a methane emission into fuel. Landfill-gas-to-energy in the reading is RNG."},
+{t:"energy", q:"Which source has the LOWEST deaths per TWh produced?",
+ o:["Wind (0.15)","Solar (0.4)","Hydro (1.4)","Nuclear (0.04)"], a:3,
+ e:"Coal 161, oil 36, biofuel 12, gas 4, hydro 1.4, solar 0.4, wind 0.15, nuclear 0.04. Perception ≠ reality."},
+{t:"energy", q:"Life-cycle emissions of nuclear electricity (g CO₂e/kWh) are closest to:",
+ o:["~820 (like coal)","~490 (like gas)","~12 (like wind)","~230 (like biomass)"], a:2,
+ e:"IPCC: coal 820, gas 490, biomass 230, solar ~41–48, hydro 24, nuclear 12, wind 11–12."},
+{t:"energy", q:"A key advantage of CANDU over light water reactors:",
+ o:["Uses natural (unenriched) uranium because heavy water absorbs fewer neutrons","Produces no radioactive waste","Uses thorium","Needs no moderator"], a:0,
+ e:"Heavy water (deuterium) moderator → better neutron economy → no enrichment, and 30–40% less mined U per kWh."},
+{t:"energy", q:"Which is an advantage of thorium molten-salt reactors?",
+ o:["Already commercial worldwide","Meltdown-proof, much less (and non-weaponizable) waste, no cooling water","Uses enriched U-235","Produces more plutonium"], a:1,
+ e:"Challenges: salt corrosion, unproven at commercial scale, capital cost, cheap uranium and a strong uranium lobby. China's SINAP runs a 2 MW unit."},
+{t:"energy", q:"The main long-term concern about nuclear waste raised in lecture:",
+ o:["Frequent leaks from current containers","Whether people 5,000–10,000 years from now will understand what it is","It emits CO₂","It can't be stored underground"], a:1,
+ e:"Modern containment works well. The problem is communicating danger across deep time. Plutonium (long-lived) drives disposal concerns."},
+{t:"energy", q:"China supplies ~90% of neodymium while holding ~30% of deposits, mainly because:",
+ o:["Its ore is purer","Others banned REE mining","It's more willing to bear the environmental costs","Nd only occurs in Inner Mongolia"], a:2,
+ e:"Baotou: toxic tailings, 3× background radiation, coal-powered refining, SOx. Externalities are offloaded onto developing regions."},
+{t:"energy", q:"Ontario's electricity-sector GHGs are ~80% below 1990 mainly because of:",
+ o:["New wind farms","The coal phase-out (completed 2014)","Carbon capture","Imports from Quebec"], a:1,
+ e:"Emitting share fell from 33% (2003) to 8% (2016). It's back up to ~19% now during nuclear refurbishments."},
+{t:"energy", q:"Canada's Clean Electricity Regulations begin limiting CO₂ from fossil generating units in:",
+ o:["2030","2035","2040","2050"], a:1,
+ e:"Net-zero grid by 2050 (not 2035 as first proposed). Carbon price $95/t now, $115 by 2030, $130 planned for 2035."},
+{t:"energy", q:"Why should increased energy EFFICIENCY not be the ultimate goal?",
+ o:["Efficiency raises emissions","Total demand can still rise as users grow (5,000×10 MWh < 6,500×8 MWh)","Efficient appliances are unsafe","It reduces grid reliability"], a:1,
+ e:"Intensity falls but absolute demand grows. You need absolute reductions: decarbonized supply plus conservation."},
+{t:"energy", q:"Which new demand is considered the LARGEST challenge for Ontario's grid?",
+ o:["EV charging","Home heating (seasonal, now met by natural gas)","Data centres","Water heating"], a:1,
+ e:"Heating is a big winter demand, especially hard on the distribution network. EVs and water heating can be shifted off-peak with smart controllers."},
+{t:"energy", q:"Ontario's electricity trade is best described as:",
+ o:["Net importer from the US","Net exporter (~7× more exports than imports), mostly to the US","Isolated grid","Imports only from Quebec"], a:1,
+ e:"It sells surplus (nights, weekends) and imports in shortfalls or when cheaper. Catch: US imports may be coal/oil power."},
+{t:"energy", q:"Per lecture, which countries already generate ~100% of their electricity from renewables?",
+ o:["Canada","Iceland / Costa Rica / DR Congo","Germany","USA"], a:1,
+ e:"Canada ~2/3 renewable (16% emitting), world ~1/3. Solar and wind are the fastest-growing renewables and the 'central pillars' of transitions."},
+{t:"energy", q:"Geothermal energy storage at UTM works by:",
+ o:["Burning natural gas underground","Storing summer building heat underground and retrieving it in winter","Pumping water uphill","Using batteries in the basement"], a:1,
+ e:"It covers ~90% of the building's energy load with no boiler or chiller, only a little electricity."},
+// ---------- CONTAMINANTS ----------
+{t:"contam", q:"Mercury contamination at Grassy Narrows First Nation came mainly from:",
+ o:["Gold mining","A coal plant","A chlor-alkali plant at a pulp and paper mill","Hydro flooding"], a:2,
+ e:"~10 t Hg dumped into the English–Wabigoon River in the 1960s–70s. Up to 90% of residents affected, 6× more likely to die before 60."},
+{t:"contam", q:"Which form of mercury undergoes long-range atmospheric transport?",
+ o:["Methylmercury","Elemental Hg(0)","Inorganic Hg(II)","Cinnabar (HgS)"], a:1,
+ e:"Hg(0) is volatile with an atmospheric lifetime of ~0.5–1 yr → global transport. Hg(II) deposits; MeHg is made in ecosystems."},
+{t:"contam", q:"Methylmercury is mainly:",
+ o:["Emitted by coal plants","Formed by anaerobic microbes in sediments and wetlands","Released by volcanoes","Formed in the stratosphere"], a:1,
+ e:"Sulfate/iron reducers and methanogens methylate Hg(II). MeHg is NOT typically emitted by industry."},
+{t:"contam", q:"Largest anthropogenic source of Hg emissions to air (2015):",
+ o:["Stationary coal combustion","Cement","Artisanal and small-scale gold mining (ASGM)","Waste incineration"], a:2,
+ e:"ASGM 38%, coal 21%, non-ferrous metals 15%, cement 11%, waste 7%, VCM 3%."},
+{t:"contam", q:"Which is NOT a Stockholm Convention criterion for POPs?",
+ o:["Persistence","Bioaccumulation","Long-range transport","High production volume"], a:3,
+ e:"The four criteria: persistence, bioaccumulation/biomagnification, LRT, toxicity. HPV is a CEPA priority-setting idea."},
+{t:"contam", q:"Persistence under Stockholm means a half-life greater than:",
+ o:["6 days in water","60 days in water or 180 days in soil/sediment","1 year in air","2 days in soil"], a:1,
+ e:"LRT is an atmospheric half-life > 2 days (≥700 km). Persistence comes from strong chemical bonds."},
+{t:"contam", q:"The 'grasshopper effect' best explains:",
+ o:["Biomagnification in grasslands","Accumulation of semi-volatile POPs in the Arctic","Acid shock at snowmelt","Seasonal CO₂ cycles"], a:1,
+ e:"Evaporate in warm regions, condense in cold, hop again, and end up trapped at the poles."},
+{t:"contam", q:"Bioaccumulation vs biomagnification: which is TRUE?",
+ o:["Bioaccumulation = increase up the food chain","Biomagnification = increase with an individual's age","Bioaccumulation = build-up in one organism over time; biomagnification = increase with trophic level","They are the same"], a:2,
+ e:"Older individuals carry more (bioaccumulation); top predators carry more (biomagnification)."},
+{t:"contam", q:"Key METAALICUS result:",
+ o:["Fish Hg didn't respond to deposition","Hg deposited directly to the lake reached fish quickly; upland/wetland Hg was largely retained","Wetlands were the main source of fish Hg","MeHg evaporated from the lake"], a:1,
+ e:"Isotopes ¹⁹⁸Hg (wetland), ²⁰⁰Hg (upland), ²⁰²Hg (lake) at ELA Lake 658, 2001–07. Policy: emission cuts pay off fast. This informed Minamata."},
+{t:"contam", q:"New hydroelectric reservoirs raise fish mercury because:",
+ o:["Turbines release Hg","Flooded organic matter decomposes, creating anoxic conditions where microbes methylate Hg","Dams block fish","Reservoirs are warmer"], a:1,
+ e:"Elevated MeHg for >30 years (James Bay Cree: 64% unsafe). The same process makes CH₄/CO₂, so hydro isn't 100% carbon-free."},
+{t:"contam", q:"Why is the Arctic particularly sensitive to Hg?",
+ o:["It has many coal plants","It's a sink for long-range transport, has long marine food chains, and people eat top predators","Hg can't methylate in the cold","Sea ice produces Hg"], a:1,
+ e:"Hg in Arctic wildlife is up ~10× since industrialization vs ~5× in air and ~3× in the surface ocean."},
+{t:"contam", q:"Polar bears in the Beaufort Sea have more Hg than Western Hudson Bay bears because:",
+ o:["They are older","Longer food chain plus higher seawater MeHg","They eat more berries","Hudson Bay has more ice"], a:1,
+ e:"More biomagnification steps plus more bioaccumulation at the base."},
+{t:"contam", q:"Health Canada's fish advice is best summarized as:",
+ o:["Avoid all fish","Eat ≥2 servings/week, choosing low-Hg fish (small, low trophic level); limit large predators","Only eat tuna","Eat fish only from reservoirs"], a:1,
+ e:"Those who benefit most (children, pregnant/breastfeeding) are also most at risk. Canned light tuna OK; albacore higher."},
+{t:"contam", q:"The Canadian legislation that covers environmental pollutants is:",
+ o:["Fisheries Act 1868","Canadian Environmental Protection Act (CEPA, 1999)","Clean Air Act 1970","Minamata Act"], a:1,
+ e:"New substances since 1994 are assessed. The Domestic Substances List covers >100 kg/yr. Screening uses PBiT."},
+{t:"contam", q:"The Minamata Convention (in force 2017):",
+ o:["Bans all mercury use immediately","Regulates emissions, prohibits new Hg mines, phases out certain uses; 154 parties incl. all major emitters","Only covers Japan","Covers POPs"], a:1,
+ e:"Expected effect: lakes respond in years, oceans in decades to centuries; legacy Hg keeps recycling."},
+{t:"contam", q:"Since industrialization, mercury in the atmosphere has increased about:",
+ o:["2×","5×","10×","100×"], a:1,
+ e:"Atmosphere ~5×, surface ocean ~3×, deposition ~4×, Arctic wildlife ~10×."},
+{t:"contam", q:"Rachel Carson's Silent Spring (1962) led most directly to:",
+ o:["The Minamata Convention","The DDT ban (1972) and the modern environmental movement","The Kyoto Protocol","CEPA 1999"], a:1,
+ e:"It documented DDT's effects on bird reproduction."},
+{t:"contam", q:"Which is a purely SYNTHETIC contaminant (no natural source)?",
+ o:["Mercury","Arsenic","PCBs","Lead"], a:2,
+ e:"Hg, As and Pb have natural and anthropogenic sources. PCBs, DDT, flame retardants, plasticizers and microplastics are synthetic."},
+// ---------- OCEANS ----------
+{t:"oceans", q:"A pH drop of 0.1 units corresponds to an increase in acidity (H⁺) of about:",
+ o:["1%","10%","30%","100%"], a:2,
+ e:"pH is logarithmic. The ocean went from 8.25 to 8.14 (−0.11) in ~200 years."},
+{t:"oceans", q:"Primary cause of ocean acidification:",
+ o:["Acid rain","Absorption of atmospheric CO₂ by seawater","Sewage","Melting sea ice"], a:1,
+ e:"CO₂ + H₂O → H₂CO₃ ⇌ H⁺ + HCO₃⁻. NOT acid rain. The oceans take up ~1/3 of anthropogenic CO₂."},
+{t:"oceans", q:"Acidification makes shell-building harder mainly because:",
+ o:["Calcium is removed","Extra H⁺ converts carbonate (CO₃²⁻) to bicarbonate (HCO₃⁻), leaving less for CaCO₃","Warm water dissolves shells","Oxygen falls"], a:1,
+ e:"Lower aragonite saturation, and existing shells can dissolve: CaCO₃ + H₂CO₃ → Ca²⁺ + 2HCO₃⁻."},
+{t:"oceans", q:"Which organisms are MOST directly threatened by acidification?",
+ o:["Jellyfish","Calcifiers: corals, pteropods, shellfish, coccolithophores","Seagrasses","Sharks"], a:1,
+ e:"Many sit at the base of the food web → bottom-up effects. A pteropod shell dissolves in 45 days at 2100 conditions."},
+{t:"oceans", q:"The BC Strait of Georgia shellfish case showed:",
+ o:["Acidification boosted scallops","pH ~7.3, 95% scallop mortality, 10 million lost, 30% of jobs cut","No measurable effect","Only oysters affected"], a:1,
+ e:"The economic face of acidification (2011–2014)."},
+{t:"oceans", q:"Ocean acidity is forecast to rise ~150% by 2100. That forecast depends mostly on:",
+ o:["Volcanic activity","Future CO₂ emissions (avoidable if climate targets are met)","Sea-ice extent","Fishing pressure"], a:1,
+ e:"The current rate is ~100× faster than any time in 100,000+ years. The planetary boundary is close to transgression."},
+{t:"oceans", q:"The PRIMARY cause of coral bleaching:",
+ o:["Acidification","Elevated water temperature","Bottom trawling","Plastic"], a:1,
+ e:"Also UV (ozone loss), stormwater runoff; acidification is minor for bleaching but impairs calcification."},
+{t:"oceans", q:"What actually happens during coral bleaching?",
+ o:["The coral skeleton dissolves","Zooxanthellae lose pigments or are expelled, so photosynthesis stops and the coral starves","Algae overgrow the coral","Coral turns white from salt"], a:1,
+ e:"Reversible to some extent if the stress ends quickly; repeated events kill polyps."},
+{t:"oceans", q:"Global bleaching events have affected a growing share of reefs. Which sequence is right?",
+ o:["1998 54% → 2023 20%","1998 20% → 2010 35% → 2014–17 56% → 2023– 54%+","All ~10%","Only 2023 had bleaching"], a:1,
+ e:"Reefs are lost at >2%/yr, ~5× the rate of rainforest loss."},
+{t:"oceans", q:"Corals touching plastic debris:",
+ o:["Grow faster","Have disease likelihood rise from ~4% to ~89%","Bleach less","Are unaffected"], a:1,
+ e:"Plastic carries pathogens (Lamb et al. 2018, Science)."},
+{t:"oceans", q:"Thermohaline circulation is driven by differences in seawater:",
+ o:["Colour","Density (temperature + salinity)","Oxygen","Nutrients"], a:1,
+ e:"Cold, salty water is dense and sinks: deep-water formation at high latitudes."},
+{t:"oceans", q:"Deep-water formation occurs mainly in:",
+ o:["Equatorial Pacific","N. Atlantic/Arctic (Labrador, Greenland–Norwegian Seas) and Antarctic (Ross, Weddell)","Indian Ocean","Mediterranean only"], a:1,
+ e:"Upwelling happens in the Southern, Indian and Pacific Oceans. NADW flows like ~100 Amazons."},
+{t:"oceans", q:"Climate change may weaken THC because surface water at sinking sites becomes:",
+ o:["Colder and saltier","Warmer and fresher, therefore less dense","More acidic","Richer in nutrients"], a:1,
+ e:"Greenland and sea-ice melt freshen it. Consequence: possible abrupt N. Hemisphere cooling (Younger Dryas). Low probability, high impact."},
+{t:"oceans", q:"Which is NOT a way THC regulates climate?",
+ o:["Moves heat poleward","Drives the solubility pump","Upwelling feeds the biological pump","Creates the ozone layer"], a:3,
+ e:"Stockholm vs Ungava at the same latitude: THC heat makes the difference."},
+{t:"oceans", q:"Replacement of multiyear Arctic ice by first-year ice matters because first-year ice:",
+ o:["Has higher albedo","Is thinner and melts more easily, accelerating loss","Supports more algae","Raises sea level"], a:1,
+ e:"September minimum extent is falling ~12.2%/decade. Practically ice-free summers are likely by 2100."},
+{t:"oceans", q:"The base of a key Arctic marine food web is:",
+ o:["Kelp","Ice algae on the underside of sea ice","Coral","Krill only"], a:1,
+ e:"Ice algae → zooplankton → Arctic cod → seal → polar bear. The ice edge is the most productive zone (upwelling)."},
+{t:"oceans", q:"Why are Arctic oil spills especially hard to clean up?",
+ o:["Arctic oil is lighter","Cold makes oil viscous, spills can go under ice, leaking wells are hard to cap","There are no ships","Bacteria eat it too fast"], a:1,
+ e:"Plus seismic testing noise harms marine mammals (Inuit knowledge). Many northern communities oppose oil and gas."},
+{t:"oceans", q:"Loss of Arctic sea ice increases warming through:",
+ o:["Negative feedback","The ice–albedo positive feedback","Stratospheric cooling","Ozone depletion"], a:1,
+ e:"Bright ice → dark ocean → more absorption → more melt: Arctic amplification."},
+// ---------- FUNDAMENTALS ----------
+{t:"fund", q:"The Lake 226 experiment showed freshwater eutrophication is controlled mainly by:",
+ o:["Carbon","Nitrogen","Phosphorus","Temperature"], a:2,
+ e:"Cyanobacteria fix N if P is ample → P is the 'ultimate' limiting nutrient. This led to P bans in detergents."},
+{t:"fund", q:"A lake holds 2,000,000 m³ and loses 100,000 m³/yr. Mean residence time?",
+ o:["0.05 yr","2 yr","20 yr","200 yr"], a:2,
+ e:"MRT = reservoir ÷ removal flux."},
+{t:"fund", q:"Which planetary boundary is RECOVERING after earlier transgression?",
+ o:["Ocean acidification","Stratospheric ozone","Novel entities","Land-system change"], a:1,
+ e:"Thanks to the Montreal Protocol. 6 of 9 boundaries are transgressed (Richardson 2023)."},
+{t:"fund", q:"Which Canadian region is most sensitive to acid deposition?",
+ o:["Prairies","Southern Ontario","Canadian Shield","None"], a:2,
+ e:"Thin soils plus non-carbonate bedrock mean low buffering capacity and a low critical load."},
+{t:"fund", q:"Which is a POSITIVE (destabilizing) feedback?",
+ o:["Plants closing stomata when soil dries","Ice–albedo feedback","Predators limiting prey","A thermostat"], a:1,
+ e:"Also permafrost thaw → CH₄ → warming. Negative feedbacks stabilize."},
+{t:"fund", q:"Coastal dead zones form when nutrients cause algal blooms AND:",
+ o:["Water gets colder","Microbial decomposition consumes O₂ while stratification blocks mixing","Fish eat the algae","pH rises"], a:1,
+ e:"Animals flee at 2 mg/L and die below 1 mg/L. There are >550 coastal dead zones. Fix: cut N inputs."},
+{t:"fund", q:"Denitrification is a problem for climate because it:",
+ o:["Removes N₂ from air","Releases N₂O (a GHG and ozone depleter) as a by-product","Makes ammonia","Produces CO₂"], a:1,
+ e:"Industrial (Haber–Bosch) fixation is ~2× natural fixation, so more N gets denitrified."},
+{t:"fund", q:"The largest ACTIVE carbon reservoir is:",
+ o:["Atmosphere","Deep ocean (dissolved inorganic C)","Terrestrial biosphere","Sedimentary rock"], a:1,
+ e:"Sedimentary rock is the largest overall but inactive short-term. The atmosphere is the most IMPORTANT (greenhouse effect)."},
+{t:"fund", q:"GWP₁₀₀ of methane (current IPCC value used in lecture):",
+ o:["1","~28","273","1,000"], a:1,
+ e:"CH₄ 27.9 (older value 21); N₂O 273 (older 265–320)."},
+{t:"fund", q:"Water vapour is the most abundant GHG but doesn't drive current climate change because:",
+ o:["It doesn't absorb IR","Its short residence time (~10 days) makes it a feedback, not a driver","There's too little of it","It's only in the stratosphere"], a:1,
+ e:"CO₂ is the anthropogenic GHG of primary concern: abundant and long-lived."},
+{t:"fund", q:"To limit warming to 1.5 °C, global GHG emissions must fall by ~__ by 2030 (vs 2019):",
+ o:["10%","21–26%","43%","90%"], a:2,
+ e:"CO₂ −48%, net-zero CO₂ ~2050. 2 °C: −21–26% and net zero ~2070."},
+{t:"fund", q:"Which is evidence that current warming is human-caused?",
+ o:["Milankovitch cycles predict warming now","Models reproduce warming only with human forcings, plus stratospheric cooling","The sun is brightening fast","Volcanoes are more active"], a:1,
+ e:"Also: GHG and temperature rising together; Milankovitch predicts a stable climate now."},
+{t:"fund", q:"Photochemical smog typically forms on:",
+ o:["Cold, foggy winter mornings","Hot, sunny, dry, windless summer days","Rainy days","Only at night"], a:1,
+ e:"NO + hydrocarbons + sunlight → NO₂, O₃, PANs (vehicles). Classical/industrial smog = coal SO₂/PM in cool humid inversions (London 1952)."},
+{t:"fund", q:"Sulfate aerosols affect climate by:",
+ o:["Warming via absorption","Cooling via scattering sunlight and seeding clouds","Destroying ozone","Raising CO₂"], a:1,
+ e:"Black carbon is the exception: it warms (absorbs light, darkens snow and ice)."},
+{t:"fund", q:"NEP (net ecosystem productivity) determines:",
+ o:["Energy for consumers","Whether an ecosystem is a net carbon sink or source","Biodiversity","Albedo"], a:1,
+ e:"NEP = GPP − ecosystem respiration. NPP = GPP − autotroph respiration."},
+{t:"fund", q:"The planetary-boundary framework places the boundary:",
+ o:["Exactly at the tipping point","Upstream of the tipping point (precautionary principle)","After the tipping point","Randomly"], a:1,
+ e:"It allows for uncertainty and gives time to react. Risk rises the further you transgress."},
+// ---------- READING ----------
+{t:"reading", q:"Assamoi & Lawryshyn (2012): incineration outperformed landfill environmentally mainly because:",
+ o:["Incinerators emit no SO₂","Its electricity was credited with displacing coal/thermal power emissions","Landfills emit dioxins","Transport was much higher for landfill"], a:1,
+ e:"Without offsets, landfilling wins on GWP, AP and NEP. The conclusion hinges on that assumption."},
+{t:"reading", q:"Raising diversion from 46% to 70% increased the residual waste's heating value because:",
+ o:["Diverted waste was mostly plastic","Diversion removed mostly organics, so high-energy plastics became a larger share","Industrial waste rose","Glass rose"], a:1,
+ e:"Plastics ~35 GJ/t vs food ~4 GJ/t. It also lowers the landfill's methane potential (L₀)."},
+{t:"reading", q:"Why does landfill-gas energy peak and then decline in Fig. 8?",
+ o:["The turbines wear out","First-order (Scholl Canyon) decay plus falling organic content","Landfill closes in 2020","Gas capture rises"], a:1,
+ e:"The incinerator's output stays steady: it recovers energy from every tonne immediately."},
+{t:"reading", q:"The study counted only fossil CO₂ because:",
+ o:["Biogenic CO₂ is part of the fast carbon cycle (roughly carbon-neutral)","Fossil CO₂ is easier to measure","Biogenic CO₂ is toxic","The IPCC bans counting it"], a:0,
+ e:"Plastics = fossil carbon. Food, paper and wood = recently photosynthesized carbon."},
+{t:"reading", q:"Which was EXCLUDED from the LCA boundaries?",
+ o:["Stack emissions","Waste haulage","Ash disposal and leachate treatment","Avoided power-plant emissions"], a:2,
+ e:"Also construction, auxiliary fuels and landfill closure. Excluding hazardous ash flatters incineration; excluding leachate flatters landfill."},
+{t:"reading", q:"Applying today's Ontario grid to the paper's offset logic would most likely:",
+ o:["Strengthen incineration's advantage","Shrink it, because coal was phased out in 2014 and gas, nuclear and hydro emit far less","Have no effect","Make landfill emit more"], a:1,
+ e:"The acidification credit nearly disappears (gas has little SOx). Classic 'context of the course' critique."},
+{t:"reading", q:"Net discounted cost per tonne in the baseline:",
+ o:["Incineration $32.85, landfill $48.54","Incineration $48.54, landfill $32.85","Both ~$40","Landfill free"], a:1,
+ e:"Incineration becomes competitive only if the landfill is ~500 km away and the incinerator 50–100 km away."},
+{t:"reading", q:"The GWP factors the paper used for CH₄ and N₂O were:",
+ o:["27.9 and 273","21 and 320 (older values)","1 and 1","84 and 300"], a:1,
+ e:"With today's CH₄ GWP (27.9), uncaptured landfill methane would weigh more against landfilling."},
+// ---------- PRESENTATIONS ----------
+{t:"pres", q:"Montreal Protocol success factors included all EXCEPT:",
+ o:["Universal ratification","Multilateral Fund and longer timelines for developing countries","Available substitutes for CFCs","No enforcement or trade measures at all"], a:3,
+ e:"It had trade 'stick and carrot' (no ODS trade with non-parties) and adaptive tightening."},
+{t:"pres", q:"Kyoto is seen as unsuccessful mainly because:",
+ o:["It had no targets","Binding targets only for developed countries; the US never ratified; China and India had none","It was too strict","It banned coal"], a:1,
+ e:"Kyoto = compliance without consensus; Paris = consensus (NDCs) without enforcement. Canada withdrew in 2011."},
+{t:"pres", q:"Command-and-control vs market-based policy: which is TRUE?",
+ o:["Market tools ban substances","C&C gives measurable results but no incentive to exceed requirements; market tools (taxes, cap-and-trade) are flexible and spur innovation","They are identical","C&C always shifts energy to renewables"], a:1,
+ e:"The US Acid Rain Program's SO₂ cap-and-trade is the classic market success."},
+{t:"pres", q:"Kalundborg (Denmark) is the classic example of:",
+ o:["Deep-sea mining","Industrial symbiosis: one firm's waste or by-product feeds another","Green roofs","Precision agriculture"], a:1,
+ e:"Steam to pharma, gypsum to plasterboard, refinery sulfur to fertilizer: ~635,000 t CO₂ saved per year."},
+{t:"pres", q:"Global circularity (share of recycled material inputs) is:",
+ o:["Rising, now ~30%","Falling: 9.1% (2018) → 6.9%","Stable at 50%","Unknown"], a:1,
+ e:"Consumption is growing faster than recycling."},
+{t:"pres", q:"Acid mine drainage forms when:",
+ o:["Lime is added to tailings","Sulfide minerals (pyrite) meet oxygen and water, making sulfuric acid that dissolves metals","Cyanide leaks","Coal burns"], a:1,
+ e:"Prevention: backfill, dry/water/organic covers (O₂ diffuses ~10,000× slower in water)."},
+{t:"pres", q:"The 2014 Mount Polley disaster (BC) was a:",
+ o:["Coal fire","Tailings dam breach","Oil spill","Uranium leak"], a:1,
+ e:"Reclamation was done with the Williams Lake and Xatśūll First Nations."},
+{t:"pres", q:"'Green extractivism' refers to:",
+ o:["Mining with renewable power","Local environmental burdens of mining for the global clean-energy transition","Planting trees on mines","Recycling metals"], a:1,
+ e:"Who benefits vs who pays: Baotou REEs, Atacama lithium, Serbia's Jadar protests."},
+{t:"pres", q:"The BC mountain pine beetle outbreak (1999–2015) was driven by:",
+ o:["Invasive beetles from Asia","Warmer winters (fewer −40 °C kill days) plus fire suppression creating older pine stands","Acid rain","Logging only"], a:1,
+ e:"It killed 54% of commercial pine. Positive feedbacks and thresholds in action."},
+{t:"pres", q:"Three Sisters intercropping: what does each plant contribute?",
+ o:["All three fix nitrogen","Corn = trellis, beans = N fixation, squash = ground cover/moisture","Squash = trellis","Beans shade weeds"], a:1,
+ e:"Land-equivalent ratio ≈ 2; less leftover nitrate."},
+{t:"pres", q:"The urban heat island is caused by:",
+ o:["High albedo roofs","Low albedo surfaces, heat storage in concrete and asphalt, less evapotranspiration","Too many trees","Cold air drainage"], a:1,
+ e:"Lower-income and BIPOC neighbourhoods have 20–30% less tree canopy: an equity issue."},
+{t:"pres", q:"The Walkerton tragedy (2000) led to:",
+ o:["The Clean Water Act 2006, source protection and a multi-barrier approach","Banning chlorine","Closing all wells","Nothing"], a:0,
+ e:"E. coli: 7 deaths, ~2,300 ill. Test results were withheld and chlorination was insufficient."},
+{t:"pres", q:"Transboundary basins carry about what share of global freshwater flow?",
+ o:["10%","35%","60%","95%"], a:2,
+ e:"GERD case: Ethiopia's Nile dam vs Egypt's 97% dependence, with no agreement yet."},
+{t:"pres", q:"In the RIU model of science-informed policy, the critical bridge is:",
+ o:["Research","Integration (translating science into policy relevance)","Utilization","Funding"], a:1,
+ e:"Good research ≠ automatic policy impact."},
+{t:"pres", q:"'Food sovereignty' differs from 'food security' because it asks:",
+ o:["Is there enough food?","Who controls the food system?","How much does it cost?","How much is wasted?"], a:1,
+ e:"Food is wasted at 1.05 Bt/yr (19%), 60% in households."}
+];
+
+const FILL = [
+{t:"energy", q:"Energy (kWh) = ____ (kW) × time (h).", a:["power"], e:"Power × time."},
+{t:"energy", q:"In 2025, about ____% of Ontario's electricity generation came from nuclear.", a:["48","48.2","50","half"], e:"~48%, with hydro ~23%."},
+{t:"energy", q:"Ontario completed its coal phase-out in the year ____.", a:["2014"], e:"Electricity GHGs ~80% below 1990."},
+{t:"energy", q:"Wind-turbine magnets use the rare earth element ____.", a:["neodymium","nd"], e:"Mostly mined and processed in China (Baotou)."},
+{t:"energy", q:"Gas plants that switch on quickly to meet peaks are called ____ plants.", a:["peaker","peaking","peakers"], e:"They back up wind and solar."},
+{t:"energy", q:"CANDU reactors use ____ water as the moderator.", a:["heavy","deuterium"], e:"So natural uranium works without enrichment."},
+{t:"energy", q:"Thorium-232 is converted in a reactor into the fissile isotope uranium-____.", a:["233","u-233","u233"], e:"U-238 → Pu-239; Th-232 → U-233."},
+{t:"energy", q:"Ontario's grid-connected capacity in 2025 was about ____ MW.", a:["37760","37,760","38000","37 760"], e:"Generation was 162 TWh."},
+{t:"energy", q:"The opposition of local residents to wind farms near cities is called ____.", a:["nimby","nimbyism","not in my back yard"], e:"It's why offshore wind near Toronto is under-used."},
+{t:"energy", q:"Ontario is procuring roughly ____ MW of battery storage to pair with wind.", a:["1800","1,800"], e:"Plus Power-to-X (H₂, RNG)."},
+{t:"contam", q:"An increase in contaminant concentration with each trophic level is called ____.", a:["biomagnification"], e:"Bioaccumulation = within one organism over time."},
+{t:"contam", q:"Microbial conversion of Hg(II) to MeHg is called ____.", a:["methylation","mercury methylation"], e:"It happens in anaerobic sediments and wetlands."},
+{t:"contam", q:"The UN mercury treaty in force since 2017 is the ____ Convention.", a:["minamata"], e:"154 parties."},
+{t:"contam", q:"The UN treaty on POPs (2001) is the ____ Convention.", a:["stockholm"], e:"Canada was the first to sign."},
+{t:"contam", q:"The ratio ¹⁵N:¹⁴N (δ¹⁵N) indicates an organism's ____ position.", a:["trophic"], e:"It rises up the food chain."},
+{t:"contam", q:"Artisanal and small-scale gold mining accounts for about ____% of anthropogenic Hg emissions to air.", a:["38"], e:"Coal 21%."},
+{t:"contam", q:"Canada's main pollution law is the Canadian Environmental ____ Act (1999).", a:["protection"], e:"CEPA."},
+{t:"contam", q:"Hg(0) has an atmospheric lifetime of about 0.5 to ____ year(s).", a:["1","one"], e:"Long enough for global transport."},
+{t:"contam", q:"The whole-lake mercury isotope experiment at ELA is called ____.", a:["metaalicus"], e:"Lake 658."},
+{t:"oceans", q:"CO₂ + H₂O → ____ (name).", a:["carbonic acid","h2co3"], e:"→ H⁺ + HCO₃⁻."},
+{t:"oceans", q:"Reef-building corals depend on symbiotic algae called ____.", a:["zooxanthellae"], e:"Their loss = bleaching."},
+{t:"oceans", q:"Thermohaline circulation depends on temperature and ____.", a:["salinity","salt"], e:"Together they set density."},
+{t:"oceans", q:"The form of calcium carbonate whose saturation is the acidification boundary's control variable is ____.", a:["aragonite"], e:"≥80% of pre-industrial."},
+{t:"oceans", q:"Thick Arctic ice that survives several summers is called ____ ice.", a:["multiyear","multi-year","multi year"], e:"It's being replaced by first-year ice."},
+{t:"oceans", q:"Ocean surface pH has fallen from about 8.25 to about ____.", a:["8.14","8.1"], e:"−0.11 ≈ 30% more H⁺."},
+{t:"oceans", q:"The oceans absorb roughly ____ of anthropogenic CO₂ emissions (fraction).", a:["1/3","one third","a third","30","30-40","33"], e:"30–40%."},
+{t:"oceans", q:"The ~12,500-year-ago abrupt cooling linked to THC disruption is the ____ ____.", a:["younger dryas"], e:"A low-probability, high-impact risk."},
+{t:"fund", q:"The industrial process that fixes N₂ into ammonia is the ____–Bosch process.", a:["haber"], e:"~2× natural fixation."},
+{t:"fund", q:"Acid deposition is precipitation with pH below ____.", a:["5.6"], e:"Clean rain is ~5.6 due to dissolved CO₂."},
+{t:"fund", q:"The ability of an ecosystem to recover after disturbance is ____.", a:["resilience"], e:"Inertia = ability to resist change."},
+{t:"fund", q:"Pre-industrial atmospheric CO₂ was about ____ ppm.", a:["278","280"], e:"Now ~426 ppm."},
+{t:"fund", q:"The maximum acid deposition an area can tolerate without damage is its critical ____.", a:["load"], e:"Low in the Canadian Shield."},
+{t:"fund", q:"A layer of cool air trapped under warm air is a thermal ____.", a:["inversion"], e:"It traps smog."},
+{t:"fund", q:"Out of 9 planetary boundaries, ____ are transgressed (Richardson 2023).", a:["6","six"], e:"Ozone is recovering."},
+{t:"fund", q:"Mean residence time = reservoir size ÷ ____ flux.", a:["removal","output","outflow"], e:"Atmospheric CO₂: 800 ÷ 215 = 3.7 yr."},
+{t:"fund", q:"The two most realistic CDR methods in IPCC pathways are AFOLU and ____.", a:["beccs"], e:"Bioenergy with carbon capture and storage."},
+{t:"reading", q:"The paper modelled landfill methane with the first-order ____ Canyon model.", a:["scholl"], e:"CH₄ production is highest early, then declines."},
+{t:"reading", q:"The paper's method, which evaluates impacts across a whole life cycle, is called ____ (acronym).", a:["lca","life cycle assessment","life-cycle assessment"], e:"Four phases: goal/scope, inventory, impact assessment, interpretation."},
+{t:"reading", q:"In the study, the landfill captured about ____% of its gas.", a:["75"], e:"10% of uncaptured CH₄ oxidized in the cover."},
+{t:"pres", q:"A policy making producers responsible for their products' end-of-life is called extended ____ responsibility.", a:["producer"], e:"Ontario's Blue Box under the RRCEA 2016."},
+{t:"pres", q:"Treaty that controls transboundary movement of hazardous waste: the ____ Convention.", a:["basel"], e:"A response to the 'toxic trade'."}
+];
+
+const SA = [
+{t:"energy", m:4, q:"Distinguish electricity supply CAPACITY from PRODUCTION, using natural gas and nuclear in Ontario to illustrate why their shares differ.",
+ pts:["Capacity = maximum power the system can supply at once (MW)","Production = energy actually generated over time (TWh)","Nuclear: ~32% of capacity but ~48% of generation, because it runs constantly as baseload","Gas: ~28% of capacity but ~19% of generation, because it's used for peaks and backup and is often idle"]},
+{t:"energy", m:5, q:"Explain why increasing wind and solar in Ontario could temporarily increase reliance on natural gas. Describe two strategies to manage intermittency.",
+ pts:["Wind and solar are intermittent and non-dispatchable (wind peaks at night; solar low in winter)","Supply must match demand instantly, so backup must ramp fast","Gas peakers can ramp quickly; nuclear and hydro can't","Strategy 1: storage (batteries ~1,800 MW, Power-to-X: H₂/RNG, geothermal, pumped hydro)","Strategy 2: imports/exports, demand response/TOU, or seasonal wind–solar complementarity"]},
+{t:"energy", m:4, q:"Compare CANDU and light water reactors (fuel, moderator, waste) and give one advantage and one challenge of thorium molten-salt reactors.",
+ pts:["LWR uses enriched U; CANDU uses natural U (30–40% less mined U)","LWR uses ordinary water as moderator and coolant; CANDU uses heavy water (fewer neutrons absorbed)","LWR makes more waste because it can't use U-238; both produce long-lived Pu-bearing spent fuel","Thorium: advantage (less, non-weaponizable waste; meltdown-proof; no cooling water) + challenge (corrosion, unproven scale, cost, cheap uranium)"]},
+{t:"energy", m:5, q:"'Nuclear power is one of the cleanest electricity sources.' Evaluate this statement using evidence from lecture.",
+ pts:["Life-cycle ~12 g CO₂e/kWh, similar to wind, vs coal 820 and gas 490","Lowest deaths per TWh (0.04 vs coal 161)","A perception gap: 29% of Canadians think it emits more than oil; only 55% support it","Waste: long-lived Pu; containment is effective, but deep-time communication is the issue","Cost and time (Pickering refurbishment ~$27B over 11 yrs) means gas fills the gap meanwhile. Verdict: clean on carbon and safety, with waste and cost trade-offs"]},
+{t:"energy", m:4, q:"Explain why biofuels are not expected to be part of the long-term solution for decarbonizing electricity, while natural gas still plays a role in Ontario.",
+ pts:["Biofuels make ~2% of world electricity but use ~32 Mha of cropland","Photosynthesis is ~1% efficient vs PV 15–20%, so solar on the same land gives ~23× more energy; biofuels also compete with food","Gas emits ~50% less CO₂ than coal and is dispatchable, so it serves as backup and peaker for intermittent renewables","Gas is a bridge: Ontario plans to phase gas plants out for net zero (RNG is a lower-carbon option)"]},
+{t:"contam", m:5, q:"Trace mercury from a coal-fired power plant in Asia to a polar bear in the Beaufort Sea. Name each chemical form and the process that changes it.",
+ pts:["Coal burning emits Hg(0) (and Hg(II))","Hg(0) is volatile with a ~0.5–1 yr lifetime, so it travels long distances to the Arctic","It is oxidized and deposited as Hg(II) (also arriving via ocean currents and rivers)","Anaerobic microbes methylate Hg(II) → MeHg","MeHg bioaccumulates and biomagnifies: ice algae → zooplankton → Arctic cod → seal → bear; the longer Beaufort food chain gives higher Hg"]},
+{t:"contam", m:4, q:"Explain why new hydroelectric reservoirs increase methylmercury in fish, and why hydro is therefore not entirely carbon-free.",
+ pts:["Flooding submerges vegetation and soil organic matter","Microbial decomposition consumes O₂, so conditions turn anaerobic","Anaerobic microbes (sulfate and iron reducers, methanogens) methylate Hg(II) → MeHg; elevated for >30 yrs (Cree 64%; Muskrat Falls)","Decomposition also releases CH₄ and CO₂, so hydro isn't fully carbon-free (clearing before flooding helps)"]},
+{t:"contam", m:3, q:"Explain the relevance of the METAALICUS experiment to the Minamata Convention negotiations.",
+ pts:["A whole-ecosystem experiment adding distinct Hg isotopes to the lake, upland and wetland","Fish responded quickly to changes in Hg deposited on the lake; upland and wetland Hg was retained","So emission cuts give measurable benefits within years. That cost-benefit evidence informed negotiators"]},
+{t:"contam", m:4, q:"Why is methylmercury in fish a concern even where Hg concentrations in water are extremely low? Who is most at risk?",
+ pts:["Water concentrations don't reflect exposure in organisms","MeHg bioaccumulates (uptake > excretion) and biomagnifies up trophic levels (~10⁻⁸ ppm water → 10⁰–10¹ ppm apex)","It's a neurotoxin: fetuses and children are most at risk, even at low doses","Subsistence and Indigenous communities eating predatory fish or marine mammals (Grassy Narrows, Arctic Dilemma)"]},
+{t:"oceans", m:5, q:"Explain the chemistry of ocean acidification and why it threatens calcifying organisms and marine food webs.",
+ pts:["The ocean absorbs ~1/3 of anthropogenic CO₂","CO₂ + H₂O → H₂CO₃ → H⁺ + HCO₃⁻; pH falls 8.25 → 8.14 (0.1 ≈ 30% more H⁺)","H⁺ + CO₃²⁻ → HCO₃⁻, lowering carbonate and aragonite saturation","Calcifiers (corals, pteropods, shellfish) can't build CaCO₃ and shells dissolve (pteropods in 45 days; BC scallops)","They are at the base of the food web, so effects propagate bottom-up"]},
+{t:"oceans", m:4, q:"Describe thermohaline circulation, how climate change could weaken it, and one possible consequence.",
+ pts:["Density-driven global conveyor (temperature + salinity)","Deep water forms where cold salty water sinks (N Atlantic, Antarctic), spreads at depth, upwells in the Southern/Indian/Pacific, and surface currents close the loop","Warming plus freshening (Greenland and sea-ice melt) lower density and weaken sinking","Consequence: less heat to NW Europe / abrupt cooling (Younger Dryas), weaker CO₂ uptake, less upwelling"]},
+{t:"oceans", m:4, q:"Discuss two opportunities and two challenges created by declining Arctic sea ice.",
+ pts:["Opportunity: new shipping routes","Opportunity: oil and gas access (largest undiscovered reserves) and/or tourism","Challenge: spills very hard to clean (viscous oil, under ice, capping wells); seismic noise harms mammals","Challenge: coastal erosion of communities; loss of the ice-algae food web and of Inuit transport and hunting"]},
+{t:"oceans", m:5, q:"Explain how rising CO₂ threatens coral reefs through two different pathways.",
+ pts:["Warming → thermal stress → zooxanthellae expelled (bleaching) → coral starves","Bleaching events growing (1998 20% → 2014–17 56% → 2023– 54%+)","Acidification → less carbonate/aragonite → can't build skeletons; structures dissolve","Synergy with runoff, plastic (disease 4% → 89%) and trawling","Solution: cut CO₂ (+150% acidity by 2100 depends on emissions) and reduce local stressors"]},
+{t:"reading", m:6, q:"Using the GWP and acidification figures, explain why the 'with offset' results differ from 'without offset', and argue how the conclusion might change for Ontario's grid today.",
+ pts:["Without offset, incineration has higher GWP (fossil CO₂ from plastics) and AP (stack SO₂/NOx/HCl), so landfill is better","With offset, electricity is credited for displacing coal and thermal power; incineration makes far more electricity, so its net GWP goes negative","Coal emits a lot of SOx/NOx, so there's a big acidification credit","The conclusion hinges on that displacement assumption","Ontario phased out coal (2014); its grid is ~48% nuclear and 23% hydro with gas at the margin","So credits would be much smaller and incineration's advantage would shrink, especially for AP (plus excluded ash, old GWPs)"]},
+{t:"reading", m:4, q:"Why does increasing waste diversion favour incineration over landfilling in this study?",
+ pts:["Diversion removes mostly organics (paper, food, yard)","Plastics' share of the residual rises, so heating value rises and the incinerator makes more electricity","Less degradable organic C means lower methane potential (L₀) and less landfill-gas energy","More electricity means bigger offsets in favour of incineration (Figs 6–8)"]},
+{t:"pres", m:6, q:"Choose one group presentation. Explain a major sustainability trade-off it identified and connect it to a concept from lecture.",
+ pts:["Frame the problem with a systems term","Big idea #1 with a concrete example (e.g., Mount Polley, Kalundborg, mountain pine beetle, King Street, Walkerton, Montreal Protocol)","Big idea #2 with an example","Link to a lecture concept (positive feedback, biomagnification, acid deposition, intermittency, LCA)","Trade-off or justice angle: who benefits, who pays","A solution with its limitation, or a verdict"]},
+{t:"fund", m:4, q:"Explain how coal combustion links three course topics: climate change, acid deposition and mercury contamination.",
+ pts:["Climate: most carbon-intensive (~820 g CO₂e/kWh)","Acid deposition: SO₂ and NOx → H₂SO₄/HNO₃ (London smog; Sudbury-type damage)","Mercury: Hg in coal is released as Hg(0)/Hg(II) (21% of emissions), travels globally, methylates and biomagnifies","One policy (Ontario's coal phase-out) gives co-benefits across all three"]},
+{t:"pres", m:5, q:"Why did the Montreal Protocol succeed where the Kyoto Protocol fell short?",
+ pts:["Montreal: clear science (ozone hole) and public urgency","Universal ratification (197) plus trade measures against non-parties","Differentiated timelines and the Multilateral Fund; substitutes available; adaptive tightening","Kyoto: binding targets only for developed countries; the US never ratified; China and India had no targets; modest short period","Kyoto = compliance without consensus vs Paris = consensus without enforcement"]}
+];
+
+const CARDS = [
+["Albedo","Fraction of incoming radiation a surface reflects. High: snow, ice, clouds. Low: ocean, forest, asphalt."],
+["Aragonite saturation","Measure of carbonate available for calcification. It is the control variable for the ocean-acidification boundary."],
+["Baseload","Constant 24/7 generation that changes slowly: nuclear, run-of-river hydro."],
+["Peaker plant","Fast-ramping gas plant for peaks and backup when wind or sun drop."],
+["Capacity vs production","Capacity = max MW available at once. Production = TWh actually generated."],
+["Time-of-Use pricing","Price varies by time of day (9.1/14.6/18.9 ¢/kWh) to flatten daily demand peaks."],
+["Demand response","Reducing or shifting consumption at peaks (smart thermostats, ICI for industry)."],
+["Power-to-X","Using surplus electricity to make fuels (H₂, RNG from CO₂ + water) as storage."],
+["RNG","Renewable natural gas: methane captured from anaerobic decomposition of waste (landfill, manure, sludge)."],
+["Fracking","Hydraulic fracturing to release shale gas. Concerns: water use, groundwater contamination, methane leaks, seismicity."],
+["Neodymium","Rare earth element in wind-turbine and EV magnets. ~90% supplied by China."],
+["CANDU","Canadian reactor: natural uranium, heavy-water moderator, 30–40% less mined U per kWh."],
+["Thorium MSR","Molten-salt reactor breeding U-233 from Th-232. Little waste, meltdown-proof, unproven at scale."],
+["Bioaccumulation","Build-up of a substance in one organism over time (uptake > excretion)."],
+["Biomagnification","Increase in concentration at each trophic level up the food chain."],
+["POPs","Persistent Organic Pollutants: persistent, bioaccumulative, long-range transport, toxic. Stockholm Convention 2001."],
+["Grasshopper effect","Semi-volatile POPs evaporate in warm regions and condense in cold, hopping toward the poles."],
+["Methylation","Anaerobic microbes convert Hg(II) to toxic, bioaccumulative MeHg."],
+["Hg(0)","Elemental mercury: volatile, emitted, ~0.5–1 yr in the atmosphere → long-range transport."],
+["Minamata Convention","UN mercury treaty (2017): regulates emissions, bans new Hg mines, phases out uses."],
+["METAALICUS","ELA whole-ecosystem Hg-isotope experiment: fish respond quickly to deposition changes."],
+["CEPA","Canadian Environmental Protection Act 1999: Canada's main pollutant law."],
+["PBiT","Screening criteria: Persistence, Bioaccumulation, inherent Toxicity."],
+["Arctic Dilemma","Country foods are vital culturally and nutritionally but carry MeHg. The benefits outweigh the risks."],
+["Ocean acidification","pH decline from CO₂ uptake: CO₂ + H₂O → H₂CO₃ → H⁺ + HCO₃⁻."],
+["Coral bleaching","Stress (mainly heat) makes corals expel their zooxanthellae, so photosynthesis stops."],
+["Zooxanthellae","Symbiotic photosynthetic algae living in coral tissue; the coral's main energy source."],
+["Thermohaline circulation","Density-driven (temperature + salinity) global ocean conveyor that moves heat poleward."],
+["NADW","North Atlantic Deep Water: dense sinking water, flow ≈ 100 Amazon Rivers."],
+["Multiyear ice","Thick sea ice surviving more than one summer; being replaced by thin first-year ice."],
+["Ice–albedo feedback","Ice loss exposes dark ocean, which absorbs heat and melts more ice (positive feedback)."],
+["Positive feedback","Reinforces change and destabilizes (ice–albedo, permafrost CH₄)."],
+["Negative feedback","Counteracts change and stabilizes (stomata closing when soil dries)."],
+["Resilience","Ability to recover after disturbance."],
+["Inertia","Ability to resist change."],
+["Tipping point","An often-irreversible shift in a system's state."],
+["Precautionary principle","Act to prevent harm even when cause–effect isn't fully established."],
+["Mean residence time","Reservoir size ÷ removal flux (CO₂: 800/215 = 3.7 yr)."],
+["NPP vs NEP","NPP = GPP − autotroph respiration. NEP = GPP − ecosystem respiration (sink or source)."],
+["Haber–Bosch","Industrial N₂ fixation into NH₃ (~2× natural). It drove the N boundary 3× over."],
+["Dead zone","Hypoxic coastal water: nutrients → blooms → decomposition uses O₂, plus stratification."],
+["Cultural eutrophication","Human-accelerated nutrient enrichment. P is the freshwater culprit (Lake 226)."],
+["GWP","Warming per unit mass vs CO₂ over 100 yr: CH₄ 27.9, N₂O 273."],
+["Radiative forcing","Change in Earth's energy balance (W/m²); now ~+3.1 W/m²."],
+["SSP","Shared Socioeconomic Pathway. The number is the 2100 forcing (SSP1-1.9 ≈ 1.5 °C; SSP5-8.5 > 4 °C)."],
+["NDCs","Nationally Determined Contributions: countries' Paris pledges, renewed every 5 years."],
+["Critical load","Maximum acid deposition an area tolerates without damage."],
+["Buffering capacity","Ability to neutralize acid (carbonate bedrock high; Canadian Shield low)."],
+["Thermal inversion","Cool air trapped under warm air. It traps pollutants (smog)."],
+["Black carbon","Soot from incomplete combustion. It warms: absorbs light and darkens snow and ice."],
+["LCA","Life cycle assessment: goal/scope → inventory → impact assessment → interpretation."],
+["Industrial symbiosis","Firms exchange wastes, energy and water as inputs (Kalundborg)."],
+["EPR","Extended Producer Responsibility: producers pay for end-of-life (Blue Box)."],
+["Green extractivism","Environmental burdens of mining for clean energy borne locally and in the Global South."]
+];
+
+// ===== Expansion pack: doubles every bank =====
+MC.push(
+// ---------- ENERGY ----------
+{t:"energy", q:"What share of Canada's 2023 GHG emissions came from the electricity sector?",
+ o:["~7% (49 Mt)","~25%","~50%","~74%"], a:0,
+ e:"The other energy production and use is 74%. Electricity's big role is enabling electrification of transport, buildings and industry."},
+{t:"energy", q:"Electricity's MAIN contribution to Canada reaching net zero by 2050 is:",
+ o:["Cutting its own 7% share to zero","Enabling electrification that displaces fossil fuels in transport, buildings and industry","Exporting power to the US","Replacing hydro with nuclear"], a:1,
+ e:"But it only works if the electricity is clean (non-emitting)."},
+{t:"energy", q:"In IPCC 1.5 °C pathways, which sector reaches net-zero CO₂ earliest?",
+ o:["Transport, industry and buildings","Energy supply (including electricity)","Aviation","Non-CO₂ emissions"], a:1,
+ e:"Hence the 'why focus on electricity?' argument: big short-term GHG reduction potential."},
+{t:"energy", q:"Which mitigation options have the largest potential contribution by 2030 (IPCC)?",
+ o:["Nuclear and CCS","Solar and wind","Bioelectricity","Geothermal and hydro"], a:1,
+ e:"Much of it at lower cost than the fossil reference."},
+{t:"energy", q:"In Canada's projected 2050 electricity mix, the largest source is:",
+ o:["Nuclear (14%)","Onshore wind (29%)","Hydro (46%)","Solar (5%)"], a:2,
+ e:"Only ~1% unabated emitting. 'Abated' = gas with carbon capture and storage (4%)."},
+{t:"energy", q:"'Abated emitting' generation in Canada's 2050 projection refers to:",
+ o:["Gas plants running only at peak","Natural gas and other fuels equipped with carbon capture and storage","Nuclear plants","Biomass co-firing"], a:1,
+ e:"Unabated emitting = gas without CCS (~1%)."},
+{t:"energy", q:"What share of Canada's electricity generation is carbon-emitting?",
+ o:["~2%","~16%","~40%","~66%"], a:1,
+ e:"Hydro 64%, nuclear 14%, gas 10%, other renewables 7%, coal 4% (2022)."},
+{t:"energy", q:"Electricity makes up what share of Ontario's total GHG emissions?",
+ o:["~5%","~20%","~37%","~50%"], a:0,
+ e:"Electricity is 21% of energy consumed, but it's clean (mostly nuclear and hydro)."},
+{t:"energy", q:"The largest share of Ontario's total energy consumption is:",
+ o:["Electricity","Petroleum (37%, mostly transport)","Coal","Biofuels"], a:1,
+ e:"Natural gas 36% (heating), electricity 21%, other 6%."},
+{t:"energy", q:"About what share of Ontario homes heat with natural gas?",
+ o:["25%","50%","75%","95%"], a:2,
+ e:"3.9 million customers. That's why home heating electrification is the biggest grid challenge."},
+{t:"energy", q:"Ontario's Energy for Generations plan projects the electricity sector will be:",
+ o:["Coal-based by 2050","Net zero by 2050, and net-negative if counting avoided emissions from electrifying transport and steel","Unchanged","Gas-dominated"], a:1,
+ e:"Heavy emphasis on new nuclear, with hydro and renewables complementing it."},
+{t:"energy", q:"How much additional zero-carbon electricity was estimated to be needed for Ontario's (previous government's) 2030 targets?",
+ o:["~9 TWh","~92 TWh","~920 TWh","~2 TWh"], a:1,
+ e:"Total generation is ~162 TWh, so that's a major challenge for current infrastructure."},
+{t:"energy", q:"EV charging and water heating are seen as manageable new demands because:",
+ o:["They're tiny","They're daily, behaviour-driven loads that smart controllers can shift off-peak","They only happen in summer","They run on gas"], a:1,
+ e:"Home heating (seasonal) is the hard one."},
+{t:"energy", q:"Why is much of Ontario's hydro power far from consumers?",
+ o:["Hydro is in northern Ontario; most demand is in the GTHA, so long transmission lines are needed","Hydro is offshore","Hydro is all imported","Hydro is underground"], a:0,
+ e:"Note the energy map: hydro in the north, demand in the south."},
+{t:"energy", q:"Ontario's solar investment has mainly been through:",
+ o:["Huge utility solar farms","Micro-generation across the province","Imported solar power","Solar thermal towers"], a:1,
+ e:"So solar stays a very small share (<1% of generation)."},
+{t:"energy", q:"Wind produces ~9% of Ontario's supply, but its main local downside is:",
+ o:["High fuel costs","Large rural land areas, with rural communities bearing the costs of urban demand","Radioactive waste","CO₂ emissions"], a:1,
+ e:"Plus birds, noise ('wind turbine syndrome') and grid expansion to cities."},
+{t:"energy", q:"Which statement about wind and solar seasonality (Europe data) is correct?",
+ o:["Both peak in summer","Solar is higher in summer, wind higher in winter, so they partly complement","Both peak in winter","Neither varies"], a:1,
+ e:"Asynchronous but complementary."},
+{t:"energy", q:"What happens with excess wind or solar electricity the grid can't use?",
+ o:["It disappears","It must go somewhere, sometimes exported at a cost, and it can overload the grid","It's stored for free","It's converted to coal"], a:1,
+ e:"Part of the case for storage."},
+{t:"energy", q:"Ontario signed a 6-month contract with New York's Alpha Generation for 600 MW of capacity mainly to:",
+ o:["Export surplus","Cover nuclear maintenance (Pickering) and winter peak","Replace hydro","Shut down gas"], a:1,
+ e:"Imports keep the grid reliable, but US power may come from coal or oil."},
+{t:"energy", q:"Renewable natural gas made through Power-to-X is considered carbon-neutral because:",
+ o:["It contains no carbon","The CO₂ used to make it is captured, offsetting what's released when it burns","It's made from coal","It's never burned"], a:1,
+ e:"NG = natural gas = methane = CH₄."},
+{t:"energy", q:"Which is NOT a role of energy storage in the grid?",
+ o:["Maintain reliability by charging at low demand and discharging at high demand","Cover sudden drops in wind/solar","Provide backup for energy security","Eliminate the need for any generation"], a:3,
+ e:"Storage shifts energy in time; it doesn't create it."},
+{t:"energy", q:"Pickering's units 5–8 refurbishment is estimated at about:",
+ o:["$2.7B over 1 year","$27B over ~11 years (for ~38 years of operation)","$270M","$12.8B over 4 years"], a:1,
+ e:"Units 1–4 will be decommissioned. The licence was extended to Aug 31, 2028."},
+{t:"energy", q:"Darlington's refurbishment (finished March 2026) is notable because it was:",
+ o:["Cancelled","4 months early and $150M under its $12.8B budget","Doubled in cost","Converted to gas"], a:1,
+ e:"Four SMRs are also being built there (mid-2030s)."},
+{t:"energy", q:"The world's largest nuclear power plant is:",
+ o:["Pickering","Darlington","Bruce","Fukushima Daiichi"], a:2,
+ e:"8 CANDU reactors; a planned expansion would roughly double output."},
+{t:"energy", q:"Critics of expanding Bruce nuclear argue that:",
+ o:["Nuclear emits more than coal","Renewables would be cheaper and faster, avoiding years of extra gas reliance","Bruce is too small","Uranium is running out"], a:1,
+ e:"Time-to-build matters: gas fills gaps meanwhile."},
+{t:"energy", q:"A nuclear chain reaction is self-sustaining because each U-235 fission:",
+ o:["Releases ~3 neutrons that can split more nuclei","Creates more U-235","Absorbs heat","Produces hydrogen"], a:0,
+ e:"Moderators and control rods regulate the reaction rate."},
+{t:"energy", q:"What share of natural uranium is fissile U-235?",
+ o:["~0.7%","~7%","~50%","~99%"], a:0,
+ e:"U-238 is 99.3% (convertible to Pu-239)."},
+{t:"energy", q:"Light water reactors generate more waste per kWh than CANDU mainly because:",
+ o:["They burn thorium","They need enriched fuel and can't use U-238","They use heavy water","They run hotter"], a:1,
+ e:"Enrichment concentrates U-235. CANDU uses natural uranium."},
+{t:"energy", q:"In spent nuclear fuel, which component drives long-term disposal concerns?",
+ o:["U-238","Rapidly decaying fission products","Long-lived transuranics like plutonium","Zirconium cladding"], a:2,
+ e:"Fission products are highly radioactive but decay fast. Pu is long-lived."},
+{t:"energy", q:"Thorium is abundant partly because it is:",
+ o:["Made in reactors","A by-product of rare earth ore processing","Extracted from seawater","Found in coal ash only"], a:1,
+ e:"Links nuclear options to the REE story."},
+{t:"energy", q:"On the INES nuclear event scale, Chernobyl and Fukushima are:",
+ o:["Level 1 anomalies","Level 5","Level 7 major accidents","Not rated"], a:2,
+ e:"Three Mile Island was level 5."},
+{t:"energy", q:"In the 2023 Ipsos survey, support for nuclear among Canadians was about:",
+ o:["92%","74%","55%","18%"], a:2,
+ e:"Solar and hydro 92%, wind 88%, gas 74%, nuclear 55%, coal 32%."},
+{t:"energy", q:"Which REE-processing impact was highlighted at Baotou?",
+ o:["Tailings with ~3× background radiation and coal-powered refining (GHGs, PM, SOx)","Oil spills","Ozone depletion","Ocean acidification"], a:0,
+ e:"Plus toxic chemicals and desertification, which makes restoration unlikely."},
+{t:"energy", q:"Natural gas is described in lecture as a form of bioenergy because:",
+ o:["It's grown on farms","Like other fossil fuels, it formed from the decomposition of ancient carbon-based life","It's made from biofuel","It contains oxygen"], a:1,
+ e:"It's still fossil carbon, unlike RNG from today's waste."},
+{t:"energy", q:"A stated benefit of clean electricity in the 2023 survey was that it is 'more secure' because:",
+ o:["It's free","Its price is regulated in Canada and unaffected by countries like Russia and Saudi Arabia","It never fails","It's exported"], a:1,
+ e:"Energy security is a co-benefit beyond carbon."},
+{t:"energy", q:"Why must ON keep gas peakers even with lots of nuclear?",
+ o:["Nuclear output is constant and can't ramp quickly to follow daily demand or cover renewable dips","Nuclear emits too much","Gas is cheaper than all else","Regulators require 50% gas"], a:0,
+ e:"Baseload vs peaking: different jobs."},
+// ---------- CONTAMINANTS ----------
+{t:"contam", q:"Which is a NON-point source of pollution?",
+ o:["A sewage treatment plant outfall","A smelter stack","Agricultural runoff","A pulp mill pipe"], a:2,
+ e:"Non-point = diffuse or many small inputs (cars, urban and farm runoff). Harder to regulate."},
+{t:"contam", q:"Why can chronic toxicity occur even at very low ambient concentrations?",
+ o:["Instruments are inaccurate","Bioaccumulation and biomagnification concentrate the contaminant in organisms","Low concentrations are more toxic","Contaminants evaporate"], a:1,
+ e:"Media concentrations aren't representative of exposure."},
+{t:"contam", q:"Older fish of the same species usually have more mercury because of:",
+ o:["Biomagnification","Bioaccumulation over time","Methylation in muscle","Faster excretion"], a:1,
+ e:"Bigger and older means a higher body burden."},
+{t:"contam", q:"Under CEPA, new chemicals made in or imported into Canada must be assessed if introduced since:",
+ o:["1962","1994","2001","2017"], a:1,
+ e:"High Production Volume chemicals are prioritized (Domestic Substances List, >100 kg/yr)."},
+{t:"contam", q:"PFOS is best classified as:",
+ o:["A heavy metal","A perfluoroalkyl industrial chemical (POP)","A natural toxin","A nanomaterial"], a:1,
+ e:"POPs also include PCBs, DDT and flame retardants."},
+{t:"contam", q:"Which is a contaminant of concern but NOT a POP?",
+ o:["DDT","PCBs","PFOS","Mercury"], a:3,
+ e:"POPs are organic. Metals (Hg, Pb, Cd), arsenic, nanomaterials and microplastics are separate categories."},
+{t:"contam", q:"Which country notably did NOT ratify the Stockholm Convention?",
+ o:["Canada","USA","Sweden","Japan"], a:1,
+ e:"Also Italy, Iraq and Malaysia. Canada was the first to sign."},
+{t:"contam", q:"How far a semi-volatile POP travels in the atmosphere depends mostly on its:",
+ o:["Colour","Volatility (vapour pressure)","Toxicity","Molecular charge"], a:1,
+ e:"More volatile means it travels farther before depositing (or solubility, if carried by ocean currents)."},
+{t:"contam", q:"For semi-volatile POPs at LOW latitudes:",
+ o:["Deposition > evaporation","Evaporation > deposition","Neither occurs","Only ocean transport"], a:1,
+ e:"Mid-latitudes: seasonal cycling. High latitudes: deposition > evaporation."},
+{t:"contam", q:"Ataxia, one symptom of Minamata disease, means:",
+ o:["Hair loss","Loss of muscle control affecting fine motor skills and speech","Kidney failure","Skin rash"], a:1,
+ e:"Also brain atrophy, tremors, and death in acute cases."},
+{t:"contam", q:"The annual socioeconomic cost of IQ loss from MeHg in the EU is estimated at:",
+ o:["€8–9 million","€8–9 billion","€80–90 billion","Negligible"], a:1,
+ e:"USA: ~US$4 billion/yr."},
+{t:"contam", q:"In vinyl chloride monomer (VCM) production, mercury is used as:",
+ o:["A fuel","A catalyst (for PVC plastics)","A coolant","A pigment"], a:1,
+ e:"VCM ≈ 3% of air emissions."},
+{t:"contam", q:"In chlor-alkali plants, mercury serves as:",
+ o:["A catalyst","The cathode to produce chlorine and caustic soda","A fuel","A preservative"], a:1,
+ e:"This was the Grassy Narrows source."},
+{t:"contam", q:"Regional mercury emission trends:",
+ o:["Rising in Europe, falling in Asia","Rising in Asia (coal, industrialization), falling in Europe (emission controls)","Falling everywhere","Rising everywhere"], a:1,
+ e:"New Chinese plants have state-of-the-art controls."},
+{t:"contam", q:"Why is the apparent rise in ASGM mercury emissions since 2005 partly uncertain?",
+ o:["Gold mining stopped","Inventory methods evolved and new sources were added","Hg was banned","Satellites failed"], a:1,
+ e:"Science updates its estimates."},
+{t:"contam", q:"Lake sediments in the Andes show mercury pollution dating back to about:",
+ o:["1950","1850","1200 BC","10,000 BC"], a:2,
+ e:"Cinnabar (HgS) mining by the Chavín, then the Incas and Spanish colonization."},
+{t:"contam", q:"Which is the LEAST important pathway for mercury into the Arctic?",
+ o:["Atmospheric transport of Hg(0)","Ocean currents carrying Hg(II)","Rivers","Local Arctic industrial discharge"], a:3,
+ e:"Arctic Hg is mostly long-range: air, ocean and rivers (previously underestimated)."},
+{t:"contam", q:"Health Canada's blood mercury guideline is:",
+ o:["5.8 µg/L","20 µg/L","200 µg/L","2 µg/L"], a:1,
+ e:"US EPA: 5.8 µg/L. Some Arctic Indigenous people exceed these."},
+{t:"contam", q:"The 'Arctic Dilemma' concludes that:",
+ o:["Inuit should stop eating country foods","The benefits of country foods far outweigh the contaminant risks","Fish should be farmed","Hg is harmless"], a:1,
+ e:"The fix is cutting emissions at the source."},
+{t:"contam", q:"Why does δ¹⁵N increase up the food chain?",
+ o:["¹⁵N is excreted faster","Lighter ¹⁴N is excreted faster, so ¹⁵N accumulates","Predators eat nitrogen fixers","Sunlight creates ¹⁵N"], a:1,
+ e:"It's used to track trophic position and biomagnification."},
+{t:"contam", q:"From lake water to apex predators, MeHg concentrations increase by roughly:",
+ o:["10×","1,000×","~10 million×","No change"], a:2,
+ e:"Water ~10⁻⁸ ppm → predators ~10⁰–10¹ ppm. The biggest jump is water to algae."},
+{t:"contam", q:"At Muskrat Falls, Nalcor was ordered to increase clearing before flooding because:",
+ o:["Trees block turbines","Removing vegetation and topsoil reduces the organic matter that fuels methylation","Clearing raises water levels","It's cheaper"], a:1,
+ e:"Less organic matter means less anoxic decomposition and less MeHg."},
+{t:"contam", q:"After a reservoir is created, fish MeHg typically stays elevated for:",
+ o:["A few weeks","1–2 years","More than 30 years","Forever at the same level"], a:2,
+ e:"James Bay Cree: 64% had unsafe levels at one point."},
+{t:"contam", q:"METAALICUS added three different mercury isotopes in order to:",
+ o:["Make the lake more toxic","Trace separately how Hg from the wetland, uplands and lake surface reaches fish","Measure temperature","Kill invasive fish"], a:1,
+ e:"¹⁹⁸Hg wetland, ²⁰⁰Hg upland, ²⁰²Hg lake. A whole-ecosystem approach."},
+{t:"contam", q:"Which is a reason for optimism about mercury in lecture?",
+ o:["Hg is degrading naturally","Ecosystems respond to reduced inputs, Hg in some Inuit populations is decreasing, and Minamata is in force","Hg emissions are zero","Fish adapted"], a:1,
+ e:"But oceans may take decades to centuries."},
+{t:"contam", q:"Which contaminant has BOTH natural and anthropogenic sources?",
+ o:["DDT","PCBs","Arsenic","Flame retardants"], a:2,
+ e:"Others with both: Hg, Pb, some bitumen organics."},
+{t:"contam", q:"The persistence of a POP is mainly dictated by:",
+ o:["Its colour","Its chemical bonding and structure","Its price","Its odour"], a:1,
+ e:"Strong bonds resist breakdown (Week 1)."},
+// ---------- OCEANS ----------
+{t:"oceans", q:"Marine ecological goods and services are valued at about:",
+ o:["$21 million/yr","$21 billion/yr","$21 trillion/yr","Priceless (no estimate)"], a:2,
+ e:"Climate regulation, cycles, food, coastal protection…"},
+{t:"oceans", q:"Ocean CO₂ uptake is predicted to DECREASE with warming because:",
+ o:["CO₂ is less soluble in warmer water","Oceans are getting saltier","Plankton grow faster","Sea ice adds CO₂"], a:0,
+ e:"A positive feedback: less uptake means more CO₂ stays in the air."},
+{t:"oceans", q:"The oceans hold about how much more carbon than the atmosphere?",
+ o:["2×","10×","50×","1,000×"], a:2,
+ e:"Mostly dissolved inorganic carbon in the deep ocean."},
+{t:"oceans", q:"The biological carbon pump works by:",
+ o:["Dissolving CO₂ in cold water","Phytoplankton fixing CO₂ and sinking organic matter ('marine snow') to depth","Volcanic vents","Ice formation"], a:1,
+ e:"The solubility (physical) pump = dissolution plus physical transport to depth."},
+{t:"oceans", q:"Which equation shows existing CaCO₃ shells dissolving?",
+ o:["Ca²⁺ + CO₃²⁻ → CaCO₃","CaCO₃ + H₂CO₃ → Ca²⁺ + 2HCO₃⁻","CO₂ + H₂O → H₂CO₃","N₂ + 3H₂ → 2NH₃"], a:1,
+ e:"The first equation is shell building; the third is acidification's first step."},
+{t:"oceans", q:"Pteropods are:",
+ o:["Coral polyps","Planktonic snails ('sea butterflies') with CaCO₃ shells","Seaweeds","Fish larvae"], a:1,
+ e:"Their shells dissolve within 45 days at projected 2100 pH."},
+{t:"oceans", q:"Coccolithophores are:",
+ o:["Calcifying phytoplankton","Deep-sea fish","Sea ice algae","Jellyfish"], a:0,
+ e:"Single-celled plankton with CaCO₃ plates, at the base of the food web."},
+{t:"oceans", q:"The largest declines in aragonite saturation overlap with:",
+ o:["Polar ice caps","Major coral reef regions (e.g., Great Barrier Reef)","River deltas","Deep trenches"], a:1,
+ e:"Bad news for reef building."},
+{t:"oceans", q:"How fast is current ocean acidification compared with the past?",
+ o:["Same as natural variability","~100× faster than any time in the last 100,000+ years","Slower than at the end of the ice age","10% faster"], a:1,
+ e:"From the planetary boundaries discussion."},
+{t:"oceans", q:"An atoll is:",
+ o:["A reef along a continental margin","A reef separated by a wide lagoon","A ring-shaped coral island around a submerged lagoon","A cold-water reef"], a:2,
+ e:"Fringing (most common), barrier, atoll (e.g., the Maldives)."},
+{t:"oceans", q:"Coral reefs first appeared about:",
+ o:["225 million years ago","2.25 million years ago","22,500 years ago","2.25 billion years ago"], a:0,
+ e:"Ancient, diverse 'rainforests of the sea'."},
+{t:"oceans", q:"Increased UV radiation, a bleaching cause, is linked to:",
+ o:["Ocean acidification","Stratospheric ozone depletion","Sea-level rise","El Niño"], a:1,
+ e:"Links back to the air pollution unit."},
+{t:"oceans", q:"How does coastal erosion threaten coral reefs?",
+ o:["Adds nutrients","Runoff and sedimentation make water murkier, blocking light","Lowers temperature","Raises pH"], a:1,
+ e:"Zooxanthellae need light."},
+{t:"oceans", q:"Coral reefs are being destroyed at roughly:",
+ o:["0.1%/yr","More than 2%/yr, about 5× the rainforest loss rate","20%/yr","Not declining"], a:1,
+ e:"Cumulative, synergistic stressors."},
+{t:"oceans", q:"Where does upwelling of nutrient-rich deep water occur in the THC?",
+ o:["North Atlantic","Southern, Indian and Pacific Oceans","Arctic only","Mediterranean"], a:1,
+ e:"It boosts productivity and fisheries."},
+{t:"oceans", q:"Comparing Stockholm (farming possible) and Ungava (tundra) at the same latitude illustrates:",
+ o:["Ocean acidification","THC heat transport warming NW Europe","Albedo of forests","Ozone depletion"], a:1,
+ e:"The Gulf Stream and NADW conveyor."},
+{t:"oceans", q:"How does THC help drive the solubility pump?",
+ o:["It heats water so it holds more CO₂","Deep-water formation carries CO₂-saturated surface water down; upwelled water absorbs more","It freezes CO₂","It blocks upwelling"], a:1,
+ e:"Upwelling also feeds the biological pump."},
+{t:"oceans", q:"Surface water becomes dense enough to sink in deep-water formation by:",
+ o:["Warming and freshening","Rapid cooling and increasing salinity (evaporation, wind)","Adding nutrients","Acidification"], a:1,
+ e:"Climate change does the opposite: warming plus freshening."},
+{t:"oceans", q:"A THC shutdown is classified as a:",
+ o:["High-probability, low-impact risk","Low-probability, high-impact risk","Certainty by 2030","Non-issue"], a:1,
+ e:"Consequences range from reduced warming to abrupt regional cooling."},
+{t:"oceans", q:"Arctic sea-ice extent is tracked in September because:",
+ o:["It's the maximum","It's the annual minimum: the ice that survives summer","Satellites only work then","It's the coldest month"], a:1,
+ e:"Declining ~12.2% per decade."},
+{t:"oceans", q:"The most productive areas of Arctic marine ecosystems are:",
+ o:["Under permanent thick ice","At the sea-ice edge, where upwelling brings nutrients","In the deep basin","On land"], a:1,
+ e:"Ice-edge blooms."},
+{t:"oceans", q:"Polar bears go on land mainly when:",
+ o:["They hibernate","There's no sea ice to hunt from","They're mating","Seals come ashore"], a:1,
+ e:"They are marine mammals that depend on ice."},
+{t:"oceans", q:"Arctic coastal erosion is especially problematic because most northern communities:",
+ o:["Are inland","Are on the coast and rely on sea-lift for supplies","Have seawalls","Are uninhabited"], a:1,
+ e:"Drivers: less sea-ice protection, storms, permafrost thaw."},
+{t:"oceans", q:"Seismic testing for Arctic oil and gas involves:",
+ o:["Drilling ice cores","Blasting air guns underwater to map seafloor geology, creating noise pollution","Satellite radar","Explosives on land only"], a:1,
+ e:"Inuit traditional knowledge shows it harms marine mammals."},
+{t:"oceans", q:"Which is an example of marine HABITAT destruction from lecture?",
+ o:["Ocean acidification","Bottom trawling","Overfishing quotas","Upwelling"], a:1,
+ e:"Others: coastal development, wetland destruction, erosion."},
+{t:"oceans", q:"Losing multiyear ice and moving toward ice-free summers will NOT:",
+ o:["Change thermohaline circulation","Change global weather patterns","Lower planetary albedo","Increase sea-ice habitat for polar bears"], a:3,
+ e:"Habitat shrinks. Arctic amplification increases."},
+// ---------- FUNDAMENTALS ----------
+{t:"fund", q:"The law of conservation of mass implies pollution is best described as:",
+ o:["Creation of new toxic atoms","Human-caused redistribution of atoms and molecules, or their recombination into harmful forms","Destruction of matter","Purely natural"], a:1,
+ e:"Waste can't truly be disposed of, only transformed or moved."},
+{t:"fund", q:"The second law of thermodynamics explains why:",
+ o:["Energy is created in power plants","Every energy conversion loses usable energy as waste heat (entropy rises)","Matter is conserved","CO₂ absorbs IR"], a:1,
+ e:"Light bulbs and engines waste ~90% as heat."},
+{t:"fund", q:"Roughly what fraction of energy passes from one trophic level to the next?",
+ o:["~1%","~10%","~50%","~90%"], a:1,
+ e:"90% is lost to metabolism and heat, so biomass shrinks up the chain."},
+{t:"fund", q:"An OPEN system exchanges:",
+ o:["Nothing","Energy only","Energy and matter","Matter only"], a:2,
+ e:"Most ecosystems are open. Earth is roughly closed (energy only). The universe is isolated."},
+{t:"fund", q:"Most natural ecosystems are best described as:",
+ o:["Static and stable","Dynamic and metastable","Isolated","Unchanging"], a:1,
+ e:"They fluctuate and can shift to alternative stable states past thresholds."},
+{t:"fund", q:"The ability of an ecosystem to RESIST change is its:",
+ o:["Resilience","Inertia","Synergy","Productivity"], a:1,
+ e:"Resilience = ability to recover."},
+{t:"fund", q:"Synergy among stressors means:",
+ o:["They cancel out","The combined impact exceeds the sum of the individual impacts","Only one matters","They act slowly"], a:1,
+ e:"E.g., climate change plus disease; reef stressors."},
+{t:"fund", q:"The term 'Anthropocene' was coined by:",
+ o:["Rachel Carson","Paul Crutzen and Eugene Stoermer (2000)","Johan Rockström","John Smol"], a:1,
+ e:"Its addition to the official time scale was recently rejected."},
+{t:"fund", q:"The most likely start of the Anthropocene and its geological marker:",
+ o:["1610, coal ash","~1950 (Great Acceleration), radiogenic fallout ~1963","1850, plastics","10,000 BC, agriculture"], a:1,
+ e:"1610 (Orbis spike) is an alternative proposal."},
+{t:"fund", q:"The Holocene matters for sustainability because it was:",
+ o:["The coldest epoch","~11,700 years of stable climate that allowed agriculture and civilization","When dinosaurs lived","An ice age"], a:1,
+ e:"It's the only Earth state we know supports modern societies."},
+{t:"fund", q:"The climate planetary boundary is set at:",
+ o:["280 ppm CO₂","350 ppm CO₂ and +1.0 W/m²","450 ppm","1,000 ppm"], a:1,
+ e:"Currently ~426 ppm and ~+2.9–3.1 W/m²."},
+{t:"fund", q:"Industrially fixed nitrogen vs its planetary boundary:",
+ o:["Below the boundary","~190 Tg/yr vs a boundary of 62 Tg/yr (~3×)","Exactly at it","Unknown"], a:1,
+ e:"Again, to prevent eutrophication."},
+{t:"fund", q:"Functional biosphere integrity uses HANPP. Its boundary and current value:",
+ o:["50% vs 10%","10% vs ~30%","1% vs 5%","No boundary"], a:1,
+ e:"HANPP = human appropriation of net primary production."},
+{t:"fund", q:"The novel-entities boundary is effectively:",
+ o:["1,000 chemicals","Zero release of synthetic chemicals not adequately safety-tested","No limit","Only plastics"], a:1,
+ e:"There are too many chemicals (~350,000) for one control variable."},
+{t:"fund", q:"Atmospheric aerosols can weaken the South Asian monsoon by:",
+ o:["Heating the ocean","Cooling ('dimming') the land, which shrinks the land–ocean temperature contrast that drives monsoon winds","Adding water vapour","Destroying ozone"], a:1,
+ e:"That's why the aerosol boundary is regional."},
+{t:"fund", q:"Most biological N fixation is done by:",
+ o:["Plants directly","Bacteria (e.g., Rhizobium in legume root nodules) and cyanobacteria","Lightning","Fungi"], a:1,
+ e:"~70% is symbiotic. Farmers rotate in clover and alfalfa."},
+{t:"fund", q:"Nitrification converts:",
+ o:["N₂ → NH₃","NH₄⁺ → NO₃⁻ (needs O₂)","NO₃⁻ → N₂","Organic N → N₂O"], a:1,
+ e:"Nitrate is mobile and leaches easily."},
+{t:"fund", q:"The phosphorus cycle differs from the nitrogen cycle because P:",
+ o:["Has a large atmospheric reservoir","Is mainly geochemical with rock as the main reservoir and no gaseous phase","Is fixed by bacteria","Is a greenhouse gas"], a:1,
+ e:"N: microbial, with a huge atmospheric pool."},
+{t:"fund", q:"The main way humans alter the P cycle is by:",
+ o:["Burning coal","Mining phosphate rock for fertilizer, moving P from the geosphere to the hydrosphere","Driving cars","Cutting forests"], a:1,
+ e:"90% of P demand is for food."},
+{t:"fund", q:"Soil organic matter accumulates most in:",
+ o:["Deserts","Wetlands (slow decomposition)","Tropical rainforests","Grasslands"], a:1,
+ e:"Accumulation depends more on decomposition than on NPP."},
+{t:"fund", q:"Over the LONG carbon timescale (100,000s to millions of years), the cycle is controlled by:",
+ o:["Photosynthesis and respiration","Weathering, limestone formation and plate tectonics","Forest fires","Fossil fuels"], a:1,
+ e:"Short: biology. Medium: burial in wetlands and oceans."},
+{t:"fund", q:"Which is NOT a microbial methane source?",
+ o:["Wetlands","Rice paddies","Landfills","Aerobic surface soils"], a:3,
+ e:"Aerobic soils CONSUME methane. Livestock guts also produce it."},
+{t:"fund", q:"Atmospheric CO₂ is currently rising by about:",
+ o:["0.1 ppm/yr","~2.5–3 ppm/yr","25 ppm/yr","Not rising"], a:1,
+ e:"The growth rate is slowing a bit, but concentrations still rise."},
+{t:"fund", q:"The largest single contributor to sea-level rise 1901–2018 was:",
+ o:["Glaciers","Thermal expansion (~50%)","Antarctic ice","Groundwater pumping"], a:1,
+ e:"Since 2006, melting land ice has dominated (~2/3)."},
+{t:"fund", q:"In an SSP label like SSP1-2.6, the '2.6' refers to:",
+ o:["°C of warming","Radiative forcing in 2100 (W/m²)","Population in billions","CO₂ in 100s of ppm"], a:1,
+ e:"SSP1-1.9 ≈ 1.5 °C, SSP1-2.6 ≈ 2 °C, SSP5-8.5 > 4 °C."},
+{t:"fund", q:"The IPCC:",
+ o:["Runs climate experiments","Assesses peer-reviewed literature for policymakers (created 1988 by WMO and UNEP)","Sets national laws","Is a Canadian agency"], a:1,
+ e:"195 member governments. AR6 has 3 working-group reports plus a Synthesis."},
+{t:"fund", q:"Black carbon affects climate by:",
+ o:["Cooling via cloud seeding","Absorbing light and darkening snow and ice (lower albedo), causing warming","Destroying ozone","Raising pH"], a:1,
+ e:"From incomplete combustion (diesel, biomass, coal)."},
+{t:"fund", q:"Many of the world's deserts lie near 30° latitude because:",
+ o:["It's closest to the sun","Dry air descends there in Hadley-cell circulation","Ocean currents bring cold water","Mountains block rain"], a:1,
+ e:"Rising, wet air at the equator and 60°."},
+{t:"fund", q:"Tropospheric ozone is an example of a:",
+ o:["Primary pollutant","Secondary pollutant","Greenhouse-neutral gas","Point source"], a:1,
+ e:"It forms from NOx plus VOCs plus sunlight (photochemical smog)."},
+{t:"fund", q:"SO₂ was easier to cut than NOₓ in Canada because:",
+ o:["SO₂ is less toxic","SO₂ comes from a few large point sources (smelters, coal plants), NOₓ from many vehicles","NOx is natural","Scrubbers don't exist for SO₂"], a:1,
+ e:"SO₂ is down ~81% since 1990."},
+{t:"fund", q:"Over half of the acid deposition in Canada originates in:",
+ o:["Canada","The USA","China","Europe"], a:1,
+ e:"Hence international agreements."},
+{t:"fund", q:"Acidified lakes harm fish partly because low pH:",
+ o:["Raises oxygen","Mobilizes toxic aluminum (Al³⁺)","Adds nutrients","Lowers temperature"], a:1,
+ e:"Crustaceans, insects and algae (the base of the food web) are most sensitive."},
+{t:"fund", q:"Sudbury's 381 m Superstack (1972):",
+ o:["Solved acid rain","Just spread the pollution over a wider area","Captured mercury","Was never used"], a:1,
+ e:"Real fix: scrubbing, which cut SO₂ ~90%."},
+{t:"fund", q:"Smol (2018) argues the science-literacy crisis is partly the fault of:",
+ o:["Students","Academic scientists who don't engage the public","Journal editors","Satellites"], a:1,
+ e:"Declining science journalism plus social media let vested interests fill the information vacuum."},
+{t:"fund", q:"What share of Canadians think science is 'a matter of opinion' (Ontario Science Centre 2017)?",
+ o:["~4%","~43%","~80%","~99%"], a:1,
+ e:"Science works by reproducible data and falsification, not belief."},
+// ---------- READING ----------
+{t:"reading", q:"The four phases of an LCA, in order:",
+ o:["Inventory → goal → interpretation → impact","Goal & scope → inventory (LCI) → impact assessment (LCIA) → interpretation","Impact → goal → inventory → interpretation","Goal → impact → inventory → policy"], a:1,
+ e:"ISO 14040–43."},
+{t:"reading", q:"The functional unit in Assamoi & Lawryshyn was:",
+ o:["1 kWh of electricity","Tonnes of City of Toronto MSW, 2011–2040","One household per year","One landfill"], a:1,
+ e:"Analyzed over 30 years."},
+{t:"reading", q:"Scenario 2 in the study was:",
+ o:["Incinerate all waste","Incinerate 1,000 t/day of residual waste and landfill the rest","Compost everything","Export waste"], a:1,
+ e:"Scenario 1 (status quo) = landfill all residual waste with gas-to-energy."},
+{t:"reading", q:"The incinerator's assumed energy recovery efficiency was:",
+ o:["5%","20% (built cheaply, not optimized)","50%","90%"], a:1,
+ e:"Landfill-gas turbines: 30%. 20% of electricity used in-house."},
+{t:"reading", q:"Bottom ash plus fly ash were assumed to be about what share of the incinerated waste's mass?",
+ o:["~2%","~25%","~60%","~90%"], a:1,
+ e:"Bottom 20%, fly 5%, treated as hazardous. Their disposal was excluded from the LCA."},
+{t:"reading", q:"Which impact category accounts for SO₂, NO₂ and HCl?",
+ o:["Global warming potential","Acidification potential","Nutrient enrichment potential","Ozone depletion"], a:1,
+ e:"Kg SO₂ equivalent: SO₂ = 1, NO₂ = 0.70, HCl = 0.88."},
+{t:"reading", q:"The landfill's nutrient enrichment impact comes mainly from:",
+ o:["Stack NOx","Leachate (N and P)","Truck exhaust","Methane"], a:1,
+ e:"Links to eutrophication. Leachate treatment itself was excluded from scope."},
+{t:"reading", q:"In nutrient enrichment potential, the largest equivalency factor belongs to:",
+ o:["NOx (1.35)","N₂O (2.82)","Total nitrogen (4.43)","Total phosphorus (32.03)"], a:3,
+ e:"Consistent with P being the freshwater culprit (Lake 226)."},
+{t:"reading", q:"Waste compositions in Figs 4–5 plateau after ~2020 because:",
+ o:["Landfill closed","Diversion reached its 70% maximum, so only the 0.2%/yr growth acts","Plastics were banned","Industrial waste stopped"], a:1,
+ e:"Toronto's 'Getting to 70%' plan."},
+{t:"reading", q:"The residual waste composition data came from:",
+ o:["Toronto audits","Metro Vancouver audits","US EPA averages","Guesswork"], a:1,
+ e:"Toronto's weren't available, which is a stated limitation."},
+{t:"reading", q:"A key limitation the authors admit about landfilling's lower cost:",
+ o:["Landfill capacity wasn't modelled; landfilling needs a replacement landfill sooner","Landfills are free","Incineration has no ash","Transport is negligible"], a:0,
+ e:"Landfilling is the better financial option only in the short term."},
+{t:"reading", q:"In the GWP results, emissions from TRANSPORTING waste were:",
+ o:["The largest share","Small relative to facility operations","Negative","Not calculated"], a:1,
+ e:"Most emissions come from operating the facilities."},
+{t:"reading", q:"The paper's main methodological novelty is:",
+ o:["Using a new incinerator design","Letting waste quantity, composition and diversion rates change each year instead of assuming a constant composition","Measuring emissions directly","Including ash disposal"], a:1,
+ e:"Most earlier LCAs assumed constant composition."},
+{t:"reading", q:"Integrated solid waste management (ISWM) differs from a strict waste hierarchy because it:",
+ o:["Always prefers landfill","Systematically compares alternatives to manage waste most resourcefully, rather than following a fixed ranking","Bans incineration","Ignores recycling"], a:1,
+ e:"Hierarchy: prevention → recycling → biological → thermal → landfill."},
+{t:"reading", q:"Why does incineration's fossil CO₂ rise as diversion increases?",
+ o:["More food is burned","A larger share of plastics (fossil carbon) is burned","Trucks travel further","Ash increases"], a:1,
+ e:"Plastics: high heating value but fossil CO₂."},
+// ---------- PRESENTATIONS ----------
+{t:"pres", q:"Agriculture uses roughly what share of the world's habitable land?",
+ o:["~10%","~25%","~50%","~90%"], a:2,
+ e:"And ~70% of freshwater withdrawals."},
+{t:"pres", q:"The global food system accounts for roughly what share of annual GHG emissions?",
+ o:["2–5%","21–37%","60–70%","Under 1%"], a:1,
+ e:"Beef, dairy and rice are >80% of agricultural emissions."},
+{t:"pres", q:"'Land sparing' vs 'land sharing':",
+ o:["Sparing = high yields on less land to free land for nature; sharing = wildlife-friendly farming across the landscape","They're identical","Sharing = more fertilizer","Sparing = organic only"], a:0,
+ e:"Green Revolution and Half-Earth vs agroecology and Indigenous practices."},
+{t:"pres", q:"Precision agriculture improves sustainability mainly by:",
+ o:["Using more water","Targeting water, fertilizer and pesticides only where needed, using sensors, drones and AI","Removing farmers","Planting monocultures"], a:1,
+ e:"Trade-off: cost and access inequality."},
+{t:"pres", q:"About how much food was wasted worldwide in 2022?",
+ o:["~105 million t","~1.05 billion t (19%), 60% in households","~10 billion t","Negligible"], a:1,
+ e:"Food never eaten = 8–10% of global GHGs."},
+{t:"pres", q:"A main ecological concern with GM crops raised in the presentation:",
+ o:["They're radioactive","Gene flow to wild relatives, which can increase weediness and resistance","They don't grow","They fix nitrogen"], a:1,
+ e:"Plus economic concentration (Bayer–Monsanto, etc.)."},
+{t:"pres", q:"In the boreal forest, most stored carbon is in:",
+ o:["Leaves","Tree trunks","Soils and organic/peat layers (80–90%)","The atmosphere"], a:2,
+ e:"Slow decomposition in cold, acidic soils."},
+{t:"pres", q:"In Canada, forest harvesting differs from deforestation because:",
+ o:["Harvested public land must be reforested by law; deforestation is permanent land-use change","They're the same","Harvesting is illegal","Deforestation regrows faster"], a:0,
+ e:"94% of permanent global loss is driven by agriculture."},
+{t:"pres", q:"Serotinous cones (jack and lodgepole pine):",
+ o:["Open only when heated by fire","Never open","Open in spring rain","Are produced by insects"], a:0,
+ e:"Fire is a natural renewal process."},
+{t:"pres", q:"Why is the emerald ash borer more dangerous than the native spruce budworm?",
+ o:["It's larger","It's invasive: ash trees have no co-evolved resistance and it has few predators","It spreads by wind","It only eats spruce"], a:1,
+ e:"85% of ash died in the Michigan study sites."},
+{t:"pres", q:"The EU Deforestation Regulation requires exporters of wood (and other commodities) to prove:",
+ o:["Nothing","It's legal, not from land deforested or degraded after Dec 31, 2020, and mapped to where it was cut","Only price","Carbon neutrality"], a:1,
+ e:"Canada is rated low-risk, but every shipment must still be traced."},
+{t:"pres", q:"Remediation vs reclamation in mining:",
+ o:["Same thing","Remediation fixes contamination; reclamation rebuilds a functional ecosystem or usable land","Reclamation is digging more","Remediation is closing the mine"], a:1,
+ e:"They overlap in practice."},
+{t:"pres", q:"Water covers on reactive tailings work because:",
+ o:["Water is acidic","Oxygen diffuses ~10,000× more slowly in water than in air, preventing sulfide oxidation","Water dissolves metals","Fish eat tailings"], a:1,
+ e:"Louvicourt: 55% paste backfill plus 45% under a 1 m water cover; met standards 5 years after closure."},
+{t:"pres", q:"Phytomining (agromining) recovers metals by:",
+ o:["Explosives","Growing hyperaccumulator plants (e.g., for nickel), harvesting and ashing them","Seawater filtration","Deep-sea robots"], a:1,
+ e:"Low yield per hectare, large land footprint."},
+{t:"pres", q:"A key concern about deep-sea nodule mining:",
+ o:["Too cheap","Habitat removal, sediment plumes and slow recovery (nodules are both minerals and habitat)","No metals there","It's fully regulated"], a:1,
+ e:"ISA exploitation rules were still unresolved in 2026."},
+{t:"pres", q:"Projected 2040 demand growth for critical minerals (IEA, Mining deck):",
+ o:["Nickel 3×, lithium 5×","Both halve","No change","Nickel 50×"], a:0,
+ e:"Net zero needs ~3 billion t of metal."},
+{t:"pres", q:"'Cradle-to-cradle' design means:",
+ o:["Products end in landfills","Materials loop back into new products instead of becoming waste","Only measuring manufacturing","Recycling babies' cradles"], a:1,
+ e:"Cradle-to-gate = raw material to factory gate; cradle-to-grave adds use and disposal."},
+{t:"pres", q:"The top 10% of global earners are responsible for about what share of CO₂?",
+ o:["~10%","~50%","~90%","~7%"], a:1,
+ e:"The bottom 50% cause ~7%: overconsumption and inequality."},
+{t:"pres", q:"How did the UK lower its reported emissions ~10% (2000–2020), per the Industrial deck?",
+ o:["Carbon capture","Partly by outsourcing linear production to other countries","Planting forests","Nuclear only"], a:1,
+ e:"Count consumption, not just production."},
+{t:"pres", q:"The Basel Convention addresses:",
+ o:["Ozone","Transboundary movement of hazardous waste ('toxic trade')","Mercury","Forests"], a:1,
+ e:"About 65% of cross-border e-waste flows from high- to low-income countries."},
+{t:"pres", q:"Road salt harms lakes partly because dense salty water:",
+ o:["Raises pH","Reduces vertical mixing, leading to long-term O₂ depletion at the bottom","Adds nitrogen","Evaporates"], a:1,
+ e:"Many lakes exceed the 120 mg/L chronic chloride guideline."},
+{t:"pres", q:"Results of Toronto's King Street transit pilot included:",
+ o:["More cars","Ridership +16%, cycling up to +189%, black carbon −50% at morning peak","No change","Streetcars removed"], a:1,
+ e:"Also noise down ~5.8 dB."},
+{t:"pres", q:"'Embodied carbon' in buildings refers to emissions from:",
+ o:["Heating the building","Producing and constructing its materials (cement, steel)","Occupants breathing","Parking"], a:1,
+ e:"Fixes: low-carbon concrete (fly ash), mass timber."},
+{t:"pres", q:"Only about what share of Earth's water is fresh?",
+ o:["~2.5%","~25%","~50%","~71%"], a:0,
+ e:"Of that: ~69% ice and glaciers, ~30% groundwater."},
+{t:"pres", q:"A 'grey water footprint' is:",
+ o:["Water used in buildings","Water needed to dilute pollution to meet quality standards","Rainwater stored in soil","Desalinated water"], a:1,
+ e:"About 15% of the global footprint."},
+{t:"pres", q:"Water governance vs water management:",
+ o:["Same","Governance sets the framework, objectives and monitoring; management is the action plan","Management makes laws","Governance is only local"], a:1,
+ e:"Models: hierarchical, market-led, distributed, collaborative, polycentric, adaptive."},
+{t:"pres", q:"Sea-level rise threatens freshwater supplies through:",
+ o:["Glacier growth","Saline intrusion into coastal aquifers","More rainfall","Lower evaporation"], a:1,
+ e:"Plus storms contaminating groundwater."},
+{t:"pres", q:"For evidence to be useful for policy, the Science & Policy group said it must be:",
+ o:["Cheap, fast and short","Credible, salient and legitimate","Secret","Peer-reviewed only"], a:1,
+ e:"The science–policy feedback loop."},
+{t:"pres", q:"The three barriers to science-based policy identified were:",
+ o:["Cost, time, weather","Stakeholder capture, lack of science literacy, jurisdictional issues","Too much data","Bad satellites"], a:1,
+ e:"Smol 2018 underpins the literacy barrier."},
+{t:"pres", q:"Which is a COMMAND-AND-CONTROL policy tool?",
+ o:["Carbon tax","Cap-and-trade","Emissions performance standard or ban","Deposit-refund"], a:2,
+ e:"The others are market-based (indirect)."},
+{t:"pres", q:"Under the US Acid Rain Program and allied agreements, Canada's SO₂ emissions fell between 1990 and 2020 by about:",
+ o:["10%","36%","78%","99%"], a:2,
+ e:"NOx fell ~36%. Cap-and-trade was the flagship market tool."}
+);
+
+FILL.push(
+{t:"energy", q:"Ontario's 2025 Time-of-Use off-peak price is about ____ ¢/kWh.", a:["9.1","9"], e:"Mid-peak 14.6, on-peak 18.9."},
+{t:"energy", q:"Generation from wind is ~9% but wind is ~____% of Ontario's capacity.", a:["13"], e:"Intermittency means lower output than capacity."},
+{t:"energy", q:"Ontario generated about ____ TWh of electricity in 2025.", a:["162"], e:"153 in 2019, 163 in 2013."},
+{t:"energy", q:"Canada's planned carbon price in 2035 is $____ per tonne.", a:["130"], e:"$95 now (large industrial emitters), $115 by 2030."},
+{t:"energy", q:"Canada aims to ____ its electricity supply by 2050.", a:["double","2x"], e:"With a net-zero grid by 2050."},
+{t:"energy", q:"Photosynthesis converts about ____% of sunlight into biomass.", a:["1","one"], e:"Solar panels: 15–20%."},
+{t:"energy", q:"Bioenergy supplies about ____% of world electricity.", a:["2","two"], e:"Using ~32 million ha of cropland."},
+{t:"energy", q:"Life-cycle emissions of coal electricity are about ____ g CO₂e/kWh.", a:["820"], e:"Gas 490, nuclear 12, wind 11."},
+{t:"energy", q:"Deaths per TWh from coal power are about ____.", a:["161"], e:"Nuclear 0.04."},
+{t:"energy", q:"About ____% of Canadians (2019) believed nuclear causes more carbon pollution than oil.", a:["29"], e:"Perception vs reality."},
+{t:"energy", q:"Pickering's licence was extended to August 31, ____.", a:["2028"], e:"Then refurbishment of units 5–8."},
+{t:"energy", q:"Ontario exports roughly ____ times more electricity than it imports.", a:["7","seven"], e:"Mostly to the US."},
+{t:"energy", q:"China produces about ____–90% of the world's rare earth elements.", a:["85"], e:"Half around Baotou, Inner Mongolia."},
+{t:"energy", q:"A U-235 fission releases about ____ neutrons.", a:["3","three"], e:"This sustains the chain reaction."},
+{t:"contam", q:"Bioaccumulation occurs when uptake is faster than ____.", a:["excretion","elimination"], e:"Older individuals carry more."},
+{t:"contam", q:"Under Stockholm, LRT means an atmospheric half-life greater than ____ days.", a:["2","two"], e:"≈ 700+ km of transport."},
+{t:"contam", q:"Persistence in soil or sediment means a half-life > ____ days.", a:["180"], e:"Water: >60 days."},
+{t:"contam", q:"Rachel Carson's book that launched the modern environmental movement: ____ Spring (1962).", a:["silent"], e:"DDT was banned in 1972."},
+{t:"contam", q:"About ____ tonnes of Hg were dumped into the river system affecting Grassy Narrows.", a:["10","ten"], e:"From a chlor-alkali plant at a pulp mill."},
+{t:"contam", q:"Health Canada recommends at least ____ servings of fish per week.", a:["2","two"], e:"75 g each, choosing low-Hg fish."},
+{t:"contam", q:"Stationary coal combustion is about ____% of anthropogenic Hg emissions to air.", a:["21"], e:"ASGM 38%."},
+{t:"contam", q:"Hg in Arctic wildlife has increased about ____-fold since industrialization.", a:["10","ten"], e:"Disproportionate to the ~5× in air."},
+{t:"contam", q:"The Minamata Convention has about ____ parties.", a:["154"], e:"All major emitters."},
+{t:"contam", q:"At one point, ____% of James Bay Cree had unsafe Hg levels.", a:["64"], e:"Linked to hydro reservoirs."},
+{t:"contam", q:"The Stockholm Convention has about ____ signatories.", a:["184"], e:"Signed 2001."},
+{t:"oceans", q:"Ocean acidity is forecast to increase about ____% by 2100.", a:["150"], e:"Depends on emissions."},
+{t:"oceans", q:"Strait of Georgia scallop mortality reached about ____% (2011–2014).", a:["95"], e:"pH as low as 7.3."},
+{t:"oceans", q:"In 1998, about ____% of reefs experienced bleaching heat stress.", a:["20"], e:"2014–17: 56%."},
+{t:"oceans", q:"Plastic contact raises coral disease likelihood from ~4% to ~____%.", a:["89"], e:"Lamb et al. 2018."},
+{t:"oceans", q:"North Atlantic Deep Water flows like about ____ Amazon Rivers.", a:["100","hundred"], e:"Water stays deep for 1000s of years."},
+{t:"oceans", q:"The September Arctic sea-ice minimum is declining about ____% per decade.", a:["12.2","12"], e:"Relative to 1981–2010."},
+{t:"oceans", q:"The ocean holds about ____ times more carbon than the atmosphere.", a:["50","fifty"], e:"It's a sink."},
+{t:"oceans", q:"Algae living on the underside of sea ice are called ____ algae.", a:["ice"], e:"The base of the Arctic food web."},
+{t:"fund", q:"CO₂ has exceeded the 'safe' 350 ppm level continually since ____.", a:["1988"], e:"Now ~426 ppm."},
+{t:"fund", q:"Sea level rose about ____ cm between 1901 and 2018.", a:["20","twenty"], e:"The rate went from 1.3 to 3.7 mm/yr."},
+{t:"fund", q:"Coastal marine life dies when dissolved O₂ falls below about ____ mg/L.", a:["1","one"], e:"It flees at 2 mg/L."},
+{t:"fund", q:"Without the natural greenhouse effect, Earth's mean temperature would be about ____ °C.", a:["-18","minus 18","−18"], e:"Instead of 15 °C."},
+{t:"fund", q:"The Great London Smog of 1952 caused about ____ deaths.", a:["12000","12,000"], e:"Coal SO₂ and PM plus fog and an inversion."},
+{t:"fund", q:"Canada has cut SO₂ emissions by about ____% since 1990.", a:["81","80"], e:"Point sources are easier to control."},
+{t:"fund", q:"The Experimental Lakes Area lake used to prove P limitation is Lake ____.", a:["226"], e:"Led to P detergent bans."},
+{t:"fund", q:"Earth's net radiative forcing vs pre-industrial is about +____ W/m².", a:["3.1","3"], e:"Mostly GHGs, partly masked by aerosols."},
+{t:"reading", q:"The paper assumed Toronto's residential diversion rises from 46% to ____%.", a:["70"], e:"'Getting to 70%'."},
+{t:"reading", q:"The paper's incineration scenario burns ____ tonnes/day.", a:["1000","1,000"], e:"The remainder is landfilled."},
+{t:"reading", q:"Incineration becomes cost-competitive only when the landfill is about ____ km away.", a:["500"], e:"Haul distance dominates cost."},
+{t:"pres", q:"Only about ____% of material inputs to the global economy are recycled (2025).", a:["6.9","7"], e:"Down from 9.1% in 2018."},
+{t:"pres", q:"The Danish industrial symbiosis network is in ____.", a:["kalundborg"], e:"~635,000 t CO₂ saved/yr."},
+{t:"pres", q:"The Walkerton tragedy caused ____ deaths.", a:["7","seven"], e:"~2,300 illnesses."},
+{t:"pres", q:"The 1987 ozone treaty is the ____ Protocol.", a:["montreal"], e:"Universal ratification (197)."},
+{t:"pres", q:"The Ethiopian Nile dam in the Water deck's case study is called ____.", a:["gerd","grand ethiopian renaissance dam"], e:"Egypt gets 97% of its water from the Nile."}
+);
+
+SA.push(
+{t:"energy", m:4, q:"Explain what Time-of-Use pricing and demand response are, and why reducing PEAK demand matters for Ontario's emissions.",
+ pts:["TOU: higher price on-peak (18.9¢) vs off-peak (9.1¢) to shift use","Demand response: controlling or curtailing load at peaks (smart thermostats, ICI)","High power over a short time needs extra capacity; peaks are met by flexible gas peakers","So flattening peaks reduces gas use, emissions and the need for new peaking capacity"]},
+{t:"energy", m:5, q:"Describe Ontario's past success in cutting electricity-sector GHGs and explain why near-term reductions have stalled.",
+ pts:["Coal phase-out completed in 2014; emissions ~80% below 1990","Emitting share fell from 33% (2003) to 8% (2016)","Nuclear refurbishments (Pickering, Darlington, Bruce) take reactors offline","Gas fills the gap (~19% emitting now) as demand rises","Demand growth from electrification (heating, EVs, H₂) adds pressure, though net zero by 2050 is still planned"]},
+{t:"energy", m:4, q:"Explain why 'no energy source is 100% clean', using two examples from lecture.",
+ pts:["Wind and solar: Nd and other REEs mined and processed with toxic tailings, radiation and coal power (Baotou); intermittency needs gas backup","Hydro: reservoirs produce MeHg (>30 yrs) and CH₄/CO₂","Nuclear: long-lived waste and cost; gas: fossil CO₂ and fracking","So choices are trade-offs across carbon, land, materials, cost and justice"]},
+{t:"energy", m:4, q:"Compare conventional natural gas, fracked gas and renewable natural gas (RNG) as energy sources.",
+ pts:["All are methane; gas emits ~50% less CO₂ than coal and is dispatchable","Conventional wells: limited Ontario reserves, still fossil","Fracking: large shale supply (much of ON's imports) but water use, contamination risk, methane leaks, seismicity","RNG: from anaerobic decomposition of waste (landfill, manure, sludge), no drilling, captures CH₄; limited volumes"]},
+{t:"energy", m:4, q:"Describe the environmental and justice issues of rare earth element mining for renewable energy.",
+ pts:["Nd magnets for wind turbines, EVs and electronics; China 85–90% of supply (Baotou)","Toxic chemical processing, tailings at 3× background radiation, coal-powered refining (GHG, PM, SOx)","Compounded desertification; restoration unlikely","Externalities offloaded to developing regions (China more willing to bear costs); need recycling of critical materials"]},
+{t:"contam", m:4, q:"Explain the grasshopper effect and why it makes the Arctic a sink for POPs.",
+ pts:["Semi-volatile POPs evaporate in warm climates","They're carried poleward by atmospheric circulation and condense when cold enough","They hop repeatedly (evaporate, deposit) until it's too cold to re-evaporate","So they accumulate in the Arctic far from sources, then biomagnify in long marine food webs"]},
+{t:"contam", m:4, q:"List the four Stockholm Convention criteria for POPs and explain why international cooperation is needed to regulate them.",
+ pts:["Persistence (half-life >60 d water / >180 d soil)","Bioaccumulation and biomagnification","Long-range transport (atmospheric half-life >2 d, ≥700 km)","Toxicity; because they travel across borders (like CO₂), no country can protect itself alone"]},
+{t:"contam", m:5, q:"Using Grassy Narrows as an example, explain how mercury pollution becomes a human health and justice issue.",
+ pts:["A chlor-alkali plant in a pulp mill dumped ~10 t Hg into the river (1960s–70s)","Hg(II) methylated to MeHg, which biomagnified in fish","Residents relying on fish were exposed, including during pregnancy","Up to 90% affected; 6× more debilitating illness and premature death before 60; fisheries closed","Justice: an Indigenous community bore the cost of industry; slow government response"]},
+{t:"contam", m:4, q:"Compare the three chemical forms of mercury in terms of source, transport and toxicity.",
+ pts:["Hg(0): emitted, volatile, ~0.5–1 yr atmospheric life, long-range transport, less toxic","Hg(II): emitted or oxidized, not volatile, deposited, the substrate for methylation","MeHg: made by anaerobic microbes in sediments and wetlands, not typically emitted","MeHg is the most toxic and bioaccumulates and biomagnifies"]},
+{t:"oceans", m:4, q:"Explain the ocean carbon pump and how climate change may weaken it.",
+ pts:["Solubility pump: CO₂ dissolves in cold surface water and is carried down by deep-water formation","Biological pump: phytoplankton fix CO₂; organic matter sinks (marine snow)","Oceans take up ~1/3 of emissions, slowing the CO₂ rise (with lag)","Warming lowers CO₂ solubility and stratifies the ocean; weaker THC means less uptake (positive feedback)"]},
+{t:"oceans", m:4, q:"Explain the role of sea ice in Arctic marine food webs and what its loss means for wildlife and people.",
+ pts:["Ice-edge upwelling makes the most productive zones","Ice algae → zooplankton → Arctic cod → seal → polar bear","Polar bears hunt from the ice; loss shrinks habitat","Inuit depend on ice for travel and hunting; also albedo feedback and erosion"]},
+{t:"oceans", m:3, q:"Why does a pH drop of only 0.11 units in the ocean matter?",
+ pts:["pH is logarithmic: −log[H⁺]","A 0.1 drop ≈ 30% more H⁺ (acidity)","Enough to reduce carbonate availability and harm calcifiers (pteropods, shellfish, corals)"]},
+{t:"fund", m:4, q:"Explain the difference between a planetary boundary and a tipping point, and how the precautionary principle is used.",
+ pts:["A tipping point is an often-irreversible regime shift","A PB is set upstream of the tipping point (the safe end of the zone of increasing risk)","This allows for uncertainty, early warning signs and time to act","Precautionary principle: act despite incomplete cause–effect certainty"]},
+{t:"fund", m:5, q:"Describe how a coastal dead zone forms (e.g., Gulf of Mexico) and how it can be reversed.",
+ pts:["River delivers freshwater plus nutrients (N)","Eutrophication: algal blooms","Microbial decomposition of sinking organic matter consumes O₂","Stratification (fresh over salt) blocks mixing, causing hypoxia (<2 mg/L flee, <1 die)","Reverse by cutting nutrient inputs: sewage treatment, fertilizer management"]},
+{t:"fund", m:4, q:"Explain why some regions of Canada are more sensitive to acid deposition than others, using critical load and buffering capacity.",
+ pts:["Critical load = max deposition tolerated without damage","Buffering capacity = ability to neutralize acid","Deep soils on carbonate bedrock (S. Ontario, Prairies) buffer well, so high critical load","Thin soils on non-carbonate bedrock (Canadian Shield, Atlantic) are sensitive (Sudbury lakes)"]},
+{t:"fund", m:4, q:"Give four lines of evidence that current climate change is anthropogenic.",
+ pts:["GHG concentrations and temperatures rising together","Models reproduce observed warming only with human forcings","Milankovitch cycles predict a stable climate now","Stratospheric cooling (a GHG fingerprint)"]},
+{t:"reading", m:4, q:"Identify two limitations of the Assamoi & Lawryshyn LCA and explain how each could bias the result.",
+ pts:["Excluding hazardous ash disposal flatters incineration","Excluding leachate treatment flatters landfill","Outdated coal offset (Ontario phased out coal) overstates incineration's benefit","Older GWP for CH₄ (21 vs 27.9) understates landfill methane; toxicity (Hg, dioxins) not assessed"]},
+{t:"pres", m:5, q:"Using the Industrial Systems presentation, explain the difference between a linear and a circular economy and one limitation of circularity.",
+ pts:["Linear: take–make–dispose; little incentive for durability","Circular: waste is a design flaw; reuse, repair, remanufacture, recycle, leasing","Example: Interface carpets (−69% carbon) or Kalundborg symbiosis","Global circularity only 6.9% and falling","Limitation: rebound/overconsumption, upfront costs, self-reported results; not automatically low-carbon (refill break-even)"]},
+{t:"pres", m:5, q:"Using the Mining presentation, explain acid mine drainage and two ways to prevent it.",
+ pts:["Sulfide minerals (pyrite FeS₂) exposed to O₂ and water form sulfuric acid","Acid dissolves heavy metals (Rio Tinto pH 2.2, 'yellow boy')","Prevention 1: backfill (paste) seals waste from air and adds alkalinity","Prevention 2: water cover (O₂ diffuses ~10,000× slower) or dry/organic covers","Link: redox chemistry; heavy metals bioaccumulate"]},
+{t:"pres", m:4, q:"Using the Urban Environments presentation, explain the urban heat island and why it is an equity issue.",
+ pts:["Low-albedo surfaces absorb more solar radiation","Concrete and asphalt store heat and release it slowly","Less vegetation means less evapotranspiration cooling","Lower-income and BIPOC neighbourhoods have 20–30% less canopy, so more heat exposure; fix with tree equity (3-30-300)"]}
+);
+
+CARDS.push(
+["Capacity factor idea","Wind is 13% of ON capacity but ~9% of generation, because it only produces when windy."],
+["Intermediate generation","Flexible sources (gas, hydro dams) that follow daily demand swings."],
+["Clean Electricity Regulations","Federal rules limiting CO₂ from fossil generating units starting 2035."],
+["Electrification","Switching fossil-fuel uses (cars, furnaces, industry) to electricity. Only cuts emissions with a clean grid."],
+["Rural–urban divide","Rural areas host wind farms and bear the costs of urban electricity demand."],
+["Intermittency","Wind and solar only produce when windy or sunny: supply–demand mismatch."],
+["Imports & exports","ON trades power for flexibility; a net exporter (~7:1), mostly to the US."],
+["Pickering","OPG CANDU station; extended to 2028; units 5–8 refurbished (~$27B, 11 yrs)."],
+["Darlington","4 × 878 MW CANDU; refurbished early and under budget (2026); SMRs coming."],
+["Bruce","World's largest nuclear plant (8 CANDU); planned expansion is debated."],
+["SMR","Small modular reactor. Four are being built at Darlington (mid-2030s)."],
+["Fission","U-235 + neutron → split nucleus + energy + ~3 neutrons (chain reaction)."],
+["Light water reactor","Enriched U; ordinary water as moderator and coolant; more waste."],
+["Transuranics","Long-lived elements like plutonium in spent fuel; they drive disposal concerns."],
+["Deep geological repository","Burying nuclear waste deep underground; the challenge is deep-time communication."],
+["INES scale","Nuclear event scale; level 7 = major accident (Chernobyl, Fukushima)."],
+["Baotou","Inner Mongolia city producing ~half of China's REEs: toxic, radioactive tailings."],
+["Bioenergy inefficiency","Plants capture ~1% of sunlight vs PV 15–20%; solar gives ~23× more energy per area."],
+["Hydro and MeHg","Flooding causes anaerobic decomposition, which methylates Hg (>30 yrs) and releases CH₄/CO₂."],
+["Point source","A specific discharge location (factory, power plant, sewage outfall)."],
+["Non-point source","Diffuse inputs (cars, urban or agricultural runoff). Harder to regulate."],
+["Silent Spring","Rachel Carson, 1962: DDT harming birds. Started the environmental movement; DDT banned 1972."],
+["Stockholm Convention","2001 UN POPs treaty: 184 signatories, Canada first; four criteria."],
+["Novel entities","New substances or modified life forms with potential for harmful planetary effects."],
+["Hg(II)","Inorganic mercury: emitted, non-volatile, deposited; the substrate for methylation."],
+["Methylmercury (MeHg)","Neurotoxic organic Hg made by anaerobic microbes; bioaccumulates and biomagnifies."],
+["ASGM","Artisanal and small-scale gold mining: 38% of anthropogenic Hg air emissions."],
+["Chlor-alkali process","Makes chlorine and caustic soda with an Hg cathode (Grassy Narrows source)."],
+["Minamata disease","Acute MeHg poisoning: brain atrophy, tremors, ataxia, death (Japan, 1956)."],
+["Grassy Narrows","Anishinaabe First Nation poisoned by ~10 t Hg from a pulp-mill chlor-alkali plant."],
+["δ¹⁵N","Nitrogen isotope ratio that rises with trophic position; tracks biomagnification."],
+["Muskrat Falls","$12.7B Labrador hydro project; 41 km² flooded; MeHg concerns downstream (Lake Melville)."],
+["Carbon pump","Biological plus solubility pumps moving CO₂ into the deep ocean (~1/3 of emissions)."],
+["Solubility pump","CO₂ dissolves in cold surface water and sinks with deep-water formation."],
+["Biological pump","Phytoplankton fix CO₂; sinking organic matter (marine snow) exports C to depth."],
+["Pteropods","Planktonic 'sea butterflies' with CaCO₃ shells; shells dissolve under 2100 pH."],
+["Coccolithophores","Calcifying phytoplankton at the base of marine food webs."],
+["Fringing reef","Most common reef type, along coastlines."],
+["Atoll","Ring-shaped coral island around a submerged lagoon (e.g., Maldives)."],
+["Deep-water formation","Cold, salty surface water sinking at high latitudes; it drives the THC."],
+["Upwelling","Deep, nutrient-rich water rising to the surface (Southern, Indian, Pacific)."],
+["Younger Dryas","Abrupt cooling ~12.5 kyr ago linked to THC disruption."],
+["Arctic amplification","The Arctic warms faster than the global average (ice–albedo feedback)."],
+["Sea-lift","Seasonal shipping that resupplies Arctic coastal communities."],
+["Anthropocene","Proposed epoch of profound human alteration of Earth systems; ~1950 start."],
+["Great Acceleration","Rapid rise in human activity and impacts from ~1950."],
+["Holocene","Last ~11,700 yrs: a stable climate that allowed civilization."],
+["Planetary boundary","Science-based 'safe operating space' limit set upstream of tipping points."],
+["HANPP","Human appropriation of NPP: boundary 10%, now ~30%."],
+["Nitrification","NH₄⁺ → NO₃⁻ by soil bacteria with O₂; makes N mobile."],
+["Denitrification","NO₃⁻ → N₂ without O₂; releases N₂O."],
+["Lake 226","ELA experiment proving P controls freshwater eutrophication."],
+["Mass-balance budget","Inputs vs outputs: steady state, sink (storage) or source (loss)."],
+["Milankovitch cycles","Orbital changes (precession, tilt, eccentricity) over 10,000s–100,000s of yrs."],
+["Mitigation vs adaptation","Cut emissions vs manage impacts (seawalls, drought-resistant crops)."],
+["Acid shock","A spring pulse of acidity from snowmelt; harms aquatic life."]
+);
+
+</script>
+<script>
+(() => {
+"use strict";
+// ---------- storage (light per-viewer convenience; safe if unavailable) ----------
+const KEY = "ssm1030-final-practice-v1";
+let S = { st:{}, miss:[], best:0, streak:0, right:0, total:0 };
+try { const raw = localStorage.getItem(KEY); if (raw) S = Object.assign(S, JSON.parse(raw)); } catch (e) {}
+if (!S.mockOnly) { S.miss = []; S.mockOnly = true; }
+const save = () => { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) {} };
+
+// ---------- ids ----------
+MC.forEach((q,i)=>q.id="mc"+i); FILL.forEach((q,i)=>q.id="fi"+i); SA.forEach((q,i)=>q.id="sa"+i);
+const byId = {}; [...MC,...FILL,...SA].forEach(q=>byId[q.id]=q);
+
+// ---------- helpers ----------
+const $ = s => document.querySelector(s);
+const el = (tag, attrs={}, ...kids) => { const n=document.createElement(tag);
+  for (const [k,v] of Object.entries(attrs)) { if (k==="class") n.className=v; else if (k==="text") n.textContent=v; else if (k.startsWith("on")) n.addEventListener(k.slice(2),v); else if (v!==false && v!=null) n.setAttribute(k, v===true?"":v); }
+  for (const k of kids) if (k!=null) n.append(k.nodeType?k:document.createTextNode(k)); return n; };
+const shuffle = a => { a=a.slice(); for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];} return a; };
+const pick = a => a[Math.floor(Math.random()*a.length)];
+const norm = s => String(s).toLowerCase().normalize("NFKD").replace(/[̀-ͯ]/g,"").replace(/[₀-₉]/g,ch=>String(ch.charCodeAt(0)-8320)).replace(/[^a-z0-9./]/g,"");
+
+// ---------- coach ----------
+const LINES = {
+  idle: [
+    "Answer the question they ask. <span class='em'>Not</span> the one you wish they asked.",
+    "One point per mark. Keep it tight.",
+    "Short answers: <span class='em'>Claim → Mechanism → Evidence → Link.</span>",
+    "Capacity ≠ production. Don't get got.",
+    "Ocean acidification = CO₂. <span class='em'>Not</span> acid rain.",
+    "MeHg isn't emitted. Microbes make it.",
+    "NOₓ is smog and acid rain. N₂O is a greenhouse gas. Different animals.",
+    "Freshwater blooms? Blame <span class='em'>P</span>. Coastal dead zones? Mostly N.",
+    "No energy source is 100% clean. Say the trade-off.",
+    "Reading question? Hunt the assumption that flips the result."
+  ],
+  good: ["Clean.","That's a mark.","Easy money.","Nailed it.","Yep. Next.","The prof would nod.","Locked in.","Textbook."],
+  bad: ["Close. Read the why and move on.","Trap question. Now you know it.","Happens. That one will stick now.","Shake it off. Next one.","Good miss. Better here than Wednesday."],
+  streak: n => n%10===0 ? `${n} in a row. You're cooking.` : `${n} straight. Keep it going.`
+};
+let fxTimer;
+function say(html, mood){
+  $("#bubble").innerHTML = html;
+  const fig = $("#fig"); fig.classList.remove("hop","shake","cheer");
+  ["#fxGood","#fxBad"].forEach(s=>$(s).classList.remove("on"));
+  void fig.offsetWidth;
+  if (mood==="good"){ fig.classList.add("hop"); $("#fxGood").classList.add("on"); }
+  if (mood==="cheer"){ fig.classList.add("cheer"); $("#fxGood").classList.add("on"); }
+  if (mood==="bad"){ fig.classList.add("shake"); $("#fxBad").classList.add("on"); }
+  clearTimeout(fxTimer); fxTimer=setTimeout(()=>fig.classList.remove("hop","shake","cheer"),950);
+}
+function idle(){ say(pick(LINES.idle)); }
+
+// ---------- countdown ----------
+function countdown(){
+  const exam = new Date(2026,11,9,13,0,0); const now = new Date(); const ms = exam-now;
+  const cd = $("#cd");
+  if (ms <= 0) { cd.textContent = "exam day"; return; }
+  const d = Math.floor(ms/864e5), h = Math.floor(ms%864e5/36e5);
+  cd.textContent = d>0 ? `${d}d ${h}h` : `${h}h ${Math.floor(ms%36e5/6e4)}m`;
+}
+
+// ---------- scoring ----------
+// Mistakes list is fed ONLY by mock exams; a correct answer in the Mistakes tab clears it.
+function record(id, ok, src){
+  const r = S.st[id] || (S.st[id]={s:0,r:0}); r.s++; if (ok) r.r++;
+  S.total++; if (ok){ S.right++; S.streak++; S.best=Math.max(S.best,S.streak); } else S.streak=0;
+  if (src==="mock" && !ok && !S.miss.includes(id)) S.miss.push(id);
+  if (src==="review" && ok) S.miss=S.miss.filter(x=>x!==id);
+  save(); paintStats();
+}
+function react(ok){
+  if (ok){ if (S.streak>=5 && S.streak%5===0) say(LINES.streak(S.streak),"cheer"); else say(pick(LINES.good),"good"); }
+  else say(pick(LINES.bad),"bad");
+}
+function paintStats(){
+  if (typeof mode!=="undefined") paintTabs();
+  $("#streak").textContent = S.streak;
+  $("#acc").textContent = S.total ? Math.round(100*S.right/S.total)+"%" : "–";
+  const box = $("#stats"); box.innerHTML="";
+  box.append(el("h3",{text:"Scoreboard"}));
+  for (const [t,name] of Object.entries(TOPICS)){
+    let s=0,r=0; for (const q of [...MC,...FILL]) if (q.t===t && S.st[q.id]){ s+=S.st[q.id].s; r+=S.st[q.id].r; }
+    const pct = s? Math.round(100*r/s):0;
+    const tr = el("span",{class:"tr"}); const fill = el("i"); fill.style.width = pct+"%"; tr.append(fill);
+    box.append(el("div",{class:"bar"}, el("span",{text:name}), tr, el("span",{text:s? pct+"%":"–"})));
+  }
+  box.append(el("div",{class:"tiny"}, `Best streak ${S.best} · ${S.total} answered · ${S.miss.length} mock mistakes `,
+    el("button",{class:"linkbtn",text:"reset",onclick:()=>{ if(confirm("Reset all saved progress on this computer?")){ S={st:{},miss:[],best:0,streak:0,right:0,total:0}; save(); paintStats(); render(); }}})));
+}
+
+// ---------- filters ----------
+let topicsOn = new Set(Object.keys(TOPICS));
+function paintFilters(){
+  const f=$("#filters"); f.innerHTML="";
+  f.append(el("span",{class:"lbl",text:"Topics:"}));
+  for (const [t,name] of Object.entries(TOPICS)){
+    f.append(el("button",{class:"chip","aria-pressed":String(topicsOn.has(t)),text:name,onclick:()=>{
+      if (topicsOn.has(t) && topicsOn.size>1) topicsOn.delete(t); else topicsOn.add(t);
+      paintFilters(); resetQueues(); render(); }}));
+  }
+  f.append(el("button",{class:"chip",text:"all",onclick:()=>{ topicsOn=new Set(Object.keys(TOPICS)); paintFilters(); resetQueues(); render(); }}));
+}
+const inTopics = q => topicsOn.has(q.t);
+
+// ---------- tabs ----------
+const MODES = [
+  ["drill","Multiple choice", ()=>MC.filter(inTopics).length],
+  ["fill","Fill-in", ()=>FILL.filter(inTopics).length],
+  ["write","Short answer", ()=>SA.filter(inTopics).length],
+  ["cards","Flashcards", ()=>CARDS.length],
+  ["mock","Mock exam", null],
+  ["review","Mock mistakes", ()=>S.miss.length]
+];
+let mode = "drill";
+function paintTabs(){
+  const t=$("#tabs"); t.innerHTML="";
+  for (const [k,name,count] of MODES){
+    const b = el("button",{class:"tab",role:"tab","aria-selected":String(mode===k),onclick:()=>{ if(mock.running && k!=="mock" && !confirm("Leave the mock exam? Your answers so far will be lost.")) return; if(k!=="mock") mock.running=false; mode=k; paintTabs(); render(); }}, name);
+    if (count) b.append(el("span",{class:"n",text:String(count())}));
+    t.append(b);
+  }
+  $("#filters").style.display = (mode==="cards"||mode==="review") ? "none" : "";
+}
+
+// ---------- queues (prioritize unseen + missed) ----------
+let queues = {};
+function buildQueue(pool){
+  const w = q => { const r=S.st[q.id]; if(!r) return 0; if(r.r<r.s) return 1+r.r/(r.s||1); return 3; };
+  return shuffle(pool).sort((a,b)=>w(a)-w(b));
+}
+function resetQueues(){ queues = {}; }
+function next(kind, pool){
+  if (!queues[kind] || !queues[kind].length) queues[kind] = buildQueue(pool);
+  return queues[kind].shift();
+}
+
+// ---------- render ----------
+let cur = null, state = {};
+function render(){
+  paintTabs();
+  const c=$("#card"); c.innerHTML=""; state={};
+  ({drill:renderDrill, fill:renderFill, write:renderWrite, cards:renderCards, mock:renderMock, review:renderReview})[mode](c);
+}
+
+function metaLine(q, extra){
+  const r=S.st[q.id];
+  return el("div",{class:"meta"}, el("span",{class:"tag",text:TOPICS[q.t]}), extra||null,
+    r? el("span",{text:`seen ${r.s}× · right ${r.r}`}) : el("span",{text:"new"}));
+}
+
+// MC
+function mcBlock(q, onDone, opts={}){
+  const wrap = el("div");
+  wrap.append(el("div",{class:"q",text:q.q}));
+  const order = opts.order || shuffle(q.o.map((_,i)=>i));
+  const box = el("div",{class:"opts",role:"group","aria-label":"Answer options"});
+  const btns = order.map((oi,pos)=> el("button",{class:"opt",onclick:()=>choose(pos)}, el("span",{class:"k",text:"ABCD"[pos]}), el("span",{class:"txt",text:q.o[oi]})));
+  btns.forEach(b=>box.append(b)); wrap.append(box);
+  let done=false;
+  function choose(pos){
+    if (done) return; done=true;
+    const ok = order[pos]===q.a;
+    btns.forEach((b,i)=>{ b.disabled=true; if(order[i]===q.a) b.classList.add("correct"); else if(i===pos) b.classList.add("wrong"); else b.classList.add("dim"); });
+    if (!opts.silent){
+      wrap.append(el("div",{class:"why "+(ok?"good":"bad")}, el("b",{text:ok?"Yes.":"Not quite."}), q.e));
+    }
+    onDone(ok, order[pos]);
+  }
+  state.choose = choose; state.nopts = order.length;
+  return wrap;
+}
+function renderDrill(c){
+  const pool = MC.filter(inTopics);
+  if (!pool.length){ c.append(el("p",{class:"empty",text:"No questions in these topics."})); return; }
+  cur = next("drill", pool);
+  c.append(metaLine(cur));
+  const nextBtn = el("button",{class:"btn",text:"Next →",disabled:true,onclick:render});
+  c.append(mcBlock(cur,(ok)=>{ record(cur.id,ok); react(ok); nextBtn.disabled=false; nextBtn.focus(); state.answered=true; }));
+  c.append(el("div",{class:"row"}, nextBtn, el("span",{class:"hint",text:`${pool.length} questions in pool`})));
+  state.next = render;
+}
+
+// FILL
+function checkFill(q, val){
+  const v = norm(val); if (!v) return false;
+  return q.a.some(a=>{ const n=norm(a); return v===n || (n.length>3 && (v.includes(n) || (n.includes(v) && v.length>=Math.ceil(n.length*.75)))); });
+}
+function fillQuestion(q){
+  const parts = q.q.split("____"); const qd = el("div",{class:"q"});
+  parts.forEach((p,i)=>{ qd.append(p); if(i<parts.length-1) qd.append(el("span",{class:"blank"})); });
+  return qd;
+}
+function renderFill(c){
+  const pool = FILL.filter(inTopics);
+  if (!pool.length){ c.append(el("p",{class:"empty",text:"No fill-ins in these topics."})); return; }
+  cur = next("fill", pool);
+  c.append(metaLine(cur)); c.append(fillQuestion(cur));
+  const inp = el("input",{class:"fill",type:"text",placeholder:"Type your answer…","aria-label":"Your answer",autocomplete:"off",spellcheck:"false"});
+  const out = el("div");
+  const checkBtn = el("button",{class:"btn",text:"Check"});
+  const showBtn = el("button",{class:"btn ghost",text:"Show answer"});
+  const nextBtn = el("button",{class:"btn ghost",text:"Next →",disabled:true,onclick:render});
+  let done=false;
+  function finish(ok, given){
+    if (done) return; done=true; inp.disabled=true; checkBtn.disabled=true; showBtn.disabled=true; nextBtn.disabled=false;
+    record(cur.id, ok); react(ok);
+    const why = el("div",{class:"why "+(ok?"good":"bad")}, el("b",{text:ok?"Yes.":"Answer:"}), (ok?"":cur.a[0]+" · ")+cur.e);
+    if (!ok && given) why.append(el("div",{style:"margin-top:8px"}, el("button",{class:"btn small ghost",text:"Mark me right (typo / synonym)",onclick:e=>{ const r=S.st[cur.id]; r.r++; S.right++; S.streak++; S.best=Math.max(S.best,S.streak); save(); paintStats(); e.target.disabled=true; say(pick(LINES.good),"good"); }})));
+    out.append(why); nextBtn.focus(); state.answered=true;
+  }
+  checkBtn.onclick=()=>finish(checkFill(cur, inp.value), inp.value.trim());
+  showBtn.onclick=()=>finish(false, "");
+  inp.addEventListener("keydown",e=>{ if(e.key==="Enter"){ e.preventDefault(); e.stopPropagation(); if(!done) checkBtn.click(); else render(); }});
+  c.append(inp, out, el("div",{class:"row"}, checkBtn, showBtn, nextBtn));
+  setTimeout(()=>inp.focus(),30);
+  state.next = render;
+}
+
+// WRITE (short answer)
+function saBlock(q, opts={}){
+  const wrap=el("div");
+  wrap.append(el("div",{class:"q"}, el("span",{class:"tag",style:"margin-right:8px",text:`${q.m} marks`}), q.q));
+  const ta = el("textarea",{placeholder:`Aim for ~${q.m} distinct points. Try Claim → Mechanism → Evidence → Link.`,"aria-label":"Your answer"});
+  if (opts.value) ta.value = opts.value;
+  wrap.append(ta); wrap.ta = ta;
+  return wrap;
+}
+function markingList(q, onChange){
+  const ul = el("ul",{class:"pts"}); const checks=[];
+  q.pts.forEach(p=>{ const cb=el("input",{type:"checkbox"}); const lab=el("label",{}, cb, el("span",{text:p}));
+    cb.addEventListener("change",()=>{ lab.classList.toggle("on",cb.checked); onChange(checks.filter(x=>x.checked).length); });
+    checks.push(cb); ul.append(el("li",{},lab)); });
+  return ul;
+}
+function scaled(q,n){ return Math.round(q.m*n/q.pts.length*2)/2; }
+let saTimer=null;
+function renderWrite(c){
+  const pool = SA.filter(inTopics);
+  if (!pool.length){ c.append(el("p",{class:"empty",text:"No short answers in these topics."})); return; }
+  cur = next("write", pool);
+  c.append(metaLine(cur, el("span",{text:`suggested time ${cur.m*2} min`})));
+  const blk = saBlock(cur); c.append(blk);
+  const tm = el("span",{class:"timer",text:"0:00"}); let t0=Date.now(); clearInterval(saTimer);
+  saTimer=setInterval(()=>{ const s=Math.floor((Date.now()-t0)/1000); tm.textContent=`${Math.floor(s/60)}:${String(s%60).padStart(2,"0")}`; tm.classList.toggle("low", s>cur.m*120); },1000);
+  const res = el("div");
+  const reveal = el("button",{class:"btn",text:"Reveal marking points",onclick:()=>{
+    clearInterval(saTimer); reveal.disabled=true; blk.ta.readOnly=true;
+    const sc = el("span",{class:"score",text:`0 / ${cur.m}`});
+    res.append(el("div",{class:"why"}, el("b",{text:"Tick what you actually wrote:"}), markingList(cur, n=>{ sc.textContent=`${scaled(cur,n)} / ${cur.m}`; }),
+      el("div",{class:"row"}, sc, el("button",{class:"btn ghost",text:"Save & next →",onclick:()=>{
+        const n = res.querySelectorAll("input:checked").length; const ok = scaled(cur,n) >= cur.m*0.6;
+        record(cur.id, ok); react(ok); render(); }}))));
+  }});
+  c.append(el("div",{class:"row"}, reveal, tm, el("button",{class:"btn ghost",text:"Skip",onclick:()=>{clearInterval(saTimer); render();}})), res);
+  say("Write it like the real thing. One point per mark, then be honest with the ticks.");
+}
+
+// CARDS
+let cardDeck=[], cardIdx=0;
+function renderCards(c){
+  if (!cardDeck.length){ cardDeck = shuffle(CARDS); cardIdx=0; }
+  const [term, def] = cardDeck[cardIdx];
+  c.append(el("div",{class:"meta"}, el("span",{class:"tag",text:"Flashcards"}), el("span",{text:`${cardIdx+1} / ${cardDeck.length}`})));
+  const p = el("div",{class:"prog"}); const pi = el("i"); pi.style.width = `${100*(cardIdx+1)/cardDeck.length}%`; p.append(pi); c.append(p);
+  const flip = el("div",{class:"flip",tabindex:"0",role:"button","aria-label":"Flip card"},
+    el("div",{class:"inner"}, el("div",{class:"face front"}, el("div",{class:"term",text:term}), el("div",{class:"hint",style:"margin-top:14px",text:"click or Space to flip"})),
+      el("div",{class:"face back"}, el("div",{text:def}))));
+  flip.onclick=()=>flip.classList.toggle("on");
+  c.append(flip);
+  const go = d => { cardIdx=(cardIdx+d+cardDeck.length)%cardDeck.length; render(); };
+  c.append(el("div",{class:"row"},
+    el("button",{class:"btn ghost",text:"← Back",onclick:()=>go(-1)}),
+    el("button",{class:"btn ghost",text:"Again later",onclick:()=>{ cardDeck.push(cardDeck.splice(cardIdx,1)[0]); render(); }}),
+    el("button",{class:"btn",text:"Got it →",onclick:()=>go(1)}),
+    el("button",{class:"btn ghost small",text:"Shuffle",onclick:()=>{ cardDeck=shuffle(CARDS); cardIdx=0; render(); }})));
+  state.flip=()=>flip.classList.toggle("on"); state.prev=()=>go(-1); state.next=()=>go(1);
+}
+
+// MOCK EXAM
+const mock = { running:false, items:[], i:0, end:0, timer:null, cfg:{mc:15,fi:8,sa:2,min:40}, finished:false };
+function renderMock(c){
+  if (mock.finished) return renderMockResults(c);
+  if (!mock.running){
+    c.append(el("div",{class:"meta"}, el("span",{class:"tag",text:"Mock exam"})));
+    c.append(el("div",{class:"q",text:"A timed mini-final from the topics you've selected. No feedback until you submit, just like Wednesday."}));
+    const mk = (label,key,vals) => { const s=el("select",{"aria-label":label}); vals.forEach(v=>s.append(el("option",{value:v,text:String(v),selected:v===mock.cfg[key]}))); s.onchange=()=>mock.cfg[key]=+s.value; return el("label",{}, el("span",{text:label}), s); };
+    c.append(el("div",{class:"setup"},
+      mk("Multiple choice","mc",[10,15,20,30]), mk("Fill in the blank","fi",[0,5,8,12]), mk("Short answers","sa",[0,1,2,3]), mk("Time (minutes)","min",[20,30,40,60,90])));
+    c.append(el("div",{class:"row"}, el("button",{class:"btn",text:"Start the clock",onclick:startMock})));
+    say("Mock exam: MC and fill-ins first, then the big-mark short answers. Pace it.");
+    return;
+  }
+  const it = mock.items[mock.i];
+  const head = el("div",{class:"meta"}, el("span",{class:"tag",text:`Q${mock.i+1} of ${mock.items.length}`}), el("span",{class:"tag",text:TOPICS[it.q.t]}), mock.timerEl);
+  c.append(head);
+  const p = el("div",{class:"prog"}); const pi=el("i"); pi.style.width=`${100*(mock.i)/mock.items.length}%`; p.append(pi); c.append(p);
+  if (it.kind==="mc"){
+    const wrap=el("div"); wrap.append(el("div",{class:"q",text:it.q.q}));
+    const box=el("div",{class:"opts"});
+    it.order.forEach((oi,pos)=>{ const b=el("button",{class:"opt"+(it.ans===oi?" correct":""),onclick:()=>{ it.ans=oi; render(); }}, el("span",{class:"k",text:"ABCD"[pos]}), el("span",{class:"txt",text:it.q.o[oi]})); box.append(b); });
+    wrap.append(box); c.append(wrap);
+    state.choose = pos => { it.ans = it.order[pos]; render(); }; state.nopts=it.order.length;
+  } else if (it.kind==="fi"){
+    c.append(fillQuestion(it.q));
+    const inp=el("input",{class:"fill",type:"text",placeholder:"Type your answer…",value:it.ans||"","aria-label":"Your answer",autocomplete:"off",spellcheck:"false"});
+    inp.addEventListener("input",()=>it.ans=inp.value);
+    inp.addEventListener("keydown",e=>{ if(e.key==="Enter"){ e.preventDefault(); e.stopPropagation(); go(1);} });
+    c.append(inp); setTimeout(()=>inp.focus(),30);
+  } else {
+    const blk=saBlock(it.q,{value:it.ans||""}); blk.ta.addEventListener("input",()=>it.ans=blk.ta.value); c.append(blk);
+  }
+  const go = d => { mock.i=Math.max(0,Math.min(mock.items.length-1,mock.i+d)); render(); };
+  const last = mock.i===mock.items.length-1;
+  c.append(el("div",{class:"row"},
+    el("button",{class:"btn ghost",text:"← Prev",disabled:mock.i===0,onclick:()=>go(-1)}),
+    last ? el("button",{class:"btn",text:"Submit exam",onclick:()=>{ if(confirm("Submit and see results?")) finishMock(); }})
+         : el("button",{class:"btn",text:"Next →",onclick:()=>go(1)}),
+    el("span",{class:"hint",text:`${mock.items.filter(x=>x.ans!=null && String(x.ans).trim()!=="").length}/${mock.items.length} answered`})));
+  state.next=()=>{ if(!last) go(1); };
+}
+function startMock(){
+  const mcs=shuffle(MC.filter(inTopics)).slice(0,mock.cfg.mc).map(q=>({kind:"mc",q,order:shuffle(q.o.map((_,i)=>i)),ans:null}));
+  const fis=shuffle(FILL.filter(inTopics)).slice(0,mock.cfg.fi).map(q=>({kind:"fi",q,ans:""}));
+  const sas=shuffle(SA.filter(inTopics)).slice(0,mock.cfg.sa).map(q=>({kind:"sa",q,ans:"",got:0}));
+  mock.items=[...mcs,...fis,...sas]; if(!mock.items.length){ alert("No questions in the selected topics."); return; }
+  mock.i=0; mock.running=true; mock.finished=false; mock.end=Date.now()+mock.cfg.min*60000;
+  mock.timerEl = el("span",{class:"timer",text:""});
+  clearInterval(mock.timer);
+  const tick=()=>{ const ms=mock.end-Date.now(); if(ms<=0){ clearInterval(mock.timer); mock.timerEl.textContent="0:00"; if(mock.running){ say("Time! Pens down.","bad"); finishMock(); } return; }
+    const m=Math.floor(ms/60000), s=Math.floor(ms%60000/1000); mock.timerEl.textContent=`${m}:${String(s).padStart(2,"0")}`; mock.timerEl.classList.toggle("low", ms<5*60000); };
+  tick(); mock.timer=setInterval(tick,1000);
+  say("Clock's running. Trust your first read on MC."); render();
+}
+function finishMock(){
+  clearInterval(mock.timer); mock.running=false; mock.finished=true;
+  for (const it of mock.items){
+    if (it.kind==="mc"){ it.ok = it.ans===it.q.a; record(it.q.id,it.ok,"mock"); }
+    if (it.kind==="fi"){ it.ok = checkFill(it.q,it.ans||""); record(it.q.id,it.ok,"mock"); }
+  }
+  render();
+}
+function renderMockResults(c){
+  const auto = mock.items.filter(i=>i.kind!=="sa"); const right=auto.filter(i=>i.ok).length;
+  const sas = mock.items.filter(i=>i.kind==="sa");
+  const saMax = sas.reduce((a,i)=>a+i.q.m,0);
+  const totalEl = el("span",{class:"score"});
+  const upd = () => { const saGot = sas.reduce((a,i)=>a+scaled(i.q,i.got||0),0); const tot=right+saGot, max=auto.length+saMax; totalEl.textContent=`${tot} / ${max}  (${max?Math.round(100*tot/max):0}%)`; };
+  c.append(el("div",{class:"meta"}, el("span",{class:"tag",text:"Mock exam results"})));
+  c.append(el("div",{class:"row",style:"margin-top:4px"}, totalEl, el("span",{class:"hint",text:sas.length?"Tick the short-answer marking points below to finish your score.":""})));
+  // by topic
+  const bt={}; for(const i of auto){ (bt[i.q.t]=bt[i.q.t]||[0,0]); bt[i.q.t][1]++; if(i.ok) bt[i.q.t][0]++; }
+  c.append(el("p",{class:"hint",text:Object.entries(bt).map(([t,[a,b]])=>`${TOPICS[t]} ${a}/${b}`).join(" · ")}));
+  const rv=el("div",{class:"review"});
+  mock.items.forEach((it,n)=>{
+    if (it.kind==="sa"){
+      const box=el("div",{class:"ritem"}, el("div",{class:"qq",text:`Q${n+1} [${it.q.m} marks] ${it.q.q}`}),
+        el("div",{class:"hint",style:"white-space:pre-wrap;margin:6px 0",text:it.ans? "Your answer: "+it.ans : "(no answer written)"}),
+        markingList(it.q, k=>{ it.got=k; upd(); }));
+      rv.append(box); return;
+    }
+    const given = it.kind==="mc" ? (it.ans==null?"(blank)":it.q.o[it.ans]) : (it.ans||"(blank)");
+    const correct = it.kind==="mc" ? it.q.o[it.q.a] : it.q.a[0];
+    rv.append(el("div",{class:"ritem "+(it.ok?"ok":"no")}, el("div",{class:"qq",text:`Q${n+1}. ${it.q.q}`}),
+      el("div",{text:(it.ok?"✓ ":"✗ You: "+given+"  →  ")+correct}), el("div",{class:"hint",text:it.q.e})));
+  });
+  c.append(rv);
+  c.append(el("div",{class:"row"}, el("button",{class:"btn",text:"New mock",onclick:()=>{ mock.finished=false; render(); }}), el("button",{class:"btn ghost",text:"Review mock mistakes",onclick:()=>{ mode="review"; render(); }})));
+  upd();
+  const pct = auto.length? right/auto.length : 0;
+  say(pct>=0.8? "That's an A-range run. Do it again tomorrow to make it stick." : pct>=0.6 ? "Solid base. Review the red ones, then go again." : "Good diagnostic. The red ones are your study list.", pct>=0.6?"cheer":"bad");
+}
+
+// REVIEW (mistakes)
+function renderReview(c){
+  const ids = S.miss.filter(id=>byId[id] && !id.startsWith("sa"));
+  c.append(el("div",{class:"meta"}, el("span",{class:"tag",text:"Mock mistakes"}), el("span",{text:`${ids.length} to review`})));
+  if (!ids.length){ c.append(el("p",{class:"empty",text:"Questions you miss in a mock exam land here. Run a mock, then come back."})); return; }
+  const id = (state.reviewId && ids.includes(state.reviewId)) ? state.reviewId : pick(ids);
+  cur = byId[id];
+  const nextBtn = el("button",{class:"btn",text:"Next →",disabled:true,onclick:render});
+  if (id.startsWith("mc")){
+    c.append(mcBlock(cur,(ok)=>{ record(cur.id,ok,"review"); react(ok); nextBtn.disabled=false; nextBtn.focus(); state.answered=true; }));
+  } else {
+    c.append(fillQuestion(cur));
+    const inp=el("input",{class:"fill",type:"text",placeholder:"Type your answer…","aria-label":"Your answer",autocomplete:"off"});
+    const out=el("div"); let done=false;
+    const chk=()=>{ if(done) return render(); done=true; const ok=checkFill(cur,inp.value); record(cur.id,ok,"review"); react(ok); state.answered=true; inp.disabled=true;
+      out.append(el("div",{class:"why "+(ok?"good":"bad")}, el("b",{text:ok?"Yes.":"Answer:"}), (ok?"":cur.a[0]+" · ")+cur.e)); nextBtn.disabled=false; nextBtn.focus(); };
+    inp.addEventListener("keydown",e=>{ if(e.key==="Enter"){ e.preventDefault(); e.stopPropagation(); chk(); }});
+    c.append(inp,out, el("div",{class:"row"}, el("button",{class:"btn ghost",text:"Check",onclick:chk})));
+    setTimeout(()=>inp.focus(),30);
+  }
+  c.append(el("div",{class:"row"}, nextBtn, el("span",{class:"hint",text:"Get it right once and it leaves this list."})));
+  state.next=render;
+}
+
+// ---------- keyboard ----------
+document.addEventListener("keydown", e=>{
+  const tag=(e.target.tagName||"").toLowerCase(); if (tag==="textarea"||tag==="input"||tag==="select") return;
+  const k=e.key.toLowerCase();
+  if (state.choose && !state.answered){ const map={"1":0,"2":1,"3":2,"4":3,a:0,b:1,c:2,d:3}; if (k in map && map[k]<state.nopts){ e.preventDefault(); state.choose(map[k]); return; } }
+  if (mode==="cards"){ if(k===" "){ e.preventDefault(); state.flip&&state.flip(); } if(k==="arrowright") state.next&&state.next(); if(k==="arrowleft") state.prev&&state.prev(); return; }
+  if ((k==="enter"||k==="arrowright") && state.next && (state.answered || mode==="mock")) { if (tag==="button" && k==="enter") return; e.preventDefault(); state.next(); }
+});
+
+// ---------- boot ----------
+countdown(); setInterval(countdown, 30000);
+paintFilters(); paintStats(); render();
+const days = Math.ceil((new Date(2026,11,9,13)-new Date())/864e5);
+say(days>0 ? `${days} day${days===1?"":"s"} to the final. Let's get some reps in. <span class='em'>Start with whatever scares you most.</span>` : pick(LINES.idle));
+})();
+</script>
+<script>
+// keeps the app usable offline once it has loaded (only on the live site)
+if ("serviceWorker" in navigator && location.protocol === "https:") { try { navigator.serviceWorker.register("sw.js"); } catch (e) {} }
+</script>
+</body>
+</html>
