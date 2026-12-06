@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T05:26+00:00",
+ "updated": "2026-12-06T17:58+00:00",
  "sources_ok": [
   "The Narwhal",
   "Corporate Knights",
@@ -27,10 +27,10 @@
   "Noticias ONU"
  ],
  "sources_errors": {
-  "The Energy Mix": "Remote end closed connection without response",
+  "The Energy Mix": "not well-formed (invalid token): line 1, column 119",
   "CBC News": "The read operation timed out",
   "UN News": "not well-formed (invalid token): line 1, column 0",
-  "Carbon Herald": "Remote end closed connection without response",
+  "Carbon Herald": "not well-formed (invalid token): line 1, column 119",
   "Noticias ONU": "not well-formed (invalid token): line 1, column 0"
  },
  "topics": [
@@ -84,6 +84,34 @@
   ]
  },
  "items": [
+  {
+   "id": "6982e3111768",
+   "title": "The Toxic Toll of Burning Plastic Waste",
+   "link": "https://insideclimatenews.org/news/06122026/plastic-waste-burning-pollution/",
+   "source": "Inside Climate News",
+   "region": "international",
+   "tags": [],
+   "summary": "This story was supported by the Pulitzer Center. Lisa Thompson was studying the hazards of cooking on open wood fires in Guatemala’s highlands about a decade ago when a chance sighting led her to the epicenter of a global environmental health crisis. Thompson…",
+   "image": "https://insideclimatenews.org/wp-content/uploads/2026/12/Guatemala-Plastic-Waste-0330.jpg",
+   "image_checked": 2,
+   "published": "2026-12-06T10:00+00:00",
+   "first_seen": "2026-12-06T17:58+00:00"
+  },
+  {
+   "id": "6db451c04b23",
+   "title": "ESG Today: Week in Review",
+   "link": "https://www.esgtoday.com/esg-today-week-in-review-286/?utm_source=rss&utm_medium=rss&utm_campaign=esg-today-week-in-review-286",
+   "source": "ESG Today",
+   "region": "international",
+   "tags": [
+    "Finance"
+   ],
+   "summary": "This week in ESG news: EIB launches free climate risk assessment solution for investors; EFRAG",
+   "image": "https://www.esgtoday.com/wp-content/uploads/2026/11/Wind-Austria-1.jpg",
+   "image_checked": false,
+   "published": "2026-12-06T08:15+00:00",
+   "first_seen": "2026-12-06T17:58+00:00"
+  },
   {
    "id": "88da3c1be6d8",
    "title": "Federal Agency Pauses Controversial Dam Project on the Edge of Zion National Park",
@@ -2185,65 +2213,6 @@
    "image": "https://img.canarymedia.com/content/uploads/Heat-pump-on-yellow-wall-Seattle_Flickr.jpg?auto=compress%2Cformat&crop=focalpoint&fit=crop&fp-x=0.5&fp-y=0.5&h=630&q=82&w=1200&s=2ec387434bd079d4a99183ade3535bf3",
    "image_checked": false,
    "published": "2026-11-30T08:30+00:00",
-   "first_seen": "2026-12-01T03:36+00:00"
-  },
-  {
-   "id": "c310e612e223",
-   "title": "Every drop counts: Why the world is gathering in Abu Dhabi to talk about water",
-   "link": "https://news.un.org/feed/view/en/story/2026/11/1168890",
-   "source": "UN News",
-   "region": "international",
-   "tags": [
-    "Climate & nature"
-   ],
-   "summary": "Water is the first thing a newborn baby needs – and the last thing any of us can live without. It is the liquid which hydrates us, it grows the rice and wheat which feeds the world, keeps clinics clean and factories running.",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/11/05-11-2026-UNICEF-Afghanistan.jpg/image560x340cropped.jpg",
-   "image_checked": false,
-   "published": "2026-11-29T12:00+00:00",
-   "first_seen": "2026-12-01T03:36+00:00"
-  },
-  {
-   "id": "eadbefcc7e08",
-   "title": "From Baltimore to Tajikistan: How a young innovator is taking on the global water crisis",
-   "link": "https://news.un.org/feed/view/en/story/2026/11/1168892",
-   "source": "UN News",
-   "region": "international",
-   "tags": [
-    "Climate & nature",
-    "Transport & cities"
-   ],
-   "summary": "In 2020, while volunteering at food and water distribution drives in the historic US city of Baltimore, Noemi Florea witnessed a crisis largely overlooked in one of the world’s wealthiest countries: entire communities lacked access to clean water.",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/11/25-11-2026-Cycleau-Tajikistan.jpg/image560x340cropped.jpg",
-   "image_checked": false,
-   "published": "2026-11-29T12:00+00:00",
-   "first_seen": "2026-12-01T03:36+00:00"
-  },
-  {
-   "id": "63ea1d7cc6e0",
-   "title": "What’s Bringing Tropical Sea Turtle Nests North?",
-   "link": "https://insideclimatenews.org/news/29112026/olive-ridley-sea-turtles-nesting-north/",
-   "source": "Inside Climate News",
-   "region": "international",
-   "tags": [],
-   "summary": "In May, on a dark stretch of beach on the Atlantic coast of Florida, Bo Huff came upon a sea turtle doing something seemingly normal. A moment later, he realized it was actually one of the odder things to happen on this shoreline in years. Huff, a nighttime…",
-   "image": "https://insideclimatenews.org/wp-content/uploads/2026/11/GettyImages-2296083006-1024x683.jpg",
-   "image_checked": true,
-   "published": "2026-11-29T10:00+00:00",
-   "first_seen": "2026-12-01T03:36+00:00"
-  },
-  {
-   "id": "45b1210325ce",
-   "title": "ESG Today: Week in Review",
-   "link": "https://www.esgtoday.com/esg-today-week-in-review-285/?utm_source=rss&utm_medium=rss&utm_campaign=esg-today-week-in-review-285",
-   "source": "ESG Today",
-   "region": "international",
-   "tags": [
-    "Policy"
-   ],
-   "summary": "This week in ESG news: COP31 ends without a final agreement over failure to address",
-   "image": "https://www.esgtoday.com/wp-content/uploads/2026/11/Wind-Austria-1.jpg",
-   "image_checked": false,
-   "published": "2026-11-29T08:57+00:00",
    "first_seen": "2026-12-01T03:36+00:00"
   }
  ]
