@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T14:35+00:00",
+ "updated": "2026-12-07T23:00+00:00",
  "sources_ok": [
   "The Narwhal",
   "Corporate Knights",
@@ -85,8 +85,221 @@
  },
  "items": [
   {
+   "id": "a18c6d25676d",
+   "title": "Two companies are turning Europe’s trash into Canadian cash",
+   "link": "https://www.nationalobserver.com/2026/12/03/analysis/two-companies-are-turning-europes-trash-canadian-cash",
+   "source": "Canada's National Observer",
+   "region": "canada",
+   "tags": [
+    "Supply chain & procurement"
+   ],
+   "summary": "With China dominating the global magnet market, two Canadian companies see an opportunity in Europe’s discarded electronics. But the economics of recycling rare earths could depend as much on the copper and steel recovered alongside them.",
+   "image": "",
+   "image_checked": 2,
+   "published": "2026-12-07T22:51+00:00",
+   "first_seen": "2026-12-07T23:00+00:00"
+  },
+  {
+   "id": "6d49075e6363",
+   "title": "Anthropic gets a bruising ESG rating",
+   "link": "https://corporateknights.com/artificial-intelligence/anthropic-gets-a-bruising-esg-rating/",
+   "source": "Corporate Knights",
+   "region": "canada",
+   "tags": [
+    "Reporting & standards",
+    "Finance"
+   ],
+   "summary": "Sustainalytics rates the AI firm as higher risk than most of its competitors, but the stock is still expected to be held widely in index funds",
+   "image": "https://corporateknights.com/wp-content/uploads/2026/12/CKweb_Anthropic_JackDylan.jpg",
+   "image_checked": 2,
+   "published": "2026-12-07T22:49+00:00",
+   "first_seen": "2026-12-07T23:00+00:00"
+  },
+  {
+   "id": "0ba639f46997",
+   "title": "Humedales: una oportunidad para repensar el desarrollo",
+   "link": "https://www.paiscircular.cl/opinion/humedales-una-oportunidad-para-repensar-el-desarrollo/",
+   "source": "País Circular (Chile)",
+   "region": "latam",
+   "tags": [
+    "Climate & nature"
+   ],
+   "summary": "\"Lejos de constituir un obstáculo para el progreso, los humedales conforman una extraordinaria infraestructura natural. Regulan inundaciones, recargan acuíferos, filtran contaminantes, capturan carbono y amortiguan los efectos de las marejadas. La aparente…",
+   "image": "https://www.paiscircular.cl/wp-content/uploads/2025/07/la-chimba.jpg",
+   "image_checked": 2,
+   "published": "2026-12-07T21:40+00:00",
+   "first_seen": "2026-12-07T23:00+00:00"
+  },
+  {
+   "id": "8485c629d2a5",
+   "title": "Bill C-39 does not guarantee project approval, environment minister says",
+   "link": "https://globalnews.ca/news/12182609/julie-dabrusin-bill-c-39/",
+   "source": "Global News",
+   "region": "canada",
+   "tags": [
+    "Policy"
+   ],
+   "summary": "Part of the Liberal government's marque bill proposes allowing project proponents to begin preliminary work before getting the necessary cabinet approvals.",
+   "image": "https://globalnews.ca/wp-content/uploads/2026/12/Julie-Dabrusin-Bill-C-39.jpg?quality=65&strip=all",
+   "image_checked": false,
+   "published": "2026-12-07T20:46+00:00",
+   "first_seen": "2026-12-07T23:00+00:00"
+  },
+  {
+   "id": "b5f0ac737bfb",
+   "title": "Bad news for beavers: Ontario proposes law that makes it easier to destroy dams",
+   "link": "https://thenarwhal.ca/ontario-bill-155-beaver-dams/?utm_source=rss",
+   "source": "The Narwhal",
+   "region": "canada",
+   "tags": [
+    "Policy"
+   ],
+   "summary": "If passed, the Ford government’s Bill 155 would allow people to remove some beaver dams without authorization from the Ministry of Natural Resources. Critics say it puts the animals and the wetlands they support at risk",
+   "image": "https://thenarwhal.ca/wp-content/uploads/2026/12/DSC9402-2-1400x1120.jpg",
+   "image_checked": false,
+   "published": "2026-12-07T20:39+00:00",
+   "first_seen": "2026-12-07T23:00+00:00"
+  },
+  {
+   "id": "4aad44433f8a",
+   "title": "Sea level rise: At least one-third of land on tropical atolls to ‘become unsafe’ by 2100",
+   "link": "https://www.carbonbrief.org/sea-level-rise-at-least-one-third-of-land-on-tropical-atolls-to-become-unsafe-by-2100",
+   "source": "Carbon Brief",
+   "region": "international",
+   "tags": [],
+   "summary": "More than one-third of “currently safe” land on atolls – low-lying, tropical islands ringed by coral reefs – could be…",
+   "image": "https://www.carbonbrief.org/wp-content/uploads/2026/10/cb-plus-banner-scaled.png",
+   "image_checked": false,
+   "published": "2026-12-07T20:00+00:00",
+   "first_seen": "2026-12-07T23:00+00:00"
+  },
+  {
+   "id": "c6b2c6411d62",
+   "title": "Scrapping climate targets and wildlife protection: 5 key findings from Ontario’s auditor general report",
+   "link": "https://thenarwhal.ca/ontario-2026-auditor-general-report-environment/?utm_source=rss",
+   "source": "The Narwhal",
+   "region": "canada",
+   "tags": [
+    "Policy",
+    "Climate & nature"
+   ],
+   "summary": "The Doug Ford government has violated Ontario’s foundational environmental law more than previous administrations, the watchdog says",
+   "image": "https://thenarwhal.ca/wp-content/uploads/2026/12/CP-Shelley-Spence-2026-McAdorey-WEB-1400x933.jpg",
+   "image_checked": false,
+   "published": "2026-12-07T17:50+00:00",
+   "first_seen": "2026-12-07T23:00+00:00"
+  },
+  {
+   "id": "43b53b60b441",
+   "title": "Q&A: How the IPCC narrowly avoided a financial ‘precipice’ – and what happens next",
+   "link": "https://www.carbonbrief.org/qa-how-the-ipcc-narrowly-avoided-a-financial-precipice-and-what-happens-next",
+   "source": "Carbon Brief",
+   "region": "international",
+   "tags": [
+    "Policy",
+    "Finance"
+   ],
+   "summary": "The Intergovernmental Panel on Climate Change (IPCC) has agreed on a partial budget for 2027, in what chair Prof Jim…",
+   "image": "https://www.carbonbrief.org/wp-content/uploads/2026/10/cb-plus-banner-scaled.png",
+   "image_checked": false,
+   "published": "2026-12-07T17:30+00:00",
+   "first_seen": "2026-12-07T23:00+00:00"
+  },
+  {
+   "id": "4a2c4731b552",
+   "title": "Shein faces $100M FTC settlement over supply chain, cotton-origin claims",
+   "link": "https://www.esgdive.com/news/shein-faces-100m-ftc-settlement-over-supply-chain-cotton-origin-claims-evolushein/876568/",
+   "source": "ESG Dive",
+   "region": "international",
+   "tags": [
+    "Supply chain & procurement",
+    "Policy"
+   ],
+   "summary": "The Federal Trade Commission alleged the e-commerce company deceptively marketed certain products as meeting responsible sourcing thresholds, among other violations.",
+   "image": "https://imgproxy.divecdn.com/eZ8jYWGiQN_aMSSLk1OlNQNgRi4BT3jcJrqKpyMiiqw/g:nowe:0:20/c:1024:578/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMTU0NjczMzkwLmpwZw==.webp",
+   "image_checked": false,
+   "published": "2026-12-07T17:00+00:00",
+   "first_seen": "2026-12-07T23:00+00:00"
+  },
+  {
+   "id": "b8947d432217",
+   "title": "Accenture terminates Americas CEO over relationship with employee",
+   "link": "https://www.esgdive.com/news/accenture-terminates-americas-ceo-over-relationship-with-employee/876570/",
+   "source": "ESG Dive",
+   "region": "international",
+   "tags": [
+    "Reporting & standards"
+   ],
+   "summary": "John Walsh was terminated for cause after an independent review discovered “an undisclosed personal relationship with an employee,” the accounting firm said.",
+   "image": "https://imgproxy.divecdn.com/e1sTVOc_xmz4sFrgj2PYVEhke2PRnvjzcW-39_W47XQ/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xMTcwOTg4NzY5LmpwZw==.webp",
+   "image_checked": false,
+   "published": "2026-12-07T16:59+00:00",
+   "first_seen": "2026-12-07T23:00+00:00"
+  },
+  {
+   "id": "7dccedb8fb7a",
+   "title": "As COP31 ends in failure, Indigenous youth delegates voice frustration",
+   "link": "https://thenarwhal.ca/indigenous-youth-cop31-bc/?utm_source=rss",
+   "source": "The Narwhal",
+   "region": "canada",
+   "tags": [
+    "Policy"
+   ],
+   "summary": "After seeing climate change impacts in their territories, youth say there's value in holding Canada to account on global stage",
+   "image": "https://thenarwhal.ca/wp-content/uploads/2026/12/55657287893_39ddbb60b2_o-1400x931.png",
+   "image_checked": false,
+   "published": "2026-12-07T16:19+00:00",
+   "first_seen": "2026-12-07T23:00+00:00"
+  },
+  {
+   "id": "2af1df97f184",
+   "title": "Environment and Climate Change Canada to hold media availability on this winter’s seasonal outlook",
+   "link": "https://www.canada.ca/en/environment-climate-change/news/2026/12/environment-and-climate-change-canada-to-hold-media-availability-on-this-winters-seasonal-outlook.html",
+   "source": "Environment and Climate Change Canada",
+   "region": "canada",
+   "tags": [
+    "Climate & nature"
+   ],
+   "summary": "Environment and Climate Change Canada meteorologists and climate scientists will hold a media availability and answer questions about Canada’s winter seasonal outlook, including expected impacts from a very strong El Niño.",
+   "image": "https://www.canada.ca/en/environment-climate-change/news/2026/12/environment-and-climate-change-canada-to-hold-media-availability-on-this-winters-seasonal-outlook.html",
+   "image_checked": 2,
+   "published": "2026-12-07T16:10+00:00",
+   "first_seen": "2026-12-07T23:00+00:00"
+  },
+  {
+   "id": "30f91745848b",
+   "title": "GRI Calls for Global Sustainability Reporting System Based on “GRI+ISSB” Model",
+   "link": "https://www.esgtoday.com/gri-calls-for-global-sustainability-reporting-system-based-on-griissb-model/?utm_source=rss&utm_medium=rss&utm_campaign=gri-calls-for-global-sustainability-reporting-system-based-on-griissb-model",
+   "source": "ESG Today",
+   "region": "international",
+   "tags": [
+    "Reporting & standards"
+   ],
+   "summary": "The Global Reporting Initiative (GRI) issued a paper advocating for countries to support a global",
+   "image": "https://www.esgtoday.com/wp-content/uploads/2026/12/GRI-ISSB.jpg",
+   "image_checked": false,
+   "published": "2026-12-07T15:39+00:00",
+   "first_seen": "2026-12-07T23:00+00:00"
+  },
+  {
+   "id": "116386c53c84",
+   "title": "Mars inks California solar deal to cut supply chain emissions",
+   "link": "https://www.supplychaindive.com/news/mars-inks-california-solar-deal-to-cut-supply-chain-emissions/876482/",
+   "source": "Supply Chain Dive",
+   "region": "international",
+   "tags": [
+    "Buildings & energy",
+    "Supply chain & procurement"
+   ],
+   "summary": "The Snickers maker is backing two solar projects totaling 203 MW through an agreement with renewable energy developer Terra-Gen to help cut its supply chain emissions.",
+   "image": "https://imgproxy.divecdn.com/6ufF1q3sJGkg17VrW3KT08JGseFcx0mh-QtF9_1HrHo/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy01MTE4MzU0NzguanBn.webp",
+   "image_checked": false,
+   "published": "2026-12-07T14:57+00:00",
+   "first_seen": "2026-12-07T23:00+00:00"
+  },
+  {
    "id": "92f0a24a497c",
-   "title": "LGT Raises Over $600 Million for Private Equity Impact Fund",
+   "title": "LGT Capital Partners Raises Over $600 Million for Private Equity Impact Fund",
    "link": "https://www.esgtoday.com/lgt-raises-over-600-million-for-private-equity-impact-fund/?utm_source=rss&utm_medium=rss&utm_campaign=lgt-raises-over-600-million-for-private-equity-impact-fund",
    "source": "ESG Today",
    "region": "international",
@@ -236,7 +449,7 @@
   },
   {
    "id": "94e4e75c1d90",
-   "title": "TerraPower novel reactor is a big test for the nuclear revival",
+   "title": "TerraPower's novel reactor is a big test for the nuclear revival",
    "link": "https://www.canarymedia.com/articles/nuclear/terrapower-novel-reactor-nuclear-revival",
    "source": "Canary Media",
    "region": "international",
@@ -435,22 +648,6 @@
    "first_seen": "2026-12-04T18:08+00:00"
   },
   {
-   "id": "ecd496426bf8",
-   "title": "Mars inks California solar deal to cut supply chain emissions",
-   "link": "https://www.esgdive.com/news/mars-terra-gen-deal-to-boost-renewable-energy-capacity-in-california-decarbonize-supply-chain/876456/",
-   "source": "ESG Dive",
-   "region": "international",
-   "tags": [
-    "Buildings & energy",
-    "Supply chain & procurement"
-   ],
-   "summary": "The Snickers maker is backing two solar projects totaling 203 MW through an agreement with renewable energy developer Terra-Gen to help cut its supply chain emissions.",
-   "image": "https://imgproxy.divecdn.com/6ufF1q3sJGkg17VrW3KT08JGseFcx0mh-QtF9_1HrHo/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy01MTE4MzU0NzguanBn.webp",
-   "image_checked": false,
-   "published": "2026-12-04T17:30+00:00",
-   "first_seen": "2026-12-04T18:08+00:00"
-  },
-  {
    "id": "076f0e01d6c0",
    "title": "Ottawa maintains $5,000 EV rebate for 2027. But where does Canada stand in the decarbonization race?",
    "link": "https://electricautonomy.ca/policy-regulations/2026-12-04/federal-ev-rebate-5000-2027/",
@@ -490,7 +687,7 @@
    "tags": [
     "Climate & nature"
    ],
-   "summary": "The tech and e-commerce giant sees its new carbon intensity target as a way to show “growth and responsibility can go together,” Chris Roe, Amazon’s director of sustainable operations told ESG Dive.",
+   "summary": "The tech and e-commerce giant sees its new carbon intensity target as a way to show “growth and responsibility can go together,” Chris Roe, Amazon’s director of sustainable operations, told ESG Dive.",
    "image": "https://imgproxy.divecdn.com/RrwCNThupX5SCSUk1uLEQ7gH08KBz47Wgv11GpU8KPw/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xMzIxNDk2NzQyXzFyN2dFaGIuanBn.webp",
    "image_checked": false,
    "published": "2026-12-04T16:40+00:00",
@@ -909,7 +1106,7 @@
   },
   {
    "id": "6e108d09b69c",
-   "title": "Congress passed a clean energy bill that erodes environmental laws",
+   "title": "Congress passed a clean-energy bill that erodes environmental laws",
    "link": "https://corporateknights.com/energy/congress-passed-a-clean-energy-bill-that-erodes-environmental-laws/",
    "source": "Corporate Knights",
    "region": "canada",
@@ -2125,143 +2322,6 @@
    "image": "https://insideclimatenews.org/wp-content/uploads/2026/11/GettyImages-2306281176-1024x682.jpg",
    "image_checked": true,
    "published": "2026-11-30T23:40+00:00",
-   "first_seen": "2026-12-01T03:36+00:00"
-  },
-  {
-   "id": "6004fe455a6a",
-   "title": "Trudeau emissions plan not ‘built to last’ due to costs on public: minister",
-   "link": "https://globalnews.ca/news/12171944/trudeau-emissions-plan-not-built-to-last/",
-   "source": "Global News",
-   "region": "canada",
-   "tags": [
-    "Policy"
-   ],
-   "summary": "Environment Minister Julie Dabrusin said in her speech that while targets matter, Canadians will judge the government's new climate plan on its outcomes.",
-   "image": "https://globalnews.ca/wp-content/uploads/2026/11/051c6315418a34992afafe22bae5b456c544aeb9e773965088d7a8b4e168e97f.jpg?quality=65&strip=all",
-   "image_checked": false,
-   "published": "2026-11-30T20:14+00:00",
-   "first_seen": "2026-12-03T15:19+00:00"
-  },
-  {
-   "id": "d60a6132bcdd",
-   "title": "GEF Capital Raises $615 Million for New India-Focused Climate Fund",
-   "link": "https://www.esgtoday.com/gef-capital-raises-615-million-for-new-india-focused-climate-fund/?utm_source=rss&utm_medium=rss&utm_campaign=gef-capital-raises-615-million-for-new-india-focused-climate-fund",
-   "source": "ESG Today",
-   "region": "international",
-   "tags": [
-    "Finance"
-   ],
-   "summary": "Global sustainability-focused private equity investor GEF Capital Partners announced that it has raised $615 million",
-   "image": "https://www.esgtoday.com/wp-content/uploads/2026/11/GEF-Capital-Pai.jpg",
-   "image_checked": false,
-   "published": "2026-11-30T17:37+00:00",
-   "first_seen": "2026-12-01T03:36+00:00"
-  },
-  {
-   "id": "fbda834759dc",
-   "title": "Former Uber worker alleges disability bias after termination over accommodation",
-   "link": "https://www.esgdive.com/news/former-uber-worker-disability-bias-termination-work-from-home/875872/",
-   "source": "ESG Dive",
-   "region": "international",
-   "tags": [
-    "Policy"
-   ],
-   "summary": "The worker was fired a couple weeks into her new work-from-home arrangement, but Uber relied on her not following a policy she’d never been trained on, she said.",
-   "image": "https://imgproxy.divecdn.com/sBEpJIAPajMmRlNuMkEGd0Fey0DdRH2jmQ_KHpwv0Go/g:nowe:0:0/c:3200:1807/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjY1ODEzMjgwLmpwZw==.webp",
-   "image_checked": false,
-   "published": "2026-11-30T17:15+00:00",
-   "first_seen": "2026-12-03T15:19+00:00"
-  },
-  {
-   "id": "9d4ed1a8b8a9",
-   "title": "Ottawa is considering lifting its ban on Arctic offshore oil and gas. Here’s what you need to know",
-   "link": "https://thenarwhal.ca/canada-2026-federal-budget-arctic-oil-drilling/?utm_source=rss",
-   "source": "The Narwhal",
-   "region": "canada",
-   "tags": [
-    "Buildings & energy",
-    "Policy"
-   ],
-   "summary": "A line in the federal budget could reopen a decade-old debate. Northern leaders want control of their resources. Others warn of the risks for wildlife and the climate",
-   "image": "https://thenarwhal.ca/wp-content/uploads/2026/11/AP-Kulluk-Drill-Ship-1983-Paulin-WEB-1400x968.jpg",
-   "image_checked": false,
-   "published": "2026-11-30T17:08+00:00",
-   "first_seen": "2026-12-01T03:36+00:00"
-  },
-  {
-   "id": "c130df1df23e",
-   "title": "Global carbon capture development jumps 13% as US leads growth",
-   "link": "https://www.esgdive.com/news/global-carbon-capture-development-jumps-as-us-leads-growth-global-ccs-institute/875884/",
-   "source": "ESG Dive",
-   "region": "international",
-   "tags": [
-    "Carbon markets",
-    "Policy"
-   ],
-   "summary": "The United States has the most operational carbon capture and storage projects of any country, with state legislation looking favorable for expansion.",
-   "image": "https://imgproxy.divecdn.com/2B0qYva3LMMuELXaEGvuPU1YzfD-hhea5GuMdqxJFuQ/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjYxMTY2NTM4LmpwZw==.webp",
-   "image_checked": false,
-   "published": "2026-11-30T17:04+00:00",
-   "first_seen": "2026-12-03T15:19+00:00"
-  },
-  {
-   "id": "ccb62f839182",
-   "title": "Q&A: What does right-wing victory in Spain mean for climate and energy?",
-   "link": "https://www.carbonbrief.org/qa-what-does-right-wing-victory-in-spain-mean-for-climate-and-energy",
-   "source": "Carbon Brief",
-   "region": "international",
-   "tags": [
-    "Policy",
-    "Buildings & energy"
-   ],
-   "summary": "After a snap election in Spain, the centre-left government of prime minister Pedro Sánchez is set to be replaced by…",
-   "image": "https://www.carbonbrief.org/wp-content/uploads/2026/11/span-stylefont-size0_2-2500x1542.webp",
-   "image_checked": false,
-   "published": "2026-11-30T16:53+00:00",
-   "first_seen": "2026-12-01T03:36+00:00"
-  },
-  {
-   "id": "70f86f2279e5",
-   "title": "How climate change is making its way into video games",
-   "link": "https://corporateknights.com/issues/2026-11-future-issue/how-climate-change-is-making-its-way-into-video-games/",
-   "source": "Corporate Knights",
-   "region": "canada",
-   "tags": [],
-   "summary": "As the video game industry struggles economically, independent developers are experimenting with new ways to make climate action part of play",
-   "image": "https://corporateknights.com/wp-content/uploads/2026/11/CK_ClimateVideoGame_900x900.jpg",
-   "image_checked": false,
-   "published": "2026-11-30T16:52+00:00",
-   "first_seen": "2026-12-01T03:36+00:00"
-  },
-  {
-   "id": "5c8ea9c5b553",
-   "title": "CIP Secures Nearly $1 Billion to Build Major Solar and Battery Storage Project in Mexico",
-   "link": "https://www.esgtoday.com/cip-secures-nearly-1-billion-to-build-major-solar-and-battery-storage-project-in-mexico/?utm_source=rss&utm_medium=rss&utm_campaign=cip-secures-nearly-1-billion-to-build-major-solar-and-battery-storage-project-in-mexico",
-   "source": "ESG Today",
-   "region": "international",
-   "tags": [
-    "Buildings & energy",
-    "Finance"
-   ],
-   "summary": "Energy infrastructure investment manager Copenhagen Infrastructure Partners (CIP) announced today that it has reached financial",
-   "image": "https://www.esgtoday.com/wp-content/uploads/2026/11/CIP-2.jpg",
-   "image_checked": false,
-   "published": "2026-11-30T15:23+00:00",
-   "first_seen": "2026-12-01T03:36+00:00"
-  },
-  {
-   "id": "649d8716c8ff",
-   "title": "Sustainable Investments from $85 Billion EU Green Bond Program “Materially Overstated”: Auditor",
-   "link": "https://www.esgtoday.com/sustainable-investments-from-85-billion-eu-green-bond-program-materially-overstated-auditor/?utm_source=rss&utm_medium=rss&utm_campaign=sustainable-investments-from-85-billion-eu-green-bond-program-materially-overstated-auditor",
-   "source": "ESG Today",
-   "region": "international",
-   "tags": [
-    "Finance"
-   ],
-   "summary": "Green expenditure from proceeds of a European Commission €78.5 billion green bond program was “materially",
-   "image": "https://www.esgtoday.com/wp-content/uploads/2026/11/European-Court-of-Auditors.jpg",
-   "image_checked": false,
-   "published": "2026-11-30T15:06+00:00",
    "first_seen": "2026-12-01T03:36+00:00"
   }
  ]
