@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T18:20+00:00",
+ "updated": "2026-12-07T14:25+00:00",
  "sources_ok": [
   "The Narwhal",
   "Corporate Knights",
@@ -44,23 +44,16 @@
   "Transport & cities"
  ],
  "top": {
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "ids": [
-   "4bf729031aef",
-   "2799fec02f9d",
-   "086f23bed09f",
-   "6136a4406066",
-   "099c17215ae0"
+   "49a9454272e5",
+   "83499dd7a150",
+   "3c77526636b6",
+   "8eeef67c904c",
+   "92f0a24a497c"
   ]
  },
  "top_history": {
-  "2026-12-03": [
-   "a5416959ab6e",
-   "289f7354a98c",
-   "442761532f82",
-   "8c4d68a4478e",
-   "b65bc0a95f5e"
-  ],
   "2026-12-04": [
    "230838b73011",
    "26a68f047eab",
@@ -81,9 +74,198 @@
    "086f23bed09f",
    "6136a4406066",
    "099c17215ae0"
+  ],
+  "2026-12-07": [
+   "49a9454272e5",
+   "83499dd7a150",
+   "3c77526636b6",
+   "8eeef67c904c",
+   "92f0a24a497c"
   ]
  },
  "items": [
+  {
+   "id": "92f0a24a497c",
+   "title": "LGT Raises Over $600 Million for Private Equity Impact Fund",
+   "link": "https://www.esgtoday.com/lgt-raises-over-600-million-for-private-equity-impact-fund/?utm_source=rss&utm_medium=rss&utm_campaign=lgt-raises-over-600-million-for-private-equity-impact-fund",
+   "source": "ESG Today",
+   "region": "international",
+   "tags": [
+    "Finance"
+   ],
+   "summary": "Alternative investment specialist LGT Capital Partners announced that it has raised over $600 million at",
+   "image": "https://www.esgtoday.com/wp-content/uploads/2026/12/LGT-capital.jpg",
+   "image_checked": false,
+   "published": "2026-12-07T13:39+00:00",
+   "first_seen": "2026-12-07T14:25+00:00"
+  },
+  {
+   "id": "83499dd7a150",
+   "title": "Mars, Barry Callebaut Launch Program to Decarbonize Cocoa Supply Chain",
+   "link": "https://www.esgtoday.com/mars-barry-callebaut-launch-program-to-decarbonize-cocoa-supply-chain/?utm_source=rss&utm_medium=rss&utm_campaign=mars-barry-callebaut-launch-program-to-decarbonize-cocoa-supply-chain",
+   "source": "ESG Today",
+   "region": "international",
+   "tags": [
+    "Supply chain & procurement"
+   ],
+   "summary": "Snacking, food, and pet care products provider Mars and chocolate and cocoa products manufacturer Barry",
+   "image": "https://www.esgtoday.com/wp-content/uploads/2026/12/Mars-MMs.jpg",
+   "image_checked": false,
+   "published": "2026-12-07T12:38+00:00",
+   "first_seen": "2026-12-07T14:25+00:00"
+  },
+  {
+   "id": "6fa1ebf23011",
+   "title": "Ministerio del Medio Ambiente solicita a productores la información de todos los productos prioritarios de la Ley REP ingresados al país en 2025",
+   "link": "https://www.paiscircular.cl/economia-circular/ministerio-del-medio-ambiente-solicita-a-productores-la-informacion-de-todos-los-productos-prioritarios-de-la-ley-rep-ingresados-al-pais-en-2025/",
+   "source": "País Circular (Chile)",
+   "region": "latam",
+   "tags": [
+    "Policy"
+   ],
+   "summary": "Hasta el 31 de diciembre próximo tienen plazo los productores regulados por la Ley 20.920 para hacer entrega de los datos exigidos. El MMA realizó el requerimiento mediante la resolución exenta N°6.792, donde se incluye entre los obligados a quienes…",
+   "image": "https://www.paiscircular.cl/wp-content/uploads/2022/08/reciclaje-plasticos.jpg",
+   "image_checked": 2,
+   "published": "2026-12-07T12:28+00:00",
+   "first_seen": "2026-12-07T14:25+00:00"
+  },
+  {
+   "id": "194f5f3d401c",
+   "title": "Impact Fund Denmark Launches Program to Open Developing Markets Opportunities to Wider Investor Base",
+   "link": "https://www.esgtoday.com/impact-fund-denmark-launches-program-to-open-developing-markets-opportunities-to-wider-investor-base/?utm_source=rss&utm_medium=rss&utm_campaign=impact-fund-denmark-launches-program-to-open-developing-markets-opportunities-to-wider-investor-base",
+   "source": "ESG Today",
+   "region": "international",
+   "tags": [
+    "Finance"
+   ],
+   "summary": "Danish development finance institution Impact Fund Denmark announced the launch of Impact Investor Partnership, a",
+   "image": "https://www.esgtoday.com/wp-content/uploads/2026/12/Impact-Fund-Denmark-Andreasen.jpg",
+   "image_checked": false,
+   "published": "2026-12-07T11:55+00:00",
+   "first_seen": "2026-12-07T14:25+00:00"
+  },
+  {
+   "id": "51f1ba97ac6b",
+   "title": "EU Commission Launches €5.2 Billion in Funding for Clean Tech, Industrial Decarbonization Projects",
+   "link": "https://www.esgtoday.com/eu-commission-launches-e5-2-billion-in-funding-for-clean-tech-industrial-decarbonization-projects/?utm_source=rss&utm_medium=rss&utm_campaign=eu-commission-launches-e5-2-billion-in-funding-for-clean-tech-industrial-decarbonization-projects",
+   "source": "ESG Today",
+   "region": "international",
+   "tags": [
+    "Finance"
+   ],
+   "summary": "The European Commission announced the launch of a series of new calls for proposals under",
+   "image": "https://www.esgtoday.com/wp-content/uploads/2026/11/EU-flags3-3.jpg",
+   "image_checked": false,
+   "published": "2026-12-07T11:20+00:00",
+   "first_seen": "2026-12-07T14:25+00:00"
+  },
+  {
+   "id": "3c77526636b6",
+   "title": "Abandoned",
+   "link": "https://insideclimatenews.org/news/07122026/inside-climate-podcast-pennsylvania-abandoned-wells/",
+   "source": "Inside Climate News",
+   "region": "international",
+   "tags": [
+    "Buildings & energy"
+   ],
+   "summary": "Welcome to Inside Climate, a podcast from the staff of Inside Climate News. The American oil industry traces its roots to western Pennsylvania. It brought a specific kind of development to the region but also left behind hundreds of thousands of…",
+   "image": "https://insideclimatenews.org/wp-content/uploads/2026/12/InsideClimate-preview.jpg",
+   "image_checked": 2,
+   "published": "2026-12-07T10:30+00:00",
+   "first_seen": "2026-12-07T14:25+00:00"
+  },
+  {
+   "id": "40ed70fa4ca4",
+   "title": "Exotic Animal Cafes Are Leapfrogging From Asia to the US—and Causing Problems",
+   "link": "https://insideclimatenews.org/news/07122026/exotic-animal-cafes-in-america/",
+   "source": "Inside Climate News",
+   "region": "international",
+   "tags": [],
+   "summary": "In South America, capybaras—the world’s largest rodents—roam freely in herds across tropical wetlands, grazing on grass or taking a dip in lakes and ponds to escape the heat. In St. Augustine, Florida, the animals can be found in an office suite next to a…",
+   "image": "https://insideclimatenews.org/wp-content/uploads/2026/12/GettyImages-2161618095-1024x683.jpg",
+   "image_checked": 2,
+   "published": "2026-12-07T10:00+00:00",
+   "first_seen": "2026-12-07T14:25+00:00"
+  },
+  {
+   "id": "46c78fa4494a",
+   "title": "Rodrigo Sagaceta, sobre Wee Chile: “Uno de los fuertes de nuestra propuesta está en la incorporación de paneles fotovoltaicos”",
+   "link": "https://www.paiscircular.cl/economia-circular/rodrigo-sagaceta-sobre-wee-chile-uno-de-los-fuertes-de-nuestra-propuesta-esta-en-la-incorporacion-de-paneles-fotovoltaicos/",
+   "source": "País Circular (Chile)",
+   "region": "latam",
+   "tags": [
+    "Buildings & energy",
+    "Policy"
+   ],
+   "summary": "A 18 meses de que comiencen a regir las metas de recolección y valorización de residuos de aparatos eléctricos y electrónicos (RAEE), en el marco de la Ley REP, el sistema de gestión colectivo en conformación Wee Chile se convirtió en el primero que sumará a…",
+   "image": "https://www.paiscircular.cl/wp-content/uploads/2026/12/celulares.jpg",
+   "image_checked": false,
+   "published": "2026-12-07T09:00+00:00",
+   "first_seen": "2026-12-07T14:25+00:00"
+  },
+  {
+   "id": "4cb02dae861c",
+   "title": "Tidy kitchen, messy climate accounting",
+   "link": "https://www.nationalobserver.com/2026/12/04/opinion/climate-accounting-federal-government",
+   "source": "Canada's National Observer",
+   "region": "canada",
+   "tags": [
+    "Policy",
+    "Climate & nature"
+   ],
+   "summary": "The federal government's “action agenda” contains no new actions. Not a single one of the new 25 “key performance indicators” requires Canada’s climate pollution to go down. And you have to read all the way to the end of the action agenda to learn that the…",
+   "image": "",
+   "image_checked": 2,
+   "published": "2026-12-07T08:55+00:00",
+   "first_seen": "2026-12-07T14:25+00:00"
+  },
+  {
+   "id": "8eeef67c904c",
+   "title": "UBC student turns climate analysis into action",
+   "link": "https://www.nationalobserver.com/2026/12/03/opinion/ubc-student-turns-climate-analysis-action",
+   "source": "Canada's National Observer",
+   "region": "canada",
+   "tags": [
+    "Reporting & standards"
+   ],
+   "summary": "Joseph Al Rahmani, 24, turns analysis into actionable climate decisions. At UBC, he is developing advanced skills in food and resource economics, global resource systems, carbon accounting and sustainability reporting to allow him to facilitate enterprise…",
+   "image": "",
+   "image_checked": 2,
+   "published": "2026-12-07T08:55+00:00",
+   "first_seen": "2026-12-07T14:25+00:00"
+  },
+  {
+   "id": "94e4e75c1d90",
+   "title": "TerraPower novel reactor is a big test for the nuclear revival",
+   "link": "https://www.canarymedia.com/articles/nuclear/terrapower-novel-reactor-nuclear-revival",
+   "source": "Canary Media",
+   "region": "international",
+   "tags": [
+    "Buildings & energy",
+    "Policy"
+   ],
+   "summary": "Earlier this year, TerraPower did something rare in 21st-century America: It began building a new nuclear power plant. After years of development, the Bill Gates–backed company in March received the green light from the U.S. Nuclear Regulatory Commission to…",
+   "image": "https://img.canarymedia.com/content/uploads/TerraPower-Kemmerer-Wyoming-construction-May-2026_GettyImages-2277996370.jpg?auto=compress%2Cformat&crop=focalpoint&fit=crop&fp-x=0.5&fp-y=0.5&h=630&q=82&w=1200&s=36933df583d7b37832b2179f32fd5cf8",
+   "image_checked": 2,
+   "published": "2026-12-07T08:30+00:00",
+   "first_seen": "2026-12-07T14:25+00:00"
+  },
+  {
+   "id": "49a9454272e5",
+   "title": "New England’s offshore wind dreams stalled. Can Canada help?",
+   "link": "https://www.canarymedia.com/articles/offshore-wind/canada-offshore-wind-development",
+   "source": "Canary Media",
+   "region": "canada",
+   "tags": [
+    "Buildings & energy",
+    "Policy"
+   ],
+   "summary": "Offshore wind was supposed to anchor New England’s clean energy future. Then, an inauspicious mix of Trump administration hostility and economic forces brought progress to a standstill, leaving the region’s decarbonization goals in the lurch. Now, states are…",
+   "image": "https://img.canarymedia.com/content/uploads/Nova-Scotia-kite-flyer_GettyImages-1243475619.jpg?auto=compress%2Cformat&crop=focalpoint&fit=crop&fp-x=0.5&fp-y=0.5&h=630&q=82&w=1200&s=6893652bea5fd3233dc795201e0f145d",
+   "image_checked": 2,
+   "published": "2026-12-07T08:30+00:00",
+   "first_seen": "2026-12-07T14:25+00:00"
+  },
   {
    "id": "6982e3111768",
    "title": "The Toxic Toll of Burning Plastic Waste",
@@ -617,7 +799,8 @@
    "image": "https://insideclimatenews.org/wp-content/uploads/2026/12/GettyImages-2294970467-1024x683.jpg",
    "image_checked": 2,
    "published": "2026-12-03T20:46+00:00",
-   "first_seen": "2026-12-04T01:10+00:00"
+   "first_seen": "2026-12-04T01:10+00:00",
+   "dup_of": "0f2193527e16"
   },
   {
    "id": "55391ebd78a2",
@@ -868,7 +1051,13 @@
    "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/08/21-08-2026-UNICEF-Viet-Nam-02.jpg/image560x340cropped.jpg",
    "image_checked": false,
    "published": "2026-12-03T12:00+00:00",
-   "first_seen": "2026-12-03T15:19+00:00"
+   "first_seen": "2026-12-03T15:19+00:00",
+   "also": [
+    {
+     "source": "Inside Climate News",
+     "link": "https://insideclimatenews.org/news/03122026/el-nino-weather-extremes/"
+    }
+   ]
   },
   {
    "id": "263b7a8a064e",
@@ -2089,130 +2278,6 @@
    "image": "https://www.esgtoday.com/wp-content/uploads/2026/11/TotalEnergies.jpg",
    "image_checked": false,
    "published": "2026-11-30T14:27+00:00",
-   "first_seen": "2026-12-01T03:36+00:00"
-  },
-  {
-   "id": "6b284d9e4103",
-   "title": "Municipios de la costa de Valparaíso firman Alianza por la Costa para proteger sus territorios",
-   "link": "https://www.paiscircular.cl/medio-ambiente/municipios-de-la-costa-de-valparaiso-firman-alianza-por-la-costa-para-proteger-sus-territorios/",
-   "source": "País Circular (Chile)",
-   "region": "latam",
-   "tags": [
-    "Transport & cities"
-   ],
-   "summary": "El compromiso promueve el diálogo, el intercambio de experiencias y la colaboración intermunicipal para la protección y gestión sostenible de la zona costera y las bahías de la región. La iniciativa es impulsada por el gobernador regional de Valparaíso…",
-   "image": "https://www.paiscircular.cl/wp-content/uploads/2026/11/alianza-firma-3.jpg",
-   "image_checked": false,
-   "published": "2026-11-30T13:34+00:00",
-   "first_seen": "2026-12-04T03:06+00:00"
-  },
-  {
-   "id": "e8b43a79edf3",
-   "title": "ARK Capture Raises $5.9 Million to Scale Industrial Carbon Capture Technology",
-   "link": "https://www.esgtoday.com/ark-capture-raises-5-9-million-to-scale-industrial-carbon-capture-technology/?utm_source=rss&utm_medium=rss&utm_campaign=ark-capture-raises-5-9-million-to-scale-industrial-carbon-capture-technology",
-   "source": "ESG Today",
-   "region": "international",
-   "tags": [
-    "Carbon markets"
-   ],
-   "summary": "Industrial carbon capture technology startup ARK Capture Solutions announced that it has raised €5.4 million",
-   "image": "https://www.esgtoday.com/wp-content/uploads/2026/11/ARK-Capture.jpg",
-   "image_checked": false,
-   "published": "2026-11-30T12:28+00:00",
-   "first_seen": "2026-12-01T03:36+00:00"
-  },
-  {
-   "id": "1d050a8ad6ef",
-   "title": "Switzerland Moves to Cut Sustainability Reporting Scope Nearly in Half to Align with EU",
-   "link": "https://www.esgtoday.com/switzerland-moves-to-cut-sustainability-reporting-scope-nearly-in-half-to-align-with-eu/?utm_source=rss&utm_medium=rss&utm_campaign=switzerland-moves-to-cut-sustainability-reporting-scope-nearly-in-half-to-align-with-eu",
-   "source": "ESG Today",
-   "region": "international",
-   "tags": [
-    "Policy",
-    "Reporting & standards"
-   ],
-   "summary": "Switzerland’s Federal Council announced that it has adopted its legislative proposal for the Federal Act",
-   "image": "https://www.esgtoday.com/wp-content/uploads/2026/11/Swiss-parliament.jpg",
-   "image_checked": false,
-   "published": "2026-11-30T12:03+00:00",
-   "first_seen": "2026-12-01T03:36+00:00"
-  },
-  {
-   "id": "4d68d1577906",
-   "title": "Damaging Rains in Florida Cap One of the Quietest Hurricane Seasons on Record",
-   "link": "https://insideclimatenews.org/news/30112026/florida-quiet-hurricane-season/",
-   "source": "Inside Climate News",
-   "region": "international",
-   "tags": [
-    "Climate & nature"
-   ],
-   "summary": "Damaging back-to-back rain events that swamped Florida this month coincided with the end of one of the quietest hurricane seasons on record, with only one storm, Isaias, reaching hurricane strength—the fewest since 1925. Parts of the state were drenched with…",
-   "image": "https://insideclimatenews.org/wp-content/uploads/2026/11/GettyImages-2305763518-1024x683.jpg",
-   "image_checked": true,
-   "published": "2026-11-30T10:00+00:00",
-   "first_seen": "2026-12-01T03:36+00:00"
-  },
-  {
-   "id": "139cc67846e5",
-   "title": "Impax Asset Management Appoints Former HSBC AM UK CEO Stuart White as Deputy CEO",
-   "link": "https://www.esgtoday.com/impax-asset-management-appoints-former-hsbc-am-uk-ceo-stuart-white-as-deputy-ceo/?utm_source=rss&utm_medium=rss&utm_campaign=impax-asset-management-appoints-former-hsbc-am-uk-ceo-stuart-white-as-deputy-ceo",
-   "source": "ESG Today",
-   "region": "international",
-   "tags": [
-    "Finance",
-    "Transport & cities"
-   ],
-   "summary": "Sustainable transition-focused investor Impax Asset Management has appointed former HSBC Asset Management UK CEO Stuart",
-   "image": "https://www.esgtoday.com/wp-content/uploads/2026/11/Impax-White2.jpg",
-   "image_checked": false,
-   "published": "2026-11-30T09:34+00:00",
-   "first_seen": "2026-12-01T03:36+00:00"
-  },
-  {
-   "id": "c5c503d75fb3",
-   "title": "Vecinos de la población Exequiel González Cortés y las villas Frei, Olímpica y Yugoslavia ya cuentan con un Punto Verde Móvil para facilitar el reciclaje",
-   "link": "https://www.paiscircular.cl/economia-circular/vecinos-de-la-poblacion-exequiel-gonzalez-cortes-y-las-villas-frei-olimpica-y-yugoslavia-ya-cuentan-con-un-punto-verde-movil-para-facilitar-el-reciclaje/",
-   "source": "País Circular (Chile)",
-   "region": "latam",
-   "tags": [
-    "Supply chain & procurement",
-    "Policy"
-   ],
-   "summary": "Ñuñoa es una de las 65 comunas donde el sistema de gestión ReSimple está desplegado para el cumplimiento de la Ley REP, con camiones recolectores y campanas para el retiro de envases y embalajes para su valorización. Sin embargo, detectaron que en algunos…",
-   "image": "https://www.paiscircular.cl/wp-content/uploads/2026/11/resimple-nunoa-1.jpeg",
-   "image_checked": false,
-   "published": "2026-11-30T09:00+00:00",
-   "first_seen": "2026-12-04T03:06+00:00"
-  },
-  {
-   "id": "920704104603",
-   "title": "Americans are mad at utilities, but public-power measures keep failing",
-   "link": "https://www.canarymedia.com/articles/utilities/public-power-ballot-measures-challenges",
-   "source": "Canary Media",
-   "region": "international",
-   "tags": [
-    "Policy",
-    "Buildings & energy"
-   ],
-   "summary": "This story was originally published by Grist . Sign up for Grist’s weekly newsletter here . Climate activists around the country saw this month’s midterm elections as a win. From congressional seats to governors’ mansions to local offices, progressive…",
-   "image": "https://img.canarymedia.com/content/uploads/FranKorten.jpg?auto=compress%2Cformat&crop=focalpoint&fit=crop&fp-x=0.5&fp-y=0.5&h=630&q=82&w=1200&s=284f1aa68c43b2c1449270bb6f9ce97a",
-   "image_checked": false,
-   "published": "2026-11-30T08:30+00:00",
-   "first_seen": "2026-12-01T03:36+00:00"
-  },
-  {
-   "id": "c57cdc47a9aa",
-   "title": "Record oil prices boost heat pumps in New England",
-   "link": "https://www.canarymedia.com/articles/heat-pumps/record-oil-prices-heat-pumps-new-england",
-   "source": "Canary Media",
-   "region": "international",
-   "tags": [
-    "Buildings & energy"
-   ],
-   "summary": "Four years ago, Kevin Malone and his wife bought a 100-year-old home in Attleboro, Massachusetts. It came with an oil-burning heating system that had years of life left in it. After paying last winter’s skyrocketing heating oil prices, however, the couple…",
-   "image": "https://img.canarymedia.com/content/uploads/Heat-pump-on-yellow-wall-Seattle_Flickr.jpg?auto=compress%2Cformat&crop=focalpoint&fit=crop&fp-x=0.5&fp-y=0.5&h=630&q=82&w=1200&s=2ec387434bd079d4a99183ade3535bf3",
-   "image_checked": false,
-   "published": "2026-11-30T08:30+00:00",
    "first_seen": "2026-12-01T03:36+00:00"
   }
  ]
