@@ -1,6 +1,6 @@
 // SSM1030 Final Prep: keeps the app working offline once it has loaded.
 // Made by witheringtodeath_ · coded with Claude (Anthropic)
-const CACHE = 'ssm1030-v1';
+const CACHE = 'ssm1030-v2';
 const SHELL = ['./', 'index.html', 'manifest.webmanifest', 'icon-180.png', 'icon-192.png', 'icon-512.png'];
 
 self.addEventListener('install', (e) => {

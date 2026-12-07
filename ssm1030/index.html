@@ -98,6 +98,7 @@ button{font:inherit;color:inherit}
 .tab[aria-selected="true"]{background:var(--ink);color:var(--paper)}
 .tab .n{font-family:var(--body);font-size:12px;opacity:.7;margin-left:4px}
 .filters{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:16px;align-items:center}
+.filters .brk{flex-basis:100%;height:0}
 .filters .lbl{font-family:var(--hand);color:var(--muted);font-size:14px;margin-right:4px}
 .chip{cursor:pointer;border:2px solid var(--ink);background:var(--card);border-radius:999px;padding:4px 11px;font-size:14px}
 .chip[aria-pressed="true"]{background:var(--hl);font-weight:600}
@@ -1354,6 +1355,9 @@ const save = () => { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch
 
 // ---------- ids ----------
 MC.forEach((q,i)=>q.id="mc"+i); FILL.forEach((q,i)=>q.id="fi"+i); SA.forEach((q,i)=>q.id="sa"+i);
+// detail questions (exact numbers, years, names): hidden unless "Everything" is on
+const DETAIL = new Set(["mc8","mc11","mc17","mc21","mc28","mc38","mc45","mc49","mc50","mc67","mc69","mc81","mc82","mc87","mc95","mc98","mc102","mc104","mc105","mc106","mc107","mc108","mc109","mc112","mc116","mc119","mc120","mc121","mc124","mc128","mc129","mc130","mc132","mc137","mc140","mc144","mc145","mc146","mc148","mc149","mc151","mc154","mc156","mc157","mc161","mc163","mc169","mc171","mc174","mc194","mc195","mc197","mc198","mc199","mc209","mc220","mc221","mc223","mc224","mc225","mc226","mc229","mc231","mc237","mc238","mc241","mc247","mc252","mc254","mc258","mc267","fi1","fi2","fi6","fi7","fi9","fi15","fi17","fi24","fi36","fi38","fi41","fi42","fi43","fi44","fi46","fi47","fi48","fi49","fi50","fi51","fi52","fi53","fi54","fi56","fi57","fi59","fi61","fi62","fi63","fi64","fi65","fi66","fi67","fi68","fi69","fi70","fi71","fi72","fi74","fi75","fi76","fi78","fi79","fi81","fi82","fi83","fi84","fi85","fi87","fi89"]);
+[...MC,...FILL].forEach(q=>{ if (DETAIL.has(q.id)) q.d = true; });
 const byId = {}; [...MC,...FILL,...SA].forEach(q=>byId[q.id]=q);
 
 // ---------- helpers ----------
@@ -1445,8 +1449,13 @@ function paintFilters(){
       paintFilters(); resetQueues(); render(); }}));
   }
   f.append(el("button",{class:"chip",text:"all",onclick:()=>{ topicsOn=new Set(Object.keys(TOPICS)); paintFilters(); resetQueues(); render(); }}));
+  f.append(el("span",{class:"brk"}));
+  f.append(el("span",{class:"lbl",text:"Level:"}));
+  const lvl = (all, name) => el("button",{class:"chip","aria-pressed":String(!!S.all===all),text:name,onclick:()=>{
+    S.all = all; save(); paintFilters(); resetQueues(); render(); }});
+  f.append(lvl(false,"Main ideas"), lvl(true,"Everything (+ exact numbers & dates)"));
 }
-const inTopics = q => topicsOn.has(q.t);
+const inTopics = q => topicsOn.has(q.t) && (S.all || !q.d);
 
 // ---------- tabs ----------
 const MODES = [
@@ -1490,7 +1499,7 @@ function render(){
 
 function metaLine(q, extra){
   const r=S.st[q.id];
-  return el("div",{class:"meta"}, el("span",{class:"tag",text:TOPICS[q.t]}), extra||null,
+  return el("div",{class:"meta"}, el("span",{class:"tag",text:TOPICS[q.t]}), q.d? el("span",{class:"tag",text:"detail"}) : null, extra||null,
     r? el("span",{text:`seen ${r.s}× · right ${r.r}`}) : el("span",{text:"new"}));
 }
 
