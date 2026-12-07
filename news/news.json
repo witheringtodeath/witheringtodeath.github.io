@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T23:00+00:00",
+ "updated": "2026-12-07T23:17+00:00",
  "sources_ok": [
   "The Narwhal",
   "Corporate Knights",
@@ -84,6 +84,21 @@
   ]
  },
  "items": [
+  {
+   "id": "9d32c2af57ec",
+   "title": "Fotografía de un huillín en Valdivia gana el VII Concurso Nacional “Descubriendo los Humedales de Chile” 2026",
+   "link": "https://www.paiscircular.cl/agua/fotografia-de-un-huillin-en-valdivia-gana-el-vii-concurso-nacional-descubriendo-los-humedales-de-chile-2026/",
+   "source": "País Circular (Chile)",
+   "region": "latam",
+   "tags": [
+    "Finance"
+   ],
+   "summary": "Más de 600 imágenes de las 16 regiones del país compitieron en la séptima versión del certamen organizado por Fundación Kennedy.",
+   "image": "https://www.paiscircular.cl/wp-content/uploads/2026/12/01-GANADOR-UNICO-GRAN-PREMIO-JURADO-scaled.jpg",
+   "image_checked": 2,
+   "published": "2026-12-07T23:00+00:00",
+   "first_seen": "2026-12-07T23:17+00:00"
+  },
   {
    "id": "a18c6d25676d",
    "title": "Two companies are turning Europe’s trash into Canadian cash",
