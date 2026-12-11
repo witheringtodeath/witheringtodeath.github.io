@@ -1,6 +1,7 @@
 {
- "updated": "2026-12-11T02:53+00:00",
+ "updated": "2026-12-11T02:56+00:00",
  "sources_ok": [
+  "The Narwhal",
   "Corporate Knights",
   "Electric Autonomy Canada",
   "Canada's National Observer",
@@ -20,18 +21,16 @@
   "CIPER Chile"
  ],
  "sources_failed": [
-  "The Narwhal",
   "The Energy Mix",
   "CBC News",
   "UN News",
   "Carbon Herald"
  ],
  "sources_errors": {
-  "The Narwhal": "mismatched tag: line 93, column 2",
-  "The Energy Mix": "not well-formed (invalid token): line 1, column 119",
+  "The Energy Mix": "Remote end closed connection without response",
   "CBC News": "The read operation timed out",
   "UN News": "not well-formed (invalid token): line 1, column 0",
-  "Carbon Herald": "not well-formed (invalid token): line 1, column 119"
+  "Carbon Herald": "Remote end closed connection without response"
  },
  "topics": [
   "Reporting & standards",
