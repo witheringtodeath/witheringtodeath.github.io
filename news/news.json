@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T02:56+00:00",
+ "updated": "2026-12-12T02:36+00:00",
  "sources_ok": [
   "The Narwhal",
   "Corporate Knights",
@@ -15,7 +15,6 @@
   "Canary Media",
   "ESG Dive",
   "Supply Chain Dive",
-  "Noticias ONU",
   "El País América Futura",
   "País Circular (Chile)",
   "CIPER Chile"
@@ -24,13 +23,15 @@
   "The Energy Mix",
   "CBC News",
   "UN News",
-  "Carbon Herald"
+  "Carbon Herald",
+  "Noticias ONU"
  ],
  "sources_errors": {
   "The Energy Mix": "Remote end closed connection without response",
   "CBC News": "The read operation timed out",
   "UN News": "not well-formed (invalid token): line 1, column 0",
-  "Carbon Herald": "Remote end closed connection without response"
+  "Carbon Herald": "Remote end closed connection without response",
+  "Noticias ONU": "not well-formed (invalid token): line 1, column 0"
  },
  "topics": [
   "Reporting & standards",
@@ -43,23 +44,16 @@
   "Transport & cities"
  ],
  "top": {
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "ids": [
-   "c758356a079f",
-   "4753712ced85",
-   "526d78a40c81",
-   "95f42135a12e",
-   "6e86c0db6ca9"
+   "98ab96e79034",
+   "e7d2d8739c3a",
+   "9eb8adb92450",
+   "faba5c20cd35",
+   "13b6d4073719"
   ]
  },
  "top_history": {
-  "2026-12-07": [
-   "49a9454272e5",
-   "83499dd7a150",
-   "3c77526636b6",
-   "8eeef67c904c",
-   "92f0a24a497c"
-  ],
   "2026-12-08": [
    "91aa6d79a490",
    "563703440578",
@@ -80,9 +74,289 @@
    "526d78a40c81",
    "95f42135a12e",
    "6e86c0db6ca9"
+  ],
+  "2026-12-11": [
+   "98ab96e79034",
+   "e7d2d8739c3a",
+   "9eb8adb92450",
+   "faba5c20cd35",
+   "13b6d4073719"
   ]
  },
  "items": [
+  {
+   "id": "22305bd14621",
+   "title": "Long-Awaited Permits Would Allow Discharges of Treated Oilfield Waste in Texas Rivers",
+   "link": "https://insideclimatenews.org/news/11122026/texas-oilfield-waste-discharge-permits/",
+   "source": "Inside Climate News",
+   "region": "international",
+   "tags": [
+    "Climate & nature",
+    "Policy"
+   ],
+   "summary": "Texas regulators released draft permits this week to treat oilfield wastewater, known as produced water, for discharge into the Pecos River watershed. The draft permits were issued to two Texas-based companies, Texas Pacific Water Resources and Western…",
+   "image": "https://insideclimatenews.org/wp-content/uploads/2026/12/GettyImages-1242669574-1024x682.jpg",
+   "image_checked": 2,
+   "published": "2026-12-11T22:24+00:00",
+   "first_seen": "2026-12-12T02:36+00:00"
+  },
+  {
+   "id": "98ab96e79034",
+   "title": "Lhtako Gas and Convenience Store Ltd. fined $800,000 and issued a court order for offences relating to a fuel leak in British Columbia",
+   "link": "https://www.canada.ca/en/environment-climate-change/news/2026/12/lhtako-gas-and-convenience-store-ltd-fined-800000-and-issued-a-court-order-for-offences-relating-to-a-fuel-leak-in-british-columbia.html",
+   "source": "Environment and Climate Change Canada",
+   "region": "canada",
+   "tags": [
+    "Policy",
+    "Buildings & energy"
+   ],
+   "summary": "On December 10, 2026, at the Provincial Court of British Columbia, Lhtako Gas and Convenience Store Ltd. was fined $800,000 for offences under the Storage Tank Systems for Petroleum Products and Allied Petroleum Products Regulations (the Regulations) made…",
+   "image": "https://www.canada.ca/en/environment-climate-change/news/2026/12/lhtako-gas-and-convenience-store-ltd-fined-800000-and-issued-a-court-order-for-offences-relating-to-a-fuel-leak-in-british-columbia.html",
+   "image_checked": 2,
+   "published": "2026-12-11T21:25+00:00",
+   "first_seen": "2026-12-12T02:36+00:00"
+  },
+  {
+   "id": "4187dc72ce09",
+   "title": "Lakes Across the Globe Face an ‘Unprecedented’ Rate of Warming",
+   "link": "https://insideclimatenews.org/news/11122026/global-lakes-warming-at-unprecedented-rate/",
+   "source": "Inside Climate News",
+   "region": "international",
+   "tags": [
+    "Climate & nature"
+   ],
+   "summary": "Lakes worldwide are warming at a rate approximately 10 times faster now than average warming over the last 20,000 years, a study published Friday in the journal Science Advances concludes. The findings provide key context from past geologic history for…",
+   "image": "https://insideclimatenews.org/wp-content/uploads/2026/12/GettyImages-2207848696.jpg",
+   "image_checked": 2,
+   "published": "2026-12-11T19:35+00:00",
+   "first_seen": "2026-12-12T02:36+00:00"
+  },
+  {
+   "id": "e7d2d8739c3a",
+   "title": "Geely E5 lands in Canada, but quota share is up to Ottawa",
+   "link": "https://electricautonomy.ca/automakers/passenger-electric-vehicles/2026-12-11/geely-e5-lands-in-canada/",
+   "source": "Electric Autonomy Canada",
+   "region": "canada",
+   "tags": [
+    "Buildings & energy"
+   ],
+   "summary": "First shipment of the electric compact SUV is in Vancouver, but dealers, pricing, range and volume will be revealed in Q1 2027",
+   "image": "https://cms.electricautonomy.ca/wp-content/uploads/2026/12/Geely-E5-2.jpg",
+   "image_checked": 2,
+   "published": "2026-12-11T18:32+00:00",
+   "first_seen": "2026-12-12T02:36+00:00"
+  },
+  {
+   "id": "faba5c20cd35",
+   "title": "Goldman Sachs hits $750B sustainable finance goal early",
+   "link": "https://www.esgdive.com/news/goldman-sachs-hits-750b-sustainable-finance-goal-early/877110/",
+   "source": "ESG Dive",
+   "region": "international",
+   "tags": [
+    "Finance",
+    "Reporting & standards"
+   ],
+   "summary": "The bank exceeded the 2030 financing goal focused on the climate transition and supporting underserved communities by roughly $10 billion, according to its latest sustainability report.",
+   "image": "https://imgproxy.divecdn.com/DnMl27nlq3YJxEw_XDKWtCMp1m5s9L4JQrSTnMwToek/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjQxMDUxMTA5LmpwZw==.webp",
+   "image_checked": false,
+   "published": "2026-12-11T17:36+00:00",
+   "first_seen": "2026-12-12T02:36+00:00"
+  },
+  {
+   "id": "1c135e6d73e8",
+   "title": "Residential solar is down in the US, but a rebound could be coming",
+   "link": "https://www.canarymedia.com/articles/solar/residential-solar-slump-rebound",
+   "source": "Canary Media",
+   "region": "international",
+   "tags": [
+    "Buildings & energy",
+    "Policy"
+   ],
+   "summary": "This analysis and news roundup come from the Canary Media Weekly newsletter. Sign up to get it every Friday. It’s been a tough year for residential solar in the U.S. The industry has faced challenge after challenge since the end of 2025, when the federal tax…",
+   "image": "https://img.canarymedia.com/content/uploads/GettyImages-2240973413_2026-12-11-171234_kuqg.jpg?auto=compress%2Cformat&crop=focalpoint&fit=crop&fp-x=0.5&fp-y=0.5&h=630&q=82&w=1200&s=5fbe7da13917985637d471221fded4bc",
+   "image_checked": 2,
+   "published": "2026-12-11T17:19+00:00",
+   "first_seen": "2026-12-12T02:36+00:00"
+  },
+  {
+   "id": "13b6d4073719",
+   "title": "PepsiCo overhauls US leadership, pauses supply chain transformation",
+   "link": "https://www.esgdive.com/news/pepsico-overhauls-us-leadership-pauses-supply-chain-transformation/877088/",
+   "source": "ESG Dive",
+   "region": "international",
+   "tags": [
+    "Supply chain & procurement"
+   ],
+   "summary": "The Gatorade and Sun Chips maker is prioritizing “faster growth,” according to an internal letter, as it struggles to turn around sales.",
+   "image": "https://imgproxy.divecdn.com/Of8ELo6tNNljTK44nOavd8TV7JPsSgkqBc5xxU9yMbI/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xMzgzMjIwNDAwLmpwZ19yZXNpemUuanBn.webp",
+   "image_checked": false,
+   "published": "2026-12-11T16:59+00:00",
+   "first_seen": "2026-12-12T02:36+00:00"
+  },
+  {
+   "id": "e205d398abc7",
+   "title": "Quebec extends Roulez vert EV rebate, boosts incentive for cheaper models",
+   "link": "https://electricautonomy.ca/policy-regulations/ev-rebates-incentives-funding/2026-12-11/quebec-extends-roulez-vert-program/",
+   "source": "Electric Autonomy Canada",
+   "region": "canada",
+   "tags": [
+    "Transport & cities"
+   ],
+   "summary": "EVs under $40,000 get $3,000 while price cap for $2,000 rebate falls to $50,000 from $65,000, but a drop in gas tax sends mixed messages",
+   "image": "https://cms.electricautonomy.ca/wp-content/uploads/2026/12/Quebec-EV-charger.jpg",
+   "image_checked": 2,
+   "published": "2026-12-11T16:45+00:00",
+   "first_seen": "2026-12-12T02:36+00:00"
+  },
+  {
+   "id": "1382b93818f7",
+   "title": "Cross-country impact: Canada’s top 10 weather stories of 2026",
+   "link": "https://www.canada.ca/en/environment-climate-change/news/2026/12/cross-country-impact-canadas-top-10-weather-stories-of-2026.html",
+   "source": "Environment and Climate Change Canada",
+   "region": "canada",
+   "tags": [],
+   "summary": "Media representatives are advised that officials from Environment and Climate Change Canada, Jennifer Smith, National Warning Preparedness Meteorologist, and David Dégardin, Senior Meteorologist, will present Canada’s top 10 weather stories of 2026.",
+   "image": "https://www.canada.ca/en/environment-climate-change/news/2026/12/cross-country-impact-canadas-top-10-weather-stories-of-2026.html",
+   "image_checked": 2,
+   "published": "2026-12-11T16:30+00:00",
+   "first_seen": "2026-12-12T02:36+00:00"
+  },
+  {
+   "id": "8393971bc461",
+   "title": "‘Petroleum mafia’: What drove Panama’s contrary positions at COP31 and shipping talks?",
+   "link": "https://www.carbonbrief.org/petroleum-mafia-what-drove-panamas-contrary-positions-at-cop31-and-shipping-talks",
+   "source": "Carbon Brief",
+   "region": "international",
+   "tags": [
+    "Policy",
+    "Buildings & energy"
+   ],
+   "summary": "Panamanian environment minister Juan Carlos Navarro earned international praise for calling out the “petroleum mafia” at the COP31 climate summit. …",
+   "image": "https://www.carbonbrief.org/wp-content/uploads/2026/07/debriefed_MAILERLITE-copy_MAILERLITE-copy.webp",
+   "image_checked": false,
+   "published": "2026-12-11T12:36+00:00",
+   "first_seen": "2026-12-12T02:36+00:00"
+  },
+  {
+   "id": "9eb8adb92450",
+   "title": "Journeying through Canada’s little-known oil country, where life — and identity — depends on drilling",
+   "link": "https://thenarwhal.ca/manitoba-oil-country/?utm_source=rss",
+   "source": "The Narwhal",
+   "region": "canada",
+   "tags": [
+    "Buildings & energy"
+   ],
+   "summary": "In southwestern Manitoba, oil is part of the region’s identity. But here, landowners themselves reap a portion of the profits of pumping oil out of the ground and there’s little talk of changing industries",
+   "image": "https://thenarwhal.ca/wp-content/uploads/2026/12/MB-Manitoba-Oil-Country-Smith-252-WEB-1400x933.jpg",
+   "image_checked": false,
+   "published": "2026-12-11T12:00+00:00",
+   "first_seen": "2026-12-12T02:36+00:00"
+  },
+  {
+   "id": "00e55cda33ac",
+   "title": "Impax Asset Management Launches Sustainable Transition-Focused Global Equity Fund",
+   "link": "https://www.esgtoday.com/impax-asset-management-launches-sustainable-transition-focused-global-equity-fund/?utm_source=rss&utm_medium=rss&utm_campaign=impax-asset-management-launches-sustainable-transition-focused-global-equity-fund",
+   "source": "ESG Today",
+   "region": "international",
+   "tags": [
+    "Finance",
+    "Transport & cities"
+   ],
+   "summary": "UK-based sustainability-focused investor Impax Asset Management announced the launch of the Impax Global Systematic Equity",
+   "image": "https://www.esgtoday.com/wp-content/uploads/2026/12/Impax.jpg",
+   "image_checked": false,
+   "published": "2026-12-11T10:27+00:00",
+   "first_seen": "2026-12-12T02:36+00:00"
+  },
+  {
+   "id": "3acc0e05d22c",
+   "title": "El Niños Can Trigger Disease Outbreaks. Can Surveillance Get Ahead of It?",
+   "link": "https://insideclimatenews.org/news/11122026/el-nino-disease-outbreaks/",
+   "source": "Inside Climate News",
+   "region": "international",
+   "tags": [
+    "Climate & nature",
+    "Transport & cities"
+   ],
+   "summary": "Rainboots streaked the soggy mud path as Assaf Anyamba and Kenneth Linthicum walked the dirt road on a farm outside the city center in Nairobi, Kenya. They were headed to the dambos—shallow depressions in grassy wetlands that become mosquito breeding grounds…",
+   "image": "https://insideclimatenews.org/wp-content/uploads/2026/12/P4260332.jpg",
+   "image_checked": 2,
+   "published": "2026-12-11T10:00+00:00",
+   "first_seen": "2026-12-12T02:36+00:00"
+  },
+  {
+   "id": "90df630d8b2d",
+   "title": "Cómo descargar aplicaciones de casino y apuestas en Android (APK) e iOS en Chile de forma segura",
+   "link": "https://www.paiscircular.cl/tendencias/como-descargar-aplicaciones-de-casino-y-apuestas-en-android-apk-e-ios-en-chile-de-forma-segura/",
+   "source": "País Circular (Chile)",
+   "region": "latam",
+   "tags": [],
+   "summary": "Guía práctica para usuarios en Chile sobre cómo instalar aplicaciones de casino en Android (APK) e iOS con seguridad. Reglas de Google Play, configuración PWA en iPhone y revisión de permisos.",
+   "image": "https://www.paiscircular.cl/wp-content/uploads/2026/12/aplicaciones-casino-apuestas-android-ios-chile.jpg",
+   "image_checked": 2,
+   "published": "2026-12-11T10:00+00:00",
+   "first_seen": "2026-12-12T02:36+00:00"
+  },
+  {
+   "id": "5ab2ea1b9f80",
+   "title": "Decopalets: el emprendimiento magallánico que convierte palets en desuso en productos para hogar y empresas",
+   "link": "https://www.paiscircular.cl/economia-circular/decopalets/",
+   "source": "País Circular (Chile)",
+   "region": "latam",
+   "tags": [],
+   "summary": "Esta empresa familiar alojada en Punta Arenas le da una segunda vida a la madera de palets descartados, muy abundantes en la región. La oferta es muy variopinta, desde mobiliario y decks hasta contenedores de residuos y revestimientos, pasando por puertas. Si…",
+   "image": "https://www.paiscircular.cl/wp-content/uploads/2026/12/Captura-de-pantalla-2026-12-11-015150.png",
+   "image_checked": false,
+   "published": "2026-12-11T09:00+00:00",
+   "first_seen": "2026-12-12T02:36+00:00"
+  },
+  {
+   "id": "3a6c425dfe32",
+   "title": "Carney’s government slashed a beloved organic research program. Farmers want to know why",
+   "link": "https://www.nationalobserver.com/2026/12/10/news/carney-government-organic-research-program-farmers",
+   "source": "Canada's National Observer",
+   "region": "canada",
+   "tags": [
+    "Policy"
+   ],
+   "summary": "Agriculture Canada's top bureaucrats have ploughed under the program, which helped farmers make their soil stronger, curb pesticide use and become more resilient to climate change.",
+   "image": "",
+   "image_checked": 2,
+   "published": "2026-12-11T08:55+00:00",
+   "first_seen": "2026-12-12T02:36+00:00"
+  },
+  {
+   "id": "1b70df6f4e73",
+   "title": "Virtual power plants may finally take off under new permitting law",
+   "link": "https://www.canarymedia.com/articles/virtual-power-plants/vpps-new-permitting-law",
+   "source": "Canary Media",
+   "region": "international",
+   "tags": [
+    "Buildings & energy",
+    "Policy"
+   ],
+   "summary": "Most of the excitement — and anger — over the new energy permitting law has focused on how it will change the rules for major infrastructure like transmission lines, solar and wind farms, and gas plants and pipelines. But tucked into the Bipartisan American…",
+   "image": "https://img.canarymedia.com/content/uploads/Maryland-neighborhood-with-solar_GettyImages-2051076473.jpg?auto=compress%2Cformat&crop=focalpoint&fit=crop&fp-x=0.5&fp-y=0.5&h=630&q=82&w=1200&s=c26f2be28ea97dba542b7821b79ce15b",
+   "image_checked": 2,
+   "published": "2026-12-11T08:30+00:00",
+   "first_seen": "2026-12-12T02:36+00:00"
+  },
+  {
+   "id": "dcc21de9f237",
+   "title": "EVs are winning in Europe, thanks to high gas prices",
+   "link": "https://www.canarymedia.com/articles/electric-vehicles/evs-winning-europe-gas-prices-rise",
+   "source": "Canary Media",
+   "region": "international",
+   "tags": [
+    "Buildings & energy",
+    "Transport & cities"
+   ],
+   "summary": "See more from Canary Media’s ​“Chart of the Week” column . Electric cars are catching on around the world — and the tech just hit a major milestone in Europe. Battery-electric cars outsold purely gasoline-fueled cars in the European Union between November…",
+   "image": "https://img.canarymedia.com/content/uploads/EVs-in-Eu-cOTW-1211.png?auto=compress%2Cformat&crop=focalpoint&fit=crop&fp-x=0.5&fp-y=0.5&h=630&q=80&w=1200&s=cc22d8da6a717864f5d118b8abe81a11",
+   "image_checked": 2,
+   "published": "2026-12-11T08:30+00:00",
+   "first_seen": "2026-12-12T02:36+00:00"
+  },
   {
    "id": "4753712ced85",
    "title": "First-of-a-kind geothermal heating network to expand in Massachusetts",
@@ -129,6 +403,21 @@
    "image_checked": 2,
    "published": "2026-12-10T22:53+00:00",
    "first_seen": "2026-12-11T02:44+00:00"
+  },
+  {
+   "id": "4fa69bb5218b",
+   "title": "From pulp to oil and now AI: Point Tupper's next reinvention",
+   "link": "https://www.nationalobserver.com/2026/12/09/analysis/pulp-oil-now-ai-point-tuppers-next-reinvention",
+   "source": "Canada's National Observer",
+   "region": "canada",
+   "tags": [
+    "Buildings & energy"
+   ],
+   "summary": "In the next instalment of Power Forward, Darius Snieckus heads to Nova Scotia, Canada's leader for corporate renewable energy deals. He starts at Point Tupper, where a wind-powered AI data centre is the port's latest reinvention. It also faces several hurdles.",
+   "image": "",
+   "image_checked": 2,
+   "published": "2026-12-10T22:53+00:00",
+   "first_seen": "2026-12-12T02:36+00:00"
   },
   {
    "id": "38500e0e14ba",
@@ -193,7 +482,7 @@
   },
   {
    "id": "0553c803923d",
-   "title": "US sustainable assets dip 20% as disclosures fall, greenhushing rises: report",
+   "title": "US sustainable assets dip 20% as disclosures fall, greenhushing rises",
    "link": "https://www.esgdive.com/news/us-sustainable-assets-dip-20-as-disclosures-fall-greenhushing-rises-repo/876973/",
    "source": "ESG Dive",
    "region": "international",
@@ -796,7 +1085,7 @@
    "source": "ESG Today",
    "region": "international",
    "tags": [],
-   "summary": "Ford Motor Company announced the appointment of Emily Frascaroli as named Chief Sustainability Officer and",
+   "summary": "Ford Motor Company announced the appointment of Emily Frascaroli as Chief Sustainability Officer and Executive",
    "image": "https://www.esgtoday.com/wp-content/uploads/2026/12/Ford-Frascaroli.jpg",
    "image_checked": false,
    "published": "2026-12-09T12:51+00:00",
@@ -857,7 +1146,7 @@
     "Buildings & energy"
    ],
    "summary": "Fossil-fuel importing nations looking for new oil-and-gas supplies from volatile international markets in the wake of the Hormuz crisis “reminds…",
-   "image": "https://www.carbonbrief.org/wp-content/uploads/2026/12/3DHA46C-768x512.jpg",
+   "image": "https://www.carbonbrief.org/wp-content/uploads/2026/12/3G5GA2A-768x512.jpg",
    "image_checked": false,
    "published": "2026-12-09T10:22+00:00",
    "first_seen": "2026-12-10T00:12+00:00"
@@ -1155,7 +1444,7 @@
   },
   {
    "id": "fd8647743793",
-   "title": "The mounting B.C. resistance to Canada’s pipeline push",
+   "title": "The mounting B.C. resistance to Canada’s Pacific Link pipeline push",
    "link": "https://thenarwhal.ca/bc-pacific-link-pipeline-resistance/?utm_source=rss",
    "source": "The Narwhal",
    "region": "canada",
@@ -1897,357 +2186,6 @@
    "image_checked": 2,
    "published": "2026-12-05T09:55+00:00",
    "first_seen": "2026-12-05T18:09+00:00"
-  },
-  {
-   "id": "fa1b444f58e7",
-   "title": "Negotiations Over Illinois Data Center Regulations Stall",
-   "link": "https://insideclimatenews.org/news/04122026/illinois-power-act-stalls/",
-   "source": "Inside Climate News",
-   "region": "international",
-   "tags": [
-    "Policy"
-   ],
-   "summary": "Illinois lawmakers failed to pass legislation to regulate hyperscale data centers this week after negotiations stalled during the state’s veto session. The main bill in question, dubbed the POWER Act, seeks to curb massive data centers’ impacts on the…",
-   "image": "https://insideclimatenews.org/wp-content/uploads/2026/12/11.18.26-ICJC-Lobby-Day-05-1024x683.jpg",
-   "image_checked": 2,
-   "published": "2026-12-05T00:07+00:00",
-   "first_seen": "2026-12-05T18:09+00:00"
-  },
-  {
-   "id": "e96ada29856c",
-   "title": "Decision on new international rules for shipping emissions punted to next year",
-   "link": "https://www.nationalobserver.com/2026/12/04/news/decision-new-international-rules-shipping-emissions-punted-next-year",
-   "source": "Canada's National Observer",
-   "region": "canada",
-   "tags": [
-    "Policy",
-    "Transport & cities"
-   ],
-   "summary": "Regulations aimed at cutting emissions would put a global fee on carbon.",
-   "image": "",
-   "image_checked": 2,
-   "published": "2026-12-04T23:40+00:00",
-   "first_seen": "2026-12-05T18:09+00:00"
-  },
-  {
-   "id": "086f23bed09f",
-   "title": "Why Warren Buffett bet on Alberta wind and big oil",
-   "link": "https://www.nationalobserver.com/2026/12/04/analysis/warren-buffett-alberta-wind-oil",
-   "source": "Canada's National Observer",
-   "region": "canada",
-   "tags": [
-    "Buildings & energy",
-    "Finance"
-   ],
-   "summary": "An Alberta wind farm with buyers lined up through 2042 helps explain how Warren Buffett's Berkshire Hathaway could invest US$38 billion in renewable power and energy storage while remaining a major investor in one of America's largest oil companies.",
-   "image": "",
-   "image_checked": 2,
-   "published": "2026-12-04T21:54+00:00",
-   "first_seen": "2026-12-05T18:09+00:00"
-  },
-  {
-   "id": "dcce5399faba",
-   "title": "Toronto to consider a one-year pause on hyperscale data centres",
-   "link": "https://www.nationalobserver.com/2026/12/04/news/toronto-pause-hyperscale-data-centres",
-   "source": "Canada's National Observer",
-   "region": "canada",
-   "tags": [
-    "Buildings & energy",
-    "Climate & nature"
-   ],
-   "summary": "Newly reelected Coun. Alejandra Bravo is bringing forward the motion next week because she says the city should understand how large data centres could affect energy rates, water, jobs, land and the environment before approving them.",
-   "image": "",
-   "image_checked": 2,
-   "published": "2026-12-04T19:18+00:00",
-   "first_seen": "2026-12-05T18:09+00:00"
-  },
-  {
-   "id": "63191d6e00af",
-   "title": "Cuando las paralelas convergen: Juan Fernández enseña a Chile sobre conservación",
-   "link": "https://www.paiscircular.cl/opinion/cuando-las-paralelas-convergen-juan-fernandez-ensena-a-chile-sobre-conservacion/",
-   "source": "País Circular (Chile)",
-   "region": "latam",
-   "tags": [
-    "Finance",
-    "Buildings & energy"
-   ],
-   "summary": "\"La energía que hoy trae Fondo Naturaleza Chile no reemplaza lo que la isla construyó: lo confirma. Demuestra que Juan Fernández hizo bien las cosas y que cuando una comunidad organizada, un Estado que comparte la gobernanza y un financiamiento estable se…",
-   "image": "https://www.paiscircular.cl/wp-content/uploads/2026/12/Barbara-Saavedra_Juan-Fernandez-1-scaled.jpg",
-   "image_checked": false,
-   "published": "2026-12-04T18:39+00:00",
-   "first_seen": "2026-12-05T18:09+00:00"
-  },
-  {
-   "id": "908e8f773a89",
-   "title": "Trump signed the permitting bill into law. Here’s what’s next.",
-   "link": "https://www.canarymedia.com/articles/politics/permitting-bill-baaja-federal-regulation",
-   "source": "Canary Media",
-   "region": "international",
-   "tags": [
-    "Policy",
-    "Buildings & energy"
-   ],
-   "summary": "This analysis and news roundup come from the Canary Media Weekly newsletter. Sign up to get it every Friday. After years of failed attempts to speed up the energy permitting process, Congress has finally gotten a law on the books. It took a whole lot of…",
-   "image": "https://img.canarymedia.com/content/uploads/GettyImages-2308125096.jpg?auto=compress%2Cformat&crop=focalpoint&fit=crop&fp-x=0.5&fp-y=0.5&h=630&q=82&w=1200&s=5a63a6d3f7e96ff8cbc7c72f87836e63",
-   "image_checked": 2,
-   "published": "2026-12-04T17:31+00:00",
-   "first_seen": "2026-12-04T18:08+00:00"
-  },
-  {
-   "id": "076f0e01d6c0",
-   "title": "Carney keeps $5,000 EV rebate for 2027, but admits climate goals won’t be reached",
-   "link": "https://electricautonomy.ca/policy-regulations/2026-12-04/federal-ev-rebate-5000-2027/",
-   "source": "Electric Autonomy Canada",
-   "region": "canada",
-   "tags": [
-    "Transport & cities"
-   ],
-   "summary": "Rebate is good news, but new climate action plan is disappointing for industry stakeholders with Canada falling behind the world",
-   "image": "https://cms.electricautonomy.ca/wp-content/uploads/2026/12/EV-market-share-passsenger-vehicles.-Source-Clean-Energy-Canada-1024x576.jpg",
-   "image_checked": false,
-   "published": "2026-12-04T17:23+00:00",
-   "first_seen": "2026-12-04T18:08+00:00"
-  },
-  {
-   "id": "aaa278f39734",
-   "title": "Siltech Corporation fined $400,000 for violating the Canadian Environmental Protection Act, 1999",
-   "link": "https://www.canada.ca/en/environment-climate-change/news/2026/12/siltech-corporation-fined-400000-for-violating-the-canadian-environmental-protection-act-1999.html",
-   "source": "Environment and Climate Change Canada",
-   "region": "canada",
-   "tags": [
-    "Policy"
-   ],
-   "summary": "On December 3, 2026, at the Ontario Court of Justice in Toronto, Siltech Corporation, a specialty chemical manufacturer, was fined $400,000 after pleading guilty to two offences under the Canadian Environmental Protection Act, 1999. The offences relate to…",
-   "image": "https://www.canada.ca/en/environment-climate-change/news/2026/12/siltech-corporation-fined-400000-for-violating-the-canadian-environmental-protection-act-1999.html",
-   "image_checked": 2,
-   "published": "2026-12-04T17:13+00:00",
-   "first_seen": "2026-12-05T18:09+00:00"
-  },
-  {
-   "id": "54ff814203e3",
-   "title": "Inside Amazon’s latest interim carbon intensity goal",
-   "link": "https://www.esgdive.com/news/inside-amazons-latest-interim-carbon-intensity-goal/876439/",
-   "source": "ESG Dive",
-   "region": "international",
-   "tags": [
-    "Climate & nature"
-   ],
-   "summary": "The tech and e-commerce giant sees its new carbon intensity target as a way to show “growth and responsibility can go together,” Chris Roe, Amazon’s director of sustainable operations, told ESG Dive.",
-   "image": "https://imgproxy.divecdn.com/RrwCNThupX5SCSUk1uLEQ7gH08KBz47Wgv11GpU8KPw/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xMzIxNDk2NzQyXzFyN2dFaGIuanBn.webp",
-   "image_checked": false,
-   "published": "2026-12-04T16:40+00:00",
-   "first_seen": "2026-12-04T18:08+00:00"
-  },
-  {
-   "id": "6136a4406066",
-   "title": "Target to pay $13M, reduce plastic packaging after violating NY bag law",
-   "link": "https://www.esgdive.com/news/target-to-pay-13m-reduce-plastic-packaging-after-violating-ny-bag-law/876425/",
-   "source": "ESG Dive",
-   "region": "international",
-   "tags": [
-    "Supply chain & procurement",
-    "Policy"
-   ],
-   "summary": "A New York attorney general investigation found “widespread violations” of the state’s six-year-old plastic carryout bags ban. The retailer agreed to lower plastic in store-brand packaging by 4,000 metric tons in the next few years.",
-   "image": "https://imgproxy.divecdn.com/-cDYbZjNd4Bg_2u8GgfY1-EibriwIcDr1_5vBoXYFhM/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9Ib2xpZGF5LUYtQl9DUy1IZXJvLnBuZw==.webp",
-   "image_checked": false,
-   "published": "2026-12-04T16:30+00:00",
-   "first_seen": "2026-12-04T18:08+00:00"
-  },
-  {
-   "id": "79be37a8288b",
-   "title": "Who will own Canada’s companies when the founders retire?",
-   "link": "https://corporateknights.com/workplace/who-will-own-canadas-companies-when-the-founders-retire/",
-   "source": "Corporate Knights",
-   "region": "canada",
-   "tags": [],
-   "summary": "The next 10 years will see a massive ownership transfer of Canadian businesses. Ottawa could make it fairer for employees.",
-   "image": "https://corporateknights.com/wp-content/uploads/2026/12/employee-ownership-web-art.png",
-   "image_checked": 2,
-   "published": "2026-12-04T16:21+00:00",
-   "first_seen": "2026-12-04T18:08+00:00"
-  },
-  {
-   "id": "ea07bb1f8329",
-   "title": "IEA: ‘Largest energy shock in history’ is ‘turbocharging’ electrification",
-   "link": "https://www.carbonbrief.org/iea-largest-energy-shock-in-history-is-turbocharging-electrification",
-   "source": "Carbon Brief",
-   "region": "international",
-   "tags": [
-    "Buildings & energy",
-    "Transport & cities"
-   ],
-   "summary": "The ongoing Hormuz crisis has triggered the “largest energy shock in history”, according to the International Energy Agency (IEA). Dr…",
-   "image": "https://www.carbonbrief.org/wp-content/uploads/2026/10/cb-plus-banner-scaled.png",
-   "image_checked": false,
-   "published": "2026-12-04T15:13+00:00",
-   "first_seen": "2026-12-04T18:08+00:00"
-  },
-  {
-   "id": "5323f4dfd6f8",
-   "title": "In Saskatchewan, First Nation communities are helping one another bring bison home",
-   "link": "https://thenarwhal.ca/saskatchewan-bison-return-prairies/?utm_source=rss",
-   "source": "The Narwhal",
-   "region": "canada",
-   "tags": [],
-   "summary": "As more Indigenous nations restore paskwâwi-mostos to their territories, our communities are helping one another grow their herds",
-   "image": "https://thenarwhal.ca/wp-content/uploads/2026/12/Mistawasis-33-1-1400x933.jpg",
-   "image_checked": false,
-   "published": "2026-12-04T15:00+00:00",
-   "first_seen": "2026-12-04T18:08+00:00"
-  },
-  {
-   "id": "153150ba4f4e",
-   "title": "Ministerio del Medio Ambiente abre periodo de información pública en el marco de proceso de homologación de Santuarios de la Naturaleza",
-   "link": "https://www.paiscircular.cl/biodiversidad/ministerio-del-medio-ambiente-abre-periodo-de-informacion-publica-en-el-marco-de-proceso-de-homologacion-de-santuarios-de-la-naturaleza/",
-   "source": "País Circular (Chile)",
-   "region": "latam",
-   "tags": [
-    "Policy",
-    "Climate & nature"
-   ],
-   "summary": "Se trata de Horcón de Piedra en la Región Metropolitana, El Natri en la Región del Biobío e Isla Kaikué - Lagartija, en la Región de Los Lagos. Los aportes servirán de base para proponer la nueva categoría de protección de cada área, según lo establecido en…",
-   "image": "https://www.paiscircular.cl/wp-content/uploads/2026/02/PaisCircular_biodiversidad-3-1024x822-1.jpg",
-   "image_checked": false,
-   "published": "2026-12-04T14:24+00:00",
-   "first_seen": "2026-12-04T18:08+00:00"
-  },
-  {
-   "id": "5d6c32be4723",
-   "title": "EU Commission Greenlights €2.1 Billion State Aid for Synthetic Sustainable Aviation Fuel Production",
-   "link": "https://www.esgtoday.com/eu-commission-greenlights-e2-1-billion-state-aid-for-synthetic-sustainable-aviation-fuel-production/?utm_source=rss&utm_medium=rss&utm_campaign=eu-commission-greenlights-e2-1-billion-state-aid-for-synthetic-sustainable-aviation-fuel-production",
-   "source": "ESG Today",
-   "region": "international",
-   "tags": [
-    "Transport & cities"
-   ],
-   "summary": "The European Commission announced that it has approved a €2.1 billion state aid program by",
-   "image": "https://www.esgtoday.com/wp-content/uploads/2026/12/Airplane.jpg",
-   "image_checked": false,
-   "published": "2026-12-04T13:11+00:00",
-   "first_seen": "2026-12-04T14:08+00:00"
-  },
-  {
-   "id": "4bf729031aef",
-   "title": "Everything the Ford government is doing to power Ontario — and AI data centres",
-   "link": "https://thenarwhal.ca/ontario-electricity-demand-nuclear-energy-expansion/?utm_source=rss",
-   "source": "The Narwhal",
-   "region": "canada",
-   "tags": [
-    "Buildings & energy",
-    "Policy"
-   ],
-   "summary": "From nuclear expansion to cracking the door open to renewables, Premier Doug Ford’s government is betting big on a massive spike in electricity demand",
-   "image": "https://thenarwhal.ca/wp-content/uploads/2026/12/ON-Napanee-Energy-Boom-Lisk-19-WEB-1400x933.jpg",
-   "image_checked": false,
-   "published": "2026-12-04T13:00+00:00",
-   "first_seen": "2026-12-04T18:08+00:00"
-  },
-  {
-   "id": "7aec62bf3e45",
-   "title": "Renewable energy is still growing globally, despite collapse of UN climate talks",
-   "link": "https://www.nationalobserver.com/2026/12/04/news/renewable-energy-still-growing-globally-despite-collapse-climate-talks",
-   "source": "Canada's National Observer",
-   "region": "canada",
-   "tags": [
-    "Buildings & energy"
-   ],
-   "summary": "",
-   "image": "",
-   "image_checked": 2,
-   "published": "2026-12-04T11:44+00:00",
-   "first_seen": "2026-12-04T14:08+00:00"
-  },
-  {
-   "id": "47da5972789c",
-   "title": "DNCA Finance Appoints Andrea Sekularac as Head of Responsible Investment",
-   "link": "https://www.esgtoday.com/dnca-finance-appoints-andrea-sekularac-as-head-of-responsible-investment/?utm_source=rss&utm_medium=rss&utm_campaign=dnca-finance-appoints-andrea-sekularac-as-head-of-responsible-investment",
-   "source": "ESG Today",
-   "region": "international",
-   "tags": [
-    "Finance"
-   ],
-   "summary": "Natixis Investment Managers affiliate asset management company DNCA Finance announced the appointment of Andrea Sekularac",
-   "image": "https://www.esgtoday.com/wp-content/uploads/2026/12/DNCA-Sekularac.jpg",
-   "image_checked": false,
-   "published": "2026-12-04T10:27+00:00",
-   "first_seen": "2026-12-04T14:08+00:00"
-  },
-  {
-   "id": "ac6ad43803c2",
-   "title": "Line 5 Pipeline Permit Challenges Continue Across the Great Lakes",
-   "link": "https://insideclimatenews.org/news/04122026/line-5-pipeline-permit-challenges/",
-   "source": "Inside Climate News",
-   "region": "international",
-   "tags": [
-    "Buildings & energy"
-   ],
-   "summary": "Groups on both sides of Lake Michigan are continuing to challenge construction projects associated with Enbridge Energy’s Line 5 oil pipeline, arguing that the projects violate several state environmental statutes. State agencies have approved permits for…",
-   "image": "https://insideclimatenews.org/wp-content/uploads/2026/12/GettyImages-1233117731-1024x683.jpg",
-   "image_checked": 2,
-   "published": "2026-12-04T10:00+00:00",
-   "first_seen": "2026-12-04T14:08+00:00"
-  },
-  {
-   "id": "77d12250e8c8",
-   "title": "Los animalistas entorpecen el plan de eutanasia de 10 hipopótamos en Colombia",
-   "link": "https://elpais.com/america-colombia/2026-12-04/los-animalistas-entorpecen-el-plan-de-eutanasia-de-10-hipopotamos-en-colombia.html",
-   "source": "El País América Futura",
-   "region": "latam",
-   "tags": [
-    "Policy"
-   ],
-   "summary": "Días después del anuncio del Ministerio de Ambiente, una autoridad ambiental recibió cinco tutelas. Algunos activistas buscan incluso recolectar firmas",
-   "image": "https://imagenes.elpais.com/resizer/v2/SKPC2MWI3JHN5OBP4X5CACUCIM.jpg?auth=7cf8c231feec35bd6179c530ee6386c4acb6b1b8c6c4428916f4bae337675273",
-   "image_checked": false,
-   "published": "2026-12-04T09:30+00:00",
-   "first_seen": "2026-12-04T18:08+00:00"
-  },
-  {
-   "id": "3b2c065b097d",
-   "title": "Acuáticas OM: un joven TENS cambió el hospital por el cultivo de plantas en el agua",
-   "link": "https://www.paiscircular.cl/agua/acuaticas-om/",
-   "source": "País Circular (Chile)",
-   "region": "latam",
-   "tags": [
-    "Climate & nature"
-   ],
-   "summary": "Ignacio Matteo, técnico en enfermería de nivel superior, cambió su vida en los hospitales por un emprendimiento de cultivo de plantas acuáticas, la crianza de peces ornamentales y a los cultivos verticales con sistema acuapónico en Talagantes. Con el apoyo…",
-   "image": "https://www.paiscircular.cl/wp-content/uploads/2026/12/96bb378a-c5b7-437d-8f8b-2221b9dfa026.jpg",
-   "image_checked": false,
-   "published": "2026-12-04T09:00+00:00",
-   "first_seen": "2026-12-04T14:08+00:00"
-  },
-  {
-   "id": "099c17215ae0",
-   "title": "A.P. Moller Capital Launches India-Focused Clean Energy Infrastructure Platform with 5GW Target",
-   "link": "https://www.esgtoday.com/a-p-moller-launches-india-focused-clean-energy-platform-with-5gw-target/?utm_source=rss&utm_medium=rss&utm_campaign=a-p-moller-launches-india-focused-clean-energy-platform-with-5gw-target",
-   "source": "ESG Today",
-   "region": "international",
-   "tags": [
-    "Finance",
-    "Buildings & energy"
-   ],
-   "summary": "A.P. Moller Group’s infrastructure investment arm A.P. Moller Capital announced the launch of Aften Energy,",
-   "image": "https://www.esgtoday.com/wp-content/uploads/2026/12/Wind-AP-Moller.jpg",
-   "image_checked": false,
-   "published": "2026-12-04T08:46+00:00",
-   "first_seen": "2026-12-04T14:08+00:00"
-  },
-  {
-   "id": "fffab905e721",
-   "title": "The US is bad at building big power lines. That might change.",
-   "link": "https://www.canarymedia.com/articles/transmission/us-bad-building-power-lines-permitting-reforms-baaja",
-   "source": "Canary Media",
-   "region": "international",
-   "tags": [
-    "Buildings & energy"
-   ],
-   "summary": "See more from Canary Media’s ​“Chart of the Week” column . The U.S. has a transmission problem: It’s not building high-voltage power lines fast enough to keep up with soaring electricity demand and make the grid cleaner. For the past decade, construction of…",
-   "image": "https://img.canarymedia.com/content/uploads/transmission-COTW.png?auto=compress%2Cformat&crop=focalpoint&fit=crop&fp-x=0.5&fp-y=0.5&h=630&q=80&w=1200&s=547b3ead77286b0ec6818951bbc4a6e1",
-   "image_checked": 2,
-   "published": "2026-12-04T08:30+00:00",
-   "first_seen": "2026-12-04T14:08+00:00"
   }
  ]
 }
