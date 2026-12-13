@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T02:55+00:00",
+ "updated": "2026-12-13T01:18+00:00",
  "sources_ok": [
   "The Narwhal",
   "Corporate Knights",
@@ -43,23 +43,16 @@
   "Transport & cities"
  ],
  "top": {
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "ids": [
-   "98ab96e79034",
-   "e7d2d8739c3a",
-   "9eb8adb92450",
-   "faba5c20cd35",
-   "13b6d4073719"
+   "de7016dbe284",
+   "d65fd8b76306",
+   "1c135e6d73e8",
+   "6c1ab75b1697",
+   "5b2dda171238"
   ]
  },
  "top_history": {
-  "2026-12-08": [
-   "91aa6d79a490",
-   "563703440578",
-   "b637467ab370",
-   "deaea62ca504",
-   "35b91cd7503a"
-  ],
   "2026-12-09": [
    "fa39ff2f8a57",
    "1cf73435dc3f",
@@ -80,9 +73,91 @@
    "9eb8adb92450",
    "faba5c20cd35",
    "13b6d4073719"
+  ],
+  "2026-12-12": [
+   "de7016dbe284",
+   "d65fd8b76306",
+   "1c135e6d73e8",
+   "6c1ab75b1697",
+   "5b2dda171238"
   ]
  },
  "items": [
+  {
+   "id": "de7016dbe284",
+   "title": "Canadian Parks and Wilderness Society Quebec chapter see mass resignations",
+   "link": "https://globalnews.ca/news/12190358/quebec-cpaws-mass-resignations/",
+   "source": "Global News",
+   "region": "canada",
+   "tags": [
+    "Reporting & standards",
+    "Policy"
+   ],
+   "summary": "The national environmental conservation organization has not disclosed its reasons for dismissing provincial executive director Alain Branchaud.",
+   "image": "https://globalnews.ca/wp-content/uploads/2026/12/CPAWS-e1797098205187.jpg?quality=65&strip=all",
+   "image_checked": false,
+   "published": "2026-12-12T17:57+00:00",
+   "first_seen": "2026-12-13T01:18+00:00"
+  },
+  {
+   "id": "6c1ab75b1697",
+   "title": "El Niño Stoked Haze in Southeast Asia. Humans Lit the Match.",
+   "link": "https://insideclimatenews.org/news/12122026/southeast-asia-el-nino-haze/",
+   "source": "Inside Climate News",
+   "region": "international",
+   "tags": [
+    "Climate & nature",
+    "Transport & cities"
+   ],
+   "summary": "Andy Huang usually spends his Saturday morning climbing Bukit Timah Hill, Singapore’s highest natural peak. Singapore bills itself as a “city in a garden” and is renowned for its greenery and clean air. But this fall, Huang stayed off the trail for nearly two…",
+   "image": "https://insideclimatenews.org/wp-content/uploads/2026/12/GettyImages-2299893480.jpg",
+   "image_checked": 2,
+   "published": "2026-12-12T10:00+00:00",
+   "first_seen": "2026-12-13T01:18+00:00"
+  },
+  {
+   "id": "5b2dda171238",
+   "title": "The Story of the World’s Largest Wildlife Crossing",
+   "link": "https://insideclimatenews.org/news/12122026/worlds-largest-wildlife-crossing/",
+   "source": "Inside Climate News",
+   "region": "international",
+   "tags": [
+    "Climate & nature"
+   ],
+   "summary": "From our collaborating partner “Living on Earth,” public radio’s environmental news magazine, an interview by Jenni Doering with journalist Ben Goldfarb. The world’s largest wildlife crossing officially opened with a ribbon-cutting in California on Dec. 2.…",
+   "image": "https://insideclimatenews.org/wp-content/uploads/2026/12/GettyImages-2308129712-1024x689.jpg",
+   "image_checked": 2,
+   "published": "2026-12-12T09:55+00:00",
+   "first_seen": "2026-12-13T01:18+00:00"
+  },
+  {
+   "id": "eed9c3460927",
+   "title": "Cama 2 plazas en un dormitorio pequeño: cómo distribuir y decorar la pieza",
+   "link": "https://www.paiscircular.cl/tendencias/cama-2-plazas-en-un-dormitorio-pequeno-como-distribuir-y-decorar-la-pieza/",
+   "source": "País Circular (Chile)",
+   "region": "latam",
+   "tags": [],
+   "summary": "Medidas, circulación, colores, almacenamiento y luz para distribuir y decorar un dormitorio pequeño con cama 2 plazas.",
+   "image": "https://www.paiscircular.cl/wp-content/uploads/2026/12/cama-2-plazas-dormitorio-pequeno-decoracion.jpg",
+   "image_checked": false,
+   "published": "2026-12-12T09:49+00:00",
+   "first_seen": "2026-12-13T01:18+00:00"
+  },
+  {
+   "id": "d65fd8b76306",
+   "title": "India and Canada should trade in electrons, not just molecules",
+   "link": "https://www.nationalobserver.com/2026/12/10/opinion/india-canada-trade-energy-solar",
+   "source": "Canada's National Observer",
+   "region": "canada",
+   "tags": [
+    "Buildings & energy"
+   ],
+   "summary": "India added a record 55 gigawatts of non-fossil capacity through March 2026, most of it solar, and met its 2030 non-fossil capacity goal five years early.",
+   "image": "",
+   "image_checked": 2,
+   "published": "2026-12-12T08:55+00:00",
+   "first_seen": "2026-12-13T01:18+00:00"
+  },
   {
    "id": "22305bd14621",
    "title": "Long-Awaited Permits Would Allow Discharges of Treated Oilfield Waste in Texas Rivers",
@@ -2168,51 +2243,6 @@
    "image_checked": false,
    "published": "2026-12-06T08:15+00:00",
    "first_seen": "2026-12-06T17:58+00:00"
-  },
-  {
-   "id": "88da3c1be6d8",
-   "title": "Federal Agency Pauses Controversial Dam Project on the Edge of Zion National Park",
-   "link": "https://insideclimatenews.org/news/05122026/utah-cove-reservoir-dam-project-paused/",
-   "source": "Inside Climate News",
-   "region": "international",
-   "tags": [
-    "Climate & nature",
-    "Policy"
-   ],
-   "summary": "ZION NATIONAL PARK, Utah—On the east fork of the Virgin River, just outside this renowned national park, two water conservancy districts have long advocated for the construction of a dam and reservoir that would divert water destined for the Colorado River to…",
-   "image": "https://insideclimatenews.org/wp-content/uploads/2026/12/IMG_6741-1024x683.jpg",
-   "image_checked": 2,
-   "published": "2026-12-05T10:00+00:00",
-   "first_seen": "2026-12-05T18:09+00:00"
-  },
-  {
-   "id": "9252de576817",
-   "title": "Environment Canada ran 'lower emissions' ads featuring LNG despite concerns from watchdog",
-   "link": "https://www.nationalobserver.com/2026/12/04/investigations/environment-canada-emissions-ads-lng-accuracy",
-   "source": "Canada's National Observer",
-   "region": "canada",
-   "tags": [
-    "Buildings & energy",
-    "Policy"
-   ],
-   "summary": "Government records reveal that Environment and Climate Change Canada (ECCC) was warned about accuracy issues in its recent ads promoting Canada’s energy buildout — and it chose to launch the ads anyway. Concerns about the accuracy of the ads were raised…",
-   "image": "",
-   "image_checked": 2,
-   "published": "2026-12-05T09:55+00:00",
-   "first_seen": "2026-12-05T18:09+00:00"
-  },
-  {
-   "id": "0cd0dea6efcd",
-   "title": "Humans Once Rallied to Save Ospreys From DDT—but Fresh Challenges Loom",
-   "link": "https://insideclimatenews.org/news/05122026/osprey-population-challenges/",
-   "source": "Inside Climate News",
-   "region": "international",
-   "tags": [],
-   "summary": "From our collaborating partner “Living on Earth,” public radio’s environmental news magazine, an interview by Jenni Doering with author David Gessner. Humans have created many messes on this planet, but there are bright spots in history when we cleaned up our…",
-   "image": "https://insideclimatenews.org/wp-content/uploads/2026/12/GettyImages-2286267915-1024x682.jpg",
-   "image_checked": 2,
-   "published": "2026-12-05T09:55+00:00",
-   "first_seen": "2026-12-05T18:09+00:00"
   }
  ]
 }
