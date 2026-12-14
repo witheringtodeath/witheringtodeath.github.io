@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T01:06+00:00",
+ "updated": "2026-12-14T01:20+00:00",
  "sources_ok": [
   "The Narwhal",
   "Corporate Knights",
@@ -27,9 +27,9 @@
   "Noticias ONU"
  ],
  "sources_errors": {
-  "The Energy Mix": "Remote end closed connection without response",
+  "The Energy Mix": "not well-formed (invalid token): line 1, column 119",
   "CBC News": "The read operation timed out",
-  "Carbon Herald": "Remote end closed connection without response",
+  "Carbon Herald": "not well-formed (invalid token): line 1, column 119",
   "Noticias ONU": "not well-formed (invalid token): line 1, column 0"
  },
  "topics": [
@@ -83,6 +83,19 @@
   ]
  },
  "items": [
+  {
+   "id": "92df570cc353",
+   "title": "Analysis: How a surprise downturn in ‘coal-to-chemicals’ helped cut China’s CO2",
+   "link": "https://www.carbonbrief.org/analysis-how-a-surprise-downturn-in-coal-to-chemicals-helped-cut-chinas-co2",
+   "source": "Carbon Brief",
+   "region": "international",
+   "tags": [],
+   "summary": "When the fall in China’s carbon dioxide (CO2) emissions accelerated in the third quarter of 2026, the most surprising factor…",
+   "image": "https://www.carbonbrief.org/wp-content/uploads/2026/10/cb-plus-banner-scaled.png",
+   "image_checked": false,
+   "published": "2026-12-14T01:01+00:00",
+   "first_seen": "2026-12-14T01:20+00:00"
+  },
   {
    "id": "dd778eae9d96",
    "title": "ESG Today: Week in Review",
@@ -1264,7 +1277,7 @@
     "Buildings & energy"
    ],
    "summary": "Fossil-fuel importing nations looking for new oil-and-gas supplies from volatile international markets in the wake of the Hormuz crisis “reminds…",
-   "image": "https://www.carbonbrief.org/wp-content/uploads/2026/12/3G5GA2A-768x512.jpg",
+   "image": "https://www.carbonbrief.org/wp-content/uploads/2026/12/2RRPT2P-768x512.jpg",
    "image_checked": false,
    "published": "2026-12-09T10:22+00:00",
    "first_seen": "2026-12-10T00:12+00:00"
