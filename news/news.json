@@ -1,11 +1,12 @@
 {
- "updated": "2026-12-13T01:37+00:00",
+ "updated": "2026-12-14T01:06+00:00",
  "sources_ok": [
   "The Narwhal",
   "Corporate Knights",
   "Electric Autonomy Canada",
   "Canada's National Observer",
   "Canadian Climate Institute",
+  "Clean Energy Canada",
   "Global News",
   "Environment and Climate Change Canada",
   "ESG Today",
@@ -22,15 +23,13 @@
  "sources_failed": [
   "The Energy Mix",
   "CBC News",
-  "Clean Energy Canada",
   "Carbon Herald",
   "Noticias ONU"
  ],
  "sources_errors": {
-  "The Energy Mix": "not well-formed (invalid token): line 1, column 119",
+  "The Energy Mix": "Remote end closed connection without response",
   "CBC News": "The read operation timed out",
-  "Clean Energy Canada": "HTTP Error 415: Unsupported Media Type",
-  "Carbon Herald": "not well-formed (invalid token): line 1, column 119",
+  "Carbon Herald": "Remote end closed connection without response",
   "Noticias ONU": "not well-formed (invalid token): line 1, column 0"
  },
  "topics": [
@@ -44,23 +43,16 @@
   "Transport & cities"
  ],
  "top": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "ids": [
-   "de7016dbe284",
-   "d65fd8b76306",
-   "1c135e6d73e8",
-   "6c1ab75b1697",
-   "5b2dda171238"
+   "dd778eae9d96",
+   "1b70df6f4e73",
+   "dcc21de9f237",
+   "e205d398abc7",
+   "1382b93818f7"
   ]
  },
  "top_history": {
-  "2026-12-09": [
-   "fa39ff2f8a57",
-   "1cf73435dc3f",
-   "fba42d90ebdf",
-   "aaa15aad2723",
-   "4359c9bdc83a"
-  ],
   "2026-12-10": [
    "c758356a079f",
    "4753712ced85",
@@ -81,9 +73,47 @@
    "1c135e6d73e8",
    "6c1ab75b1697",
    "5b2dda171238"
+  ],
+  "2026-12-13": [
+   "dd778eae9d96",
+   "1b70df6f4e73",
+   "dcc21de9f237",
+   "e205d398abc7",
+   "1382b93818f7"
   ]
  },
  "items": [
+  {
+   "id": "dd778eae9d96",
+   "title": "ESG Today: Week in Review",
+   "link": "https://www.esgtoday.com/esg-today-week-in-review-287/?utm_source=rss&utm_medium=rss&utm_campaign=esg-today-week-in-review-287",
+   "source": "ESG Today",
+   "region": "international",
+   "tags": [
+    "Reporting & standards"
+   ],
+   "summary": "This week in ESG news: Sustainability reporting adoption at large companies passes 80% globally –",
+   "image": "https://www.esgtoday.com/wp-content/uploads/2026/12/Wind-Austria.jpg",
+   "image_checked": false,
+   "published": "2026-12-13T12:29+00:00",
+   "first_seen": "2026-12-14T01:06+00:00"
+  },
+  {
+   "id": "fb5bcc1ff661",
+   "title": "Are California Factory Farms Routinely Skirting Air Pollution Laws?",
+   "link": "https://insideclimatenews.org/news/13122026/california-factory-farms-air-pollution/",
+   "source": "Inside Climate News",
+   "region": "international",
+   "tags": [
+    "Climate & nature",
+    "Policy"
+   ],
+   "summary": "Feeding the Beast: Fourth in a series about factory farms in America and lax regulation of California’s powerful and heavily polluting dairy industry. PIXLEY, Calif.—Guadalupe Lopez says she prays that her youngest son doesn’t one day suffer from chronic…",
+   "image": "https://insideclimatenews.org/wp-content/uploads/2026/12/CAFOs0046-1024x682.jpg",
+   "image_checked": false,
+   "published": "2026-12-13T10:00+00:00",
+   "first_seen": "2026-12-14T01:06+00:00"
+  },
   {
    "id": "de7016dbe284",
    "title": "Canadian Parks and Wilderness Society Quebec chapter see mass resignations",
@@ -231,7 +261,7 @@
     "Finance",
     "Reporting & standards"
    ],
-   "summary": "The bank exceeded the 2030 financing goal focused on the climate transition and supporting underserved communities by roughly $10 billion, according to its latest sustainability report.",
+   "summary": "The bank has facilitated roughly $760 billion toward the climate transition and supporting underserved communities, according to its latest sustainability report.",
    "image": "https://imgproxy.divecdn.com/DnMl27nlq3YJxEw_XDKWtCMp1m5s9L4JQrSTnMwToek/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjQxMDUxMTA5LmpwZw==.webp",
    "image_checked": false,
    "published": "2026-12-11T17:36+00:00",
@@ -2216,34 +2246,6 @@
    "image_checked": 2,
    "published": "2026-12-07T08:30+00:00",
    "first_seen": "2026-12-07T14:25+00:00"
-  },
-  {
-   "id": "6982e3111768",
-   "title": "The Toxic Toll of Burning Plastic Waste",
-   "link": "https://insideclimatenews.org/news/06122026/plastic-waste-burning-pollution/",
-   "source": "Inside Climate News",
-   "region": "international",
-   "tags": [],
-   "summary": "This story was supported by the Pulitzer Center. Lisa Thompson was studying the hazards of cooking on open wood fires in Guatemala’s highlands about a decade ago when a chance sighting led her to the epicenter of a global environmental health crisis. Thompson…",
-   "image": "https://insideclimatenews.org/wp-content/uploads/2026/12/Guatemala-Plastic-Waste-0330.jpg",
-   "image_checked": 2,
-   "published": "2026-12-06T10:00+00:00",
-   "first_seen": "2026-12-06T17:58+00:00"
-  },
-  {
-   "id": "6db451c04b23",
-   "title": "ESG Today: Week in Review",
-   "link": "https://www.esgtoday.com/esg-today-week-in-review-286/?utm_source=rss&utm_medium=rss&utm_campaign=esg-today-week-in-review-286",
-   "source": "ESG Today",
-   "region": "international",
-   "tags": [
-    "Finance"
-   ],
-   "summary": "This week in ESG news: EIB launches free climate risk assessment solution for investors; EFRAG",
-   "image": "https://www.esgtoday.com/wp-content/uploads/2026/11/Wind-Austria-1.jpg",
-   "image_checked": false,
-   "published": "2026-12-06T08:15+00:00",
-   "first_seen": "2026-12-06T17:58+00:00"
   }
  ]
 }
