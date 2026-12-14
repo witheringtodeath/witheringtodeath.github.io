@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T01:20+00:00",
+ "updated": "2026-12-14T01:25+00:00",
  "sources_ok": [
   "The Narwhal",
   "Corporate Knights",
@@ -13,9 +13,9 @@
   "Carbon Brief",
   "Inside Climate News",
   "Canary Media",
-  "UN News",
   "ESG Dive",
   "Supply Chain Dive",
+  "Noticias ONU",
   "El País América Futura",
   "País Circular (Chile)",
   "CIPER Chile"
@@ -23,14 +23,14 @@
  "sources_failed": [
   "The Energy Mix",
   "CBC News",
-  "Carbon Herald",
-  "Noticias ONU"
+  "UN News",
+  "Carbon Herald"
  ],
  "sources_errors": {
-  "The Energy Mix": "not well-formed (invalid token): line 1, column 119",
+  "The Energy Mix": "Remote end closed connection without response",
   "CBC News": "The read operation timed out",
-  "Carbon Herald": "not well-formed (invalid token): line 1, column 119",
-  "Noticias ONU": "not well-formed (invalid token): line 1, column 0"
+  "UN News": "not well-formed (invalid token): line 1, column 0",
+  "Carbon Herald": "Remote end closed connection without response"
  },
  "topics": [
   "Reporting & standards",
@@ -274,7 +274,7 @@
     "Finance",
     "Reporting & standards"
    ],
-   "summary": "The bank has facilitated roughly $760 billion toward the climate transition and supporting underserved communities, according to its latest sustainability report.",
+   "summary": "The bank exceeded the 2030 financing goal focused on the climate transition and supporting underserved communities by roughly $10 billion, according to its latest sustainability report.",
    "image": "https://imgproxy.divecdn.com/DnMl27nlq3YJxEw_XDKWtCMp1m5s9L4JQrSTnMwToek/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjQxMDUxMTA5LmpwZw==.webp",
    "image_checked": false,
    "published": "2026-12-11T17:36+00:00",
