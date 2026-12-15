@@ -1,11 +1,12 @@
 {
- "updated": "2026-12-15T04:53+00:00",
+ "updated": "2026-12-15T05:10+00:00",
  "sources_ok": [
   "The Narwhal",
   "Corporate Knights",
   "Electric Autonomy Canada",
   "Canada's National Observer",
   "Canadian Climate Institute",
+  "Clean Energy Canada",
   "Global News",
   "Environment and Climate Change Canada",
   "ESG Today",
@@ -16,23 +17,20 @@
   "ESG Dive",
   "Supply Chain Dive",
   "El País América Futura",
+  "País Circular (Chile)",
   "CIPER Chile"
  ],
  "sources_failed": [
   "The Energy Mix",
   "CBC News",
-  "Clean Energy Canada",
   "Carbon Herald",
-  "Noticias ONU",
-  "País Circular (Chile)"
+  "Noticias ONU"
  ],
  "sources_errors": {
-  "The Energy Mix": "not well-formed (invalid token): line 1, column 119",
+  "The Energy Mix": "Remote end closed connection without response",
   "CBC News": "The read operation timed out",
-  "Clean Energy Canada": "HTTP Error 415: Unsupported Media Type",
-  "Carbon Herald": "not well-formed (invalid token): line 1, column 119",
-  "Noticias ONU": "not well-formed (invalid token): line 1, column 0",
-  "País Circular (Chile)": "HTTP Error 415: Unsupported Media Type"
+  "Carbon Herald": "Remote end closed connection without response",
+  "Noticias ONU": "not well-formed (invalid token): line 1, column 0"
  },
  "topics": [
   "Reporting & standards",
@@ -45,23 +43,16 @@
   "Transport & cities"
  ],
  "top": {
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "ids": [
-   "3c52b833ae1d",
-   "4ab02e5320f1",
-   "c89db440701b",
-   "6d96ad3dfdd9",
-   "5180ea7a1bde"
+   "e44ea8a63fd1",
+   "e82f040dee49",
+   "f7dc207b63b5",
+   "5aae53c4d590",
+   "fc648b9d6b9c"
   ]
  },
  "top_history": {
-  "2026-12-11": [
-   "98ab96e79034",
-   "e7d2d8739c3a",
-   "9eb8adb92450",
-   "faba5c20cd35",
-   "13b6d4073719"
-  ],
   "2026-12-12": [
    "de7016dbe284",
    "d65fd8b76306",
@@ -82,6 +73,13 @@
    "c89db440701b",
    "6d96ad3dfdd9",
    "5180ea7a1bde"
+  ],
+  "2026-12-15": [
+   "e44ea8a63fd1",
+   "e82f040dee49",
+   "f7dc207b63b5",
+   "5aae53c4d590",
+   "fc648b9d6b9c"
   ]
  },
  "items": [
@@ -202,6 +200,22 @@
    "image_checked": false,
    "published": "2026-12-14T17:04+00:00",
    "first_seen": "2026-12-15T04:53+00:00"
+  },
+  {
+   "id": "f7dc207b63b5",
+   "title": "European EVs in Brampton: let’s build the cars Canadians say they want and a stronger EU-Canadian integrated market",
+   "link": "https://cleanenergycanada.org/european-evs-in-brampton-lets-build-the-cars-canadians-say-they-want-and-a-stronger-eu-canadian-integrated-market/",
+   "source": "Clean Energy Canada",
+   "region": "canada",
+   "tags": [
+    "Policy",
+    "Transport & cities"
+   ],
+   "summary": "TORONTO — Joanna Kyriazis, director of policy and strategy at Clean Energy Canada, made the following statement in response to Minister Joly’s comments that the federal government’s Stellantis deal envisions potentially assembling European EVs in Canada…",
+   "image": "https://cleanenergycanada.org/wp-content/uploads/2026/12/Postcards_ElectricWorld6-1-1024x533.jpg",
+   "image_checked": false,
+   "published": "2026-12-14T16:56+00:00",
+   "first_seen": "2026-12-15T05:10+00:00"
   },
   {
    "id": "4ab02e5320f1",
@@ -372,6 +386,21 @@
    "image_checked": false,
    "published": "2026-12-14T09:38+00:00",
    "first_seen": "2026-12-15T04:53+00:00"
+  },
+  {
+   "id": "79eb40563231",
+   "title": "Representantes del mundo financiero, empresarial y académico debaten sobre capital natural y su contribución al desarrollo económico",
+   "link": "https://www.paiscircular.cl/empresa-e-innovacion/representantes-del-mundo-financiero-empresarial-y-academico-debaten-sobre-capital-natural-y-su-contribucion-al-desarrollo-economico/",
+   "source": "País Circular (Chile)",
+   "region": "latam",
+   "tags": [
+    "Finance"
+   ],
+   "summary": "Un encuentro, organizado por Banco Bci, que contó con la participación de representantes del sector financiero, empresas y academia, reunió a especialistas para analizar cómo la incorporación del capital natural en las decisiones económicas y financieras…",
+   "image": "https://www.paiscircular.cl/wp-content/uploads/2026/12/BCO-CENTRAL-BCI-_-CAPITAL-NATURAL-1-1.jpg",
+   "image_checked": false,
+   "published": "2026-12-14T09:00+00:00",
+   "first_seen": "2026-12-15T05:10+00:00"
   },
   {
    "id": "65c535d395a8",
