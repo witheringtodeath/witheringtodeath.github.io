@@ -1,0 +1,64 @@
+Copyright © 2026 witheringtodeath_. All rights reserved.
+
+This repository holds the source of witheringtodeath.github.io and of the work
+published from it — Song CSI, MScSM Co-op Radar, Savings Tracker, Sustainability
+Brief and SSM1030 Final Prep ("the Projects"), together with their text, images,
+icons and artwork.
+
+The Projects are published free of charge. They are not public domain and they
+are not open source. Being able to read or download something here is not
+permission to re-use it.
+
+
+YOU MAY
+
+  - Download, install and run the released applications, free of charge, for
+    any purpose, personal or commercial.
+  - Visit, read and link to any page of this site.
+  - Quote a short extract, with attribution and a link back.
+  - Keep a private copy for your own use.
+
+
+YOU MAY NOT, WITHOUT WRITTEN PERMISSION
+
+  - Copy, publish, redistribute, mirror or re-host the Projects or their source,
+    in whole or in part.
+  - Modify the Projects, or build anything derived from them.
+  - Sell, licence, rent, sublicense or bundle the Projects, or charge anyone for
+    access to them.
+  - Remove or alter any notice of authorship, copyright or origin.
+  - Use the names Song CSI, MScSM Co-op Radar, Savings Tracker, Sustainability
+    Brief or SSM1030 Final Prep, the icons, the artwork, or the handle
+    witheringtodeath_, to identify anything you make.
+
+No licence is granted by implication, estoppel or otherwise. If you want to do
+any of the above, ask first.
+
+
+NO WARRANTY
+
+The Projects are provided "as is", without warranty of any kind, express or
+implied, including but not limited to the warranties of merchantability,
+fitness for a particular purpose and non-infringement. In no event shall the
+author be liable for any claim, damages or other liability, whether in an action
+of contract, tort or otherwise, arising from, out of or in connection with the
+Projects or their use.
+
+Song CSI analyses audio files that you already have. You are responsible for
+having the right to use any recording you open with it.
+
+
+OTHER PEOPLE'S WORK
+
+The Projects run on open-source components and typefaces that remain under their
+own licences, which this notice does not affect and does not restrict. They are
+listed, with their full licence texts, in THIRD-PARTY-NOTICES.md.
+
+
+NOT AFFILIATED
+
+Song CSI is an independent project and is not affiliated with, endorsed by or
+connected to CBS or the CSI television series. All other names, marks and
+trademarks belong to their owners.
+
+Contact: github.com/witheringtodeath
