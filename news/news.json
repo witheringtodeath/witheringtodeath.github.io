@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T04:34+00:00",
+ "updated": "2026-12-16T19:30+00:00",
  "sources_ok": [
   "The Narwhal",
   "Corporate Knights",
@@ -43,23 +43,16 @@
   "Transport & cities"
  ],
  "top": {
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "ids": [
-   "e44ea8a63fd1",
-   "e82f040dee49",
-   "f7dc207b63b5",
-   "5aae53c4d590",
-   "fc648b9d6b9c"
+   "ba8271c3c2ef",
+   "ac96b3526b58",
+   "19855cbe134d",
+   "8b7fec5b427d",
+   "87767b0a3849"
   ]
  },
  "top_history": {
-  "2026-12-12": [
-   "de7016dbe284",
-   "d65fd8b76306",
-   "1c135e6d73e8",
-   "6c1ab75b1697",
-   "5b2dda171238"
-  ],
   "2026-12-13": [
    "dd778eae9d96",
    "1b70df6f4e73",
@@ -80,9 +73,384 @@
    "f7dc207b63b5",
    "5aae53c4d590",
    "fc648b9d6b9c"
+  ],
+  "2026-12-16": [
+   "ba8271c3c2ef",
+   "ac96b3526b58",
+   "19855cbe134d",
+   "8b7fec5b427d",
+   "87767b0a3849"
   ]
  },
  "items": [
+  {
+   "id": "ac96b3526b58",
+   "title": "Scope 3 reporting hits 76% globally, but US progress lags: KPMG",
+   "link": "https://www.esgdive.com/news/scope-3-reporting-hits-76-percent-globally-but-us-progress-lags-kpmg/886065/",
+   "source": "ESG Dive",
+   "region": "international",
+   "tags": [
+    "Reporting & standards",
+    "Supply chain & procurement"
+   ],
+   "summary": "Europe leads in sustainability reporting compared to other regions, but disclosures are nearly ubiquitous among the top 100 U.S. companies, according to a report from the accounting firm.",
+   "image": "https://imgproxy.divecdn.com/BVAU0gR3fmh_yJPFpDSrbeFLezg6baEFvVlOoHGuTmE/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjE5MTc0OTM0LmpwZw==.webp",
+   "image_checked": false,
+   "published": "2026-12-16T17:48+00:00",
+   "first_seen": "2026-12-16T19:30+00:00"
+  },
+  {
+   "id": "19855cbe134d",
+   "title": "Ocean-powered energy is starting to make waves",
+   "link": "https://corporateknights.com/energy/ocean-powered-energy-is-starting-to-make-waves/",
+   "source": "Corporate Knights",
+   "region": "canada",
+   "tags": [
+    "Buildings & energy",
+    "Climate & nature"
+   ],
+   "summary": "Better testing and new technologies have created a sea change for the emerging wave-power industry",
+   "image": "https://corporateknights.com/wp-content/uploads/2026/12/CKweb_-WavePower_BenoitTardif.jpg",
+   "image_checked": 2,
+   "published": "2026-12-16T16:38+00:00",
+   "first_seen": "2026-12-16T19:30+00:00"
+  },
+  {
+   "id": "84acfadbda86",
+   "title": "Most people say they want to work at companies that prioritize DEI",
+   "link": "https://www.esgdive.com/news/most-people-say-they-want-to-work-at-companies-that-prioritize-dei/886034/",
+   "source": "ESG Dive",
+   "region": "international",
+   "tags": [],
+   "summary": "When managers reinforce corporate diversity and inclusion efforts, workers are more likely to feel that the initiatives offer practical solutions, according to The Conference Board.",
+   "image": "https://imgproxy.divecdn.com/mQHrKOpNearm_MoROMmpvlF5AMl819W6BvcPvlGGJUM/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xNDc0MTU5MjYxLmpwZw==.webp",
+   "image_checked": false,
+   "published": "2026-12-16T16:27+00:00",
+   "first_seen": "2026-12-16T19:30+00:00"
+  },
+  {
+   "id": "25ad5305ee9f",
+   "title": "Informe del SMA advierte que descargas de aguas realizadas por Anglo American no cumplen exigencias de su permiso ambiental",
+   "link": "https://www.ciperchile.cl/2026/12/16/informe-del-sma-advierte-que-descargas-de-aguas-realizadas-por-anglo-american-no-cumplen-exigencias-de-su-permiso-ambiental/?utm_source=rss&utm_medium=rss&utm_campaign=informe-del-sma-advierte-que-descargas-de-aguas-realizadas-por-anglo-american-no-cumplen-exigencias-de-su-permiso-ambiental",
+   "source": "CIPER Chile",
+   "region": "latam",
+   "tags": [],
+   "summary": "La entrada Informe del SMA advierte que descargas de aguas realizadas por Anglo American no cumplen exigencias de su permiso ambiental se publicó primero en CIPER Chile .",
+   "image": "https://www.ciperchile.cl/wp-content/uploads/Anglo_web.png",
+   "image_checked": 2,
+   "published": "2026-12-16T16:15+00:00",
+   "first_seen": "2026-12-16T19:30+00:00"
+  },
+  {
+   "id": "098d4bb089ee",
+   "title": "Fervo Scores $4.8 Billion Loan Commitment from U.S. DOE to Scale Geothermal Energy Project",
+   "link": "https://www.esgtoday.com/fervo-scores-4-8-billion-loan-commitment-from-u-s-doe-to-scale-geothermal-energy-project/?utm_source=rss&utm_medium=rss&utm_campaign=fervo-scores-4-8-billion-loan-commitment-from-u-s-doe-to-scale-geothermal-energy-project",
+   "source": "ESG Today",
+   "region": "international",
+   "tags": [
+    "Buildings & energy",
+    "Finance"
+   ],
+   "summary": "Texas-based geothermal energy project developer Fervo Energy announced that it has secured a conditional commitment",
+   "image": "https://www.esgtoday.com/wp-content/uploads/2026/12/Fervo-energy5.jpg",
+   "image_checked": false,
+   "published": "2026-12-16T15:54+00:00",
+   "first_seen": "2026-12-16T19:30+00:00"
+  },
+  {
+   "id": "e63ed98f311a",
+   "title": "The future of cargo shipping may be powered by wind",
+   "link": "https://corporateknights.com/energy/the-future-of-cargo-shipping-may-be-powered-by-wind/",
+   "source": "Corporate Knights",
+   "region": "canada",
+   "tags": [
+    "Buildings & energy",
+    "Transport & cities"
+   ],
+   "summary": "French company Neoline is bringing wind power back to commercial shipping, with its first cargo vessel reporting 70% fuel savings",
+   "image": "https://corporateknights.com/wp-content/uploads/2026/12/CKweb_-Neoliner_Photo-courtesy-RMK-Marine.jpg",
+   "image_checked": 2,
+   "published": "2026-12-16T15:24+00:00",
+   "first_seen": "2026-12-16T19:30+00:00"
+  },
+  {
+   "id": "8718d2facd5c",
+   "title": "Cinco proyectos de inversión fueron aprobados bajo el plan contra la “permisología” aunque siguen con observaciones ambientales pendientes",
+   "link": "https://www.ciperchile.cl/2026/12/16/cinco-proyectos-de-inversion-fueron-aprobados-bajo-el-plan-contra-la-permisologia-aunque-siguen-con-observaciones-ambientales-pendientes/?utm_source=rss&utm_medium=rss&utm_campaign=cinco-proyectos-de-inversion-fueron-aprobados-bajo-el-plan-contra-la-permisologia-aunque-siguen-con-observaciones-ambientales-pendientes",
+   "source": "CIPER Chile",
+   "region": "latam",
+   "tags": [
+    "Finance"
+   ],
+   "summary": "La entrada Cinco proyectos de inversión fueron aprobados bajo el plan contra la “permisología” aunque siguen con observaciones ambientales pendientes se publicó primero en CIPER Chile .",
+   "image": "https://www.ciperchile.cl/wp-content/uploads/quiroz-web-1.png",
+   "image_checked": 2,
+   "published": "2026-12-16T15:12+00:00",
+   "first_seen": "2026-12-16T19:30+00:00"
+  },
+  {
+   "id": "a37539612282",
+   "title": "Is spending $400 million on planes the fix for B.C.’s worsening wildfire seasons?",
+   "link": "https://thenarwhal.ca/bc-wildfire-action-plan-concerns/?utm_source=rss",
+   "source": "The Narwhal",
+   "region": "canada",
+   "tags": [
+    "Climate & nature",
+    "Policy"
+   ],
+   "summary": "An estimated 430 homes were destroyed in wildfires last year. Here’s why the new government’s plan to spend millions on planes is not the answer",
+   "image": "https://thenarwhal.ca/wp-content/uploads/2026/10/SUPPLIED-De-Havilland-Water-Bomber-Build1-WEB-1400x788.jpg",
+   "image_checked": false,
+   "published": "2026-12-16T15:00+00:00",
+   "first_seen": "2026-12-16T19:30+00:00"
+  },
+  {
+   "id": "8b7fec5b427d",
+   "title": "Assurance Is Coming: Is Your ESG Data Audit-Ready?",
+   "link": "https://www.esgtoday.com/assurance-is-coming-is-your-esg-data-audit-ready/?utm_source=rss&utm_medium=rss&utm_campaign=assurance-is-coming-is-your-esg-data-audit-ready",
+   "source": "ESG Today",
+   "region": "international",
+   "tags": [
+    "Reporting & standards"
+   ],
+   "summary": "Guest post by: Josiani Silveira, CEO of SoftExpert On November 12, the European Commission opened",
+   "image": "https://www.esgtoday.com/wp-content/uploads/2026/12/SoftExpert-Silveira.jpg",
+   "image_checked": false,
+   "published": "2026-12-16T14:26+00:00",
+   "first_seen": "2026-12-16T19:30+00:00"
+  },
+  {
+   "id": "87767b0a3849",
+   "title": "BCG, Bain Sign Reforestation-based Carbon Removal Deals with Mombak",
+   "link": "https://www.esgtoday.com/bcg-bain-sign-reforestation-based-carbon-removal-deals-with-mombak/?utm_source=rss&utm_medium=rss&utm_campaign=bcg-bain-sign-reforestation-based-carbon-removal-deals-with-mombak",
+   "source": "ESG Today",
+   "region": "international",
+   "tags": [
+    "Carbon markets",
+    "Climate & nature"
+   ],
+   "summary": "Brazil-based carbon project developer Mombak announced that it has signed a series of new carbon",
+   "image": "https://www.esgtoday.com/wp-content/uploads/2026/12/Mombak-reforestation.jpg",
+   "image_checked": false,
+   "published": "2026-12-16T14:00+00:00",
+   "first_seen": "2026-12-16T19:30+00:00"
+  },
+  {
+   "id": "2dc3a1aa06ad",
+   "title": "Northern Ontario residents worry glyphosate use in forestry is harming white ‘spirit moose’",
+   "link": "https://thenarwhal.ca/northern-ontario-glyphosate-moose-boreal-forest/?utm_source=rss",
+   "source": "The Narwhal",
+   "region": "canada",
+   "tags": [
+    "Climate & nature"
+   ],
+   "summary": "Stop the Spray advocates see the genetically rare moose as a symbol of land stewardship. Scientists are still trying to figure out how much of a threat the herbicide poses",
+   "image": "https://thenarwhal.ca/wp-content/uploads/2026/12/ON-White-Moose-Clement-1-WEB-1400x830.jpeg",
+   "image_checked": false,
+   "published": "2026-12-16T13:00+00:00",
+   "first_seen": "2026-12-16T19:30+00:00"
+  },
+  {
+   "id": "9f98e5dd1fb7",
+   "title": "Bureau Veritas Acquires European Renewables Advisory Platform Everoze Group",
+   "link": "https://www.esgtoday.com/bureau-veritas-acquires-european-renewables-advisory-platform-everoze-group/?utm_source=rss&utm_medium=rss&utm_campaign=bureau-veritas-acquires-european-renewables-advisory-platform-everoze-group",
+   "source": "ESG Today",
+   "region": "international",
+   "tags": [
+    "Buildings & energy"
+   ],
+   "summary": "France-based testing, inspection and certification services provider Bureau Veritas announced the acquisition of European renewables",
+   "image": "https://www.esgtoday.com/wp-content/uploads/2026/12/Bureau-Veritas.jpg",
+   "image_checked": false,
+   "published": "2026-12-16T12:49+00:00",
+   "first_seen": "2026-12-16T19:30+00:00"
+  },
+  {
+   "id": "98dc3248feff",
+   "title": "SLR Acquires Environmental and Sustainability Engineering Company GICON",
+   "link": "https://www.esgtoday.com/slr-acquires-environmental-and-sustainability-engineering-company-gicon/?utm_source=rss&utm_medium=rss&utm_campaign=slr-acquires-environmental-and-sustainability-engineering-company-gicon",
+   "source": "ESG Today",
+   "region": "international",
+   "tags": [],
+   "summary": "UK-based sustainability-focused consulting firm SLR announced today the acquisition of environmental and sustainability engineering company",
+   "image": "https://www.esgtoday.com/wp-content/uploads/2026/12/Gicon.jpg",
+   "image_checked": false,
+   "published": "2026-12-16T12:01+00:00",
+   "first_seen": "2026-12-16T19:30+00:00"
+  },
+  {
+   "id": "00e11527add6",
+   "title": "From BC wildfires to Toronto snow: Canada's wildest weather of 2026",
+   "link": "https://www.nationalobserver.com/2026/12/16/news/bc-wildfires-toronto-snow-canadas-wildest-weather-2026",
+   "source": "Canada's National Observer",
+   "region": "canada",
+   "tags": [
+    "Climate & nature"
+   ],
+   "summary": "",
+   "image": "",
+   "image_checked": 2,
+   "published": "2026-12-16T11:18+00:00",
+   "first_seen": "2026-12-16T19:30+00:00"
+  },
+  {
+   "id": "35dcdb45ceda",
+   "title": "Integrum ESG Acquires Sustainable Investing Research Provider Ethical Screening",
+   "link": "https://www.esgtoday.com/integrum-esg-acquires-sustainable-investing-research-provider-ethical-screening/?utm_source=rss&utm_medium=rss&utm_campaign=integrum-esg-acquires-sustainable-investing-research-provider-ethical-screening",
+   "source": "ESG Today",
+   "region": "international",
+   "tags": [],
+   "summary": "ESG investing data-focused software provider Integrum ESG announced today the acquisition of sustainability-focused investing research",
+   "image": "https://www.esgtoday.com/wp-content/uploads/2026/12/Ethical-Screening.jpg",
+   "image_checked": false,
+   "published": "2026-12-16T11:14+00:00",
+   "first_seen": "2026-12-16T19:30+00:00"
+  },
+  {
+   "id": "e7422d044486",
+   "title": "EU Commission Launches Circular Economy Act",
+   "link": "https://www.esgtoday.com/eu-commission-launches-circular-economy-act/?utm_source=rss&utm_medium=rss&utm_campaign=eu-commission-launches-circular-economy-act",
+   "source": "ESG Today",
+   "region": "international",
+   "tags": [
+    "Supply chain & procurement"
+   ],
+   "summary": "The European Commission announced the release of its long-awaited Circular Economy Act (CEA), with the",
+   "image": "https://www.esgtoday.com/wp-content/uploads/2026/12/EU-Circular-economy.jpg",
+   "image_checked": false,
+   "published": "2026-12-16T10:43+00:00",
+   "first_seen": "2026-12-16T19:30+00:00"
+  },
+  {
+   "id": "d0044e8d99c0",
+   "title": "Sen. Warren Revives $2 Trillion ‘Buy Green’ and ‘Build Green’ Proposals",
+   "link": "https://insideclimatenews.org/news/16122026/sen-warren-clean-energy-proposals/",
+   "source": "Inside Climate News",
+   "region": "international",
+   "tags": [
+    "Policy",
+    "Buildings & energy"
+   ],
+   "summary": "As Democrats prepare to take control of Congress in the new year, some climate advocates on Capitol Hill are reviving a push for big direct federal investment in clean energy. Sen. Elizabeth Warren (D-Mass.), who will hold the No. 3 spot in the Senate…",
+   "image": "https://insideclimatenews.org/wp-content/uploads/2026/12/GettyImages-2296771949-1024x683.jpg",
+   "image_checked": 2,
+   "published": "2026-12-16T10:00+00:00",
+   "first_seen": "2026-12-16T19:30+00:00"
+  },
+  {
+   "id": "fff97962e1c7",
+   "title": "Nearly 1,000 People Could Be at Risk if Lake Purdy Dam Fails. Many Didn’t Know.",
+   "link": "https://insideclimatenews.org/news/16122026/lake-purdy-dam-breach-resident-risk/",
+   "source": "Inside Climate News",
+   "region": "international",
+   "tags": [],
+   "summary": "The Dam Next Door: Third in a partnership with WBHM and Birmingham Watch about structural stability and safety issues at the Lake Purdy Dam in Jefferson County, Alabama. Read part one and part two of the series. Matt Scalici spent much of his teenage years…",
+   "image": "https://insideclimatenews.org/wp-content/uploads/2026/12/MattScalici_12-14-2026_002-1024x682.jpg",
+   "image_checked": 2,
+   "published": "2026-12-16T09:55+00:00",
+   "first_seen": "2026-12-16T19:30+00:00"
+  },
+  {
+   "id": "e48645a7e1a4",
+   "title": "The Loophole Fueling Overfishing and Crew Abuse at Sea",
+   "link": "https://insideclimatenews.org/news/16122026/loophole-fuels-overfishing-and-crew-abuse-issues/",
+   "source": "Inside Climate News",
+   "region": "international",
+   "tags": [
+    "Climate & nature"
+   ],
+   "summary": "Inside a beachfront Pacific Island resort, teams of global bureaucrats haggled this month over tuna quotas and wildlife protections. A world away from the large, rusted open-ocean fishing boats they were discussing, they were surrounded instead by calm…",
+   "image": "https://insideclimatenews.org/wp-content/uploads/2026/12/GettyImages-2226281143-1024x683.jpg",
+   "image_checked": 2,
+   "published": "2026-12-16T09:50+00:00",
+   "first_seen": "2026-12-16T19:30+00:00"
+  },
+  {
+   "id": "4e1ad4a9c47c",
+   "title": "Tim Coles, promotor del concepto de créditos de biodiversidad: “Es un mercado emergente, pero ahí es donde Chile lleva la delantera”",
+   "link": "https://www.paiscircular.cl/biodiversidad/tim-coles-creador-del-concepto-de-creditos-de-biodiversidad-chile-tiene-una-oportunidad-fantastica/",
+   "source": "País Circular (Chile)",
+   "region": "latam",
+   "tags": [
+    "Finance",
+    "Climate & nature"
+   ],
+   "summary": "En el marco de su visita a Chile, el experto británico, Dr. Tim Coles, compartió experiencia internacional para fortalecer el financiamiento de la conservación de la biodiversidad en el país. El promotor del concepto de créditos de biodiversidad, en…",
+   "image": "https://www.paiscircular.cl/wp-content/uploads/2026/12/holll222.jpg",
+   "image_checked": false,
+   "published": "2026-12-16T09:00+00:00",
+   "first_seen": "2026-12-16T19:30+00:00"
+  },
+  {
+   "id": "9086c3914860",
+   "title": "Canada’s climate leadership is a myth — Canada is the worst G7 climate laggard",
+   "link": "https://www.nationalobserver.com/2026/12/14/analysis/canadas-climate-leadership-myth-canada-worst-g7-climate-laggard",
+   "source": "Canada's National Observer",
+   "region": "canada",
+   "tags": [],
+   "summary": "Climate change is driven by cumulative emissions. These charts show how Canada and it’s G7 peers rank on reining them in.",
+   "image": "",
+   "image_checked": 2,
+   "published": "2026-12-16T08:55+00:00",
+   "first_seen": "2026-12-16T19:30+00:00"
+  },
+  {
+   "id": "4d60795bd0e0",
+   "title": "Cybersecurity faces daunting challenges",
+   "link": "https://www.nationalobserver.com/2026/12/15/opinion/cybersecurity-challenges-ai",
+   "source": "Canada's National Observer",
+   "region": "canada",
+   "tags": [],
+   "summary": "The cybersecurity model that has served us well until now is, quite simply, no longer sustainable. Something new is emerging. Brace yourselves. Cyber disruptions have grown in scale, volume and importance.",
+   "image": "",
+   "image_checked": 2,
+   "published": "2026-12-16T08:55+00:00",
+   "first_seen": "2026-12-16T19:30+00:00"
+  },
+  {
+   "id": "302350d44a94",
+   "title": "Scientists call for ‘independent’ assessment of CarbonRun project",
+   "link": "https://www.nationalobserver.com/2026/12/15/news/scientists-independent-assessment-carbon-project",
+   "source": "Canada's National Observer",
+   "region": "canada",
+   "tags": [],
+   "summary": "Scientists at the Université du Québec à Trois-Rivières (UQTR) and the Fondation Rivières are calling for a thorough environmental assessment of a carbon sequestration project proposed by CarbonRun, a company that wants to dissolve up to 45,000 tonnes of…",
+   "image": "",
+   "image_checked": 2,
+   "published": "2026-12-16T08:55+00:00",
+   "first_seen": "2026-12-16T19:30+00:00"
+  },
+  {
+   "id": "0271b6f50c1c",
+   "title": "Can small modular reactors overcome setbacks and revive nuclear power?",
+   "link": "https://www.canarymedia.com/articles/nuclear/small-modular-reactors-nuclear-ge-vernova-hitachi-darlington-ontario",
+   "source": "Canary Media",
+   "region": "international",
+   "tags": [
+    "Buildings & energy"
+   ],
+   "summary": "America’s nuclear power industry has a problem: Its output has barely budged in decades. Small modular reactors could boost uptake of the carbon-free energy source, which proponents say is crucial for deep decarbonization . They argue that SMRs are cheaper…",
+   "image": "https://img.canarymedia.com/content/uploads/darlington-rendering.jpg?auto=compress%2Cformat&crop=focalpoint&fit=crop&fp-x=0.5&fp-y=0.5&h=630&q=82&w=1200&s=db2228e4f427ab88963ec5a6ac8dd1d1",
+   "image_checked": 2,
+   "published": "2026-12-16T08:30+00:00",
+   "first_seen": "2026-12-16T19:30+00:00"
+  },
+  {
+   "id": "6c81c87fd57a",
+   "title": "What Iceland’s embrace of geothermal energy can teach the US",
+   "link": "https://www.canarymedia.com/articles/geothermal/iceland-geothermal-energy-lessons",
+   "source": "Canary Media",
+   "region": "international",
+   "tags": [
+    "Buildings & energy",
+    "Finance"
+   ],
+   "summary": "Proof of the heat trapped in the Icelandic earth is everywhere you go in the Nordic country. Wisps of steam rise constantly from fissures in the volcanic rock around the capital city of Reykjavík. Tourists and locals alike soak in pools naturally warmed by…",
+   "image": "https://img.canarymedia.com/content/uploads/Iceland-SteamPlumes.jpeg?auto=compress%2Cformat&crop=focalpoint&fit=crop&fp-x=0.5&fp-y=0.5&h=630&q=82&w=1200&s=55d467900d2b0c11347e6d050cc23ba8",
+   "image_checked": 2,
+   "published": "2026-12-16T08:30+00:00",
+   "first_seen": "2026-12-16T19:30+00:00"
+  },
   {
    "id": "fe2a2dec434f",
    "title": "Ley REP: ¿Estamos generando los incentivos correctos?",
@@ -1840,429 +2208,6 @@
    "image": "https://www.paiscircular.cl/wp-content/uploads/2026/12/SOFOFA-HUB-Gestion-Circular034-2.jpg",
    "image_checked": false,
    "published": "2026-12-09T19:49+00:00",
-   "first_seen": "2026-12-10T00:12+00:00"
-  },
-  {
-   "id": "6c1a823a8466",
-   "title": "Canada launches Indigenous Partnership for Nature to support Indigenous-led conservation",
-   "link": "https://www.canada.ca/en/environment-climate-change/news/2026/12/canada-launches-indigenous-partnership-for-nature-to-support-indigenous-led-conservation.html",
-   "source": "Environment and Climate Change Canada",
-   "region": "canada",
-   "tags": [
-    "Climate & nature",
-    "Policy"
-   ],
-   "summary": "Today, the Honourable Julie Dabrusin, Minister of the Environment, Climate Change and Nature, and the Honourable Nathalie Provost, Secretary of State (Nature), launched Indigenous Partnership for Nature, backed by an investment of more than $220 million over…",
-   "image": "https://www.canada.ca/en/environment-climate-change/news/2026/12/canada-launches-indigenous-partnership-for-nature-to-support-indigenous-led-conservation.html",
-   "image_checked": 2,
-   "published": "2026-12-09T19:30+00:00",
-   "first_seen": "2026-12-10T00:12+00:00"
-  },
-  {
-   "id": "97dc63418a74",
-   "title": "Canada launches Indigenous Partnership for Nature with over $220 million for Indigenous-led conservation",
-   "link": "https://www.canada.ca/en/environment-climate-change/news/2026/12/canada-launches-indigenous-partnership-for-nature-with-over-220-million-for-indigenous-led-conservation.html",
-   "source": "Environment and Climate Change Canada",
-   "region": "canada",
-   "tags": [
-    "Climate & nature",
-    "Policy"
-   ],
-   "summary": "The Government of Canada is investing more than $220 million over five years to support Indigenous-led stewardship and conservation across the country. This investment will be delivered through the newly launched Indigenous Partnership for Nature, which makes…",
-   "image": "https://www.canada.ca/en/environment-climate-change/news/2026/12/canada-launches-indigenous-partnership-for-nature-with-over-220-million-for-indigenous-led-conservation.html",
-   "image_checked": 2,
-   "published": "2026-12-09T19:30+00:00",
-   "first_seen": "2026-12-10T00:12+00:00"
-  },
-  {
-   "id": "5c66b85e212c",
-   "title": "New York governor is finally about to make a call on balcony solar bill",
-   "link": "https://www.canarymedia.com/articles/balcony-solar/new-york-governor-balcony-solar-bill",
-   "source": "Canary Media",
-   "region": "international",
-   "tags": [
-    "Buildings & energy",
-    "Policy"
-   ],
-   "summary": "In May, the New York Legislature overwhelmingly passed a balcony solar bill to let people install small plug-in systems themselves to lower their energy costs. Gov. Kathy Hochul (D) still hasn’t signed the measure — but that could soon change. On Tuesday…",
-   "image": "https://img.canarymedia.com/content/uploads/Berlin-balcony-solar-compressed_GettyImages-2307650465-1.jpg?auto=compress%2Cformat&crop=focalpoint&fit=crop&fp-x=0.5&fp-y=0.5&h=630&q=82&w=1200&s=2154d1d61fda806699a6f093d5d871db",
-   "image_checked": 2,
-   "published": "2026-12-09T19:30+00:00",
-   "first_seen": "2026-12-10T00:12+00:00"
-  },
-  {
-   "id": "9e45c226f540",
-   "title": "Trump Administration Takes Landowners to Court Over Big Bend Wall",
-   "link": "https://insideclimatenews.org/news/09122026/trump-administration-sues-landowners-over-border-wall-access/",
-   "source": "Inside Climate News",
-   "region": "international",
-   "tags": [
-    "Policy"
-   ],
-   "summary": "EL PASO, Texas—The Trump administration is seeking access to seven properties along the Rio Grande in Texas’ Big Bend region for border wall surveying, according to recent legal filings. The Department of Justice filed the first condemnation suit Thursday…",
-   "image": "https://insideclimatenews.org/wp-content/uploads/2026/12/GettyImages-2290123098-1024x683.jpg",
-   "image_checked": 2,
-   "published": "2026-12-09T18:52+00:00",
-   "first_seen": "2026-12-10T00:12+00:00"
-  },
-  {
-   "id": "ac9dc481e2f3",
-   "title": "Ford taps 30-year company veteran to become CSO",
-   "link": "https://www.esgdive.com/news/ford-taps-30-year-company-veteran-emily-frascaroli-for-cso/876847/",
-   "source": "ESG Dive",
-   "region": "international",
-   "tags": [],
-   "summary": "The American automaker has appointed Emily Frascaroli to steer its sustainability strategy. She succeeds Bob Holycross, who will retire at the end of the year.",
-   "image": "https://imgproxy.divecdn.com/6hLJrkQ_B3jm4gmMNCUgxt8ODYP9vJ_-Z9LQdBROciM/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy05MDk3NTMwNjguanBn.webp",
-   "image_checked": false,
-   "published": "2026-12-09T17:38+00:00",
-   "first_seen": "2026-12-10T00:12+00:00"
-  },
-  {
-   "id": "fa39ff2f8a57",
-   "title": "Carbon capture not financially viable without strict regulation, stakeholders say",
-   "link": "https://www.esgdive.com/news/carbon-capture-not-financially-viable-without-strict-regulation-stakeholde/876819/",
-   "source": "ESG Dive",
-   "region": "international",
-   "tags": [
-    "Carbon markets",
-    "Buildings & energy"
-   ],
-   "summary": "Advocates of the technology say CCS can be added to new gas-fired power plants. But with rising costs for labor and equipment, few in the U.S. appear willing to pay an additional premium.",
-   "image": "https://imgproxy.divecdn.com/IE64Kp8hW_Zb-Rv7rThzU_tCi00TIhQOEyLNTV6xFa8/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9jYXJib25fY2FwdHVyZS5qcGc=.webp",
-   "image_checked": false,
-   "published": "2026-12-09T17:08+00:00",
-   "first_seen": "2026-12-10T00:12+00:00"
-  },
-  {
-   "id": "d891811a89bd",
-   "title": "Six cleantech solutions that are making a comeback",
-   "link": "https://corporateknights.com/clean-technology/six-cleantech-solutions-that-had-false-starts-but-are-coming-back-strong/",
-   "source": "Corporate Knights",
-   "region": "canada",
-   "tags": [],
-   "summary": "These green technologies were slow out of the gate, but now they’re gaining momentum fast",
-   "image": "https://corporateknights.com/wp-content/uploads/2026/12/wave_energy_final.png",
-   "image_checked": false,
-   "published": "2026-12-09T16:27+00:00",
-   "first_seen": "2026-12-10T00:12+00:00"
-  },
-  {
-   "id": "34cec72e8259",
-   "title": "Global Sustainability Reporting Adoption Hits Record 83% Among Large Companies: KPMG Survey",
-   "link": "https://www.esgtoday.com/use-of-double-materiality-in-sustainability-reporting-surges-to-77-among-worlds-largest-companies-kpmg-survey/?utm_source=rss&utm_medium=rss&utm_campaign=use-of-double-materiality-in-sustainability-reporting-surges-to-77-among-worlds-largest-companies-kpmg-survey",
-   "source": "ESG Today",
-   "region": "international",
-   "tags": [
-    "Reporting & standards"
-   ],
-   "summary": "Sustainability reporting rates among large companies globally continued to increase over the past two years,",
-   "image": "https://www.esgtoday.com/wp-content/uploads/2026/12/KPMG5.jpg",
-   "image_checked": false,
-   "published": "2026-12-09T15:48+00:00",
-   "first_seen": "2026-12-10T00:12+00:00"
-  },
-  {
-   "id": "12ec599ba6cf",
-   "title": "Carney gives Canada 23 years to achieve new climate goals",
-   "link": "https://thenarwhal.ca/carney-canada-climate-plan-2026/?utm_source=rss",
-   "source": "The Narwhal",
-   "region": "canada",
-   "tags": [
-    "Policy",
-    "Finance"
-   ],
-   "summary": "After setting a five-year timeline to attract $1 trillion in investment, the prime minister stretches the window for emissions reductions to 2050",
-   "image": "https://thenarwhal.ca/wp-content/uploads/2026/12/CP-Carney-Cliff-Energy-Centre-Tang-WEB-1400x1050.jpg",
-   "image_checked": false,
-   "published": "2026-12-09T15:00+00:00",
-   "first_seen": "2026-12-10T00:12+00:00"
-  },
-  {
-   "id": "8596226a2f8d",
-   "title": "San Pedro Bay ports launch new truck voucher program",
-   "link": "https://www.supplychaindive.com/news/san-pedro-bay-ports-launch-new-truck-voucher-program/876810/",
-   "source": "Supply Chain Dive",
-   "region": "international",
-   "tags": [
-    "Buildings & energy",
-    "Transport & cities"
-   ],
-   "summary": "The incentive replaces a similar framework and reduces the costs of battery-electric and hydrogen fuel cell vehicles.",
-   "image": "https://imgproxy.divecdn.com/VnaWpfwSIzqdih5cLrTwB4czYgop7fFI99_l-0AmqnM/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMzAwMjM5NDcwX1BxV3VPY0ouanBn.webp",
-   "image_checked": false,
-   "published": "2026-12-09T15:00+00:00",
-   "first_seen": "2026-12-10T00:12+00:00"
-  },
-  {
-   "id": "7cfa68ba7e5d",
-   "title": "LATAM implementa innovador software que optimiza la velocidad y altitud de sus vuelos: Podría ahorrar hasta 7 millones de galones de combustible al año",
-   "link": "https://www.paiscircular.cl/empresa-e-innovacion/latam-implementa-innovador-software-que-optimiza-la-velocidad-y-altitud-de-sus-vuelos-podria-ahorrar-hasta-7-millones-de-galones-de-combustible-al-ano/",
-   "source": "País Circular (Chile)",
-   "region": "latam",
-   "tags": [
-    "Buildings & energy"
-   ],
-   "summary": "La iniciativa, trabajada en conjunto con la empresa europea StorkJet, como parte del programa Fuel Efficiency del grupo, cobra aún más relevancia en un contexto de alza y volatilidad en el precio del combustible a nivel global.",
-   "image": "https://www.paiscircular.cl/wp-content/uploads/2026/12/LATAM-Fuel-Efficency.jpg",
-   "image_checked": 2,
-   "published": "2026-12-09T14:03+00:00",
-   "first_seen": "2026-12-10T00:12+00:00"
-  },
-  {
-   "id": "d7b6c2d3cdc7",
-   "title": "Rivan Raises $100 Million to Build Supply Chain for Low-Cost Synthetic Fuels",
-   "link": "https://www.esgtoday.com/rivan-raises-100-million-to-build-supply-chain-for-low-cost-synthetic-fuels/?utm_source=rss&utm_medium=rss&utm_campaign=rivan-raises-100-million-to-build-supply-chain-for-low-cost-synthetic-fuels",
-   "source": "ESG Today",
-   "region": "international",
-   "tags": [
-    "Supply chain & procurement"
-   ],
-   "summary": "Synthetic fuels hardware manufacturer Rivan Industries announced that it has raised $100 million in a",
-   "image": "https://www.esgtoday.com/wp-content/uploads/2026/12/Rivan.jpg",
-   "image_checked": false,
-   "published": "2026-12-09T13:43+00:00",
-   "first_seen": "2026-12-10T00:12+00:00"
-  },
-  {
-   "id": "bfa0914d4d78",
-   "title": "Ford Appoints Emily Frascaroli as New Chief Sustainability Officer",
-   "link": "https://www.esgtoday.com/ford-appoints-emily-frascaroli-as-new-chief-sustainability-officer/?utm_source=rss&utm_medium=rss&utm_campaign=ford-appoints-emily-frascaroli-as-new-chief-sustainability-officer",
-   "source": "ESG Today",
-   "region": "international",
-   "tags": [],
-   "summary": "Ford Motor Company announced the appointment of Emily Frascaroli as Chief Sustainability Officer and Executive",
-   "image": "https://www.esgtoday.com/wp-content/uploads/2026/12/Ford-Frascaroli.jpg",
-   "image_checked": false,
-   "published": "2026-12-09T12:51+00:00",
-   "first_seen": "2026-12-10T00:12+00:00"
-  },
-  {
-   "id": "fbf6be1784e3",
-   "title": "Recuperar la costa, cuidar la vida: una comunidad de Tabasco se une para proteger su hogar",
-   "link": "https://news.un.org/feed/view/es/story/2026/12/1542262",
-   "source": "Noticias ONU",
-   "region": "latam",
-   "tags": [
-    "Climate & nature"
-   ],
-   "summary": "En Tabasco, México, la UNESCO y la compañía energética Eni México trabajan con comunidades locales para restaurar ecosistemas, fortalecer la resiliencia y reducir los riesgos de desastres.",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/07-12-2026_UNMexico_Water1.jpg/image560x340cropped.jpg",
-   "image_checked": false,
-   "published": "2026-12-09T12:00+00:00",
-   "first_seen": "2026-12-11T02:44+00:00"
-  },
-  {
-   "id": "bc2672ba71a9",
-   "title": "Canada plans to make data surveillance and project approvals easier. Here’s how they’re linked",
-   "link": "https://thenarwhal.ca/canada-bill-c-22-indigenous-surveillance/?utm_source=rss",
-   "source": "The Narwhal",
-   "region": "canada",
-   "tags": [
-    "Policy"
-   ],
-   "summary": "Indigenous data sovereignty expert Jeff Doctor says Bill C-22, the Lawful Access Act, is interwoven with Canada’s push to speed up approval of big projects both federally and provincially",
-   "image": "https://thenarwhal.ca/wp-content/uploads/2021/11/CoyoteCampRaid-Wetsuweten-Coastal-GasLink-The-Narwhal-25-1400x951.jpg",
-   "image_checked": false,
-   "published": "2026-12-09T11:00+00:00",
-   "first_seen": "2026-12-10T00:12+00:00"
-  },
-  {
-   "id": "1e9f0a0d573f",
-   "title": "Aegon Asset Management Launches New Global Equity Income Impact Fund",
-   "link": "https://www.esgtoday.com/aegon-asset-management-launches-new-global-equity-income-impact-fund/?utm_source=rss&utm_medium=rss&utm_campaign=aegon-asset-management-launches-new-global-equity-income-impact-fund",
-   "source": "ESG Today",
-   "region": "international",
-   "tags": [
-    "Finance"
-   ],
-   "summary": "Aegon Asset Management (Aegon AM) announced the launch of its Global Equity Income Impact strategy,",
-   "image": "https://www.esgtoday.com/wp-content/uploads/2026/12/Aegon-Pedeen-Clarke.jpg",
-   "image_checked": false,
-   "published": "2026-12-09T10:58+00:00",
-   "first_seen": "2026-12-10T00:12+00:00"
-  },
-  {
-   "id": "0ce8157c7f76",
-   "title": "Seeking new fossil-fuel imports after Hormuz ‘like Stockholm syndrome’, says IEA’s Birol",
-   "link": "https://www.carbonbrief.org/seeking-new-fossil-fuel-imports-after-hormuz-like-stockholm-syndrome-says-ieas-birol",
-   "source": "Carbon Brief",
-   "region": "international",
-   "tags": [
-    "Buildings & energy"
-   ],
-   "summary": "Fossil-fuel importing nations looking for new oil-and-gas supplies from volatile international markets in the wake of the Hormuz crisis “reminds…",
-   "image": "https://www.carbonbrief.org/wp-content/uploads/2026/12/2WJX99W-768x512.jpg",
-   "image_checked": false,
-   "published": "2026-12-09T10:22+00:00",
-   "first_seen": "2026-12-10T00:12+00:00"
-  },
-  {
-   "id": "632f4766b9ed",
-   "title": "Ares Acquires Stake in Copenhagen Infrastructure Partners to Expand Energy Transition Investing",
-   "link": "https://www.esgtoday.com/ares-takes-stake-in-copenhagen-infrastructure-partners-to-expand-energy-transition-investing/?utm_source=rss&utm_medium=rss&utm_campaign=ares-takes-stake-in-copenhagen-infrastructure-partners-to-expand-energy-transition-investing",
-   "source": "ESG Today",
-   "region": "international",
-   "tags": [
-    "Buildings & energy",
-    "Transport & cities"
-   ],
-   "summary": "Alternative asset management firm Ares and energy transition-focused investment manager Copenhagen Infrastructure Partners (CIP) announced",
-   "image": "https://www.esgtoday.com/wp-content/uploads/2026/12/Ares2.jpg",
-   "image_checked": false,
-   "published": "2026-12-09T10:17+00:00",
-   "first_seen": "2026-12-10T00:12+00:00"
-  },
-  {
-   "id": "485378e30b59",
-   "title": "Sea Otters Could Help Restore Oregon’s Kelp Forests. But Crab Fishers Have Concerns.",
-   "link": "https://insideclimatenews.org/news/09122026/oregon-sea-otter-reintroduction/",
-   "source": "Inside Climate News",
-   "region": "international",
-   "tags": [
-    "Climate & nature",
-    "Transport & cities"
-   ],
-   "summary": "NEWPORT, Ore.—Sea otters are hard to avoid in this coastal city. You’ll find them depicted in public sculptures, gracing gift shop windows and appearing on an array of postcards. Eight miles to the north, the unincorporated community of Otter Rock sits…",
-   "image": "https://insideclimatenews.org/wp-content/uploads/2026/12/Otter-feed-1024x683.jpg",
-   "image_checked": false,
-   "published": "2026-12-09T10:00+00:00",
-   "first_seen": "2026-12-10T00:12+00:00"
-  },
-  {
-   "id": "f38d5c79b981",
-   "title": "Calor que mata (y cuesta) en América Latina: de las 20.000 muertes anuales asociadas a altas temperaturas, el 79% se deben al cambio climático",
-   "link": "https://elpais.com/america-futura/2026-12-09/calor-que-mata-y-cuesta-en-america-latina-de-las-20000-muertes-anuales-asociadas-a-altas-temperaturas-el-79-se-deben-al-cambio-climatico.html",
-   "source": "El País América Futura",
-   "region": "latam",
-   "tags": [
-    "Climate & nature"
-   ],
-   "summary": "El informe ‘The Lancet Countdown’ advierte sobre los impactos en la salud que conlleva la crisis. Se perdieron 43.600 millones de dólares de ingresos y hay poca adaptación de los sistemas sanitarios",
-   "image": "https://imagenes.elpais.com/resizer/v2/CW3F47EJMNNKHIP4KNYVAFVXNI.jpg?auth=18125593f8fc03f6731f8915a0da9a7cafb34e48346c092445f062ae356eac81",
-   "image_checked": false,
-   "published": "2026-12-09T09:30+00:00",
-   "first_seen": "2026-12-10T00:12+00:00"
-  },
-  {
-   "id": "23b8730d34bc",
-   "title": "Expertos analizaron desafíos emergentes de la transición energética, como soluciones basadas en la naturaleza y nuevas herramientas jurídicas",
-   "link": "https://www.paiscircular.cl/transicion-energetica/expertos-analizaron-desafios-emergentes-de-la-transicion-energetica-como-soluciones-basadas-en-la-naturaleza-y-nuevas-herramientas-juridicas/",
-   "source": "País Circular (Chile)",
-   "region": "latam",
-   "tags": [
-    "Buildings & energy",
-    "Policy"
-   ],
-   "summary": "La aceleración de la descarbonización, como eje para reducir las emisiones contaminantes, impulsa la inversión en proyectos de energías renovables que, sin embargo, hoy generan diversas controversias que llegan a los Tribunales Ambientales. Para ahondar en la…",
-   "image": "https://www.paiscircular.cl/wp-content/uploads/2026/12/Foro-internacional-de-justicia-ambiental-188-1.jpg",
-   "image_checked": false,
-   "published": "2026-12-09T09:00+00:00",
-   "first_seen": "2026-12-10T00:12+00:00"
-  },
-  {
-   "id": "4359c9bdc83a",
-   "title": "Largest known earthquakes linked to carbon capture offer lessons for Pathways: experts",
-   "link": "https://www.nationalobserver.com/2026/12/08/news/alberta-earthquakes-carbon-capture-storage",
-   "source": "Canada's National Observer",
-   "region": "canada",
-   "tags": [
-    "Carbon markets"
-   ],
-   "summary": "New research connects Shell Canada’s Quest project to two earthquakes that registered over magnitude 4. The Pathways carbon capture project proposes injecting six times as much carbon into the same reservoir.",
-   "image": "",
-   "image_checked": 2,
-   "published": "2026-12-09T08:55+00:00",
-   "first_seen": "2026-12-10T00:12+00:00"
-  },
-  {
-   "id": "eec003f6c547",
-   "title": "Can the proposed Northisle mine make up for the ghost of past destruction?",
-   "link": "https://www.nationalobserver.com/2026/12/08/news/northisle-mine-environment-british-columbia",
-   "source": "Canada's National Observer",
-   "region": "canada",
-   "tags": [],
-   "summary": "Next door to the former Island Copper Mine, the Northisle project is proposing to revive four previously scouted mine proposals in an effort to become “Canada’s next sustainable resource company.” As another Vancouver Island mine looks to open, what will be…",
-   "image": "",
-   "image_checked": 2,
-   "published": "2026-12-09T08:55+00:00",
-   "first_seen": "2026-12-10T00:12+00:00"
-  },
-  {
-   "id": "aaa15aad2723",
-   "title": "Global solar growth slumped this year — but the boom isn’t over",
-   "link": "https://www.nationalobserver.com/2026/12/08/news/global-solar-growth",
-   "source": "Canada's National Observer",
-   "region": "canada",
-   "tags": [
-    "Buildings & energy"
-   ],
-   "summary": "Even as huge drops in China drag down global installations, the world will add more solar in 2026 than any other power source, according to BloombergNEF.",
-   "image": "",
-   "image_checked": 2,
-   "published": "2026-12-09T08:55+00:00",
-   "first_seen": "2026-12-10T00:12+00:00"
-  },
-  {
-   "id": "45728135faac",
-   "title": "Canada's 'recovering' cleantech exports mask deep competitiveness gap",
-   "link": "https://www.nationalobserver.com/2026/12/08/analysis/canadas-recovering-cleantech-exports-mask-deep-competitiveness-gap",
-   "source": "Canada's National Observer",
-   "region": "canada",
-   "tags": [
-    "Buildings & energy",
-    "Finance"
-   ],
-   "summary": "Clean technology now employs more Canadians than upstream oil and gas, but accounts for just four per cent of national exports, as the industry waits for $1.75 billion in stalled funding, according to a report from think-tank 440 Megatonnes.",
-   "image": "",
-   "image_checked": 2,
-   "published": "2026-12-09T08:55+00:00",
-   "first_seen": "2026-12-10T00:12+00:00"
-  },
-  {
-   "id": "b30297113eb6",
-   "title": "California to speed up grid connections for EV-charging hubs and more",
-   "link": "https://www.canarymedia.com/articles/electrification/california-flexible-service-connections-ev-charging",
-   "source": "Canary Media",
-   "region": "international",
-   "tags": [
-    "Buildings & energy",
-    "Transport & cities"
-   ],
-   "summary": "To get off fossil fuels, California needs to bring a lot more electric equipment online, from big EV-charging hubs to residential heat pumps. A fresh decision from regulators will make it faster and cheaper to do that without overwhelming utility power grids.…",
-   "image": "https://img.canarymedia.com/content/uploads/CA-car-chargers.jpg?auto=compress%2Cformat&crop=focalpoint&fit=crop&fp-x=0.5&fp-y=0.5&h=630&q=82&w=1200&s=8cb717b77c7be58be0fd1869486b30c3",
-   "image_checked": 2,
-   "published": "2026-12-09T08:30+00:00",
-   "first_seen": "2026-12-10T00:12+00:00"
-  },
-  {
-   "id": "b728b228f485",
-   "title": "Duke Energy set to build battery bigger than its entire storage fleet",
-   "link": "https://www.canarymedia.com/articles/batteries/duke-energy-builds-big-battery",
-   "source": "Canary Media",
-   "region": "international",
-   "tags": [
-    "Buildings & energy"
-   ],
-   "summary": "Grid batteries are transforming the U.S. power sector and growing faster than even their most enthusiastic boosters had hoped . But that growth hasn’t been evenly distributed. The wholesale markets in California and Texas host the lion’s share of U.S.…",
-   "image": "https://img.canarymedia.com/content/uploads/Allen-1-BESS-12.30.25.JPG?auto=compress%2Cformat&crop=focalpoint&fit=crop&fp-x=0.5&fp-y=0.5&h=630&q=82&w=1200&s=28f900f32c1eaebcdebf2faf2a7d00e5",
-   "image_checked": 2,
-   "published": "2026-12-09T08:30+00:00",
-   "first_seen": "2026-12-10T00:12+00:00"
-  },
-  {
-   "id": "942421dcad3a",
-   "title": "Hotbed: The future of US geothermal energy is emerging in rural Utah",
-   "link": "https://www.canarymedia.com/articles/geothermal/hotbed-us-geothermal-energy-utah",
-   "source": "Canary Media",
-   "region": "international",
-   "tags": [
-    "Buildings & energy"
-   ],
-   "summary": "In the vast desert valley that stretches between craggy mountain peaks in southern Utah, rows of glimmering solar panels multiply by the day beneath the blazing sun. Tall wind turbines turn hypnotically overhead, propelled by gusts strong enough to rip hats…",
-   "image": "https://img.canarymedia.com/content/uploads/ElliotRoss_261111_UT-BeaverCounty_Geothermal_303-c_openerC.jpg?auto=compress%2Cformat&crop=focalpoint&fit=crop&fp-x=0.5&fp-y=0.5&h=630&q=82&w=1200&s=2227ce146ce81120274a0ed5104d9eec",
-   "image_checked": 2,
-   "published": "2026-12-09T08:30+00:00",
    "first_seen": "2026-12-10T00:12+00:00"
   }
  ]
