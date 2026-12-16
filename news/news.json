@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T07:08+00:00",
+ "updated": "2026-12-16T04:24+00:00",
  "sources_ok": [
   "The Narwhal",
   "Corporate Knights",
@@ -83,6 +83,409 @@
   ]
  },
  "items": [
+  {
+   "id": "fe2a2dec434f",
+   "title": "Ley REP: ¿Estamos generando los incentivos correctos?",
+   "link": "https://www.paiscircular.cl/opinion/ley-rep-estamos-generando-los-incentivos-correctos/",
+   "source": "País Circular (Chile)",
+   "region": "latam",
+   "tags": [
+    "Policy"
+   ],
+   "summary": "\"Transcurridos casi cuatro años desde el inicio de las obligaciones REP para neumáticos, aún no se encuentran disponibles públicamente ni los datos completos y actualizados de las líneas base declaradas por los sistemas de gestión, ni el listado de las…",
+   "image": "https://www.paiscircular.cl/wp-content/uploads/2026/01/nfu.jpg",
+   "image_checked": 2,
+   "published": "2026-12-15T23:04+00:00",
+   "first_seen": "2026-12-16T04:24+00:00"
+  },
+  {
+   "id": "09a04094b5ae",
+   "title": "Canada’s top 10 weather stories of 2026",
+   "link": "https://www.canada.ca/en/environment-climate-change/news/2026/12/canadas-top-10-weather-stories-of-2026.html",
+   "source": "Environment and Climate Change Canada",
+   "region": "canada",
+   "tags": [],
+   "summary": "Throughout 2026, Environment and Climate Change Canada meteorologists worked around the clock to issue timely forecasts and alerts, helping Canadians prepare and stay safe during severe weather.",
+   "image": "https://www.canada.ca/en/environment-climate-change/news/2026/12/canadas-top-10-weather-stories-of-2026.html",
+   "image_checked": 2,
+   "published": "2026-12-15T18:40+00:00",
+   "first_seen": "2026-12-16T04:24+00:00"
+  },
+  {
+   "id": "88e4dac26779",
+   "title": "Government’s Algoma clean steel investment will help build Canada’s competitiveness",
+   "link": "https://cleanenergycanada.org/governments-algoma-clean-steel-investment-will-help-build-canadas-competitiveness/",
+   "source": "Clean Energy Canada",
+   "region": "canada",
+   "tags": [
+    "Policy",
+    "Finance"
+   ],
+   "summary": "TORONTO — Jana Elbrecht, senior policy advisor at Clean Energy Canada, made the following statement in response to Minister Mélanie Joly’s announcement of an investment in Algoma Steel: “Expanding low-carbon steel production in Sault Ste. Marie is a win for…",
+   "image": "https://cleanenergycanada.org/wp-content/uploads/2026/12/niloy-tanvirul-EtSdOze5wO0-unsplash-1-1200x630.jpg",
+   "image_checked": 2,
+   "published": "2026-12-15T18:05+00:00",
+   "first_seen": "2026-12-16T04:24+00:00"
+  },
+  {
+   "id": "231f2da79322",
+   "title": "Q&A: Why China is joining ‘Corsia’ – and what it means for aviation emissions",
+   "link": "https://www.carbonbrief.org/qa-why-china-is-joining-corsia-and-what-it-means-for-aviation-emissions",
+   "source": "Carbon Brief",
+   "region": "international",
+   "tags": [
+    "Transport & cities",
+    "Policy"
+   ],
+   "summary": "China’s aviation regulator has announced that the country will participate in global efforts to offset international flight emissions in 2027-2029.…",
+   "image": "https://www.carbonbrief.org/wp-content/uploads/2026/12/corsia-will-cover-86_1-658x1024.png",
+   "image_checked": false,
+   "published": "2026-12-15T17:10+00:00",
+   "first_seen": "2026-12-16T04:24+00:00"
+  },
+  {
+   "id": "ad713f70b933",
+   "title": "Federal agencies apply existing laws to corporate AI risks",
+   "link": "https://www.esgdive.com/news/federal-agencies-apply-existing-laws-to-corporate-ai-risks/885911/",
+   "source": "ESG Dive",
+   "region": "international",
+   "tags": [
+    "Policy",
+    "Finance"
+   ],
+   "summary": "SEC and DOJ guidelines, plus an FTC proposal, clarify how existing laws apply to artificial intelligence in areas such as financial reporting and consumer protection.",
+   "image": "https://imgproxy.divecdn.com/J0hEqLZY2D-9UAh7h78M-cWAe-fCwx-8umIEuC8n5FM/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9TRUNibGRnLmpwZw==.webp",
+   "image_checked": false,
+   "published": "2026-12-15T16:47+00:00",
+   "first_seen": "2026-12-16T04:24+00:00"
+  },
+  {
+   "id": "ba8271c3c2ef",
+   "title": "Here’s what Canada’s $330-billion clean-energy buildout looks like",
+   "link": "https://corporateknights.com/energy/heres-what-canadas-330-billion-clean-energy-buildout-looks-like/",
+   "source": "Corporate Knights",
+   "region": "canada",
+   "tags": [
+    "Buildings & energy",
+    "Finance"
+   ],
+   "summary": "There are thousands of clean energy projects across Canada. Since 2020, investment in the sector has outpaced oil and gas.",
+   "image": "https://corporateknights.com/wp-content/uploads/2026/12/Screenshot-2026-12-15-at-1.01.48-PM.png",
+   "image_checked": false,
+   "published": "2026-12-15T16:38+00:00",
+   "first_seen": "2026-12-16T04:24+00:00",
+   "also": [
+    {
+     "source": "Canadian Climate Institute",
+     "link": "https://climateinstitute.ca/what-does-canadas-330-billion-in-clean-energy-investment-look-like/"
+    }
+   ]
+  },
+  {
+   "id": "fbe1de3abff7",
+   "title": "All the changes Alberta made to energy policy in 2026",
+   "link": "https://thenarwhal.ca/alberta-energy-policy-changes-2026/?utm_source=rss",
+   "source": "The Narwhal",
+   "region": "canada",
+   "tags": [
+    "Buildings & energy",
+    "Policy"
+   ],
+   "summary": "From big money for Big Oil to playing hardball with natural gas companies, 2026 marked a pivot to government intervention",
+   "image": "https://thenarwhal.ca/wp-content/uploads/2026/12/AB-Grazing-Lease-Lands-Korol-28-WEB-1400x915.jpg",
+   "image_checked": false,
+   "published": "2026-12-15T16:24+00:00",
+   "first_seen": "2026-12-16T04:24+00:00"
+  },
+  {
+   "id": "562cf820bc5b",
+   "title": "Measured, Not Modeled: Why Data Center Sustainability Needs Continuous Emissions Data",
+   "link": "https://www.esgtoday.com/measured-not-modeled-why-data-center-sustainability-needs-continuous-emissions-data/?utm_source=rss&utm_medium=rss&utm_campaign=measured-not-modeled-why-data-center-sustainability-needs-continuous-emissions-data",
+   "source": "ESG Today",
+   "region": "international",
+   "tags": [],
+   "summary": "Guest post by: Daniel Mullen, Senior Manager, Product Management, Environmental and Process Monitoring, Thermo Fisher",
+   "image": "https://www.esgtoday.com/wp-content/uploads/2026/12/Thermo-Fisher-Mullen.jpg",
+   "image_checked": false,
+   "published": "2026-12-15T15:56+00:00",
+   "first_seen": "2026-12-16T04:24+00:00"
+  },
+  {
+   "id": "04dfe6235863",
+   "title": "Three things to know about Canadian home charging rewards programs",
+   "link": "https://electricautonomy.ca/opinions/2026-12-15/three-things-home-charging-rewards/",
+   "source": "Electric Autonomy Canada",
+   "region": "canada",
+   "tags": [
+    "Transport & cities"
+   ],
+   "summary": "Charging your EV can make you money, but watch for hardware trade-offs, delayed payouts and claims that could be rejected",
+   "image": "https://cms.electricautonomy.ca/wp-content/uploads/2026/12/Zak-Lefevre-ChargeLab.jpeg",
+   "image_checked": false,
+   "published": "2026-12-15T14:59+00:00",
+   "first_seen": "2026-12-16T04:24+00:00"
+  },
+  {
+   "id": "97ea2b870ae4",
+   "title": "What does Canada’s $330-billion in clean energy investment look like?",
+   "link": "https://climateinstitute.ca/what-does-canadas-330-billion-in-clean-energy-investment-look-like/",
+   "source": "Canadian Climate Institute",
+   "region": "canada",
+   "tags": [
+    "Buildings & energy",
+    "Finance"
+   ],
+   "summary": "Part one: The Great Canadian Clean Energy Economy Road Trip",
+   "image": "https://climateinstitute.ca/wp-content/uploads/2026/12/Moorhouse-solar-wind-2.jpg",
+   "image_checked": 2,
+   "published": "2026-12-15T14:58+00:00",
+   "first_seen": "2026-12-16T04:24+00:00",
+   "dup_of": "ba8271c3c2ef"
+  },
+  {
+   "id": "bc5ef3f85391",
+   "title": "IonKraft Raises €9 Million to Make Plastic Packaging Easier to Recycle",
+   "link": "https://www.esgtoday.com/ionkraft-raises-e9-million-to-make-plastic-packaging-easier-to-recycle/?utm_source=rss&utm_medium=rss&utm_campaign=ionkraft-raises-e9-million-to-make-plastic-packaging-easier-to-recycle",
+   "source": "ESG Today",
+   "region": "international",
+   "tags": [
+    "Supply chain & procurement"
+   ],
+   "summary": "Sustainable packaging technology developer Ionkraft announced today that it has raised €9 million (USD$9.6 million)",
+   "image": "https://www.esgtoday.com/wp-content/uploads/2026/12/IonKraft.jpg",
+   "image_checked": false,
+   "published": "2026-12-15T14:57+00:00",
+   "first_seen": "2026-12-16T04:24+00:00"
+  },
+  {
+   "id": "ad9a5ad10932",
+   "title": "GRI Calls for Closer Alignment of GRI and ISSB Nature-Related Reporting Requirements",
+   "link": "https://www.esgtoday.com/gri-calls-for-closer-alignment-of-gri-and-issb-nature-related-reporting-requirements/?utm_source=rss&utm_medium=rss&utm_campaign=gri-calls-for-closer-alignment-of-gri-and-issb-nature-related-reporting-requirements",
+   "source": "ESG Today",
+   "region": "international",
+   "tags": [
+    "Reporting & standards",
+    "Climate & nature"
+   ],
+   "summary": "The Global Reporting Initiative (GRI) has called on the IFRS Foundation’s International Sustainability Standards Board",
+   "image": "https://www.esgtoday.com/wp-content/uploads/2026/12/Writing2-1.jpg",
+   "image_checked": false,
+   "published": "2026-12-15T14:17+00:00",
+   "first_seen": "2026-12-16T04:24+00:00"
+  },
+  {
+   "id": "3577aafd50bb",
+   "title": "We Can Pull Off Climate Solutions",
+   "link": "https://insideclimatenews.org/news/15122026/we-can-pull-off-climate-solutions/",
+   "source": "Inside Climate News",
+   "region": "international",
+   "tags": [
+    "Climate & nature"
+   ],
+   "summary": "The Earth is heating up, species are going extinct and floods and fires are more destructive now than ever before. It can be hard to keep up with all of the novel ways in which climate change is mutating and the millions of lives it impacts. It’s…",
+   "image": "https://insideclimatenews.org/wp-content/uploads/2026/12/GettyImages-1644908480-1024x683.jpg",
+   "image_checked": 2,
+   "published": "2026-12-15T13:30+00:00",
+   "first_seen": "2026-12-16T04:24+00:00"
+  },
+  {
+   "id": "edc8b88937fd",
+   "title": "CDP Issues Italy’s First Digital Green Bond",
+   "link": "https://www.esgtoday.com/cdp-issues-italys-first-digital-green-bond/?utm_source=rss&utm_medium=rss&utm_campaign=cdp-issues-italys-first-digital-green-bond",
+   "source": "ESG Today",
+   "region": "international",
+   "tags": [
+    "Finance"
+   ],
+   "summary": "Italian state-backed development bank Cassa Depositi e Prestiti (CDP) announced the issuance of Italy’s first",
+   "image": "https://www.esgtoday.com/wp-content/uploads/2026/12/CDP-Italy.jpg",
+   "image_checked": false,
+   "published": "2026-12-15T13:27+00:00",
+   "first_seen": "2026-12-16T04:24+00:00"
+  },
+  {
+   "id": "975703cc5876",
+   "title": "In the shadow of a proposed coal mine, a B.C. community reckons with its future",
+   "link": "https://thenarwhal.ca/bc-coal-mine-telkwa-tenas-project/?utm_source=rss",
+   "source": "The Narwhal",
+   "region": "canada",
+   "tags": [],
+   "summary": "In the Bulkley Valley, a proposed coal mine has become more than an environmental or economic debate. It's a deeply personal issue for the people who live, work and have roots in the region",
+   "image": "https://thenarwhal.ca/wp-content/uploads/2026/12/BC-Telkwa-coal-mine-Simmons-1-1399x931.jpg",
+   "image_checked": false,
+   "published": "2026-12-15T13:00+00:00",
+   "first_seen": "2026-12-16T04:24+00:00"
+  },
+  {
+   "id": "37554a70dde3",
+   "title": "Eight States Sue Trump Administration Over $1.1 Billion Deal to Scrap NY Offshore Wind Project",
+   "link": "https://www.esgtoday.com/trump-administration-sued-by-8-states-for-deal-paying-1-1-billion-to-cancel-new-york-offshore-wind-project/?utm_source=rss&utm_medium=rss&utm_campaign=trump-administration-sued-by-8-states-for-deal-paying-1-1-billion-to-cancel-new-york-offshore-wind-project",
+   "source": "ESG Today",
+   "region": "international",
+   "tags": [
+    "Buildings & energy",
+    "Policy"
+   ],
+   "summary": "A coalition of eight* U.S. state Attorneys General, led by New York AG Letitia James,",
+   "image": "https://www.esgtoday.com/wp-content/uploads/2026/12/Offshore-wind-RWE.jpg",
+   "image_checked": false,
+   "published": "2026-12-15T12:01+00:00",
+   "first_seen": "2026-12-16T04:24+00:00"
+  },
+  {
+   "id": "b2695a0ae9c7",
+   "title": "Power Sustainable Raises Over $500 Million for Energy Transition Infrastructure Fund",
+   "link": "https://www.esgtoday.com/power-sustainable-raises-over-500-million-for-energy-transition-infrastructure-fund/?utm_source=rss&utm_medium=rss&utm_campaign=power-sustainable-raises-over-500-million-for-energy-transition-infrastructure-fund",
+   "source": "ESG Today",
+   "region": "canada",
+   "tags": [
+    "Buildings & energy",
+    "Finance"
+   ],
+   "summary": "Power Corporation of Canada’s sustainability-focused alternative asset management subsidiary Power Sustainable announced the first close",
+   "image": "https://www.esgtoday.com/wp-content/uploads/2026/12/Wind-Eni.jpg",
+   "image_checked": false,
+   "published": "2026-12-15T11:23+00:00",
+   "first_seen": "2026-12-16T04:24+00:00"
+  },
+  {
+   "id": "f1580f22c236",
+   "title": "A Major UN Report Says Land Degradation Is a Threat to Food and Political Security",
+   "link": "https://insideclimatenews.org/news/15122026/land-degradation-threatens-crops/",
+   "source": "Inside Climate News",
+   "region": "international",
+   "tags": [
+    "Policy"
+   ],
+   "summary": "A group of independent scientists is sounding an urgent alarm for the planet’s agricultural lands, saying in a major new report that one-quarter of crop and pasturelands is now so degraded that those soil conditions imperil global food and political security.…",
+   "image": "https://insideclimatenews.org/wp-content/uploads/2026/12/GettyImages-1241608542-1024x683.jpg",
+   "image_checked": 2,
+   "published": "2026-12-15T10:00+00:00",
+   "first_seen": "2026-12-16T04:24+00:00"
+  },
+  {
+   "id": "4c1a12696cdb",
+   "title": "India Proposes Easing Regulatory Burden for ESG Ratings Providers",
+   "link": "https://www.esgtoday.com/india-proposes-easing-regulatory-burden-for-esg-ratings-providers/?utm_source=rss&utm_medium=rss&utm_campaign=india-proposes-easing-regulatory-burden-for-esg-ratings-providers",
+   "source": "ESG Today",
+   "region": "international",
+   "tags": [
+    "Reporting & standards",
+    "Policy"
+   ],
+   "summary": "The Securities and Exchange Board of India (SEBI) announced the launch of a consultation into a",
+   "image": "https://www.esgtoday.com/wp-content/uploads/2026/12/India-SEBI.jpg",
+   "image_checked": false,
+   "published": "2026-12-15T09:38+00:00",
+   "first_seen": "2026-12-16T04:24+00:00"
+  },
+  {
+   "id": "3f472f0d4f7e",
+   "title": "Transforma Cambio Climático reconocerá a empresas que impulsan la transformación productiva sostenible: ha movilizado $7.853 millones en acción climática",
+   "link": "https://www.paiscircular.cl/medio-ambiente/transforma-cambio-climatico-reconocera-a-empresas-que-impulsan-la-transformacion-productiva-sostenible-ha-movilizado-7-853-millones-en-accion-climatica/",
+   "source": "País Circular (Chile)",
+   "region": "latam",
+   "tags": [
+    "Policy"
+   ],
+   "summary": "En su primer encuentro anual, al que asistirá la ministra de Medio Ambiente, Francisca Toledo, el programa de Corfo realizará un balance de sus primeros tres años de ejecución, período en que impulsó 40 proyectos y acciones, estableció 82 acuerdos de…",
+   "image": "https://www.paiscircular.cl/wp-content/uploads/2024/09/shutterstock_cambio-climatico.jpg",
+   "image_checked": false,
+   "published": "2026-12-15T09:00+00:00",
+   "first_seen": "2026-12-16T04:24+00:00"
+  },
+  {
+   "id": "b89cc6f0146c",
+   "title": "Pioneering carbon-removal project in Quebec’s asbestos heartland gets $2-million boost",
+   "link": "https://www.nationalobserver.com/2026/12/14/news/carbon-removal-project-quebec-federal-funding",
+   "source": "Canada's National Observer",
+   "region": "canada",
+   "tags": [
+    "Carbon markets",
+    "Policy"
+   ],
+   "summary": "Montreal-based developer Deep Sky lands federal funding to build North America’s first combined direct air capture and underground mineralization project, as Thetford Mines looks to reinvent the former mining town for a low-carbon economy.",
+   "image": "",
+   "image_checked": 2,
+   "published": "2026-12-15T08:55+00:00",
+   "first_seen": "2026-12-16T04:24+00:00"
+  },
+  {
+   "id": "606a04e35977",
+   "title": "‘Race to the bottom’: Ontario lowers industrial carbon pricing to federal minimum",
+   "link": "https://www.nationalobserver.com/2026/12/14/news/ontario-industrial-carbon-pricing-federal-minimum",
+   "source": "Canada's National Observer",
+   "region": "canada",
+   "tags": [
+    "Carbon markets",
+    "Policy"
+   ],
+   "summary": "Ottawa lowered the industrial carbon pricing benchmark after striking a deal with Alberta earlier this year. Now Ontario has reduced its charges to match.",
+   "image": "",
+   "image_checked": 2,
+   "published": "2026-12-15T08:55+00:00",
+   "first_seen": "2026-12-16T04:24+00:00"
+  },
+  {
+   "id": "85ce38aa4a4c",
+   "title": "Canadians still don’t care about climate change as much as you want",
+   "link": "https://www.nationalobserver.com/2026/12/14/opinion/canadians-climate-change-politics",
+   "source": "Canada's National Observer",
+   "region": "canada",
+   "tags": [
+    "Policy"
+   ],
+   "summary": "Voters in two Montreal ridings, including the one belonging to former environment and climate change minister Steven Guilbeault, decided to send NDP MPs to Ottawa — and send the prime minister a message. Why it's not one that necessarily translates to the…",
+   "image": "",
+   "image_checked": 2,
+   "published": "2026-12-15T08:55+00:00",
+   "first_seen": "2026-12-16T04:24+00:00"
+  },
+  {
+   "id": "a678c9e40530",
+   "title": "Lakes across the globe face an ‘unprecedented’ rate of warming",
+   "link": "https://www.nationalobserver.com/2026/12/14/news/lakes-globe-warming",
+   "source": "Canada's National Observer",
+   "region": "canada",
+   "tags": [
+    "Climate & nature"
+   ],
+   "summary": "The speed of rising temperatures poses an added climate threat for freshwater ecosystems, new research finds.",
+   "image": "",
+   "image_checked": 2,
+   "published": "2026-12-15T08:55+00:00",
+   "first_seen": "2026-12-16T04:24+00:00"
+  },
+  {
+   "id": "3324c9dbde5c",
+   "title": "Policy convergence across the political spectrum",
+   "link": "https://www.nationalobserver.com/2026/12/14/opinion/policy-convergence-political-spectrum",
+   "source": "Canada's National Observer",
+   "region": "canada",
+   "tags": [
+    "Policy"
+   ],
+   "summary": "Canadian Bill C-39 and the US Bipartisan American Affordability and Jobs Act (BAAJA) weaken environmental laws, mandate shorter approval periods for massive projects and diminish consultation with Indigenous nations.",
+   "image": "",
+   "image_checked": 2,
+   "published": "2026-12-15T08:55+00:00",
+   "first_seen": "2026-12-16T04:24+00:00"
+  },
+  {
+   "id": "1f7c7e4cf8b4",
+   "title": "Nation’s only commercial uranium enricher bets big on nuclear comeback",
+   "link": "https://www.canarymedia.com/articles/nuclear/only-us-uranium-enrichment-eyes-expansion",
+   "source": "Canary Media",
+   "region": "international",
+   "tags": [
+    "Buildings & energy"
+   ],
+   "summary": "EUNICE, N.M. — At the United States’ only commercial plant enriching uranium for use in nuclear reactors, the most distinctive sound in the hallways and rooms is a high-pitched whine that earplugs do little to abate. “That’s the centrifuges running,” Gabe…",
+   "image": "https://img.canarymedia.com/content/uploads/Urenco-uraninum-plant-New-Mexico.jpg?auto=compress%2Cformat&crop=focalpoint&fit=crop&fp-x=0.5&fp-y=0.5&h=630&q=82&w=1200&s=65a0092cb51dc678372fa59d49dbf5d9",
+   "image_checked": 2,
+   "published": "2026-12-15T08:30+00:00",
+   "first_seen": "2026-12-16T04:24+00:00"
+  },
   {
    "id": "fc648b9d6b9c",
    "title": "Groups Vie to Save Rare Oregon Plant ‘In Desperate Need of Protection’",
@@ -638,21 +1041,6 @@
    "image": "https://www.canada.ca/en/environment-climate-change/news/2026/12/lhtako-gas-and-convenience-store-ltd-fined-800000-and-issued-a-court-order-for-offences-relating-to-a-fuel-leak-in-british-columbia.html",
    "image_checked": 2,
    "published": "2026-12-11T21:25+00:00",
-   "first_seen": "2026-12-12T02:36+00:00"
-  },
-  {
-   "id": "4187dc72ce09",
-   "title": "Lakes Across the Globe Face an ‘Unprecedented’ Rate of Warming",
-   "link": "https://insideclimatenews.org/news/11122026/global-lakes-warming-at-unprecedented-rate/",
-   "source": "Inside Climate News",
-   "region": "international",
-   "tags": [
-    "Climate & nature"
-   ],
-   "summary": "Lakes worldwide are warming at a rate approximately 10 times faster now than average warming over the last 20,000 years, a study published Friday in the journal Science Advances concludes. The findings provide key context from past geologic history for…",
-   "image": "https://insideclimatenews.org/wp-content/uploads/2026/12/GettyImages-2207848696.jpg",
-   "image_checked": 2,
-   "published": "2026-12-11T19:35+00:00",
    "first_seen": "2026-12-12T02:36+00:00"
   },
   {
@@ -1689,7 +2077,7 @@
     "Buildings & energy"
    ],
    "summary": "Fossil-fuel importing nations looking for new oil-and-gas supplies from volatile international markets in the wake of the Hormuz crisis “reminds…",
-   "image": "https://www.carbonbrief.org/wp-content/uploads/2026/12/2RRPT2P-768x512.jpg",
+   "image": "https://www.carbonbrief.org/wp-content/uploads/2026/12/2WJX99W-768x512.jpg",
    "image_checked": false,
    "published": "2026-12-09T10:22+00:00",
    "first_seen": "2026-12-10T00:12+00:00"
@@ -1861,390 +2249,6 @@
    "image_checked": 2,
    "published": "2026-12-09T08:30+00:00",
    "first_seen": "2026-12-10T00:12+00:00"
-  },
-  {
-   "id": "8f87deb9a21a",
-   "title": "An Electric Grid Auction Will Let Data Centers Further Push Up Your Bills, Consumer Advocate Warns",
-   "link": "https://insideclimatenews.org/news/08122026/maryland-pjm-data-centers-electric-bills/",
-   "source": "Inside Climate News",
-   "region": "international",
-   "tags": [
-    "Buildings & energy"
-   ],
-   "summary": "The Maryland Office of People’s Counsel warns that Maryland residential electricity customers could pay an additional $10 to $20 a month beginning in June 2029 because of data center demand. The agency is basing that estimate off figures factored into an…",
-   "image": "https://insideclimatenews.org/wp-content/uploads/2026/12/GettyImages-2283604617-1024x682.jpg",
-   "image_checked": 2,
-   "published": "2026-12-09T01:12+00:00",
-   "first_seen": "2026-12-10T00:12+00:00"
-  },
-  {
-   "id": "91aa6d79a490",
-   "title": "Canada is a clear winner in EU’s latest efforts to diversify its critical mineral supply chain",
-   "link": "https://cleanenergycanada.org/canada-is-a-clear-winner-in-eus-new-critical-mineral-list/",
-   "source": "Clean Energy Canada",
-   "region": "canada",
-   "tags": [
-    "Supply chain & procurement",
-    "Buildings & energy"
-   ],
-   "summary": "VICTORIA — Joanna Kyriazis, director of policy and strategy at Clean Energy Canada, made the following statement in response to the announcement of new strategic critical mineral projects in third countries under the European Union’s Critical Raw Materials…",
-   "image": "https://cleanenergycanada.org/wp-content/uploads/2026/12/Flags-Canada-EU-shutterstock_508572865-1-1200x630.jpg",
-   "image_checked": 2,
-   "published": "2026-12-08T20:10+00:00",
-   "first_seen": "2026-12-08T21:27+00:00"
-  },
-  {
-   "id": "d11838852d28",
-   "title": "Warner Music Group Appoints Madeleine Smith as VP of Global ESG",
-   "link": "https://www.esgtoday.com/warner-music-group-appoints-madeleine-smith-as-vp-of-global-esg/?utm_source=rss&utm_medium=rss&utm_campaign=warner-music-group-appoints-madeleine-smith-as-vp-of-global-esg",
-   "source": "ESG Today",
-   "region": "international",
-   "tags": [],
-   "summary": "Global music entertainment company Warner Music Group (WMG) announced the appointment of Madeleine Smith as",
-   "image": "https://www.esgtoday.com/wp-content/uploads/2026/12/Warner-Smith.jpg",
-   "image_checked": false,
-   "published": "2026-12-08T18:06+00:00",
-   "first_seen": "2026-12-08T21:27+00:00"
-  },
-  {
-   "id": "cf5536eed8f4",
-   "title": "HSBC launches SAF program to decarbonize business travel",
-   "link": "https://www.esgdive.com/news/hsbc-launches-saf-program-to-decarbonize-business-travel/876709/",
-   "source": "ESG Dive",
-   "region": "international",
-   "tags": [
-    "Transport & cities",
-    "Finance"
-   ],
-   "summary": "The London-based bank is partnering with British Airways, Cathay Pacific and Shell Aviation to back sustainable aviation fuel and address emissions associated with its business flights.",
-   "image": "https://imgproxy.divecdn.com/O96mOtRDEWW4WYWhM9ueeIYZvF8RG3ZTvXhst6J7Kto/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy02MzI1ODM0MTQuanBn.webp",
-   "image_checked": false,
-   "published": "2026-12-08T17:30+00:00",
-   "first_seen": "2026-12-08T21:27+00:00"
-  },
-  {
-   "id": "5ffb5723aed6",
-   "title": "SEC: Investment advisers don’t need to vote every proxy",
-   "link": "https://www.esgdive.com/news/sec-guidance-investment-advisers-dont-need-to-vote-every-proxy/876690/",
-   "source": "ESG Dive",
-   "region": "international",
-   "tags": [
-    "Policy",
-    "Finance"
-   ],
-   "summary": "The agency is emphasizing alternative arrangements advisers can make with their clients, including abstaining from votes or adopting pass-through voting policies.",
-   "image": "https://imgproxy.divecdn.com/L8855Y2BXPvAqNwFru0_s3noFPvBDpjnwEgZ6h09m8c/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjEyMDAyMTg4LmpwZw==.webp",
-   "image_checked": false,
-   "published": "2026-12-08T16:32+00:00",
-   "first_seen": "2026-12-08T21:27+00:00"
-  },
-  {
-   "id": "deaea62ca504",
-   "title": "Nvidia discloses material weaknesses, delays 10-Q",
-   "link": "https://www.esgdive.com/news/nvidia-discloses-material-weaknesses-delays-10-q/876688/",
-   "source": "ESG Dive",
-   "region": "international",
-   "tags": [
-    "Reporting & standards"
-   ],
-   "summary": "The embattled AI chip maker notified the Securities and Exchange Commission of its inability to file its 10-Q on time in a filing late Friday.",
-   "image": "https://imgproxy.divecdn.com/ikKfm4CsBCKJTPcR6jxysUon_j9dzd3f01SJObL8B_o/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS92b3lhZ2VyLWV4dGVyaW9yLXNpZ24tMl8xODI5YWMzYy04NWFjLTQ5MjktOGM2Ny01OTk0YzE1YzcwYzktcHJ2LmpwZw==.webp",
-   "image_checked": false,
-   "published": "2026-12-08T16:20+00:00",
-   "first_seen": "2026-12-08T21:27+00:00"
-  },
-  {
-   "id": "b637467ab370",
-   "title": "Upgrading Canada’s building stock is a massive challenge. Community financing can help.",
-   "link": "https://corporateknights.com/buildings/upgrading-canadas-building-stock-is-a-massive-challenge-community-financing-can-help/",
-   "source": "Corporate Knights",
-   "region": "canada",
-   "tags": [
-    "Buildings & energy",
-    "Finance"
-   ],
-   "summary": "Buildings are a huge source of climate pollution, but electrification and energy efficiency are within reach",
-   "image": "https://corporateknights.com/wp-content/uploads/2026/12/iStock-183311347-scaled.jpg",
-   "image_checked": 2,
-   "published": "2026-12-08T16:05+00:00",
-   "first_seen": "2026-12-08T21:27+00:00"
-  },
-  {
-   "id": "63caca3eb644",
-   "title": "AIIB Signs $1.25 Billion Finance Deals to Back Decarbonization Projects in India",
-   "link": "https://www.esgtoday.com/aiib-signs-1-25-billion-finance-deals-to-back-decarbonization-projects-in-india/?utm_source=rss&utm_medium=rss&utm_campaign=aiib-signs-1-25-billion-finance-deals-to-back-decarbonization-projects-in-india",
-   "source": "ESG Today",
-   "region": "international",
-   "tags": [
-    "Finance",
-    "Policy"
-   ],
-   "summary": "Multilateral development bank Asian Infrastructure Investment Bank (AIIB) announced that it has signed financing agreements",
-   "image": "https://www.esgtoday.com/wp-content/uploads/2026/12/AIIB-india.jpg",
-   "image_checked": false,
-   "published": "2026-12-08T15:46+00:00",
-   "first_seen": "2026-12-08T21:27+00:00"
-  },
-  {
-   "id": "fd8647743793",
-   "title": "The mounting B.C. resistance to Canada’s Pacific Link pipeline push",
-   "link": "https://thenarwhal.ca/bc-pacific-link-pipeline-resistance/?utm_source=rss",
-   "source": "The Narwhal",
-   "region": "canada",
-   "tags": [
-    "Policy",
-    "Climate & nature"
-   ],
-   "summary": "How actions on the ground, challenges in court and mapping species at risk may impact Canada’s first major project fast-track",
-   "image": "https://thenarwhal.ca/wp-content/uploads/2026/12/CP-Roberts-Bank-2026-Dyck-WEB-1400x1022.jpg",
-   "image_checked": false,
-   "published": "2026-12-08T15:42+00:00",
-   "first_seen": "2026-12-08T21:27+00:00"
-  },
-  {
-   "id": "0b9aaff3fc73",
-   "title": "Environment and Climate Change Canada presents winter seasonal outlook: very strong El Niño likely to bring milder temperatures and more climate extremes",
-   "link": "https://www.canada.ca/en/environment-climate-change/news/2026/12/environment-and-climate-change-canada-presents-winter-seasonal-outlook-very-strong-el-nino-likely-to-bring-milder-temperatures-and-more-climate-ext.html",
-   "source": "Environment and Climate Change Canada",
-   "region": "canada",
-   "tags": [
-    "Climate & nature"
-   ],
-   "summary": "Canadians need accurate, evidence-based information to adapt and prepare for shifting weather patterns that are being influenced by a warming climate. Environment and Climate Change Canada released the 2026–2027 winter seasonal forecast today, and…",
-   "image": "https://www.canada.ca/en/environment-climate-change/news/2026/12/environment-and-climate-change-canada-presents-winter-seasonal-outlook-very-strong-el-nino-likely-to-bring-milder-temperatures-and-more-climate-ext.html",
-   "image_checked": 2,
-   "published": "2026-12-08T15:27+00:00",
-   "first_seen": "2026-12-08T21:27+00:00"
-  },
-  {
-   "id": "2b38980620d9",
-   "title": "Canada to Miss 2030 Climate Target, Resets 2050 Net Zero Strategy",
-   "link": "https://www.esgtoday.com/canada-to-miss-2030-climate-target-resets-2050-net-zero-strategy/?utm_source=rss&utm_medium=rss&utm_campaign=canada-to-miss-2030-climate-target-resets-2050-net-zero-strategy",
-   "source": "ESG Today",
-   "region": "canada",
-   "tags": [
-    "Policy"
-   ],
-   "summary": "Canadian Prime Minister Mark Carney announced the launch of Canada’s new “Net-Zero Action Agenda,” its",
-   "image": "https://www.esgtoday.com/wp-content/uploads/2026/12/Canada-Carney4.jpg",
-   "image_checked": false,
-   "published": "2026-12-08T15:24+00:00",
-   "first_seen": "2026-12-08T21:27+00:00"
-  },
-  {
-   "id": "412ebee67f6f",
-   "title": "Explainer: How climate change is affecting the Earth’s ‘carbon sinks’",
-   "link": "https://interactive.carbonbrief.org/carbon-sinks-explainer/index.html",
-   "source": "Carbon Brief",
-   "region": "international",
-   "tags": [
-    "Climate & nature"
-   ],
-   "summary": "Every year, billions of tonnes of carbon move between the land, atmosphere and ocean in a set of processes called…",
-   "image": "https://interactive.carbonbrief.org/carbon-sinks-explainer/images/carbon-sinks-preview-card_1.jpg",
-   "image_checked": 2,
-   "published": "2026-12-08T13:41+00:00",
-   "first_seen": "2026-12-08T21:27+00:00"
-  },
-  {
-   "id": "563703440578",
-   "title": "HSBC to Apply Internal Carbon Price on Business Flights to Support SAF Purchases",
-   "link": "https://www.esgtoday.com/hsbc-to-apply-internal-carbon-price-on-business-flights-to-support-saf-purchases/?utm_source=rss&utm_medium=rss&utm_campaign=hsbc-to-apply-internal-carbon-price-on-business-flights-to-support-saf-purchases",
-   "source": "ESG Today",
-   "region": "international",
-   "tags": [
-    "Carbon markets",
-    "Supply chain & procurement"
-   ],
-   "summary": "HSBC, British Airways, Cathay Pacific and Shell Aviation announced the launch of a new two-year",
-   "image": "https://www.esgtoday.com/wp-content/uploads/2026/12/HSBC3.jpg",
-   "image_checked": false,
-   "published": "2026-12-08T13:32+00:00",
-   "first_seen": "2026-12-08T21:27+00:00"
-  },
-  {
-   "id": "2da14008b7e2",
-   "title": "What Color Is the Ocean?",
-   "link": "https://insideclimatenews.org/news/08122026/what-color-is-the-ocean/",
-   "source": "Inside Climate News",
-   "region": "international",
-   "tags": [
-    "Climate & nature"
-   ],
-   "summary": "Pantone has just announced their newest color of the year for 2027. “Aqua Splash” is a bright blue-green that the company intends to be interpreted as refreshing and allows viewers to take a step away from the hustle and bustle of everyday life. The color was…",
-   "image": "https://insideclimatenews.org/wp-content/uploads/2026/12/GettyImages-2284825776-1024x683.jpg",
-   "image_checked": 2,
-   "published": "2026-12-08T13:30+00:00",
-   "first_seen": "2026-12-08T21:27+00:00"
-  },
-  {
-   "id": "35b91cd7503a",
-   "title": "EU Lawmakers Back Major Reforms to Emissions Trading System to Ease Pressure on Industry",
-   "link": "https://www.esgtoday.com/eu-lawmakers-back-major-reforms-to-emissions-trading-system-to-ease-pressure-on-industry/?utm_source=rss&utm_medium=rss&utm_campaign=eu-lawmakers-back-major-reforms-to-emissions-trading-system-to-ease-pressure-on-industry",
-   "source": "ESG Today",
-   "region": "international",
-   "tags": [
-    "Carbon markets",
-    "Policy"
-   ],
-   "summary": "Lawmakers in the European Parliament’s Environment Committee (ENVI) adopted a position in a 45-31 vote,",
-   "image": "https://www.esgtoday.com/wp-content/uploads/2026/12/EUparliament.jpeg",
-   "image_checked": false,
-   "published": "2026-12-08T12:34+00:00",
-   "first_seen": "2026-12-08T21:27+00:00"
-  },
-  {
-   "id": "c047423eae0f",
-   "title": "‘Water is life’: From Guterres to Youssou N’Dour, Abu Dhabi conference opens with a call to act",
-   "link": "https://news.un.org/feed/view/en/story/2026/12/1168952",
-   "source": "UN News",
-   "region": "international",
-   "tags": [
-    "Climate & nature"
-   ],
-   "summary": "Water is the foundation of life, and every human being should have access to it as “a force for development, justice and peace”, the Secretary-General told the opening of the UN Water Conference co-hosted by the United Arab Emirates and Senegal in Abu Dhabi…",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/08-12-2026-UN-Abu-Dhabi-UAE-water-02.jpg/image560x340cropped.jpg",
-   "image_checked": false,
-   "published": "2026-12-08T12:00+00:00",
-   "first_seen": "2026-12-12T02:55+00:00"
-  },
-  {
-   "id": "2e59014d0240",
-   "title": "ChainCraft Raises $170 Million to Replace Fossil Fuels, Palm Oil with Green Chemicals",
-   "link": "https://www.esgtoday.com/chaincraft-raises-170-million-to-replace-fossil-fuels-palm-oil-with-green-chemicals/?utm_source=rss&utm_medium=rss&utm_campaign=chaincraft-raises-170-million-to-replace-fossil-fuels-palm-oil-with-green-chemicals",
-   "source": "ESG Today",
-   "region": "international",
-   "tags": [
-    "Buildings & energy"
-   ],
-   "summary": "Sustainable chemicals producer ChainCraft announced today that it has raised more than €158 million (USD$171",
-   "image": "https://www.esgtoday.com/wp-content/uploads/2026/12/ChainCraft.jpg",
-   "image_checked": false,
-   "published": "2026-12-08T11:22+00:00",
-   "first_seen": "2026-12-08T21:27+00:00"
-  },
-  {
-   "id": "b40f16c02673",
-   "title": "Climate Solutions Foundation Waverley Street Appoints Former Apple Sustainability Chief Lisa Jackson as New CEO",
-   "link": "https://www.esgtoday.com/climate-solutions-foundation-waverley-street-appoints-former-apple-sustainability-chief-lisa-jackson-as-new-ceo/?utm_source=rss&utm_medium=rss&utm_campaign=climate-solutions-foundation-waverley-street-appoints-former-apple-sustainability-chief-lisa-jackson-as-new-ceo",
-   "source": "ESG Today",
-   "region": "international",
-   "tags": [
-    "Finance"
-   ],
-   "summary": "Waverley Street Foundation, an organization focused on funding climate solutions and backed by a $3.5",
-   "image": "https://www.esgtoday.com/wp-content/uploads/2026/12/Waverley-Jackson.jpg",
-   "image_checked": false,
-   "published": "2026-12-08T10:08+00:00",
-   "first_seen": "2026-12-08T21:27+00:00"
-  },
-  {
-   "id": "88cbe658726e",
-   "title": "Alabama’s Largest Water Utility Halted Major Dam Repairs. Engineers Say Serious Risks Remain.",
-   "link": "https://insideclimatenews.org/news/08122026/central-alabama-water-halted-lake-purdy-dam-repairs/",
-   "source": "Inside Climate News",
-   "region": "international",
-   "tags": [
-    "Buildings & energy",
-    "Climate & nature"
-   ],
-   "summary": "The Dam Next Door: Second in a partnership with WBHM and Birmingham Watch about structural stability and safety issues at the Lake Purdy Dam in Jefferson County, Alabama. Read the first story here. Larry Ward says he was very conservative about spending money…",
-   "image": "https://insideclimatenews.org/wp-content/uploads/2026/12/DJI_20261118162342_0017_D_2-1024x683.jpg",
-   "image_checked": 2,
-   "published": "2026-12-08T10:00+00:00",
-   "first_seen": "2026-12-08T21:27+00:00"
-  },
-  {
-   "id": "c41c277ac19a",
-   "title": "A Leading Gas Exporter Eyes a New Market: Data Centers",
-   "link": "https://insideclimatenews.org/news/08122026/venture-global-wants-to-power-data-centers/",
-   "source": "Inside Climate News",
-   "region": "international",
-   "tags": [
-    "Buildings & energy"
-   ],
-   "summary": "As the nation’s output of natural gas reaches record highs, one company wants to consume an increasing share of the fuel. Venture Global has charted an ambitious course for growth, with plans to become the nation’s largest exporter of liquefied natural gas…",
-   "image": "https://insideclimatenews.org/wp-content/uploads/2026/12/GettyImages-2271000660-1024x682.jpg",
-   "image_checked": 2,
-   "published": "2026-12-08T09:55+00:00",
-   "first_seen": "2026-12-08T21:27+00:00"
-  },
-  {
-   "id": "47125114c2e8",
-   "title": "How Guy Fieri the wolf could revolutionize our understanding of animal elders",
-   "link": "https://www.nationalobserver.com/2026/12/07/news/guy-fieri-wolf-aging-research",
-   "source": "Canada's National Observer",
-   "region": "canada",
-   "tags": [
-    "Climate & nature"
-   ],
-   "summary": "In most of British Columbia, wolves are a nuisance predator — and hunted accordingly. But in Bella Bella, a village set against the Pacific, mountains and endless forest, the Haíɫzaqv Wolf and Biodiversity Project has forged a wholly different relationship…",
-   "image": "",
-   "image_checked": 2,
-   "published": "2026-12-08T08:55+00:00",
-   "first_seen": "2026-12-08T21:27+00:00"
-  },
-  {
-   "id": "7bb4bddfda95",
-   "title": "How did the city of Prévost become an environmental leader?",
-   "link": "https://www.nationalobserver.com/2026/12/07/news/city-prevost-quebec-environmental-leader",
-   "source": "Canada's National Observer",
-   "region": "canada",
-   "tags": [
-    "Transport & cities",
-    "Buildings & energy"
-   ],
-   "summary": "After banning plastic bags, prohibiting new natural gas equipment and introducing a levy on single-use items, the city of Prévost has announced a financial assistance program that covers up to 50 per cent of the cost of repairing an item. But what makes this…",
-   "image": "",
-   "image_checked": 2,
-   "published": "2026-12-08T08:55+00:00",
-   "first_seen": "2026-12-08T21:27+00:00"
-  },
-  {
-   "id": "590162e8d851",
-   "title": "Environment minister’s 'new' climate plan is a pile of old carrots and broken sticks",
-   "link": "https://www.nationalobserver.com/2026/12/04/opinion/environment-minister-climate-plan",
-   "source": "Canada's National Observer",
-   "region": "canada",
-   "tags": [
-    "Policy"
-   ],
-   "summary": "Canada’s Net Zero Action Agenda is entirely silent on what matters: namely, how much will Canada's emissions decline (or rather, increase)?",
-   "image": "",
-   "image_checked": 2,
-   "published": "2026-12-08T08:55+00:00",
-   "first_seen": "2026-12-08T21:27+00:00"
-  },
-  {
-   "id": "a828ce37fc09",
-   "title": "Canada’s data centres could produce more carbon emissions than Suncor oilsands: study",
-   "link": "https://www.nationalobserver.com/2026/12/07/news/canada-data-centres-carbon-emissions-oilsands-study",
-   "source": "Canada's National Observer",
-   "region": "canada",
-   "tags": [
-    "Buildings & energy"
-   ],
-   "summary": "A new report suggests the natural gas generation required to fuel all pending Canadian data centres could increase the country’s electricity emissions by up to 65 per cent in the next five years.",
-   "image": "",
-   "image_checked": 2,
-   "published": "2026-12-08T08:55+00:00",
-   "first_seen": "2026-12-08T21:27+00:00"
-  },
-  {
-   "id": "57fb8ae61b56",
-   "title": "Can North Carolina Democrats make progress on affordable clean energy?",
-   "link": "https://www.canarymedia.com/articles/politics/north-carolina-democrats-clean-energy",
-   "source": "Canary Media",
-   "region": "international",
-   "tags": [
-    "Buildings & energy",
-    "Policy"
-   ],
-   "summary": "After stunning wins in last month’s elections, Democrats in North Carolina are poised to wield more power in the state legislature than they have in nearly two decades. That means they could have fresh opportunities to advance a clean energy agenda — so long…",
-   "image": "https://img.canarymedia.com/content/uploads/North-Carolina-midterm-2026-election-signs_GettyImages-2299784955.jpg?auto=compress%2Cformat&crop=focalpoint&fit=crop&fp-x=0.5&fp-y=0.5&h=630&q=82&w=1200&s=6d7fb2aecd8d9afb83e0cc1be42d8d56",
-   "image_checked": 2,
-   "published": "2026-12-08T08:30+00:00",
-   "first_seen": "2026-12-08T21:27+00:00"
   }
  ]
 }
