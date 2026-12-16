@@ -1,11 +1,12 @@
 {
- "updated": "2026-12-16T04:32+00:00",
+ "updated": "2026-12-16T04:34+00:00",
  "sources_ok": [
   "The Narwhal",
   "Corporate Knights",
   "Electric Autonomy Canada",
   "Canada's National Observer",
   "Canadian Climate Institute",
+  "Clean Energy Canada",
   "Global News",
   "Environment and Climate Change Canada",
   "ESG Today",
@@ -16,23 +17,20 @@
   "ESG Dive",
   "Supply Chain Dive",
   "El País América Futura",
+  "País Circular (Chile)",
   "CIPER Chile"
  ],
  "sources_failed": [
   "The Energy Mix",
   "CBC News",
-  "Clean Energy Canada",
   "Carbon Herald",
-  "Noticias ONU",
-  "País Circular (Chile)"
+  "Noticias ONU"
  ],
  "sources_errors": {
-  "The Energy Mix": "not well-formed (invalid token): line 1, column 119",
+  "The Energy Mix": "Remote end closed connection without response",
   "CBC News": "The read operation timed out",
-  "Clean Energy Canada": "HTTP Error 415: Unsupported Media Type",
-  "Carbon Herald": "not well-formed (invalid token): line 1, column 119",
-  "Noticias ONU": "not well-formed (invalid token): line 1, column 0",
-  "País Circular (Chile)": "HTTP Error 415: Unsupported Media Type"
+  "Carbon Herald": "Remote end closed connection without response",
+  "Noticias ONU": "not well-formed (invalid token): line 1, column 0"
  },
  "topics": [
   "Reporting & standards",
@@ -182,6 +180,21 @@
      "link": "https://climateinstitute.ca/what-does-canadas-330-billion-in-clean-energy-investment-look-like/"
     }
    ]
+  },
+  {
+   "id": "c60edc60f16c",
+   "title": "Toolkit launches for ‘responsible investment’ in defense-adjacent industries",
+   "link": "https://www.esgdive.com/news/grid-toolkit-launches-for-responsible-investment-in-defense-adjacent-industries-eiris/877373/",
+   "source": "ESG Dive",
+   "region": "international",
+   "tags": [
+    "Finance"
+   ],
+   "summary": "As investors sort through potential risks of defense investment, the Eiris Foundation has developed a toolkit to guide investment in the sector, including a range of investment approaches.",
+   "image": "https://imgproxy.divecdn.com/gFvVx6_s5PKwW9lekAV8ulcjC4LO5ERwDDInV-pWe9E/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xMzk4MDU3MTEzLmpwZw==.webp",
+   "image_checked": false,
+   "published": "2026-12-15T16:28+00:00",
+   "first_seen": "2026-12-16T04:34+00:00"
   },
   {
    "id": "fbe1de3abff7",
