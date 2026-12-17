@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T15:53+00:00",
+ "updated": "2026-12-17T16:03+00:00",
  "sources_ok": [
   "The Narwhal",
   "Corporate Knights",
@@ -83,6 +83,22 @@
   ]
  },
  "items": [
+  {
+   "id": "eb0316082a22",
+   "title": "Distributed energy resources can reduce B.C.’s peak electricity demand more than 10% by 2040 if government action unlocks the opportunity",
+   "link": "https://cleanenergycanada.org/distributed-energy-resources-can-reduce-b-c-s-peak-electricity-demand-more-than-10-by-2040-if-government-action-unlocks-the-opportunity/",
+   "source": "Clean Energy Canada",
+   "region": "canada",
+   "tags": [
+    "Buildings & energy",
+    "Policy"
+   ],
+   "summary": "VICTORIA — As British Columbia’s electricity demand is projected to increase by up to 50% by 2050, distributed energy resources (DERs) represent a significant opportunity to meet growing demand while keeping costs down for households and businesses. Clean…",
+   "image": "https://cleanenergycanada.org/wp-content/uploads/2026/10/smart-me-ag-eWIu4Sv14H8-unsplash-1-1200x630.jpg",
+   "image_checked": 2,
+   "published": "2026-12-17T16:00+00:00",
+   "first_seen": "2026-12-17T16:03+00:00"
+  },
   {
    "id": "dea58418179f",
    "title": "ESMA Finds Widespread Gaps in Corporate Net Zero and Climate Transition Disclosures",
