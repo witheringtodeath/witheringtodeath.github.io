@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T15:50+00:00",
+ "updated": "2026-12-18T15:56+00:00",
  "sources_ok": [
   "The Narwhal",
   "Corporate Knights",
@@ -83,6 +83,21 @@
   ]
  },
  "items": [
+  {
+   "id": "2aff9b941665",
+   "title": "15 minutes with B.C.’s brand-new premier",
+   "link": "https://thenarwhal.ca/bc-premier-lorne-doerkson-interview-2026/?utm_source=rss",
+   "source": "The Narwhal",
+   "region": "canada",
+   "tags": [
+    "Climate & nature"
+   ],
+   "summary": "Six weeks into the job, B.C.’s new premier talks journalism, wildfire preparedness, resource development and repealing the Declaration on the Rights of Indigenous Peoples Act",
+   "image": "https://thenarwhal.ca/wp-content/uploads/2026/12/BC-Doerkson-Year-End-Interview-2026-Hipolito-18-WEB-1400x933.jpg",
+   "image_checked": false,
+   "published": "2026-12-18T15:04+00:00",
+   "first_seen": "2026-12-18T15:56+00:00"
+  },
   {
    "id": "d42e29827b94",
    "title": "What the Democratic Republic of the Congo’s 2035 climate pledge means for forests",
