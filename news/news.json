@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T15:58+00:00",
+ "updated": "2026-12-19T15:03+00:00",
  "sources_ok": [
   "The Narwhal",
   "Corporate Knights",
@@ -13,9 +13,9 @@
   "Carbon Brief",
   "Inside Climate News",
   "Canary Media",
-  "UN News",
   "ESG Dive",
   "Supply Chain Dive",
+  "Noticias ONU",
   "El País América Futura",
   "País Circular (Chile)",
   "CIPER Chile"
@@ -23,14 +23,14 @@
  "sources_failed": [
   "The Energy Mix",
   "CBC News",
-  "Carbon Herald",
-  "Noticias ONU"
+  "UN News",
+  "Carbon Herald"
  ],
  "sources_errors": {
   "The Energy Mix": "Remote end closed connection without response",
   "CBC News": "The read operation timed out",
-  "Carbon Herald": "Remote end closed connection without response",
-  "Noticias ONU": "not well-formed (invalid token): line 1, column 0"
+  "UN News": "not well-formed (invalid token): line 1, column 0",
+  "Carbon Herald": "Remote end closed connection without response"
  },
  "topics": [
   "Reporting & standards",
@@ -43,23 +43,16 @@
   "Transport & cities"
  ],
  "top": {
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "ids": [
-   "aaa089b1c7e7",
-   "c94da478c086",
-   "d670ede39ba9",
-   "df1f6b196004",
-   "cb8a9f07dec9"
+   "86ece82a4bc6",
+   "c2ae54786607",
+   "c18e1467e3ef",
+   "1c61a4db8a97",
+   "2aff9b941665"
   ]
  },
  "top_history": {
-  "2026-12-15": [
-   "e44ea8a63fd1",
-   "e82f040dee49",
-   "f7dc207b63b5",
-   "5aae53c4d590",
-   "fc648b9d6b9c"
-  ],
   "2026-12-16": [
    "ba8271c3c2ef",
    "ac96b3526b58",
@@ -80,9 +73,186 @@
    "d670ede39ba9",
    "df1f6b196004",
    "cb8a9f07dec9"
+  ],
+  "2026-12-19": [
+   "86ece82a4bc6",
+   "c2ae54786607",
+   "c18e1467e3ef",
+   "1c61a4db8a97",
+   "2aff9b941665"
   ]
  },
  "items": [
+  {
+   "id": "c2ae54786607",
+   "title": "Alabama’s Attorney General Is the State’s Utility Ratepayer Advocate—but the State Hasn’t Delivered Required Funding for 13 Years",
+   "link": "https://insideclimatenews.org/news/19122026/alabama-attorney-general-utility-advocate-funding/",
+   "source": "Inside Climate News",
+   "region": "international",
+   "tags": [
+    "Buildings & energy",
+    "Finance"
+   ],
+   "summary": "Wired for Profit: Eighth in a series about Alabama Power’s influence over electric rates, renewable energy, pollution and politics in the Yellowhammer State. Earlier this year, the Alabama attorney general’s office spent $44,231 to hire an expert witness to…",
+   "image": "https://insideclimatenews.org/wp-content/uploads/2026/12/GettyImages-564100435-1024x683.jpg",
+   "image_checked": 2,
+   "published": "2026-12-19T10:00+00:00",
+   "first_seen": "2026-12-19T15:03+00:00"
+  },
+  {
+   "id": "c18e1467e3ef",
+   "title": "Casino Monticello y fin de semana en Mostazal: qué hacer",
+   "link": "https://www.paiscircular.cl/tendencias/casino-monticello-y-fin-de-semana-en-mostazal-que-hacer/",
+   "source": "País Circular (Chile)",
+   "region": "latam",
+   "tags": [],
+   "summary": "Cómo armar dos días en Mostazal: ruta desde Santiago, peajes, alojamiento, restoranes del Paseo Monticello y precios estimados por persona.",
+   "image": "https://www.paiscircular.cl/wp-content/uploads/2026/12/casino-monticello-fin-de-semana-mostazal.jpg",
+   "image_checked": 2,
+   "published": "2026-12-19T09:57+00:00",
+   "first_seen": "2026-12-19T15:03+00:00"
+  },
+  {
+   "id": "f5fac5a1ab1d",
+   "title": "New changes to energy objectives must not undermine B.C.’s affordable electricity advantage",
+   "link": "https://cleanenergycanada.org/new-changes-to-energy-objectives-must-not-undermine-b-c-s-affordable-electricity-advantage/",
+   "source": "Clean Energy Canada",
+   "region": "canada",
+   "tags": [
+    "Buildings & energy",
+    "Policy"
+   ],
+   "summary": "VANCOUVER — Evan Pivnick, associate director of public affairs at Clean Energy Canada, made the following statement in response to the B.C. government’s announcement of amendments to the province’s energy objectives: “In the face of rapidly growing demand for…",
+   "image": "https://cleanenergycanada.org/wp-content/uploads/2026/12/brian-zhu-zZBulm31f-E-unsplash-1200x630.jpg",
+   "image_checked": 2,
+   "published": "2026-12-18T22:23+00:00",
+   "first_seen": "2026-12-19T15:03+00:00"
+  },
+  {
+   "id": "ec35c19c979e",
+   "title": "Divided Arizona Utility Regulators Pass Major Rate Increase Requested by Arizona Public Service",
+   "link": "https://insideclimatenews.org/news/18122026/arizona-utility-major-rate-increase/",
+   "source": "Inside Climate News",
+   "region": "international",
+   "tags": [
+    "Buildings & energy",
+    "Policy"
+   ],
+   "summary": "PHOENIX—The Arizona Corporation Commission voted Thursday to allow Arizona Public Service to raise the rates it charges its roughly 1.4 million customers and granted the utility the ability to annually raise rates without as much input from the public.…",
+   "image": "https://insideclimatenews.org/wp-content/uploads/2026/12/GettyImages-1546717672.jpg",
+   "image_checked": 2,
+   "published": "2026-12-18T22:11+00:00",
+   "first_seen": "2026-12-19T15:03+00:00"
+  },
+  {
+   "id": "aa66b4eaa552",
+   "title": "Commercial Deep-Sea Mining Moves One Step Closer to Reality",
+   "link": "https://insideclimatenews.org/news/18122026/noaa-approves-commercial-deep-sea-mining-plan/",
+   "source": "Inside Climate News",
+   "region": "international",
+   "tags": [
+    "Policy",
+    "Climate & nature"
+   ],
+   "summary": "The Trump administration has cleared a first-of-its-kind hurdle to scour the Pacific Ocean seabed for increasingly coveted, metal-rich rocks. The National Oceanic and Atmospheric Administration certified a deep-sea mining exploration and recovery plan by The…",
+   "image": "https://insideclimatenews.org/wp-content/uploads/2026/12/GettyImages-1234090760-1024x683.jpg",
+   "image_checked": 2,
+   "published": "2026-12-18T20:11+00:00",
+   "first_seen": "2026-12-19T15:03+00:00"
+  },
+  {
+   "id": "273b3a29bf63",
+   "title": "Congreso Futuro 2027 presenta su programación con 130 expositores de 20 países y una nueva plataforma de participación ciudadana",
+   "link": "https://www.paiscircular.cl/empresa-e-innovacion/congreso-futuro-2027-presenta-su-programacion-con-130-expositores-de-20-paises-y-una-nueva-plataforma-de-participacion-ciudadana/",
+   "source": "País Circular (Chile)",
+   "region": "latam",
+   "tags": [
+    "Policy",
+    "Transport & cities"
+   ],
+   "summary": "Bajo el lema \"El desafío de ser humanos\", la decimosexta edición del encuentro se realizará entre el 11 y el 16 de enero en Estación Mapocho y en todas las regiones del país, con actividades completamente gratuitas. El Premio Nobel de Física 2020, Reinhard…",
+   "image": "https://www.paiscircular.cl/wp-content/uploads/2026/12/congresofuturo22.jpg",
+   "image_checked": false,
+   "published": "2026-12-18T19:56+00:00",
+   "first_seen": "2026-12-19T15:03+00:00"
+  },
+  {
+   "id": "1c61a4db8a97",
+   "title": "Dow quietly dumped a likely cancer-causing toxin into Mississippi River",
+   "link": "https://corporateknights.com/health/dow-quietly-dumped-a-likely-cancer-causing-toxin-into-mississippi-river/",
+   "source": "Corporate Knights",
+   "region": "canada",
+   "tags": [
+    "Climate & nature"
+   ],
+   "summary": "The chemical — used in making plastics — was released upstream of where about a million Louisianans get their drinking water",
+   "image": "https://corporateknights.com/wp-content/uploads/2026/12/Infographic_Drinking_Water_Miles.png",
+   "image_checked": false,
+   "published": "2026-12-18T18:47+00:00",
+   "first_seen": "2026-12-19T15:03+00:00"
+  },
+  {
+   "id": "188a95436442",
+   "title": "Climate Fund of Last Resort Approves First Grants for Developing Nations",
+   "link": "https://insideclimatenews.org/news/18122026/un-loss-damage-fund-approves-first-grants-for-developing-nations/",
+   "source": "Inside Climate News",
+   "region": "international",
+   "tags": [
+    "Finance"
+   ],
+   "summary": "Developing countries have pushed for decades to have wealthy nations help them pay the costs they are facing from climate change. This week marked a historic—though very small—step in that direction. The United Nations Fund for responding to Loss and Damage…",
+   "image": "https://insideclimatenews.org/wp-content/uploads/2026/12/GettyImages-2244369996-1024x683.jpg",
+   "image_checked": 2,
+   "published": "2026-12-18T18:11+00:00",
+   "first_seen": "2026-12-19T15:03+00:00"
+  },
+  {
+   "id": "04f38e6ffa50",
+   "title": "In major reversal, Farm Bill restores funding for farmers to go solar",
+   "link": "https://www.canarymedia.com/articles/food-and-farms/farm-bill-restores-rural-energy-for-america-program",
+   "source": "Canary Media",
+   "region": "international",
+   "tags": [
+    "Policy",
+    "Finance"
+   ],
+   "summary": "On Friday, the Senate passed the Farm Bill, a sweeping piece of legislation that governs crop insurance, ethanol regulations, food assistance, and more. The version now heading to President Donald Trump's desk also includes an important piece of relief for…",
+   "image": "https://img.canarymedia.com/content/uploads/Solar-panels-and-cows-Hinesburg-Vermont_GettyImages-451565276.jpg?auto=compress%2Cformat&crop=focalpoint&fit=crop&fp-x=0.5&fp-y=0.5&h=630&q=82&w=1200&s=09d8259eb4dd0679ab648205992b8379",
+   "image_checked": 2,
+   "published": "2026-12-18T17:00+00:00",
+   "first_seen": "2026-12-19T15:03+00:00"
+  },
+  {
+   "id": "a2829bfb38a4",
+   "title": "The 10 biggest US clean energy stories of 2026",
+   "link": "https://www.canarymedia.com/articles/clean-energy/biggest-us-clean-energy-stories-2026",
+   "source": "Canary Media",
+   "region": "international",
+   "tags": [
+    "Buildings & energy"
+   ],
+   "summary": "This analysis and news roundup come from the Canary Media Weekly newsletter. Sign up to get it every Friday. Phew. We’ve nearly made it through a year that started with a war and ended with the passage of America’s most consequential energy permitting reform…",
+   "image": "https://img.canarymedia.com/content/uploads/SunZia-turbine-and-transmission-tower_AP26086266459835.jpg?auto=compress%2Cformat&crop=focalpoint&fit=crop&fp-x=0.5&fp-y=0.5&h=630&q=82&w=1200&s=ac065f34d7a58d385c19f07037c22d6e",
+   "image_checked": 2,
+   "published": "2026-12-18T16:42+00:00",
+   "first_seen": "2026-12-19T15:03+00:00"
+  },
+  {
+   "id": "f5470ff18315",
+   "title": "Meta gets 7 Louisiana gas plants approved for data centers",
+   "link": "https://www.esgdive.com/news/meta-gets-7-louisiana-gas-plants-approved-for-data-centers/886310/",
+   "source": "ESG Dive",
+   "region": "international",
+   "tags": [
+    "Policy"
+   ],
+   "summary": "During a public hearing preceding the vote, some criticized the commission’s expedited process, which bypassed an independent recommendation from an administrative law judge about whether the project was in the public interest.",
+   "image": "https://imgproxy.divecdn.com/FaIX_khtWJEYCcmSe0LwyHz3zrg8xtMg0m1aE06BN20/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjg3MzYwNjA2LmpwZw==.webp",
+   "image_checked": false,
+   "published": "2026-12-18T16:28+00:00",
+   "first_seen": "2026-12-19T15:03+00:00",
+   "dup_of": "86ece82a4bc6"
+  },
   {
    "id": "2aff9b941665",
    "title": "15 minutes with B.C.’s brand-new premier",
@@ -97,6 +267,21 @@
    "image_checked": false,
    "published": "2026-12-18T15:04+00:00",
    "first_seen": "2026-12-18T15:56+00:00"
+  },
+  {
+   "id": "6975180367d8",
+   "title": "What companies should say — and do — about climate and DEI in 2027",
+   "link": "https://www.esgdive.com/news/what-companies-should-say-and-do-about-climate-dei-in-2027-sia-addison/886286/",
+   "source": "ESG Dive",
+   "region": "international",
+   "tags": [
+    "Policy"
+   ],
+   "summary": "As the U.S. political environment shifts again, companies should think about communicating ESG progress in a divided government, according to a sustainability communications executive.",
+   "image": "https://imgproxy.divecdn.com/zuFj8FvE82qeztDDk03ec7I4uNc6L5oQ2RMHPZvZ8Rk/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xNjk3MjAxMDgzLmpwZw==.webp",
+   "image_checked": false,
+   "published": "2026-12-18T14:50+00:00",
+   "first_seen": "2026-12-19T15:03+00:00"
   },
   {
    "id": "d42e29827b94",
@@ -263,7 +448,13 @@
    "image": "https://img.canarymedia.com/content/uploads/COTW-gas-plants-for-data-centers.png?auto=compress%2Cformat&crop=focalpoint&fit=crop&fp-x=0.5&fp-y=0.5&h=630&q=80&w=1200&s=ec9ae20fcdf01fa1860287215e3ecce1",
    "image_checked": 2,
    "published": "2026-12-18T08:30+00:00",
-   "first_seen": "2026-12-18T15:50+00:00"
+   "first_seen": "2026-12-18T15:50+00:00",
+   "also": [
+    {
+     "source": "ESG Dive",
+     "link": "https://www.esgdive.com/news/meta-gets-7-louisiana-gas-plants-approved-for-data-centers/886310/"
+    }
+   ]
   },
   {
    "id": "cdb23b94f414",
@@ -445,7 +636,7 @@
     "Transport & cities"
    ],
    "summary": "The private investment firm will buy sustainable aviation fuel credits worth around 5,000 metric tons of carbon dioxide equivalent in annual emissions reductions to cut its corporate travel footprint.",
-   "image": "https://imgproxy.divecdn.com/bz1LSJsPVca47RLtY_qxrmFQKSyF8JaHwfnN2l1Zygc/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9Cb3N0b25fTG9nYW5fcmVzaXplZC5qcGc=.webp",
+   "image": "https://imgproxy.divecdn.com/aRrodbXPqpzws_8EEPWqMaKcbBBpqC8kWQJRewPgtZ4/g:nowe:0:283/c:2066:1167/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMTkzOTk1MzEwLmpwZw==.webp",
    "image_checked": false,
    "published": "2026-12-17T17:25+00:00",
    "first_seen": "2026-12-18T15:50+00:00"
@@ -1873,8 +2064,7 @@
    "image": "https://www.esgtoday.com/wp-content/uploads/2026/12/Goldman-Sachs.jpg",
    "image_checked": false,
    "published": "2026-12-14T12:04+00:00",
-   "first_seen": "2026-12-15T04:53+00:00",
-   "dup_of": "faba5c20cd35"
+   "first_seen": "2026-12-15T04:53+00:00"
   },
   {
    "id": "249060132119",
@@ -2099,193 +2289,6 @@
    "image_checked": false,
    "published": "2026-12-12T17:57+00:00",
    "first_seen": "2026-12-13T01:18+00:00"
-  },
-  {
-   "id": "6c1ab75b1697",
-   "title": "El Niño Stoked Haze in Southeast Asia. Humans Lit the Match.",
-   "link": "https://insideclimatenews.org/news/12122026/southeast-asia-el-nino-haze/",
-   "source": "Inside Climate News",
-   "region": "international",
-   "tags": [
-    "Climate & nature",
-    "Transport & cities"
-   ],
-   "summary": "Andy Huang usually spends his Saturday morning climbing Bukit Timah Hill, Singapore’s highest natural peak. Singapore bills itself as a “city in a garden” and is renowned for its greenery and clean air. But this fall, Huang stayed off the trail for nearly two…",
-   "image": "https://insideclimatenews.org/wp-content/uploads/2026/12/GettyImages-2299893480.jpg",
-   "image_checked": 2,
-   "published": "2026-12-12T10:00+00:00",
-   "first_seen": "2026-12-13T01:18+00:00"
-  },
-  {
-   "id": "5b2dda171238",
-   "title": "The Story of the World’s Largest Wildlife Crossing",
-   "link": "https://insideclimatenews.org/news/12122026/worlds-largest-wildlife-crossing/",
-   "source": "Inside Climate News",
-   "region": "international",
-   "tags": [
-    "Climate & nature"
-   ],
-   "summary": "From our collaborating partner “Living on Earth,” public radio’s environmental news magazine, an interview by Jenni Doering with journalist Ben Goldfarb. The world’s largest wildlife crossing officially opened with a ribbon-cutting in California on Dec. 2.…",
-   "image": "https://insideclimatenews.org/wp-content/uploads/2026/12/GettyImages-2308129712-1024x689.jpg",
-   "image_checked": 2,
-   "published": "2026-12-12T09:55+00:00",
-   "first_seen": "2026-12-13T01:18+00:00"
-  },
-  {
-   "id": "eed9c3460927",
-   "title": "Cama 2 plazas en un dormitorio pequeño: cómo distribuir y decorar la pieza",
-   "link": "https://www.paiscircular.cl/tendencias/cama-2-plazas-en-un-dormitorio-pequeno-como-distribuir-y-decorar-la-pieza/",
-   "source": "País Circular (Chile)",
-   "region": "latam",
-   "tags": [],
-   "summary": "Medidas, circulación, colores, almacenamiento y luz para distribuir y decorar un dormitorio pequeño con cama 2 plazas.",
-   "image": "https://www.paiscircular.cl/wp-content/uploads/2026/12/cama-2-plazas-dormitorio-pequeno-decoracion.jpg",
-   "image_checked": false,
-   "published": "2026-12-12T09:49+00:00",
-   "first_seen": "2026-12-13T01:18+00:00"
-  },
-  {
-   "id": "d65fd8b76306",
-   "title": "India and Canada should trade in electrons, not just molecules",
-   "link": "https://www.nationalobserver.com/2026/12/10/opinion/india-canada-trade-energy-solar",
-   "source": "Canada's National Observer",
-   "region": "canada",
-   "tags": [
-    "Buildings & energy"
-   ],
-   "summary": "India added a record 55 gigawatts of non-fossil capacity through March 2026, most of it solar, and met its 2030 non-fossil capacity goal five years early.",
-   "image": "",
-   "image_checked": 2,
-   "published": "2026-12-12T08:55+00:00",
-   "first_seen": "2026-12-13T01:18+00:00"
-  },
-  {
-   "id": "22305bd14621",
-   "title": "Long-Awaited Permits Would Allow Discharges of Treated Oilfield Waste in Texas Rivers",
-   "link": "https://insideclimatenews.org/news/11122026/texas-oilfield-waste-discharge-permits/",
-   "source": "Inside Climate News",
-   "region": "international",
-   "tags": [
-    "Climate & nature",
-    "Policy"
-   ],
-   "summary": "Texas regulators released draft permits this week to treat oilfield wastewater, known as produced water, for discharge into the Pecos River watershed. The draft permits were issued to two Texas-based companies, Texas Pacific Water Resources and Western…",
-   "image": "https://insideclimatenews.org/wp-content/uploads/2026/12/GettyImages-1242669574-1024x682.jpg",
-   "image_checked": 2,
-   "published": "2026-12-11T22:24+00:00",
-   "first_seen": "2026-12-12T02:36+00:00"
-  },
-  {
-   "id": "98ab96e79034",
-   "title": "Lhtako Gas and Convenience Store Ltd. fined $800,000 and issued a court order for offences relating to a fuel leak in British Columbia",
-   "link": "https://www.canada.ca/en/environment-climate-change/news/2026/12/lhtako-gas-and-convenience-store-ltd-fined-800000-and-issued-a-court-order-for-offences-relating-to-a-fuel-leak-in-british-columbia.html",
-   "source": "Environment and Climate Change Canada",
-   "region": "canada",
-   "tags": [
-    "Policy",
-    "Buildings & energy"
-   ],
-   "summary": "On December 10, 2026, at the Provincial Court of British Columbia, Lhtako Gas and Convenience Store Ltd. was fined $800,000 for offences under the Storage Tank Systems for Petroleum Products and Allied Petroleum Products Regulations (the Regulations) made…",
-   "image": "https://www.canada.ca/en/environment-climate-change/news/2026/12/lhtako-gas-and-convenience-store-ltd-fined-800000-and-issued-a-court-order-for-offences-relating-to-a-fuel-leak-in-british-columbia.html",
-   "image_checked": 2,
-   "published": "2026-12-11T21:25+00:00",
-   "first_seen": "2026-12-12T02:36+00:00"
-  },
-  {
-   "id": "e7d2d8739c3a",
-   "title": "Geely E5 lands in Canada, but quota share is up to Ottawa",
-   "link": "https://electricautonomy.ca/automakers/passenger-electric-vehicles/2026-12-11/geely-e5-lands-in-canada/",
-   "source": "Electric Autonomy Canada",
-   "region": "canada",
-   "tags": [
-    "Buildings & energy"
-   ],
-   "summary": "First shipment of the electric compact SUV is in Vancouver, but dealers, pricing, range and volume will be revealed in Q1 2027",
-   "image": "https://cms.electricautonomy.ca/wp-content/uploads/2026/12/Geely-E5-2.jpg",
-   "image_checked": 2,
-   "published": "2026-12-11T18:32+00:00",
-   "first_seen": "2026-12-12T02:36+00:00"
-  },
-  {
-   "id": "faba5c20cd35",
-   "title": "Goldman Sachs hits $750B sustainable finance goal early",
-   "link": "https://www.esgdive.com/news/goldman-sachs-hits-750b-sustainable-finance-goal-early/877110/",
-   "source": "ESG Dive",
-   "region": "international",
-   "tags": [
-    "Finance",
-    "Reporting & standards"
-   ],
-   "summary": "The bank exceeded the 2030 financing goal focused on the climate transition and supporting underserved communities by roughly $10 billion, according to its latest sustainability report.",
-   "image": "https://imgproxy.divecdn.com/DnMl27nlq3YJxEw_XDKWtCMp1m5s9L4JQrSTnMwToek/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjQxMDUxMTA5LmpwZw==.webp",
-   "image_checked": false,
-   "published": "2026-12-11T17:36+00:00",
-   "first_seen": "2026-12-12T02:36+00:00",
-   "also": [
-    {
-     "source": "ESG Today",
-     "link": "https://www.esgtoday.com/goldman-sachs-hits-750-billion-sustainable-finance-goal-4-years-early-heads-for-1-trillion/?utm_source=rss&utm_medium=rss&utm_campaign=goldman-sachs-hits-750-billion-sustainable-finance-goal-4-years-early-heads-for-1-trillion"
-    }
-   ]
-  },
-  {
-   "id": "1c135e6d73e8",
-   "title": "Residential solar is down in the US, but a rebound could be coming",
-   "link": "https://www.canarymedia.com/articles/solar/residential-solar-slump-rebound",
-   "source": "Canary Media",
-   "region": "international",
-   "tags": [
-    "Buildings & energy",
-    "Policy"
-   ],
-   "summary": "This analysis and news roundup come from the Canary Media Weekly newsletter. Sign up to get it every Friday. It’s been a tough year for residential solar in the U.S. The industry has faced challenge after challenge since the end of 2025, when the federal tax…",
-   "image": "https://img.canarymedia.com/content/uploads/GettyImages-2240973413_2026-12-11-171234_kuqg.jpg?auto=compress%2Cformat&crop=focalpoint&fit=crop&fp-x=0.5&fp-y=0.5&h=630&q=82&w=1200&s=5fbe7da13917985637d471221fded4bc",
-   "image_checked": 2,
-   "published": "2026-12-11T17:19+00:00",
-   "first_seen": "2026-12-12T02:36+00:00"
-  },
-  {
-   "id": "13b6d4073719",
-   "title": "PepsiCo overhauls US leadership, pauses supply chain transformation",
-   "link": "https://www.esgdive.com/news/pepsico-overhauls-us-leadership-pauses-supply-chain-transformation/877088/",
-   "source": "ESG Dive",
-   "region": "international",
-   "tags": [
-    "Supply chain & procurement"
-   ],
-   "summary": "The Gatorade and Sun Chips maker is prioritizing “faster growth,” according to an internal letter, as it struggles to turn around sales.",
-   "image": "https://imgproxy.divecdn.com/Of8ELo6tNNljTK44nOavd8TV7JPsSgkqBc5xxU9yMbI/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xMzgzMjIwNDAwLmpwZ19yZXNpemUuanBn.webp",
-   "image_checked": false,
-   "published": "2026-12-11T16:59+00:00",
-   "first_seen": "2026-12-12T02:36+00:00"
-  },
-  {
-   "id": "e205d398abc7",
-   "title": "Quebec extends Roulez vert EV rebate, boosts incentive for cheaper models",
-   "link": "https://electricautonomy.ca/policy-regulations/ev-rebates-incentives-funding/2026-12-11/quebec-extends-roulez-vert-program/",
-   "source": "Electric Autonomy Canada",
-   "region": "canada",
-   "tags": [
-    "Transport & cities"
-   ],
-   "summary": "EVs under $40,000 get $3,000 while price cap for $2,000 rebate falls to $50,000 from $65,000, but a drop in gas tax sends mixed messages",
-   "image": "https://cms.electricautonomy.ca/wp-content/uploads/2026/12/Quebec-EV-charger.jpg",
-   "image_checked": 2,
-   "published": "2026-12-11T16:45+00:00",
-   "first_seen": "2026-12-12T02:36+00:00"
-  },
-  {
-   "id": "1382b93818f7",
-   "title": "Cross-country impact: Canada’s top 10 weather stories of 2026",
-   "link": "https://www.canada.ca/en/environment-climate-change/news/2026/12/cross-country-impact-canadas-top-10-weather-stories-of-2026.html",
-   "source": "Environment and Climate Change Canada",
-   "region": "canada",
-   "tags": [],
-   "summary": "Media representatives are advised that officials from Environment and Climate Change Canada, Jennifer Smith, National Warning Preparedness Meteorologist, and David Dégardin, Senior Meteorologist, will present Canada’s top 10 weather stories of 2026.",
-   "image": "https://www.canada.ca/en/environment-climate-change/news/2026/12/cross-country-impact-canadas-top-10-weather-stories-of-2026.html",
-   "image_checked": 2,
-   "published": "2026-12-11T16:30+00:00",
-   "first_seen": "2026-12-12T02:36+00:00"
   }
  ]
 }
