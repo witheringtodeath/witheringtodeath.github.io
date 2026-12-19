@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T15:03+00:00",
+ "updated": "2026-12-19T15:10+00:00",
  "sources_ok": [
   "The Narwhal",
   "Corporate Knights",
@@ -252,6 +252,22 @@
    "published": "2026-12-18T16:28+00:00",
    "first_seen": "2026-12-19T15:03+00:00",
    "dup_of": "86ece82a4bc6"
+  },
+  {
+   "id": "3d038629aa2e",
+   "title": "New York, other states sue Trump administration over $1.22B offshore wind buyback",
+   "link": "https://www.esgdive.com/news/new-york-other-states-sue-trump-admin-over-offshore-wind-buyback/886309/",
+   "source": "ESG Dive",
+   "region": "international",
+   "tags": [
+    "Policy",
+    "Buildings & energy"
+   ],
+   "summary": "The lawsuit, over a 2.8 GW project, is the fourth filed by New York State contesting the legality of the administration’s deals with energy companies to cancel such projects.",
+   "image": "https://imgproxy.divecdn.com/TcM6uhDZ6m_FmNwiMGgqu7kvHyaCa_Lq6x4gH1WnTUc/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xNDgyODEwNzc5LmpwZw==.webp",
+   "image_checked": false,
+   "published": "2026-12-18T16:12+00:00",
+   "first_seen": "2026-12-19T15:10+00:00"
   },
   {
    "id": "2aff9b941665",
