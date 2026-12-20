@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T15:13+00:00",
+ "updated": "2026-12-20T15:18+00:00",
  "sources_ok": [
   "The Narwhal",
   "Corporate Knights",
@@ -13,9 +13,9 @@
   "Carbon Brief",
   "Inside Climate News",
   "Canary Media",
+  "UN News",
   "ESG Dive",
   "Supply Chain Dive",
-  "Noticias ONU",
   "El País América Futura",
   "País Circular (Chile)",
   "CIPER Chile"
@@ -23,14 +23,14 @@
  "sources_failed": [
   "The Energy Mix",
   "CBC News",
-  "UN News",
-  "Carbon Herald"
+  "Carbon Herald",
+  "Noticias ONU"
  ],
  "sources_errors": {
   "The Energy Mix": "Remote end closed connection without response",
   "CBC News": "The read operation timed out",
-  "UN News": "not well-formed (invalid token): line 1, column 0",
-  "Carbon Herald": "Remote end closed connection without response"
+  "Carbon Herald": "Remote end closed connection without response",
+  "Noticias ONU": "not well-formed (invalid token): line 1, column 0"
  },
  "topics": [
   "Reporting & standards",
@@ -43,23 +43,16 @@
   "Transport & cities"
  ],
  "top": {
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "ids": [
-   "86ece82a4bc6",
-   "c2ae54786607",
-   "c18e1467e3ef",
-   "1c61a4db8a97",
-   "2aff9b941665"
+   "3ea2d010137c",
+   "2aff3bea0f97",
+   "d93cd6250c1e",
+   "f5fac5a1ab1d",
+   "cb9c7e3a5241"
   ]
  },
  "top_history": {
-  "2026-12-16": [
-   "ba8271c3c2ef",
-   "ac96b3526b58",
-   "19855cbe134d",
-   "8b7fec5b427d",
-   "87767b0a3849"
-  ],
   "2026-12-17": [
    "dea58418179f",
    "90bfdb13c960",
@@ -80,9 +73,77 @@
    "c18e1467e3ef",
    "1c61a4db8a97",
    "2aff9b941665"
+  ],
+  "2026-12-20": [
+   "3ea2d010137c",
+   "2aff3bea0f97",
+   "d93cd6250c1e",
+   "f5fac5a1ab1d",
+   "cb9c7e3a5241"
   ]
  },
  "items": [
+  {
+   "id": "2aff3bea0f97",
+   "title": "ESG Today: Week in Review",
+   "link": "https://www.esgtoday.com/esg-today-week-in-review-288/?utm_source=rss&utm_medium=rss&utm_campaign=esg-today-week-in-review-288",
+   "source": "ESG Today",
+   "region": "international",
+   "tags": [
+    "Finance"
+   ],
+   "summary": "This week in ESG news: Goldman Sachs hits $750 billion sustainable finance goal 4 years",
+   "image": "https://www.esgtoday.com/wp-content/uploads/2026/11/Wind-Austria-1.jpg",
+   "image_checked": false,
+   "published": "2026-12-20T10:18+00:00",
+   "first_seen": "2026-12-20T15:18+00:00"
+  },
+  {
+   "id": "d93cd6250c1e",
+   "title": "The Federal Government Has the Power to Rescue Animals From Abuse. Why Do Officials Rarely Use It?",
+   "link": "https://insideclimatenews.org/news/20122026/federal-regulators-fail-to-enforce-animal-welfare-act/",
+   "source": "Inside Climate News",
+   "region": "international",
+   "tags": [
+    "Policy"
+   ],
+   "summary": "It was just after midnight and 5-year-old Havok was dying. The young beluga whale showed signs of distress for several hours in his tank at a Connecticut aquarium: rolling more than 40 times, flipping upside down and floating motionless on his back, according…",
+   "image": "https://insideclimatenews.org/wp-content/uploads/2026/12/GettyImages-1233947204-1024x682.jpg",
+   "image_checked": 2,
+   "published": "2026-12-20T10:00+00:00",
+   "first_seen": "2026-12-20T15:18+00:00"
+  },
+  {
+   "id": "3ea2d010137c",
+   "title": "Texas Companies Report ‘Significant Reductions’ in Unpermitted Air Pollution",
+   "link": "https://insideclimatenews.org/news/20122026/texas-unpermitted-air-pollution-decline/",
+   "source": "Inside Climate News",
+   "region": "international",
+   "tags": [
+    "Climate & nature",
+    "Buildings & energy"
+   ],
+   "summary": "Oil and gas companies and other industrial plant operators in Texas reported far fewer instances of unpermitted pollution emissions caused by equipment malfunctions or system failures from fiscal year 2023 to 2025, according to a report released this month by…",
+   "image": "https://insideclimatenews.org/wp-content/uploads/2026/12/GettyImages-1930880500.jpg",
+   "image_checked": 2,
+   "published": "2026-12-20T09:55+00:00",
+   "first_seen": "2026-12-20T15:18+00:00"
+  },
+  {
+   "id": "d2075363f541",
+   "title": "Por 10 días corridos: Segundo Tribunal Ambiental autorizó paralización de faenas de Anglo American",
+   "link": "https://www.paiscircular.cl/agua/por-10-dias-corridos-segundo-tribunal-ambiental-autorizo-paralizacion-de-faenas-de-anglo-american/",
+   "source": "País Circular (Chile)",
+   "region": "latam",
+   "tags": [
+    "Policy"
+   ],
+   "summary": "El Segundo Tribunal Ambiental autorizó, por un plazo de 10 días corridos, la medida de detención de funcionamiento de las instalaciones de la faena minera Los Bronces, de Anglo American, incluyendo actividades de extracción y procesos metalúrgicos para la…",
+   "image": "https://www.paiscircular.cl/wp-content/uploads/2026/12/anglo.jpg",
+   "image_checked": 2,
+   "published": "2026-12-19T16:10+00:00",
+   "first_seen": "2026-12-20T15:18+00:00"
+  },
   {
    "id": "c2ae54786607",
    "title": "Alabama’s Attorney General Is the State’s Utility Ratepayer Advocate—but the State Hasn’t Delivered Required Funding for 13 Years",
@@ -2258,53 +2319,6 @@
    "image_checked": false,
    "published": "2026-12-14T01:01+00:00",
    "first_seen": "2026-12-14T01:20+00:00"
-  },
-  {
-   "id": "dd778eae9d96",
-   "title": "ESG Today: Week in Review",
-   "link": "https://www.esgtoday.com/esg-today-week-in-review-287/?utm_source=rss&utm_medium=rss&utm_campaign=esg-today-week-in-review-287",
-   "source": "ESG Today",
-   "region": "international",
-   "tags": [
-    "Reporting & standards"
-   ],
-   "summary": "This week in ESG news: Sustainability reporting adoption at large companies passes 80% globally –",
-   "image": "https://www.esgtoday.com/wp-content/uploads/2026/12/Wind-Austria.jpg",
-   "image_checked": false,
-   "published": "2026-12-13T12:29+00:00",
-   "first_seen": "2026-12-14T01:06+00:00"
-  },
-  {
-   "id": "fb5bcc1ff661",
-   "title": "Are California Factory Farms Routinely Skirting Air Pollution Laws?",
-   "link": "https://insideclimatenews.org/news/13122026/california-factory-farms-air-pollution/",
-   "source": "Inside Climate News",
-   "region": "international",
-   "tags": [
-    "Climate & nature",
-    "Policy"
-   ],
-   "summary": "Feeding the Beast: Fourth in a series about factory farms in America and lax regulation of California’s powerful and heavily polluting dairy industry. PIXLEY, Calif.—Guadalupe Lopez says she prays that her youngest son doesn’t one day suffer from chronic…",
-   "image": "https://insideclimatenews.org/wp-content/uploads/2026/12/CAFOs0046-1024x682.jpg",
-   "image_checked": false,
-   "published": "2026-12-13T10:00+00:00",
-   "first_seen": "2026-12-14T01:06+00:00"
-  },
-  {
-   "id": "de7016dbe284",
-   "title": "Canadian Parks and Wilderness Society Quebec chapter see mass resignations",
-   "link": "https://globalnews.ca/news/12190358/quebec-cpaws-mass-resignations/",
-   "source": "Global News",
-   "region": "canada",
-   "tags": [
-    "Reporting & standards",
-    "Policy"
-   ],
-   "summary": "The national environmental conservation organization has not disclosed its reasons for dismissing provincial executive director Alain Branchaud.",
-   "image": "https://globalnews.ca/wp-content/uploads/2026/12/CPAWS-e1797098205187.jpg?quality=65&strip=all",
-   "image_checked": false,
-   "published": "2026-12-12T17:57+00:00",
-   "first_seen": "2026-12-13T01:18+00:00"
   }
  ]
 }
