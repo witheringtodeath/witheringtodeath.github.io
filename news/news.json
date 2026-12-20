@@ -1,11 +1,12 @@
 {
- "updated": "2026-12-20T15:26+00:00",
+ "updated": "2026-12-20T15:28+00:00",
  "sources_ok": [
   "The Narwhal",
   "Corporate Knights",
   "Electric Autonomy Canada",
   "Canada's National Observer",
   "Canadian Climate Institute",
+  "Clean Energy Canada",
   "Global News",
   "Environment and Climate Change Canada",
   "ESG Today",
@@ -16,23 +17,20 @@
   "ESG Dive",
   "Supply Chain Dive",
   "El País América Futura",
+  "País Circular (Chile)",
   "CIPER Chile"
  ],
  "sources_failed": [
   "The Energy Mix",
   "CBC News",
-  "Clean Energy Canada",
   "Carbon Herald",
-  "Noticias ONU",
-  "País Circular (Chile)"
+  "Noticias ONU"
  ],
  "sources_errors": {
-  "The Energy Mix": "not well-formed (invalid token): line 1, column 119",
+  "The Energy Mix": "Remote end closed connection without response",
   "CBC News": "The read operation timed out",
-  "Clean Energy Canada": "HTTP Error 415: Unsupported Media Type",
-  "Carbon Herald": "not well-formed (invalid token): line 1, column 119",
-  "Noticias ONU": "not well-formed (invalid token): line 1, column 0",
-  "País Circular (Chile)": "HTTP Error 415: Unsupported Media Type"
+  "Carbon Herald": "Remote end closed connection without response",
+  "Noticias ONU": "not well-formed (invalid token): line 1, column 0"
  },
  "topics": [
   "Reporting & standards",
