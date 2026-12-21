@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T19:25+00:00",
+ "updated": "2026-12-21T19:33+00:00",
  "sources_ok": [
   "The Narwhal",
   "Corporate Knights",
@@ -13,7 +13,6 @@
   "Carbon Brief",
   "Inside Climate News",
   "Canary Media",
-  "UN News",
   "ESG Dive",
   "Supply Chain Dive",
   "Noticias ONU",
@@ -24,11 +23,13 @@
  "sources_failed": [
   "The Energy Mix",
   "CBC News",
+  "UN News",
   "Carbon Herald"
  ],
  "sources_errors": {
   "The Energy Mix": "Remote end closed connection without response",
   "CBC News": "The read operation timed out",
+  "UN News": "not well-formed (invalid token): line 1, column 0",
   "Carbon Herald": "Remote end closed connection without response"
  },
  "topics": [
