@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T19:33+00:00",
+ "updated": "2026-12-22T16:57+00:00",
  "sources_ok": [
   "The Narwhal",
   "Corporate Knights",
@@ -15,7 +15,6 @@
   "Canary Media",
   "ESG Dive",
   "Supply Chain Dive",
-  "Noticias ONU",
   "El País América Futura",
   "País Circular (Chile)",
   "CIPER Chile"
@@ -24,13 +23,15 @@
   "The Energy Mix",
   "CBC News",
   "UN News",
-  "Carbon Herald"
+  "Carbon Herald",
+  "Noticias ONU"
  ],
  "sources_errors": {
-  "The Energy Mix": "Remote end closed connection without response",
+  "The Energy Mix": "not well-formed (invalid token): line 1, column 119",
   "CBC News": "The read operation timed out",
   "UN News": "not well-formed (invalid token): line 1, column 0",
-  "Carbon Herald": "Remote end closed connection without response"
+  "Carbon Herald": "not well-formed (invalid token): line 1, column 119",
+  "Noticias ONU": "not well-formed (invalid token): line 1, column 0"
  },
  "topics": [
   "Reporting & standards",
@@ -43,23 +44,16 @@
   "Transport & cities"
  ],
  "top": {
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "ids": [
-   "b76a683dd654",
-   "e58ba5ac99a9",
-   "4993da62487f",
-   "0406c3aa076c",
-   "17f8516e5530"
+   "3b109f8c5cb9",
+   "36472ecadbf4",
+   "e0622b6658a2",
+   "5f56b2078fad",
+   "d10d979fe79e"
   ]
  },
  "top_history": {
-  "2026-12-18": [
-   "aaa089b1c7e7",
-   "c94da478c086",
-   "d670ede39ba9",
-   "df1f6b196004",
-   "cb8a9f07dec9"
-  ],
   "2026-12-19": [
    "86ece82a4bc6",
    "c2ae54786607",
@@ -80,9 +74,471 @@
    "4993da62487f",
    "0406c3aa076c",
    "17f8516e5530"
+  ],
+  "2026-12-22": [
+   "3b109f8c5cb9",
+   "36472ecadbf4",
+   "e0622b6658a2",
+   "5f56b2078fad",
+   "d10d979fe79e"
   ]
  },
  "items": [
+  {
+   "id": "aa5bf58863c5",
+   "title": "What climate change resolve looks like",
+   "link": "https://corporateknights.com/perspectives/guest-comment/what-climate-change-resolve-looks-like/",
+   "source": "Corporate Knights",
+   "region": "canada",
+   "tags": [],
+   "summary": "OPINION | Mark Carney's Net-Zero Action Agenda is directionally promising. Now we need the details.",
+   "image": "https://corporateknights.com/wp-content/uploads/2026/12/Ominous-Christmas-2.png",
+   "image_checked": 2,
+   "published": "2026-12-22T16:39+00:00",
+   "first_seen": "2026-12-22T16:57+00:00"
+  },
+  {
+   "id": "e0622b6658a2",
+   "title": "Residents Prevail in Zoning Lawsuit Over $400 Million Liquefied Natural Gas Plant",
+   "link": "https://insideclimatenews.org/news/22122026/north-carolina-lng-plant-zoning-lawsuit/",
+   "source": "Inside Climate News",
+   "region": "international",
+   "tags": [
+    "Buildings & energy",
+    "Policy"
+   ],
+   "summary": "ROUGEMONT, N.C.— From Helena Moriah Road in southeastern Person County, a mammoth dome gleams on the horizon, as if the rising sun were made of steel. The $400 million Moriah Energy Center, a liquefied natural gas plant owned by energy giant Enbridge, is…",
+   "image": "https://insideclimatenews.org/wp-content/uploads/2026/12/moriah-energy-center-2-1024x683.jpg",
+   "image_checked": 2,
+   "published": "2026-12-22T16:35+00:00",
+   "first_seen": "2026-12-22T16:57+00:00"
+  },
+  {
+   "id": "3b109f8c5cb9",
+   "title": "Construction begins on Google-backed large gas plant with carbon capture",
+   "link": "https://www.esgdive.com/news/construction-begins-on-google-backed-large-gas-plant-with-carbon-capture/886337/",
+   "source": "ESG Dive",
+   "region": "international",
+   "tags": [
+    "Carbon markets",
+    "Buildings & energy"
+   ],
+   "summary": "The 400-MW Broadwing Energy Center outside Decatur, Illinois, is designed to store more than 2 million tons of CO2 annually on site. Also backed by ADM, it may be a U.S. first and has a build cost of more than $7,000/kW, according to a Jefferies analysis.",
+   "image": "https://imgproxy.divecdn.com/aiovwBcfrMa2KgS1soPIgqDFAEg2kEEwqO9IwIxfmQU/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9BTURfRGVjYXR1ci5qcGc=.webp",
+   "image_checked": false,
+   "published": "2026-12-22T16:16+00:00",
+   "first_seen": "2026-12-22T16:57+00:00"
+  },
+  {
+   "id": "07a8ec0dcd06",
+   "title": "Sin gestión integrada de cuencas no hay seguridad hídrica",
+   "link": "https://www.paiscircular.cl/opinion/sin-gestion-integrada-de-cuencas-no-hay-seguridad-hidrica/",
+   "source": "País Circular (Chile)",
+   "region": "latam",
+   "tags": [
+    "Climate & nature"
+   ],
+   "summary": "\"Para llevar a la práctica una definición a nivel institucional, debemos recomponer nuestra relación con el agua, pasando de verla sólo como recurso hacia adoptar una visión que aborde su complejidad. Entonces hablemos de Gestión Integrada de Recursos…",
+   "image": "https://www.paiscircular.cl/wp-content/uploads/2026/12/grafico.png",
+   "image_checked": false,
+   "published": "2026-12-22T15:34+00:00",
+   "first_seen": "2026-12-22T16:57+00:00"
+  },
+  {
+   "id": "5f56b2078fad",
+   "title": "Metafin Raises $16 Million to Help India Homes, Businesses Transition to Clean Energy",
+   "link": "https://www.esgtoday.com/metafin-raises-16-million-to-help-india-homes-businesses-transition-to-clean-energy/?utm_source=rss&utm_medium=rss&utm_campaign=metafin-raises-16-million-to-help-india-homes-businesses-transition-to-clean-energy",
+   "source": "ESG Today",
+   "region": "international",
+   "tags": [
+    "Buildings & energy",
+    "Finance"
+   ],
+   "summary": "Solar financing platform Metafin announced today that it has raised INR 150 crore (USD$16 million)",
+   "image": "https://www.esgtoday.com/wp-content/uploads/2026/12/Metafin.jpg",
+   "image_checked": false,
+   "published": "2026-12-22T14:16+00:00",
+   "first_seen": "2026-12-22T16:57+00:00"
+  },
+  {
+   "id": "36472ecadbf4",
+   "title": "Prime Minister Carney is right: clean power can cut costs. Let’s make it happen",
+   "link": "https://climateinstitute.ca/prime-minister-carney-is-right-clean-power-can-cut-costs-lets-make-it-happen/",
+   "source": "Canadian Climate Institute",
+   "region": "canada",
+   "tags": [
+    "Policy",
+    "Buildings & energy"
+   ],
+   "summary": "The federal government can quickly deploy measures to ensure Canadians benefit from cheap, clean electricity in the year ahead.",
+   "image": "https://climateinstitute.ca/wp-content/uploads/2026/12/Prime-Minister-Carney-clean-power.jpg",
+   "image_checked": 2,
+   "published": "2026-12-22T14:07+00:00",
+   "first_seen": "2026-12-22T16:57+00:00"
+  },
+  {
+   "id": "d7df30b4f773",
+   "title": "Canada added 1,500 fast-charging ports in 2026 as use holds steady: report",
+   "link": "https://electricautonomy.ca/charging/public-charging/2026-12-22/canada-added-1500-charging-ports/",
+   "source": "Electric Autonomy Canada",
+   "region": "canada",
+   "tags": [
+    "Transport & cities"
+   ],
+   "summary": "Asset Market data up to Nov. 30 finds Quebec, Ontario and B.C. account for 88 per cent of new fast-charging ports",
+   "image": "https://cms.electricautonomy.ca/wp-content/uploads/2026/12/fast-charging-by-province.svg",
+   "image_checked": false,
+   "published": "2026-12-22T13:59+00:00",
+   "first_seen": "2026-12-22T16:57+00:00"
+  },
+  {
+   "id": "68ebcdd1e871",
+   "title": "Apollo to Acquire $1.5 Billion Stake in Clean Energy Producer Silicon Ranch from Shell",
+   "link": "https://www.esgtoday.com/apollo-to-acquire-1-5-billion-stake-in-clean-energy-producer-silicon-ranch-from-shell/?utm_source=rss&utm_medium=rss&utm_campaign=apollo-to-acquire-1-5-billion-stake-in-clean-energy-producer-silicon-ranch-from-shell",
+   "source": "ESG Today",
+   "region": "international",
+   "tags": [
+    "Finance",
+    "Buildings & energy"
+   ],
+   "summary": "Global alternative investment manager Apollo announced an agreement by Apollo-managed funds to acquire Shell’s interest",
+   "image": "https://www.esgtoday.com/wp-content/uploads/2026/12/Apollo5.jpg",
+   "image_checked": false,
+   "published": "2026-12-22T13:50+00:00",
+   "first_seen": "2026-12-22T16:57+00:00"
+  },
+  {
+   "id": "3dd4313873e2",
+   "title": "B.C.’s political shift leaves massive First Nations conservation deals in limbo",
+   "link": "https://thenarwhal.ca/bc-mineral-staking-northwest-strategy-land-use/?utm_source=rss",
+   "source": "The Narwhal",
+   "region": "canada",
+   "tags": [
+    "Policy"
+   ],
+   "summary": "With a pause on mineral staking set to expire, B.C.’s new government must weigh pressure to mine the province’s ‘Golden Triangle’ against plans for Indigenous-led conservation",
+   "image": "https://thenarwhal.ca/wp-content/uploads/2026/12/Gitanyow-IPCA-B.C.-The-Narwhal-032-1-WEB-1400x933.jpg",
+   "image_checked": false,
+   "published": "2026-12-22T13:00+00:00",
+   "first_seen": "2026-12-22T16:57+00:00"
+  },
+  {
+   "id": "dde9a5149138",
+   "title": "OMV, Wien Energie to Build $200 Million Geothermal Plant to Supply Vienna with Renewable Heat",
+   "link": "https://www.esgtoday.com/omv-wien-energie-to-build-200-million-geothermal-plant-to-supply-vienna-with-renewable-heat/?utm_source=rss&utm_medium=rss&utm_campaign=omv-wien-energie-to-build-200-million-geothermal-plant-to-supply-vienna-with-renewable-heat",
+   "source": "ESG Today",
+   "region": "international",
+   "tags": [
+    "Buildings & energy"
+   ],
+   "summary": "Integrated chemicals, fuels and energy company OMV and Austrian energy utility Wien Energie announced today",
+   "image": "https://www.esgtoday.com/wp-content/uploads/2026/12/OMV3.jpg",
+   "image_checked": false,
+   "published": "2026-12-22T12:22+00:00",
+   "first_seen": "2026-12-22T16:57+00:00"
+  },
+  {
+   "id": "9b6bc50fbbca",
+   "title": "CIP Acquires 50% Stake in 1.4 GW Scottish Offshore Wind Project from SSE",
+   "link": "https://www.esgtoday.com/cip-acquires-50-stake-in-1-4-gw-scottish-offshore-wind-project-from-sse/?utm_source=rss&utm_medium=rss&utm_campaign=cip-acquires-50-stake-in-1-4-gw-scottish-offshore-wind-project-from-sse",
+   "source": "ESG Today",
+   "region": "international",
+   "tags": [
+    "Buildings & energy",
+    "Policy"
+   ],
+   "summary": "Energy infrastructure investment manager Copenhagen Infrastructure Partners (CIP) announced today an agreement to acquire a",
+   "image": "https://www.esgtoday.com/wp-content/uploads/2026/12/Wind-offshore-SSE.jpg",
+   "image_checked": false,
+   "published": "2026-12-22T11:39+00:00",
+   "first_seen": "2026-12-22T16:57+00:00"
+  },
+  {
+   "id": "fe79f4eb6fc1",
+   "title": "Mental health, climate change, measles on the mind of Canada's top doctor",
+   "link": "https://www.nationalobserver.com/2026/12/22/news/mental-health-climate-change-measles-mind-canadas-top-doctor",
+   "source": "Canada's National Observer",
+   "region": "canada",
+   "tags": [],
+   "summary": "",
+   "image": "",
+   "image_checked": 2,
+   "published": "2026-12-22T11:33+00:00",
+   "first_seen": "2026-12-22T16:57+00:00"
+  },
+  {
+   "id": "c8f6f7b3811f",
+   "title": "H&M Exits Investment, $600 Million Supply Agreement with Textile Recycling Startup Syre",
+   "link": "https://www.esgtoday.com/hm-exits-investment-600-million-supply-agreement-with-textile-recycling-startup-syre/?utm_source=rss&utm_medium=rss&utm_campaign=hm-exits-investment-600-million-supply-agreement-with-textile-recycling-startup-syre",
+   "source": "ESG Today",
+   "region": "international",
+   "tags": [
+    "Supply chain & procurement",
+    "Policy"
+   ],
+   "summary": "ESG Today has confirmed that H&M Group has decided to sell its stake in textile",
+   "image": "https://www.esgtoday.com/wp-content/uploads/2026/12/HM3.jpg",
+   "image_checked": false,
+   "published": "2026-12-22T11:10+00:00",
+   "first_seen": "2026-12-22T16:57+00:00"
+  },
+  {
+   "id": "fb9e0c0f4d83",
+   "title": "Could fossil fuel power be a sustainable investment? Draft rules up for public input",
+   "link": "https://www.nationalobserver.com/2026/12/22/news/could-fossil-fuel-power-be-sustainable-investment-draft-rules-public-input",
+   "source": "Canada's National Observer",
+   "region": "canada",
+   "tags": [
+    "Finance"
+   ],
+   "summary": "",
+   "image": "",
+   "image_checked": 2,
+   "published": "2026-12-22T11:09+00:00",
+   "first_seen": "2026-12-22T16:57+00:00"
+  },
+  {
+   "id": "c945f50ab9cf",
+   "title": "How well do you know the natural world in Canada?",
+   "link": "https://projects.thenarwhal.ca/natural-world-quiz/?utm_source=rss",
+   "source": "The Narwhal",
+   "region": "canada",
+   "tags": [],
+   "summary": "A year-end quiz from The Narwhal. For fun, we made it really hard!",
+   "image": "https://thenarwhal.ca/wp-content/uploads/2026/12/2026-Quiz-Parkinson-1400x725.jpg",
+   "image_checked": false,
+   "published": "2026-12-22T11:00+00:00",
+   "first_seen": "2026-12-22T16:57+00:00"
+  },
+  {
+   "id": "6d43a5264bc2",
+   "title": "Caught, Sold, Caged, Shipped: How Exotic Animals End Up in the US",
+   "link": "https://insideclimatenews.org/news/22122026/exotic-wildlife-trade-from-guyana/",
+   "source": "Inside Climate News",
+   "region": "international",
+   "tags": [
+    "Climate & nature"
+   ],
+   "summary": "Captive: Twelfth in a series about the wildlife trade. MABARUMA, Guyana—Benedict O’Selmo pulled back the white woven plastic sacking draped over two cages on the floor. Cowering in one of them were four kinkajous, a wide-eyed, rainforest-dwelling mammal…",
+   "image": "https://insideclimatenews.org/wp-content/uploads/2026/12/10b.jpg",
+   "image_checked": 2,
+   "published": "2026-12-22T10:00+00:00",
+   "first_seen": "2026-12-22T16:57+00:00"
+  },
+  {
+   "id": "054cbeadba6e",
+   "title": "Florida Utility Will Continue Burning Coal",
+   "link": "https://insideclimatenews.org/news/22122026/florida-utility-will-continue-burning-coal/",
+   "source": "Inside Climate News",
+   "region": "international",
+   "tags": [
+    "Buildings & energy",
+    "Transport & cities"
+   ],
+   "summary": "Florida’s second-largest municipal utility will continue burning coal and natural gas and curtail solar energy use under a new plan. The governing board of the Orlando Utilities Commission, which serves more than 288,000 customers in central Florida, approved…",
+   "image": "https://insideclimatenews.org/wp-content/uploads/2026/12/GettyImages-1235129071-1024x683.jpg",
+   "image_checked": 2,
+   "published": "2026-12-22T09:55+00:00",
+   "first_seen": "2026-12-22T16:57+00:00"
+  },
+  {
+   "id": "c9bc40ef0d96",
+   "title": "Programa de Corfo reconoció a empresas, iniciativas y organizaciones por su aporte a la transformación productiva sostenible",
+   "link": "https://www.paiscircular.cl/medio-ambiente/programa-de-corfo-reconocio-a-empresas-iniciativas-y-organizaciones-por-su-aporte-a-la-transformacion-productiva-sostenible/",
+   "source": "País Circular (Chile)",
+   "region": "latam",
+   "tags": [],
+   "summary": "En el marco de su Primer Encuentro Anual, Transforma Cambio Climático realizó, además, un balance de sus tres primeros años de ejecución, período en el que movilizó más de $7.850 millones de aportes públicos y privados, impulsó 12 iniciativas y consolidó una…",
+   "image": "https://www.paiscircular.cl/wp-content/uploads/2026/12/IMG_594622.jpg",
+   "image_checked": false,
+   "published": "2026-12-22T09:00+00:00",
+   "first_seen": "2026-12-22T16:57+00:00"
+  },
+  {
+   "id": "d10d979fe79e",
+   "title": "Can a new standard save 'regenerative' farming from meaninglessness?",
+   "link": "https://www.nationalobserver.com/2026/12/21/news/regenerative-farming-organic",
+   "source": "Canada's National Observer",
+   "region": "canada",
+   "tags": [
+    "Reporting & standards"
+   ],
+   "summary": "As greenwashing concerns mount, Canada’s standard-setters are eyeing new rules for the term that underpins Big Food’s climate promises.",
+   "image": "",
+   "image_checked": 2,
+   "published": "2026-12-22T08:55+00:00",
+   "first_seen": "2026-12-22T16:57+00:00"
+  },
+  {
+   "id": "00567f87624c",
+   "title": "Corals are struggling to reproduce on their own. Scientists are stepping in to help",
+   "link": "https://www.nationalobserver.com/2026/12/21/news/coral-reproduction-scientists-help",
+   "source": "Canada's National Observer",
+   "region": "canada",
+   "tags": [
+    "Climate & nature"
+   ],
+   "summary": "In the Dominican Republic, researchers are using assisted sexual reproduction to create a new generation of climate-resilient coral reefs. Researchers are helping corals reproduce on land. Then, coral babies are put back in the ocean to regenerate degraded…",
+   "image": "",
+   "image_checked": 2,
+   "published": "2026-12-22T08:55+00:00",
+   "first_seen": "2026-12-22T16:57+00:00"
+  },
+  {
+   "id": "816d8b0d3284",
+   "title": "Clean power is growing fast in the US. So are local bans on development.",
+   "link": "https://www.canarymedia.com/articles/clean-energy/local-solar-wind-development-bans-rural",
+   "source": "Canary Media",
+   "region": "international",
+   "tags": [
+    "Buildings & energy"
+   ],
+   "summary": "Solar and wind energy have grown rapidly in the U.S. over the last decade. So, too, has opposition to these large-scale projects in the rural areas where most renewable energy is generated — and there’s little sign it’s going away as rising electricity demand…",
+   "image": "https://img.canarymedia.com/content/uploads/GettyImages-2196458477-copy.jpeg?auto=compress%2Cformat&crop=focalpoint&fit=crop&fp-x=0.5&fp-y=0.5&h=630&q=82&w=1200&s=f6b704e452a99ece5e681c53f8c6ca02",
+   "image_checked": 2,
+   "published": "2026-12-22T08:30+00:00",
+   "first_seen": "2026-12-22T16:57+00:00"
+  },
+  {
+   "id": "fdee2f77a68e",
+   "title": "La visión de Andrés Bulnes sobre la concentración de gestores y la presión en las comisiones de la industria de fondos",
+   "link": "https://www.paiscircular.cl/tendencias/la-vision-de-andres-bulnes-sobre-la-concentracion-de-gestores-y-la-presion-en-las-comisiones-de-la-industria-de-fondos/",
+   "source": "País Circular (Chile)",
+   "region": "latam",
+   "tags": [
+    "Finance"
+   ],
+   "summary": "Andrés Bulnes, de LarrainVial, analiza la concentración de gestores, la presión sobre las comisiones y cómo elegir gestor en la industria de fondos.",
+   "image": "https://www.paiscircular.cl/wp-content/uploads/2026/12/andres-bulnes-industria-de-fondos.jpg",
+   "image_checked": 2,
+   "published": "2026-12-22T00:34+00:00",
+   "first_seen": "2026-12-22T16:57+00:00"
+  },
+  {
+   "id": "4d3bdcbcacc2",
+   "title": "Trump Administration Cites BAAJA to Dismiss Washington Tribe’s Burial Grounds Lawsuit",
+   "link": "https://insideclimatenews.org/news/21122026/administration-cites-baaja-to-dismiss-washington-tribes-lawsuit/",
+   "source": "Inside Climate News",
+   "region": "international",
+   "tags": [
+    "Policy"
+   ],
+   "summary": "The Department of Justice last week invoked the recently passed Bipartisan American Affordability and Jobs Act and its changes to the permitting process to defend the federal government in a lawsuit from the Lummi Nation over the desecration of ancestral…",
+   "image": "https://insideclimatenews.org/wp-content/uploads/2026/12/Permitting_Bill_Protest_Section106Coaltion.jpg",
+   "image_checked": 2,
+   "published": "2026-12-22T00:11+00:00",
+   "first_seen": "2026-12-22T16:57+00:00"
+  },
+  {
+   "id": "490f14975c2b",
+   "title": "CDE pide medidas cautelares contra Anglo American por contaminación del Mapocho; Quiroz defiende «bencinazo» e insiste en que la economía crecerá 3,3% en 2027, y gobierno presenta proyecto de bono por hijo",
+   "link": "https://www.ciperchile.cl/2026/12/21/cde-pide-medidas-cautelares-contra-anglo-american-por-contaminacion-del-mapocho-quiroz-defiende-bencinazo-e-insiste-en-que-la-economia-crecera-33-en-2027-y-gobierno-presenta-proyecto-de/?utm_source=rss&utm_medium=rss&utm_campaign=cde-pide-medidas-cautelares-contra-anglo-american-por-contaminacion-del-mapocho-quiroz-defiende-bencinazo-e-insiste-en-que-la-economia-crecera-33-en-2027-y-gobierno-presenta-proyecto-de",
+   "source": "CIPER Chile",
+   "region": "latam",
+   "tags": [
+    "Policy",
+    "Finance"
+   ],
+   "summary": "La entrada CDE pide medidas cautelares contra Anglo American por contaminación del Mapocho; Quiroz defiende «bencinazo» e insiste en que la economía crecerá 3,3% en 2027, y gobierno presenta proyecto de bono por hijo se publicó primero en CIPER Chile .",
+   "image": "https://www.ciperchile.cl/2026/12/21/cde-pide-medidas-cautelares-contra-anglo-american-por-contaminacion-del-mapocho-quiroz-defiende-bencinazo-e-insiste-en-que-la-economia-crecera-33-en-2027-y-gobierno-presenta-proyecto-de/?utm_source=rss&utm_medium=rss&utm_campaign=cde-pide-medidas-cautelares-contra-anglo-american-por-contaminacion-del-mapocho-quiroz-defiende-bencinazo-e-insiste-en-que-la-economia-crecera-33-en-2027-y-gobierno-presenta-proyecto-de",
+   "image_checked": 2,
+   "published": "2026-12-21T23:11+00:00",
+   "first_seen": "2026-12-22T16:57+00:00"
+  },
+  {
+   "id": "4365f97f55d1",
+   "title": "Trump DOE reinstates $189M award for clean cement startup",
+   "link": "https://www.canarymedia.com/articles/clean-industry/trump-doe-reinstates-brimstone-climate-award",
+   "source": "Canary Media",
+   "region": "international",
+   "tags": [
+    "Policy",
+    "Buildings & energy"
+   ],
+   "summary": "The Trump administration has reinstated a $189 million grant to the clean cement startup Brimstone — about 1.5 years after the Department of Energy began gutting billions of dollars in federal awards for industrial decarbonization projects. On Monday…",
+   "image": "https://img.canarymedia.com/content/uploads/Brimstone_Cement.jpg?auto=compress%2Cformat&crop=focalpoint&fit=crop&fp-x=0.5&fp-y=0.5&h=630&q=82&w=1200&s=bb9157fa4270a5328e18d4bae0d643ef",
+   "image_checked": 2,
+   "published": "2026-12-21T23:00+00:00",
+   "first_seen": "2026-12-22T16:57+00:00"
+  },
+  {
+   "id": "db1bf5e2a46c",
+   "title": "Feds put up $1 billion for clean public transit",
+   "link": "https://www.nationalobserver.com/2026/12/21/news/feds-funding-emissions-public-transit",
+   "source": "Canada's National Observer",
+   "region": "canada",
+   "tags": [
+    "Transport & cities"
+   ],
+   "summary": "Even with a $1 billion boost, the plan to support the spread of zero-emissions buses still has barriers to overcome.",
+   "image": "",
+   "image_checked": 2,
+   "published": "2026-12-21T22:43+00:00",
+   "first_seen": "2026-12-22T16:57+00:00"
+  },
+  {
+   "id": "73fdf5109d34",
+   "title": "Data Centers Are Coming to a Drought-Prone Texas County. How Much Water Will They Need?",
+   "link": "https://insideclimatenews.org/news/21122026/data-centers-are-coming-to-a-drought-prone-texas-county-how-much-water-will-they-need/",
+   "source": "Inside Climate News",
+   "region": "international",
+   "tags": [
+    "Climate & nature"
+   ],
+   "summary": "This story was supported by the Pulitzer Center. CALDWELL COUNTY — It’s hard for Claudia Hollern to understand how four data centers could all be coming to her county. Data centers need water. And water is often in short supply in Caldwell County, where…",
+   "image": "https://insideclimatenews.org/wp-content/uploads/2026/12/20261029-Caldwell-Data-Centers-Pt-2-32-full.webp",
+   "image_checked": 2,
+   "published": "2026-12-21T21:43+00:00",
+   "first_seen": "2026-12-22T16:57+00:00"
+  },
+  {
+   "id": "0af9fde1994f",
+   "title": "Ikea Canada passes one million zero-emission deliveries, but challenges remain",
+   "link": "https://electricautonomy.ca/fleets/commercial-electric-vehicles/2026-12-21/ikea-one-million-zev-deliveries/",
+   "source": "Electric Autonomy Canada",
+   "region": "canada",
+   "tags": [
+    "Transport & cities",
+    "Buildings & energy"
+   ],
+   "summary": "Furniture retailer made 568,000 electric deliveries in fiscal 2026 alone, but hitting 90 per cent will take longer-range trucks and more charging along routes",
+   "image": "https://cms.electricautonomy.ca/wp-content/uploads/2026/12/IKEA-CA_ZEV-2.jpg",
+   "image_checked": 2,
+   "published": "2026-12-21T20:10+00:00",
+   "first_seen": "2026-12-22T16:57+00:00"
+  },
+  {
+   "id": "a7f1a35a994e",
+   "title": "Environmental Advocates Cheer as Congress Bans Mobile Bay ‘Mud Dumping’",
+   "link": "https://insideclimatenews.org/news/21122026/environmental-advocates-cheer-as-congress-bans-mobile-bay-mud-dumping/",
+   "source": "Inside Climate News",
+   "region": "international",
+   "tags": [
+    "Policy",
+    "Climate & nature"
+   ],
+   "summary": "Coastal Alabama residents, fishers, shrimpers, oystermen and environmental advocates celebrated Sunday as Congress passed a federal law banning the practice they came to call “mud dumping” in the waters of Mobile Bay. “We’re really excited,” said Cade Kistler…",
+   "image": "https://insideclimatenews.org/wp-content/uploads/2026/12/Mobile-Bay.jpg",
+   "image_checked": 2,
+   "published": "2026-12-21T20:08+00:00",
+   "first_seen": "2026-12-22T16:57+00:00"
+  },
+  {
+   "id": "827e0120998d",
+   "title": "Trump keeps Minnesota coal plant open amid its clean energy transition",
+   "link": "https://www.canarymedia.com/articles/fossil-fuels/trump-keeps-minnesota-coal-plant-open",
+   "source": "Canary Media",
+   "region": "international",
+   "tags": [
+    "Buildings & energy",
+    "Policy"
+   ],
+   "summary": "For a decade, the utility Xcel Energy has been working on plans to shut down a Minnesota coal plant and replace it with clean energy and batteries. Now, days before that coal-fired facility was set to shutter, the Trump administration has ordered it to stay…",
+   "image": "https://img.canarymedia.com/content/uploads/Sherburne-County-Generating-Station_GettyImages-629552629.jpg?auto=compress%2Cformat&crop=focalpoint&fit=crop&fp-x=0.5&fp-y=0.5&h=630&q=82&w=1200&s=131a240f9f45acb461408962fded48ab",
+   "image_checked": 2,
+   "published": "2026-12-21T20:00+00:00",
+   "first_seen": "2026-12-22T16:57+00:00"
+  },
   {
    "id": "e58ba5ac99a9",
    "title": "Carbon capture, utilization, and storage (CCUS) projects in Ontario to be eligible for investment tax credits",
@@ -316,21 +772,6 @@
    "image": "https://insideclimatenews.org/wp-content/uploads/2026/12/InsideClimate-preview-1.jpg",
    "image_checked": 2,
    "published": "2026-12-21T10:30+00:00",
-   "first_seen": "2026-12-21T19:11+00:00"
-  },
-  {
-   "id": "b339c53dee68",
-   "title": "Corals Are Struggling To Reproduce on Their Own. Scientists Are Stepping in To Help.",
-   "link": "https://insideclimatenews.org/news/21122026/researchers-assist-coral-reproduction-in-caribbean/",
-   "source": "Inside Climate News",
-   "region": "international",
-   "tags": [
-    "Climate & nature"
-   ],
-   "summary": "BAYAHIBE, Dominican Republic—A storm was brewing. And the Navy’s orders were clear. No boats were to venture out from the port of Bayahibe, leaving marine biologist Rita Sellares no choice but to swim from shore to her destination. Standing on the edge of a…",
-   "image": "https://insideclimatenews.org/wp-content/uploads/2026/12/IMG_5076-1024x683.jpg",
-   "image_checked": 2,
-   "published": "2026-12-21T10:00+00:00",
    "first_seen": "2026-12-21T19:11+00:00"
   },
   {
@@ -1936,451 +2377,6 @@
    "image_checked": false,
    "published": "2026-12-15T17:10+00:00",
    "first_seen": "2026-12-16T04:24+00:00"
-  },
-  {
-   "id": "ad713f70b933",
-   "title": "Federal agencies apply existing laws to corporate AI risks",
-   "link": "https://www.esgdive.com/news/federal-agencies-apply-existing-laws-to-corporate-ai-risks/885911/",
-   "source": "ESG Dive",
-   "region": "international",
-   "tags": [
-    "Policy",
-    "Finance"
-   ],
-   "summary": "SEC and DOJ guidelines, plus an FTC proposal, clarify how existing laws apply to artificial intelligence in areas such as financial reporting and consumer protection.",
-   "image": "https://imgproxy.divecdn.com/J0hEqLZY2D-9UAh7h78M-cWAe-fCwx-8umIEuC8n5FM/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9TRUNibGRnLmpwZw==.webp",
-   "image_checked": false,
-   "published": "2026-12-15T16:47+00:00",
-   "first_seen": "2026-12-16T04:24+00:00"
-  },
-  {
-   "id": "ba8271c3c2ef",
-   "title": "Here’s what Canada’s $330-billion clean-energy buildout looks like",
-   "link": "https://corporateknights.com/energy/heres-what-canadas-330-billion-clean-energy-buildout-looks-like/",
-   "source": "Corporate Knights",
-   "region": "canada",
-   "tags": [
-    "Buildings & energy",
-    "Finance"
-   ],
-   "summary": "There are thousands of clean energy projects across Canada. Since 2020, investment in the sector has outpaced oil and gas.",
-   "image": "https://corporateknights.com/wp-content/uploads/2026/12/Screenshot-2026-12-15-at-1.01.48-PM.png",
-   "image_checked": false,
-   "published": "2026-12-15T16:38+00:00",
-   "first_seen": "2026-12-16T04:24+00:00",
-   "also": [
-    {
-     "source": "Canadian Climate Institute",
-     "link": "https://climateinstitute.ca/what-does-canadas-330-billion-in-clean-energy-investment-look-like/"
-    }
-   ]
-  },
-  {
-   "id": "c60edc60f16c",
-   "title": "Toolkit launches for ‘responsible investment’ in defense-adjacent industries",
-   "link": "https://www.esgdive.com/news/grid-toolkit-launches-for-responsible-investment-in-defense-adjacent-industries-eiris/877373/",
-   "source": "ESG Dive",
-   "region": "international",
-   "tags": [
-    "Finance"
-   ],
-   "summary": "As investors sort through potential risks of defense investment, the Eiris Foundation has developed a toolkit to guide investment in the sector, including a range of investment approaches.",
-   "image": "https://imgproxy.divecdn.com/gFvVx6_s5PKwW9lekAV8ulcjC4LO5ERwDDInV-pWe9E/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xMzk4MDU3MTEzLmpwZw==.webp",
-   "image_checked": false,
-   "published": "2026-12-15T16:28+00:00",
-   "first_seen": "2026-12-16T04:34+00:00"
-  },
-  {
-   "id": "fbe1de3abff7",
-   "title": "All the changes Alberta made to energy policy in 2026",
-   "link": "https://thenarwhal.ca/alberta-energy-policy-changes-2026/?utm_source=rss",
-   "source": "The Narwhal",
-   "region": "canada",
-   "tags": [
-    "Buildings & energy",
-    "Policy"
-   ],
-   "summary": "From big money for Big Oil to playing hardball with natural gas companies, 2026 marked a pivot to government intervention",
-   "image": "https://thenarwhal.ca/wp-content/uploads/2026/12/AB-Grazing-Lease-Lands-Korol-28-WEB-1400x915.jpg",
-   "image_checked": false,
-   "published": "2026-12-15T16:24+00:00",
-   "first_seen": "2026-12-16T04:24+00:00"
-  },
-  {
-   "id": "562cf820bc5b",
-   "title": "Measured, Not Modeled: Why Data Center Sustainability Needs Continuous Emissions Data",
-   "link": "https://www.esgtoday.com/measured-not-modeled-why-data-center-sustainability-needs-continuous-emissions-data/?utm_source=rss&utm_medium=rss&utm_campaign=measured-not-modeled-why-data-center-sustainability-needs-continuous-emissions-data",
-   "source": "ESG Today",
-   "region": "international",
-   "tags": [],
-   "summary": "Guest post by: Daniel Mullen, Senior Manager, Product Management, Environmental and Process Monitoring, Thermo Fisher",
-   "image": "https://www.esgtoday.com/wp-content/uploads/2026/12/Thermo-Fisher-Mullen.jpg",
-   "image_checked": false,
-   "published": "2026-12-15T15:56+00:00",
-   "first_seen": "2026-12-16T04:24+00:00"
-  },
-  {
-   "id": "04dfe6235863",
-   "title": "Three things to know about Canadian home charging rewards programs",
-   "link": "https://electricautonomy.ca/opinions/2026-12-15/three-things-home-charging-rewards/",
-   "source": "Electric Autonomy Canada",
-   "region": "canada",
-   "tags": [
-    "Transport & cities"
-   ],
-   "summary": "Charging your EV can make you money, but watch for hardware trade-offs, delayed payouts and claims that could be rejected",
-   "image": "https://cms.electricautonomy.ca/wp-content/uploads/2026/12/Zak-Lefevre-ChargeLab.jpeg",
-   "image_checked": false,
-   "published": "2026-12-15T14:59+00:00",
-   "first_seen": "2026-12-16T04:24+00:00"
-  },
-  {
-   "id": "97ea2b870ae4",
-   "title": "What does Canada’s $330-billion in clean energy investment look like?",
-   "link": "https://climateinstitute.ca/what-does-canadas-330-billion-in-clean-energy-investment-look-like/",
-   "source": "Canadian Climate Institute",
-   "region": "canada",
-   "tags": [
-    "Buildings & energy",
-    "Finance"
-   ],
-   "summary": "Part one: The Great Canadian Clean Energy Economy Road Trip",
-   "image": "https://climateinstitute.ca/wp-content/uploads/2026/12/Moorhouse-solar-wind-2.jpg",
-   "image_checked": 2,
-   "published": "2026-12-15T14:58+00:00",
-   "first_seen": "2026-12-16T04:24+00:00",
-   "dup_of": "ba8271c3c2ef"
-  },
-  {
-   "id": "bc5ef3f85391",
-   "title": "IonKraft Raises €9 Million to Make Plastic Packaging Easier to Recycle",
-   "link": "https://www.esgtoday.com/ionkraft-raises-e9-million-to-make-plastic-packaging-easier-to-recycle/?utm_source=rss&utm_medium=rss&utm_campaign=ionkraft-raises-e9-million-to-make-plastic-packaging-easier-to-recycle",
-   "source": "ESG Today",
-   "region": "international",
-   "tags": [
-    "Supply chain & procurement"
-   ],
-   "summary": "Sustainable packaging technology developer Ionkraft announced today that it has raised €9 million (USD$9.6 million)",
-   "image": "https://www.esgtoday.com/wp-content/uploads/2026/12/IonKraft.jpg",
-   "image_checked": false,
-   "published": "2026-12-15T14:57+00:00",
-   "first_seen": "2026-12-16T04:24+00:00"
-  },
-  {
-   "id": "ad9a5ad10932",
-   "title": "GRI Calls for Closer Alignment of GRI and ISSB Nature-Related Reporting Requirements",
-   "link": "https://www.esgtoday.com/gri-calls-for-closer-alignment-of-gri-and-issb-nature-related-reporting-requirements/?utm_source=rss&utm_medium=rss&utm_campaign=gri-calls-for-closer-alignment-of-gri-and-issb-nature-related-reporting-requirements",
-   "source": "ESG Today",
-   "region": "international",
-   "tags": [
-    "Reporting & standards",
-    "Climate & nature"
-   ],
-   "summary": "The Global Reporting Initiative (GRI) has called on the IFRS Foundation’s International Sustainability Standards Board",
-   "image": "https://www.esgtoday.com/wp-content/uploads/2026/12/Writing2-1.jpg",
-   "image_checked": false,
-   "published": "2026-12-15T14:17+00:00",
-   "first_seen": "2026-12-16T04:24+00:00"
-  },
-  {
-   "id": "3577aafd50bb",
-   "title": "We Can Pull Off Climate Solutions",
-   "link": "https://insideclimatenews.org/news/15122026/we-can-pull-off-climate-solutions/",
-   "source": "Inside Climate News",
-   "region": "international",
-   "tags": [
-    "Climate & nature"
-   ],
-   "summary": "The Earth is heating up, species are going extinct and floods and fires are more destructive now than ever before. It can be hard to keep up with all of the novel ways in which climate change is mutating and the millions of lives it impacts. It’s…",
-   "image": "https://insideclimatenews.org/wp-content/uploads/2026/12/GettyImages-1644908480-1024x683.jpg",
-   "image_checked": 2,
-   "published": "2026-12-15T13:30+00:00",
-   "first_seen": "2026-12-16T04:24+00:00"
-  },
-  {
-   "id": "edc8b88937fd",
-   "title": "CDP Issues Italy’s First Digital Green Bond",
-   "link": "https://www.esgtoday.com/cdp-issues-italys-first-digital-green-bond/?utm_source=rss&utm_medium=rss&utm_campaign=cdp-issues-italys-first-digital-green-bond",
-   "source": "ESG Today",
-   "region": "international",
-   "tags": [
-    "Finance"
-   ],
-   "summary": "Italian state-backed development bank Cassa Depositi e Prestiti (CDP) announced the issuance of Italy’s first",
-   "image": "https://www.esgtoday.com/wp-content/uploads/2026/12/CDP-Italy.jpg",
-   "image_checked": false,
-   "published": "2026-12-15T13:27+00:00",
-   "first_seen": "2026-12-16T04:24+00:00"
-  },
-  {
-   "id": "975703cc5876",
-   "title": "In the shadow of a proposed coal mine, a B.C. community reckons with its future",
-   "link": "https://thenarwhal.ca/bc-coal-mine-telkwa-tenas-project/?utm_source=rss",
-   "source": "The Narwhal",
-   "region": "canada",
-   "tags": [],
-   "summary": "In the Bulkley Valley, a proposed coal mine has become more than an environmental or economic debate. It's a deeply personal issue for the people who live, work and have roots in the region",
-   "image": "https://thenarwhal.ca/wp-content/uploads/2026/12/BC-Telkwa-coal-mine-Simmons-1-1399x931.jpg",
-   "image_checked": false,
-   "published": "2026-12-15T13:00+00:00",
-   "first_seen": "2026-12-16T04:24+00:00"
-  },
-  {
-   "id": "37554a70dde3",
-   "title": "Eight States Sue Trump Administration Over $1.1 Billion Deal to Scrap NY Offshore Wind Project",
-   "link": "https://www.esgtoday.com/trump-administration-sued-by-8-states-for-deal-paying-1-1-billion-to-cancel-new-york-offshore-wind-project/?utm_source=rss&utm_medium=rss&utm_campaign=trump-administration-sued-by-8-states-for-deal-paying-1-1-billion-to-cancel-new-york-offshore-wind-project",
-   "source": "ESG Today",
-   "region": "international",
-   "tags": [
-    "Buildings & energy",
-    "Policy"
-   ],
-   "summary": "A coalition of eight* U.S. state Attorneys General, led by New York AG Letitia James,",
-   "image": "https://www.esgtoday.com/wp-content/uploads/2026/12/Offshore-wind-RWE.jpg",
-   "image_checked": false,
-   "published": "2026-12-15T12:01+00:00",
-   "first_seen": "2026-12-16T04:24+00:00"
-  },
-  {
-   "id": "b2695a0ae9c7",
-   "title": "Power Sustainable Raises Over $500 Million for Energy Transition Infrastructure Fund",
-   "link": "https://www.esgtoday.com/power-sustainable-raises-over-500-million-for-energy-transition-infrastructure-fund/?utm_source=rss&utm_medium=rss&utm_campaign=power-sustainable-raises-over-500-million-for-energy-transition-infrastructure-fund",
-   "source": "ESG Today",
-   "region": "canada",
-   "tags": [
-    "Buildings & energy",
-    "Finance"
-   ],
-   "summary": "Power Corporation of Canada’s sustainability-focused alternative asset management subsidiary Power Sustainable announced the first close",
-   "image": "https://www.esgtoday.com/wp-content/uploads/2026/12/Wind-Eni.jpg",
-   "image_checked": false,
-   "published": "2026-12-15T11:23+00:00",
-   "first_seen": "2026-12-16T04:24+00:00"
-  },
-  {
-   "id": "f1580f22c236",
-   "title": "A Major UN Report Says Land Degradation Is a Threat to Food and Political Security",
-   "link": "https://insideclimatenews.org/news/15122026/land-degradation-threatens-crops/",
-   "source": "Inside Climate News",
-   "region": "international",
-   "tags": [
-    "Policy"
-   ],
-   "summary": "A group of independent scientists is sounding an urgent alarm for the planet’s agricultural lands, saying in a major new report that one-quarter of crop and pasturelands is now so degraded that those soil conditions imperil global food and political security.…",
-   "image": "https://insideclimatenews.org/wp-content/uploads/2026/12/GettyImages-1241608542-1024x683.jpg",
-   "image_checked": 2,
-   "published": "2026-12-15T10:00+00:00",
-   "first_seen": "2026-12-16T04:24+00:00"
-  },
-  {
-   "id": "4c1a12696cdb",
-   "title": "India Proposes Easing Regulatory Burden for ESG Ratings Providers",
-   "link": "https://www.esgtoday.com/india-proposes-easing-regulatory-burden-for-esg-ratings-providers/?utm_source=rss&utm_medium=rss&utm_campaign=india-proposes-easing-regulatory-burden-for-esg-ratings-providers",
-   "source": "ESG Today",
-   "region": "international",
-   "tags": [
-    "Reporting & standards",
-    "Policy"
-   ],
-   "summary": "The Securities and Exchange Board of India (SEBI) announced the launch of a consultation into a",
-   "image": "https://www.esgtoday.com/wp-content/uploads/2026/12/India-SEBI.jpg",
-   "image_checked": false,
-   "published": "2026-12-15T09:38+00:00",
-   "first_seen": "2026-12-16T04:24+00:00"
-  },
-  {
-   "id": "3f472f0d4f7e",
-   "title": "Transforma Cambio Climático reconocerá a empresas que impulsan la transformación productiva sostenible: ha movilizado $7.853 millones en acción climática",
-   "link": "https://www.paiscircular.cl/medio-ambiente/transforma-cambio-climatico-reconocera-a-empresas-que-impulsan-la-transformacion-productiva-sostenible-ha-movilizado-7-853-millones-en-accion-climatica/",
-   "source": "País Circular (Chile)",
-   "region": "latam",
-   "tags": [
-    "Policy"
-   ],
-   "summary": "En su primer encuentro anual, al que asistirá la ministra de Medio Ambiente, Francisca Toledo, el programa de Corfo realizará un balance de sus primeros tres años de ejecución, período en que impulsó 40 proyectos y acciones, estableció 82 acuerdos de…",
-   "image": "https://www.paiscircular.cl/wp-content/uploads/2024/09/shutterstock_cambio-climatico.jpg",
-   "image_checked": false,
-   "published": "2026-12-15T09:00+00:00",
-   "first_seen": "2026-12-16T04:24+00:00"
-  },
-  {
-   "id": "b89cc6f0146c",
-   "title": "Pioneering carbon-removal project in Quebec’s asbestos heartland gets $2-million boost",
-   "link": "https://www.nationalobserver.com/2026/12/14/news/carbon-removal-project-quebec-federal-funding",
-   "source": "Canada's National Observer",
-   "region": "canada",
-   "tags": [
-    "Carbon markets",
-    "Policy"
-   ],
-   "summary": "Montreal-based developer Deep Sky lands federal funding to build North America’s first combined direct air capture and underground mineralization project, as Thetford Mines looks to reinvent the former mining town for a low-carbon economy.",
-   "image": "",
-   "image_checked": 2,
-   "published": "2026-12-15T08:55+00:00",
-   "first_seen": "2026-12-16T04:24+00:00"
-  },
-  {
-   "id": "606a04e35977",
-   "title": "‘Race to the bottom’: Ontario lowers industrial carbon pricing to federal minimum",
-   "link": "https://www.nationalobserver.com/2026/12/14/news/ontario-industrial-carbon-pricing-federal-minimum",
-   "source": "Canada's National Observer",
-   "region": "canada",
-   "tags": [
-    "Carbon markets",
-    "Policy"
-   ],
-   "summary": "Ottawa lowered the industrial carbon pricing benchmark after striking a deal with Alberta earlier this year. Now Ontario has reduced its charges to match.",
-   "image": "",
-   "image_checked": 2,
-   "published": "2026-12-15T08:55+00:00",
-   "first_seen": "2026-12-16T04:24+00:00"
-  },
-  {
-   "id": "85ce38aa4a4c",
-   "title": "Canadians still don’t care about climate change as much as you want",
-   "link": "https://www.nationalobserver.com/2026/12/14/opinion/canadians-climate-change-politics",
-   "source": "Canada's National Observer",
-   "region": "canada",
-   "tags": [
-    "Policy"
-   ],
-   "summary": "Voters in two Montreal ridings, including the one belonging to former environment and climate change minister Steven Guilbeault, decided to send NDP MPs to Ottawa — and send the prime minister a message. Why it's not one that necessarily translates to the…",
-   "image": "",
-   "image_checked": 2,
-   "published": "2026-12-15T08:55+00:00",
-   "first_seen": "2026-12-16T04:24+00:00"
-  },
-  {
-   "id": "a678c9e40530",
-   "title": "Lakes across the globe face an ‘unprecedented’ rate of warming",
-   "link": "https://www.nationalobserver.com/2026/12/14/news/lakes-globe-warming",
-   "source": "Canada's National Observer",
-   "region": "canada",
-   "tags": [
-    "Climate & nature"
-   ],
-   "summary": "The speed of rising temperatures poses an added climate threat for freshwater ecosystems, new research finds.",
-   "image": "",
-   "image_checked": 2,
-   "published": "2026-12-15T08:55+00:00",
-   "first_seen": "2026-12-16T04:24+00:00"
-  },
-  {
-   "id": "3324c9dbde5c",
-   "title": "Policy convergence across the political spectrum",
-   "link": "https://www.nationalobserver.com/2026/12/14/opinion/policy-convergence-political-spectrum",
-   "source": "Canada's National Observer",
-   "region": "canada",
-   "tags": [
-    "Policy"
-   ],
-   "summary": "Canadian Bill C-39 and the US Bipartisan American Affordability and Jobs Act (BAAJA) weaken environmental laws, mandate shorter approval periods for massive projects and diminish consultation with Indigenous nations.",
-   "image": "",
-   "image_checked": 2,
-   "published": "2026-12-15T08:55+00:00",
-   "first_seen": "2026-12-16T04:24+00:00"
-  },
-  {
-   "id": "1f7c7e4cf8b4",
-   "title": "Nation’s only commercial uranium enricher bets big on nuclear comeback",
-   "link": "https://www.canarymedia.com/articles/nuclear/only-us-uranium-enrichment-eyes-expansion",
-   "source": "Canary Media",
-   "region": "international",
-   "tags": [
-    "Buildings & energy"
-   ],
-   "summary": "EUNICE, N.M. — At the United States’ only commercial plant enriching uranium for use in nuclear reactors, the most distinctive sound in the hallways and rooms is a high-pitched whine that earplugs do little to abate. “That’s the centrifuges running,” Gabe…",
-   "image": "https://img.canarymedia.com/content/uploads/Urenco-uraninum-plant-New-Mexico.jpg?auto=compress%2Cformat&crop=focalpoint&fit=crop&fp-x=0.5&fp-y=0.5&h=630&q=82&w=1200&s=65a0092cb51dc678372fa59d49dbf5d9",
-   "image_checked": 2,
-   "published": "2026-12-15T08:30+00:00",
-   "first_seen": "2026-12-16T04:24+00:00"
-  },
-  {
-   "id": "fc648b9d6b9c",
-   "title": "Groups Vie to Save Rare Oregon Plant ‘In Desperate Need of Protection’",
-   "link": "https://insideclimatenews.org/news/14122026/oregon-greenmans-biscuitroot-endangered-species-petition/",
-   "source": "Inside Climate News",
-   "region": "international",
-   "tags": [],
-   "summary": "Botanist Mark Darrach watched as two tourists headed off-trail on Mount Howard, a peak in the Wallowa Mountains of northeast Oregon, this past June. The pair stepped through a portion of Greenman’s biscuitroot—what environmentalists call an irreplaceable…",
-   "image": "https://insideclimatenews.org/wp-content/uploads/2026/12/IMG_4354-1024x683.jpg",
-   "image_checked": 2,
-   "published": "2026-12-15T02:06+00:00",
-   "first_seen": "2026-12-15T04:53+00:00"
-  },
-  {
-   "id": "4e1b4b18c138",
-   "title": "El costo tóxico de quemar residuos plásticos",
-   "link": "https://insideclimatenews.org/news/14122026/el-costo-toxico-de-quemar-residuos-plasticos/",
-   "source": "Inside Climate News",
-   "region": "international",
-   "tags": [],
-   "summary": "Read this article in English. Prisioneros del Plástico: Segunda parte de una serie sobre los daños a la salud y al medio ambiente que provoca la quema de plástico al aire libre en países con escasos recursos, como Guatemala. Este historia contó con el apoyo…",
-   "image": "https://insideclimatenews.org/wp-content/uploads/2026/12/Guatemala-Plastic-Waste-0330sp.jpg",
-   "image_checked": 2,
-   "published": "2026-12-14T22:23+00:00",
-   "first_seen": "2026-12-15T04:53+00:00"
-  },
-  {
-   "id": "3c52b833ae1d",
-   "title": "How B.C. plans to take a cut of oil and gas profits",
-   "link": "https://thenarwhal.ca/bc-oil-and-gas-royalty-framework/?utm_source=rss",
-   "source": "The Narwhal",
-   "region": "canada",
-   "tags": [
-    "Buildings & energy"
-   ],
-   "summary": "British Columbia just decided how it will govern the share of gas profits belonging to the public. Here’s what you need to know",
-   "image": "https://thenarwhal.ca/wp-content/uploads/2026/12/BC-Northern-BC-Bracken-236-WEB-1400x933.jpg",
-   "image_checked": false,
-   "published": "2026-12-14T21:49+00:00",
-   "first_seen": "2026-12-15T04:53+00:00"
-  },
-  {
-   "id": "e44ea8a63fd1",
-   "title": "California homes and businesses face tax hike for solar and batteries",
-   "link": "https://www.canarymedia.com/articles/solar/california-tax-hike-for-solar-batteries",
-   "source": "Canary Media",
-   "region": "international",
-   "tags": [
-    "Buildings & energy",
-    "Policy"
-   ],
-   "summary": "Since 1980, California law has protected property owners from paying higher taxes if they install solar or batteries. That protection is about to go away, which could have a devastating effect on the state’s already-struggling rooftop solar market. Absent a…",
-   "image": "https://img.canarymedia.com/content/uploads/Solar-rooftops-in-Thousand-Oaks-March-6_GettyImages-2265193268.jpg?auto=compress%2Cformat&crop=focalpoint&fit=crop&fp-x=0.5&fp-y=0.5&h=630&q=82&w=1200&s=8e1703788024c08adf45f31e81ad7393",
-   "image_checked": 2,
-   "published": "2026-12-14T21:30+00:00",
-   "first_seen": "2026-12-15T04:53+00:00"
-  },
-  {
-   "id": "5aae53c4d590",
-   "title": "Why Climate Models Underestimate the Risk of Extreme Weather",
-   "link": "https://insideclimatenews.org/news/14122026/weather-extremes-underestimated/",
-   "source": "Inside Climate News",
-   "region": "international",
-   "tags": [
-    "Climate & nature"
-   ],
-   "summary": "Dangerous heatwaves, flooding and droughts will be more intense and more frequent than expected in the coming years, new research suggests. A shift of regional weather patterns caused by global warming sets the stage for extremes that would not have been…",
-   "image": "https://insideclimatenews.org/wp-content/uploads/2026/12/GettyImages-2267101306.jpg",
-   "image_checked": 2,
-   "published": "2026-12-14T20:09+00:00",
-   "first_seen": "2026-12-15T04:53+00:00"
-  },
-  {
-   "id": "5180ea7a1bde",
-   "title": "From depot to highway: Exploring the challenges of fleet electrification with PACT",
-   "link": "https://electricautonomy.ca/fleets/commercial-electric-vehicles/2026-12-14/pact-webinar-series-fleet-electrification/",
-   "source": "Electric Autonomy Canada",
-   "region": "canada",
-   "tags": [
-    "Transport & cities"
-   ],
-   "summary": "Watch fleet operators and industry experts share lessons on daily operations, shared charging depots and freight corridors in this three-part webinar series",
-   "image": "https://cms.electricautonomy.ca/wp-content/uploads/2026/12/Volvo-VNR-electric.jpg",
-   "image_checked": 2,
-   "published": "2026-12-14T19:47+00:00",
-   "first_seen": "2026-12-15T04:53+00:00"
   }
  ]
 }
