@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T16:57+00:00",
+ "updated": "2026-12-22T17:13+00:00",
  "sources_ok": [
   "The Narwhal",
   "Corporate Knights",
@@ -27,10 +27,10 @@
   "Noticias ONU"
  ],
  "sources_errors": {
-  "The Energy Mix": "not well-formed (invalid token): line 1, column 119",
+  "The Energy Mix": "Remote end closed connection without response",
   "CBC News": "The read operation timed out",
   "UN News": "not well-formed (invalid token): line 1, column 0",
-  "Carbon Herald": "not well-formed (invalid token): line 1, column 119",
+  "Carbon Herald": "Remote end closed connection without response",
   "Noticias ONU": "not well-formed (invalid token): line 1, column 0"
  },
  "topics": [
@@ -2360,22 +2360,6 @@
    "image": "https://cleanenergycanada.org/wp-content/uploads/2026/12/niloy-tanvirul-EtSdOze5wO0-unsplash-1-1200x630.jpg",
    "image_checked": 2,
    "published": "2026-12-15T18:05+00:00",
-   "first_seen": "2026-12-16T04:24+00:00"
-  },
-  {
-   "id": "231f2da79322",
-   "title": "Q&A: Why China is joining ‘Corsia’ – and what it means for aviation emissions",
-   "link": "https://www.carbonbrief.org/qa-why-china-is-joining-corsia-and-what-it-means-for-aviation-emissions",
-   "source": "Carbon Brief",
-   "region": "international",
-   "tags": [
-    "Transport & cities",
-    "Policy"
-   ],
-   "summary": "China’s aviation regulator has announced that the country will participate in global efforts to offset international flight emissions in 2027-2029.…",
-   "image": "https://www.carbonbrief.org/wp-content/uploads/2026/12/corsia-will-cover-86_1-658x1024.png",
-   "image_checked": false,
-   "published": "2026-12-15T17:10+00:00",
    "first_seen": "2026-12-16T04:24+00:00"
   }
  ]
