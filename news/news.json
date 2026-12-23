@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T16:44+00:00",
+ "updated": "2026-12-23T16:51+00:00",
  "sources_ok": [
   "The Narwhal",
   "Corporate Knights",
@@ -13,6 +13,7 @@
   "Carbon Brief",
   "Inside Climate News",
   "Canary Media",
+  "UN News",
   "ESG Dive",
   "Supply Chain Dive",
   "El País América Futura",
@@ -22,14 +23,12 @@
  "sources_failed": [
   "The Energy Mix",
   "CBC News",
-  "UN News",
   "Carbon Herald",
   "Noticias ONU"
  ],
  "sources_errors": {
   "The Energy Mix": "Remote end closed connection without response",
   "CBC News": "The read operation timed out",
-  "UN News": "not well-formed (invalid token): line 1, column 0",
   "Carbon Herald": "Remote end closed connection without response",
   "Noticias ONU": "not well-formed (invalid token): line 1, column 0"
  },
@@ -84,6 +83,19 @@
   ]
  },
  "items": [
+  {
+   "id": "18efb15a330c",
+   "title": "CSR teams focused on business integration as budgets stay flat for 2027",
+   "link": "https://www.esgdive.com/news/csr-teams-focused-on-business-integration-as-budgets-stay-flat-for-2027-ac/886732/",
+   "source": "ESG Dive",
+   "region": "international",
+   "tags": [],
+   "summary": "As corporate social responsibility programs become more integrated within the overall business, their position in companies has solidified, the Association of Corporate Citizenship Professionals said.",
+   "image": "https://imgproxy.divecdn.com/9ApX3x4UwsEcV8ELnBSgkQnOexDmirY_jUghP2RpnwQ/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMTQ5ODQ5NjQxLmpwZw==.webp",
+   "image_checked": false,
+   "published": "2026-12-23T16:46+00:00",
+   "first_seen": "2026-12-23T16:51+00:00"
+  },
   {
    "id": "8d46a51f361e",
    "title": "5 state AI laws to watch in 2027",
@@ -531,6 +543,21 @@
    "image_checked": false,
    "published": "2026-12-22T12:22+00:00",
    "first_seen": "2026-12-22T16:57+00:00"
+  },
+  {
+   "id": "a677ea97c888",
+   "title": "As super El Niño peaks, impact will last through 2027",
+   "link": "https://news.un.org/feed/view/en/story/2026/12/1169045",
+   "source": "UN News",
+   "region": "international",
+   "tags": [
+    "Climate & nature"
+   ],
+   "summary": "As 2026 comes to an end, the super El Niño phenomenon is approaching its peak before gradually weakening, the World Meteorological Organization (WMO) announced on Tuesday.",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/11/03-11-2026-Climate-Visuals-Bangladesh.jpg/image560x340cropped.jpg",
+   "image_checked": false,
+   "published": "2026-12-22T12:00+00:00",
+   "first_seen": "2026-12-23T16:51+00:00"
   },
   {
    "id": "9b6bc50fbbca",
