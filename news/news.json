@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T17:16+00:00",
+ "updated": "2026-12-23T16:44+00:00",
  "sources_ok": [
   "The Narwhal",
   "Corporate Knights",
@@ -44,23 +44,16 @@
   "Transport & cities"
  ],
  "top": {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "ids": [
-   "3b109f8c5cb9",
-   "36472ecadbf4",
-   "e0622b6658a2",
-   "5f56b2078fad",
-   "d10d979fe79e"
+   "cfb5b9307a18",
+   "5afc6bea70b6",
+   "ff5793b54d3e",
+   "dbde374e2104",
+   "b8ef6f388d70"
   ]
  },
  "top_history": {
-  "2026-12-19": [
-   "86ece82a4bc6",
-   "c2ae54786607",
-   "c18e1467e3ef",
-   "1c61a4db8a97",
-   "2aff9b941665"
-  ],
   "2026-12-20": [
    "3ea2d010137c",
    "2aff3bea0f97",
@@ -81,21 +74,323 @@
    "e0622b6658a2",
    "5f56b2078fad",
    "d10d979fe79e"
+  ],
+  "2026-12-23": [
+   "cfb5b9307a18",
+   "5afc6bea70b6",
+   "ff5793b54d3e",
+   "dbde374e2104",
+   "b8ef6f388d70"
   ]
  },
  "items": [
   {
-   "id": "aa5bf58863c5",
-   "title": "What climate change resolve looks like",
-   "link": "https://corporateknights.com/perspectives/guest-comment/what-climate-change-resolve-looks-like/",
+   "id": "8d46a51f361e",
+   "title": "5 state AI laws to watch in 2027",
+   "link": "https://www.esgdive.com/news/5-state-ai-laws-to-watch-in-2027/886701/",
+   "source": "ESG Dive",
+   "region": "international",
+   "tags": [
+    "Policy"
+   ],
+   "summary": "Legislatures passed 255 AI-related measures across 41 states in 2026, according to a Computer & Communications Industry Association analysis.",
+   "image": "https://imgproxy.divecdn.com/rt8eJ2imk40vw37nCTs9Aj6mHTAxdN4_UIgMzx8x0HQ/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xMDU4NDcwNzI2LmpwZw==.webp",
+   "image_checked": false,
+   "published": "2026-12-23T15:29+00:00",
+   "first_seen": "2026-12-23T16:44+00:00"
+  },
+  {
+   "id": "01489d6d0ffd",
+   "title": "SMA confirma que investiga a Anglo American por contaminación de agua con arsénico y manganeso en 2025",
+   "link": "https://www.ciperchile.cl/2026/12/23/sma-confirma-que-investiga-a-anglo-american-por-contaminacion-de-agua-con-arsenico-y-manganeso-en-2025/?utm_source=rss&utm_medium=rss&utm_campaign=sma-confirma-que-investiga-a-anglo-american-por-contaminacion-de-agua-con-arsenico-y-manganeso-en-2025",
+   "source": "CIPER Chile",
+   "region": "latam",
+   "tags": [
+    "Climate & nature"
+   ],
+   "summary": "La entrada SMA confirma que investiga a Anglo American por contaminación de agua con arsénico y manganeso en 2025 se publicó primero en CIPER Chile .",
+   "image": "https://www.ciperchile.cl/wp-content/uploads/SMA_v3.png",
+   "image_checked": 2,
+   "published": "2026-12-23T14:17+00:00",
+   "first_seen": "2026-12-23T16:44+00:00"
+  },
+  {
+   "id": "f18ab3abd0b2",
+   "title": "O Christmas tree, how sustainable are your branches?",
+   "link": "https://corporateknights.com/natural-capital/o-christmas-tree-how-sustainable-are-your-branches/",
    "source": "Corporate Knights",
    "region": "canada",
    "tags": [],
-   "summary": "OPINION | Mark Carney's Net-Zero Action Agenda is directionally promising. Now we need the details.",
-   "image": "https://corporateknights.com/wp-content/uploads/2026/12/Ominous-Christmas-2.png",
+   "summary": "Christmas tree farming has a reputation for heavy pesticide use, but some growers are working to reduce their environmental footprint",
+   "image": "https://corporateknights.com/wp-content/uploads/2026/12/Christmas-tree-sale.png",
    "image_checked": 2,
-   "published": "2026-12-22T16:39+00:00",
-   "first_seen": "2026-12-22T16:57+00:00"
+   "published": "2026-12-23T13:04+00:00",
+   "first_seen": "2026-12-23T16:44+00:00"
+  },
+  {
+   "id": "cfb5b9307a18",
+   "title": "Fill ’er up: Alberta might want oil and gas royalties in product, not cash",
+   "link": "https://thenarwhal.ca/alberta-oil-and-gas-royalties-in-kind/?utm_source=rss",
+   "source": "The Narwhal",
+   "region": "canada",
+   "tags": [
+    "Buildings & energy"
+   ],
+   "summary": "Companies aren’t thrilled at the idea of paying bills in fossil fuels instead of money. Here’s what that means and how it could force more production",
+   "image": "https://thenarwhal.ca/wp-content/uploads/2026/12/Edmonton-Refinery-Row-The-Narwhal-13-_-WEB-1400x1024.jpg",
+   "image_checked": false,
+   "published": "2026-12-23T13:00+00:00",
+   "first_seen": "2026-12-23T16:44+00:00"
+  },
+  {
+   "id": "5afc6bea70b6",
+   "title": "India Releases “Adaptation First” Climate Finance Taxonomy Framework",
+   "link": "https://www.esgtoday.com/india-releases-adaptation-first-climate-finance-taxonomy-framework/?utm_source=rss&utm_medium=rss&utm_campaign=india-releases-adaptation-first-climate-finance-taxonomy-framework",
+   "source": "ESG Today",
+   "region": "international",
+   "tags": [
+    "Finance",
+    "Reporting & standards"
+   ],
+   "summary": "India’s Ministry of Finance announced the release of its finalized framework for its upcoming Climate",
+   "image": "https://www.esgtoday.com/wp-content/uploads/2026/12/India-ministry-of-finance.jpg",
+   "image_checked": false,
+   "published": "2026-12-23T12:55+00:00",
+   "first_seen": "2026-12-23T16:44+00:00"
+  },
+  {
+   "id": "ff5793b54d3e",
+   "title": "DHL to Purchase Over 600 Million Liters of Sustainable Aviation Fuel in Expanded Deal with SAF One",
+   "link": "https://www.esgtoday.com/dhl-to-purchase-over-600-million-liters-of-sustainable-aviation-fuel-in-expanded-deal-with-saf-one/?utm_source=rss&utm_medium=rss&utm_campaign=dhl-to-purchase-over-600-million-liters-of-sustainable-aviation-fuel-in-expanded-deal-with-saf-one",
+   "source": "ESG Today",
+   "region": "international",
+   "tags": [
+    "Transport & cities",
+    "Supply chain & procurement"
+   ],
+   "summary": "International express service provider DHL Express announced an expanded agreement with Dubai-based sustainable aviation fuel",
+   "image": "https://www.esgtoday.com/wp-content/uploads/2026/12/DHL-plane6.jpg",
+   "image_checked": false,
+   "published": "2026-12-23T10:50+00:00",
+   "first_seen": "2026-12-23T16:44+00:00"
+  },
+  {
+   "id": "321ac4747045",
+   "title": "The Year in Climate: The Planet Kept Warming. The UN Stalled. Voters Revolted.",
+   "link": "https://insideclimatenews.org/news/23122026/2026-year-in-climate/",
+   "source": "Inside Climate News",
+   "region": "international",
+   "tags": [
+    "Climate & nature"
+   ],
+   "summary": "There is a saying, often repeated in climate debates: When you’re in a hole, stop digging. In 2026, the hole got frighteningly deep. The planet crossed a threshold for average temperature that scientists have long warned would trigger a cascade of worsening…",
+   "image": "https://insideclimatenews.org/wp-content/uploads/2026/12/GettyImages-2283878007.jpg",
+   "image_checked": 2,
+   "published": "2026-12-23T10:00+00:00",
+   "first_seen": "2026-12-23T16:44+00:00"
+  },
+  {
+   "id": "dbde374e2104",
+   "title": "Plastic Recycling’s False Promise Swamps Developing Countries With Waste",
+   "link": "https://insideclimatenews.org/news/23122026/guatemala-plastic-recycling-false-promise/",
+   "source": "Inside Climate News",
+   "region": "international",
+   "tags": [
+    "Supply chain & procurement"
+   ],
+   "summary": "Prisoners of Plastic: Third in a series about the health and environmental harms of open burning of plastic in low-resource countries like Guatemala. This story was supported by the Pulitzer Center. JALAPA, Guatemala—Néstor Rodriguez has big plans for…",
+   "image": "https://insideclimatenews.org/wp-content/uploads/2026/12/Guatemala-Plastic-Waste-0828.jpg",
+   "image_checked": 2,
+   "published": "2026-12-23T09:55+00:00",
+   "first_seen": "2026-12-23T16:44+00:00"
+  },
+  {
+   "id": "997d0318a088",
+   "title": "Making New York City’s Clean Energy Transition Affordable for All",
+   "link": "https://insideclimatenews.org/news/23122026/making-new-york-citys-clean-energy-transition-affordable-for-all/",
+   "source": "Inside Climate News",
+   "region": "international",
+   "tags": [
+    "Buildings & energy",
+    "Transport & cities"
+   ],
+   "summary": "New Yorkers pay some of the highest electricity prices in the country. As climate change intensifies cooling needs and winter brings increased demand for heating, many households struggle to afford the energy required to keep their homes at safe temperatures.…",
+   "image": "https://insideclimatenews.org/wp-content/uploads/2026/12/GettyImages-2236988518-1024x683.jpg",
+   "image_checked": 2,
+   "published": "2026-12-23T09:45+00:00",
+   "first_seen": "2026-12-23T16:44+00:00"
+  },
+  {
+   "id": "19a8b8154a2e",
+   "title": "Entre Aceros AZA, Puerto Ventanas y Seacape: Alianza industrial y portuaria impulsa exportación de más de 31 mil toneladas de acero verde chileno a Perú",
+   "link": "https://www.paiscircular.cl/empresa-e-innovacion/entre-aceros-aza-puerto-ventanas-y-seacape-alianza-industrial-y-portuaria-impulsa-exportacion-de-mas-de-31-mil-toneladas-de-acero-verde-chileno-a-peru/",
+   "source": "País Circular (Chile)",
+   "region": "latam",
+   "tags": [
+    "Buildings & energy"
+   ],
+   "summary": "El embarque, producido por Aceros AZA a partir de chatarra ferrosa reciclada y energía eléctrica 100% renovable, demuestra la capacidad de la industria nacional para crecer, invertir en estándares logísticos y competir en mercados exigentes. “Estamos…",
+   "image": "https://www.paiscircular.cl/wp-content/uploads/2026/12/aza.jpg",
+   "image_checked": false,
+   "published": "2026-12-23T09:00+00:00",
+   "first_seen": "2026-12-23T16:44+00:00"
+  },
+  {
+   "id": "b8ef6f388d70",
+   "title": "Giant Nova Scotia wind project rises to challenge old power order",
+   "link": "https://www.nationalobserver.com/2026/12/18/analysis/giant-nova-scotia-wind-project-rises-challenge-old-power-order",
+   "source": "Canada's National Observer",
+   "region": "canada",
+   "tags": [
+    "Buildings & energy",
+    "Policy"
+   ],
+   "summary": "Deep in Nova Scotia’s historic forestry heartland, 33 turbines will soon stretch into the sky. But the near 150-megawatt Mersey River wind farm is about more than renewable energy: it could end the provincial utility’s power monopoly and help reinvent the…",
+   "image": "",
+   "image_checked": 2,
+   "published": "2026-12-23T08:55+00:00",
+   "first_seen": "2026-12-23T16:44+00:00"
+  },
+  {
+   "id": "960fbb0e976e",
+   "title": "The path to net-zero is electric. It's time to build",
+   "link": "https://www.nationalobserver.com/2026/12/22/opinion/net-zero-electric-grid-federal",
+   "source": "Canada's National Observer",
+   "region": "canada",
+   "tags": [
+    "Buildings & energy"
+   ],
+   "summary": "We must not fall victim to the fallacy that a nation must choose between economic growth and climate action. We can generate prosperity and maintain affordability, while cutting emissions to net-zero by 2050.",
+   "image": "",
+   "image_checked": 2,
+   "published": "2026-12-23T08:55+00:00",
+   "first_seen": "2026-12-23T16:44+00:00"
+  },
+  {
+   "id": "1006b75621ea",
+   "title": "Five North Carolina towns get federal grant for clean energy microgrids",
+   "link": "https://www.canarymedia.com/articles/clean-energy/five-north-carolina-towns-microgrids",
+   "source": "Canary Media",
+   "region": "international",
+   "tags": [
+    "Buildings & energy",
+    "Policy"
+   ],
+   "summary": "When it comes to household electricity, the people of Farmville, North Carolina, are especially plagued by the two major problems confronting so many across the country: cost and reliability. The town of about 4,600 runs its own grid. But it buys all of its…",
+   "image": "https://img.canarymedia.com/content/uploads/FV1.jpg?auto=compress%2Cformat&crop=focalpoint&fit=crop&fp-x=0.5&fp-y=0.5&h=630&q=82&w=1200&s=4314aaa7f31dbd7ccf30068fccc24177",
+   "image_checked": 2,
+   "published": "2026-12-23T08:30+00:00",
+   "first_seen": "2026-12-23T16:44+00:00"
+  },
+  {
+   "id": "9f575db03d0e",
+   "title": "What to read, watch, and play this holiday if you’re into clean energy",
+   "link": "https://www.canarymedia.com/articles/culture/clean-energy-books-movies-games-recommendations",
+   "source": "Canary Media",
+   "region": "international",
+   "tags": [
+    "Buildings & energy"
+   ],
+   "summary": "2026 is finally coming to a close. For lots of us, that means a holiday break — and a bit more free time than usual. If you’re anything like the Canary Media team (aka a clean energy nerd), you might be in search of something decarbonization-related to sink…",
+   "image": "https://img.canarymedia.com/content/uploads/Reading-list.jpg?auto=compress%2Cformat&crop=focalpoint&fit=crop&fp-x=0.5&fp-y=0.5&h=630&q=82&w=1200&s=ccfa8f3e84a50d0c37b6abcb8ac1c0b5",
+   "image_checked": 2,
+   "published": "2026-12-23T08:30+00:00",
+   "first_seen": "2026-12-23T16:44+00:00"
+  },
+  {
+   "id": "e2c39e87a45c",
+   "title": "Ministro Campos confirma riego con agua contaminada del Mapocho; fiscalía prepara citación a CEO mundial de Anglo American, y Congreso despacha a ley reforma al mercado de capitales",
+   "link": "https://www.ciperchile.cl/2026/12/22/radar-22-12-2026/?utm_source=rss&utm_medium=rss&utm_campaign=radar-22-12-2026",
+   "source": "CIPER Chile",
+   "region": "latam",
+   "tags": [
+    "Policy",
+    "Finance"
+   ],
+   "summary": "La entrada Ministro Campos confirma riego con agua contaminada del Mapocho; fiscalía prepara citación a CEO mundial de Anglo American, y Congreso despacha a ley reforma al mercado de capitales se publicó primero en CIPER Chile .",
+   "image": "https://www.ciperchile.cl/2026/12/22/radar-22-12-2026/?utm_source=rss&utm_medium=rss&utm_campaign=radar-22-12-2026",
+   "image_checked": 2,
+   "published": "2026-12-22T23:01+00:00",
+   "first_seen": "2026-12-23T16:44+00:00"
+  },
+  {
+   "id": "ceb0fdd4d9e9",
+   "title": "Perry Ellis revamps sourcing compliance, risk management through AI",
+   "link": "https://www.supplychaindive.com/news/perry-ellis-revamps-sourcing-compliance-risk-management-through-ai/877268/",
+   "source": "Supply Chain Dive",
+   "region": "international",
+   "tags": [
+    "Supply chain & procurement",
+    "Policy"
+   ],
+   "summary": "The apparel brand tapped Inspectorio to centralize data on environmental sustainability, regulatory compliance and product traceability.",
+   "image": "",
+   "image_checked": 2,
+   "published": "2026-12-22T20:52+00:00",
+   "first_seen": "2026-12-23T16:44+00:00"
+  },
+  {
+   "id": "ff8084ade3f5",
+   "title": "What climate change resolve looks like",
+   "link": "https://climateinstitute.ca/what-climate-change-resolve-looks-like/",
+   "source": "Canadian Climate Institute",
+   "region": "canada",
+   "tags": [
+    "Buildings & energy"
+   ],
+   "summary": "When it comes to Canada's “triple double” on electricity, electrification, and energy efficiency, 2027 needs to be about delivery.",
+   "image": "https://climateinstitute.ca/wp-content/uploads/2026/12/Climate-change-resolve.png",
+   "image_checked": 2,
+   "published": "2026-12-22T19:59+00:00",
+   "first_seen": "2026-12-23T16:44+00:00"
+  },
+  {
+   "id": "c60cca60c0ed",
+   "title": "Canada’s new major-projects law makes a fast lane for bad strategy",
+   "link": "https://corporateknights.com/perspectives/guest-comment/canadas-new-major-projects-law-makes-a-fast-lane-for-bad-strategy/",
+   "source": "Corporate Knights",
+   "region": "canada",
+   "tags": [
+    "Policy",
+    "Buildings & energy"
+   ],
+   "summary": "OPINION | Bill C-39 weakens environmental review, sidelines Indigenous consent and favours oil and gas as the world electrifies",
+   "image": "https://corporateknights.com/wp-content/uploads/2026/12/Mark-Carney.png",
+   "image_checked": 2,
+   "published": "2026-12-22T18:27+00:00",
+   "first_seen": "2026-12-23T16:44+00:00"
+  },
+  {
+   "id": "a79a4ae98029",
+   "title": "Los Lagos da un salto decisivo hacia la economía circular con Centro Tecnológico de más de $17.600 millones",
+   "link": "https://www.paiscircular.cl/economia-circular/los-lagos-da-un-salto-decisivo-hacia-la-economia-circular-con-centro-tecnologico-de-mas-de-17-600-millones/",
+   "source": "País Circular (Chile)",
+   "region": "latam",
+   "tags": [
+    "Supply chain & procurement",
+    "Policy"
+   ],
+   "summary": "La iniciativa, impulsada por el Gobierno Regional de Los Lagos y Corfo, con el liderazgo de la Universidad San Sebastián y la participación de instituciones académicas, empresas, gremios y la Municipalidad de Puerto Montt, busca posicionar a la región como un…",
+   "image": "https://www.paiscircular.cl/wp-content/uploads/2026/12/loslagos.jpg",
+   "image_checked": false,
+   "published": "2026-12-22T17:58+00:00",
+   "first_seen": "2026-12-23T16:44+00:00"
+  },
+  {
+   "id": "8383a13c3bea",
+   "title": "Amazon inks agreements to support new nuclear development at Pennsylvania facility",
+   "link": "https://www.esgdive.com/news/amazon-vistra-x-energy-agreement-ppa-new-nuclear-development-beaver-valley-pa/886592/",
+   "source": "ESG Dive",
+   "region": "international",
+   "tags": [
+    "Buildings & energy",
+    "Policy"
+   ],
+   "summary": "The tech giant signed a joint agreement with utility company Vistra and nuclear developer X-energy to add 960-MW of advanced reactors to a Pennsylvania facility. Amazon also inked a PPA with the utility for existing nuclear capacity.",
+   "image": "https://imgproxy.divecdn.com/j0lD7kzZkAwu88l-aruC2Z-ryi_Jnbmv7EPYa6vOPV8/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9CZWF2ZXJfVmFsbGV5X051Y2xlYXJfUG93ZXJfUGxhbnRfWXdmVm42Uy5qcGc=.webp",
+   "image_checked": false,
+   "published": "2026-12-22T17:48+00:00",
+   "first_seen": "2026-12-23T16:44+00:00"
   },
   {
    "id": "e0622b6658a2",
@@ -259,8 +554,10 @@
    "link": "https://www.nationalobserver.com/2026/12/22/news/mental-health-climate-change-measles-mind-canadas-top-doctor",
    "source": "Canada's National Observer",
    "region": "canada",
-   "tags": [],
-   "summary": "",
+   "tags": [
+    "Policy"
+   ],
+   "summary": "\"Mental health will be a priority for the office of the chief public health officer, without a question, and it's something that matters to me and I will continue to work on throughout my mandate. The COVID pandemic definitely had an impact.",
    "image": "",
    "image_checked": 2,
    "published": "2026-12-22T11:33+00:00",
@@ -291,7 +588,7 @@
    "tags": [
     "Finance"
    ],
-   "summary": "",
+   "summary": "Canadians are being asked whether fossil fuel-fired power should be considered a climate-friendly investment — and if so, under what circumstances — as a public input period opens for long-awaited sustainable finance guidelines.",
    "image": "",
    "image_checked": 2,
    "published": "2026-12-22T11:09+00:00",
@@ -514,10 +811,9 @@
    "source": "Inside Climate News",
    "region": "international",
    "tags": [
-    "Policy",
-    "Climate & nature"
+    "Policy"
    ],
-   "summary": "Coastal Alabama residents, fishers, shrimpers, oystermen and environmental advocates celebrated Sunday as Congress passed a federal law banning the practice they came to call “mud dumping” in the waters of Mobile Bay. “We’re really excited,” said Cade Kistler…",
+   "summary": "This story was updated on Dec. 22, 2026 to include comments from U.S. Sen. Katie Britt. Coastal Alabama residents, fishers, shrimpers, oystermen and environmental advocates celebrated Sunday as Congress passed a federal law banning the practice they came to…",
    "image": "https://insideclimatenews.org/wp-content/uploads/2026/12/Mobile-Bay.jpg",
    "image_checked": 2,
    "published": "2026-12-21T20:08+00:00",
@@ -786,6 +1082,19 @@
    "image_checked": 2,
    "published": "2026-12-21T09:55+00:00",
    "first_seen": "2026-12-21T19:11+00:00"
+  },
+  {
+   "id": "e9bbeb78db79",
+   "title": "Helado de hormiga o chocolate de gusano: la tradición amazónica de comer insectos conquista la alta cocina",
+   "link": "https://elpais.com/america-futura/2026-12-21/helado-de-hormiga-o-chocolate-de-gusano-la-tradicion-amazonica-de-comer-insectos-conquista-la-alta-cocina.html",
+   "source": "El País América Futura",
+   "region": "latam",
+   "tags": [],
+   "summary": "EL PAÍS recorre la selva del Caquetá y entrevista a cuatro chefs colombianos que reinventan la costumbre milenaria de buscar en el suelo sus fuentes de proteína",
+   "image": "https://imagenes.elpais.com/resizer/v2/OE5N5MOUNJAT5FV3DJKENGN6AE.jpg?auth=117ed94449daba2411c50869c4769e177d154a35b3d7c328f2668c7bff2510a6",
+   "image_checked": false,
+   "published": "2026-12-21T09:30+00:00",
+   "first_seen": "2026-12-23T16:44+00:00"
   },
   {
    "id": "531d79863763",
@@ -1965,402 +2274,6 @@
    "image_checked": false,
    "published": "2026-12-16T17:48+00:00",
    "first_seen": "2026-12-16T19:30+00:00"
-  },
-  {
-   "id": "19855cbe134d",
-   "title": "Ocean-powered energy is starting to make waves",
-   "link": "https://corporateknights.com/energy/ocean-powered-energy-is-starting-to-make-waves/",
-   "source": "Corporate Knights",
-   "region": "canada",
-   "tags": [
-    "Buildings & energy",
-    "Climate & nature"
-   ],
-   "summary": "Better testing and new technologies have created a sea change for the emerging wave-power industry",
-   "image": "https://corporateknights.com/wp-content/uploads/2026/12/CKweb_-WavePower_BenoitTardif.jpg",
-   "image_checked": 2,
-   "published": "2026-12-16T16:38+00:00",
-   "first_seen": "2026-12-16T19:30+00:00"
-  },
-  {
-   "id": "84acfadbda86",
-   "title": "Most people say they want to work at companies that prioritize DEI",
-   "link": "https://www.esgdive.com/news/most-people-say-they-want-to-work-at-companies-that-prioritize-dei/886034/",
-   "source": "ESG Dive",
-   "region": "international",
-   "tags": [],
-   "summary": "When managers reinforce corporate diversity and inclusion efforts, workers are more likely to feel that the initiatives offer practical solutions, according to The Conference Board.",
-   "image": "https://imgproxy.divecdn.com/mQHrKOpNearm_MoROMmpvlF5AMl819W6BvcPvlGGJUM/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xNDc0MTU5MjYxLmpwZw==.webp",
-   "image_checked": false,
-   "published": "2026-12-16T16:27+00:00",
-   "first_seen": "2026-12-16T19:30+00:00"
-  },
-  {
-   "id": "25ad5305ee9f",
-   "title": "Informe del SMA advierte que descargas de aguas realizadas por Anglo American no cumplen exigencias de su permiso ambiental",
-   "link": "https://www.ciperchile.cl/2026/12/16/informe-del-sma-advierte-que-descargas-de-aguas-realizadas-por-anglo-american-no-cumplen-exigencias-de-su-permiso-ambiental/?utm_source=rss&utm_medium=rss&utm_campaign=informe-del-sma-advierte-que-descargas-de-aguas-realizadas-por-anglo-american-no-cumplen-exigencias-de-su-permiso-ambiental",
-   "source": "CIPER Chile",
-   "region": "latam",
-   "tags": [],
-   "summary": "La entrada Informe del SMA advierte que descargas de aguas realizadas por Anglo American no cumplen exigencias de su permiso ambiental se publicó primero en CIPER Chile .",
-   "image": "https://www.ciperchile.cl/wp-content/uploads/Anglo_web.png",
-   "image_checked": 2,
-   "published": "2026-12-16T16:15+00:00",
-   "first_seen": "2026-12-16T19:30+00:00"
-  },
-  {
-   "id": "098d4bb089ee",
-   "title": "Fervo Scores $4.8 Billion Loan Commitment from U.S. DOE to Scale Geothermal Energy Project",
-   "link": "https://www.esgtoday.com/fervo-scores-4-8-billion-loan-commitment-from-u-s-doe-to-scale-geothermal-energy-project/?utm_source=rss&utm_medium=rss&utm_campaign=fervo-scores-4-8-billion-loan-commitment-from-u-s-doe-to-scale-geothermal-energy-project",
-   "source": "ESG Today",
-   "region": "international",
-   "tags": [
-    "Buildings & energy",
-    "Finance"
-   ],
-   "summary": "Texas-based geothermal energy project developer Fervo Energy announced that it has secured a conditional commitment",
-   "image": "https://www.esgtoday.com/wp-content/uploads/2026/12/Fervo-energy5.jpg",
-   "image_checked": false,
-   "published": "2026-12-16T15:54+00:00",
-   "first_seen": "2026-12-16T19:30+00:00"
-  },
-  {
-   "id": "e63ed98f311a",
-   "title": "The future of cargo shipping may be powered by wind",
-   "link": "https://corporateknights.com/energy/the-future-of-cargo-shipping-may-be-powered-by-wind/",
-   "source": "Corporate Knights",
-   "region": "canada",
-   "tags": [
-    "Buildings & energy",
-    "Transport & cities"
-   ],
-   "summary": "French company Neoline is bringing wind power back to commercial shipping, with its first cargo vessel reporting 70% fuel savings",
-   "image": "https://corporateknights.com/wp-content/uploads/2026/12/CKweb_-Neoliner_Photo-courtesy-RMK-Marine.jpg",
-   "image_checked": 2,
-   "published": "2026-12-16T15:24+00:00",
-   "first_seen": "2026-12-16T19:30+00:00"
-  },
-  {
-   "id": "8718d2facd5c",
-   "title": "Cinco proyectos de inversión fueron aprobados bajo el plan contra la “permisología” aunque siguen con observaciones ambientales pendientes",
-   "link": "https://www.ciperchile.cl/2026/12/16/cinco-proyectos-de-inversion-fueron-aprobados-bajo-el-plan-contra-la-permisologia-aunque-siguen-con-observaciones-ambientales-pendientes/?utm_source=rss&utm_medium=rss&utm_campaign=cinco-proyectos-de-inversion-fueron-aprobados-bajo-el-plan-contra-la-permisologia-aunque-siguen-con-observaciones-ambientales-pendientes",
-   "source": "CIPER Chile",
-   "region": "latam",
-   "tags": [
-    "Finance"
-   ],
-   "summary": "La entrada Cinco proyectos de inversión fueron aprobados bajo el plan contra la “permisología” aunque siguen con observaciones ambientales pendientes se publicó primero en CIPER Chile .",
-   "image": "https://www.ciperchile.cl/wp-content/uploads/quiroz-web-1.png",
-   "image_checked": 2,
-   "published": "2026-12-16T15:12+00:00",
-   "first_seen": "2026-12-16T19:30+00:00"
-  },
-  {
-   "id": "a37539612282",
-   "title": "Is spending $400 million on planes the fix for B.C.’s worsening wildfire seasons?",
-   "link": "https://thenarwhal.ca/bc-wildfire-action-plan-concerns/?utm_source=rss",
-   "source": "The Narwhal",
-   "region": "canada",
-   "tags": [
-    "Climate & nature",
-    "Policy"
-   ],
-   "summary": "An estimated 430 homes were destroyed in wildfires last year. Here’s why the new government’s plan to spend millions on planes is not the answer",
-   "image": "https://thenarwhal.ca/wp-content/uploads/2026/10/SUPPLIED-De-Havilland-Water-Bomber-Build1-WEB-1400x788.jpg",
-   "image_checked": false,
-   "published": "2026-12-16T15:00+00:00",
-   "first_seen": "2026-12-16T19:30+00:00"
-  },
-  {
-   "id": "8b7fec5b427d",
-   "title": "Assurance Is Coming: Is Your ESG Data Audit-Ready?",
-   "link": "https://www.esgtoday.com/assurance-is-coming-is-your-esg-data-audit-ready/?utm_source=rss&utm_medium=rss&utm_campaign=assurance-is-coming-is-your-esg-data-audit-ready",
-   "source": "ESG Today",
-   "region": "international",
-   "tags": [
-    "Reporting & standards"
-   ],
-   "summary": "Guest post by: Josiani Silveira, CEO of SoftExpert On November 12, the European Commission opened",
-   "image": "https://www.esgtoday.com/wp-content/uploads/2026/12/SoftExpert-Silveira.jpg",
-   "image_checked": false,
-   "published": "2026-12-16T14:26+00:00",
-   "first_seen": "2026-12-16T19:30+00:00"
-  },
-  {
-   "id": "87767b0a3849",
-   "title": "BCG, Bain Sign Reforestation-based Carbon Removal Deals with Mombak",
-   "link": "https://www.esgtoday.com/bcg-bain-sign-reforestation-based-carbon-removal-deals-with-mombak/?utm_source=rss&utm_medium=rss&utm_campaign=bcg-bain-sign-reforestation-based-carbon-removal-deals-with-mombak",
-   "source": "ESG Today",
-   "region": "international",
-   "tags": [
-    "Carbon markets",
-    "Climate & nature"
-   ],
-   "summary": "Brazil-based carbon project developer Mombak announced that it has signed a series of new carbon",
-   "image": "https://www.esgtoday.com/wp-content/uploads/2026/12/Mombak-reforestation.jpg",
-   "image_checked": false,
-   "published": "2026-12-16T14:00+00:00",
-   "first_seen": "2026-12-16T19:30+00:00"
-  },
-  {
-   "id": "2dc3a1aa06ad",
-   "title": "Northern Ontario residents worry glyphosate use in forestry is harming white ‘spirit moose’",
-   "link": "https://thenarwhal.ca/northern-ontario-glyphosate-moose-boreal-forest/?utm_source=rss",
-   "source": "The Narwhal",
-   "region": "canada",
-   "tags": [
-    "Climate & nature"
-   ],
-   "summary": "Stop the Spray advocates see the genetically rare moose as a symbol of land stewardship. Scientists are still trying to figure out how much of a threat the herbicide poses",
-   "image": "https://thenarwhal.ca/wp-content/uploads/2026/12/ON-White-Moose-Clement-1-WEB-1400x830.jpeg",
-   "image_checked": false,
-   "published": "2026-12-16T13:00+00:00",
-   "first_seen": "2026-12-16T19:30+00:00"
-  },
-  {
-   "id": "9f98e5dd1fb7",
-   "title": "Bureau Veritas Acquires European Renewables Advisory Platform Everoze Group",
-   "link": "https://www.esgtoday.com/bureau-veritas-acquires-european-renewables-advisory-platform-everoze-group/?utm_source=rss&utm_medium=rss&utm_campaign=bureau-veritas-acquires-european-renewables-advisory-platform-everoze-group",
-   "source": "ESG Today",
-   "region": "international",
-   "tags": [
-    "Buildings & energy"
-   ],
-   "summary": "France-based testing, inspection and certification services provider Bureau Veritas announced the acquisition of European renewables",
-   "image": "https://www.esgtoday.com/wp-content/uploads/2026/12/Bureau-Veritas.jpg",
-   "image_checked": false,
-   "published": "2026-12-16T12:49+00:00",
-   "first_seen": "2026-12-16T19:30+00:00"
-  },
-  {
-   "id": "98dc3248feff",
-   "title": "SLR Acquires Environmental and Sustainability Engineering Company GICON",
-   "link": "https://www.esgtoday.com/slr-acquires-environmental-and-sustainability-engineering-company-gicon/?utm_source=rss&utm_medium=rss&utm_campaign=slr-acquires-environmental-and-sustainability-engineering-company-gicon",
-   "source": "ESG Today",
-   "region": "international",
-   "tags": [],
-   "summary": "UK-based sustainability-focused consulting firm SLR announced today the acquisition of environmental and sustainability engineering company",
-   "image": "https://www.esgtoday.com/wp-content/uploads/2026/12/Gicon.jpg",
-   "image_checked": false,
-   "published": "2026-12-16T12:01+00:00",
-   "first_seen": "2026-12-16T19:30+00:00"
-  },
-  {
-   "id": "00e11527add6",
-   "title": "From BC wildfires to Toronto snow: Canada's wildest weather of 2026",
-   "link": "https://www.nationalobserver.com/2026/12/16/news/bc-wildfires-toronto-snow-canadas-wildest-weather-2026",
-   "source": "Canada's National Observer",
-   "region": "canada",
-   "tags": [
-    "Climate & nature"
-   ],
-   "summary": "",
-   "image": "",
-   "image_checked": 2,
-   "published": "2026-12-16T11:18+00:00",
-   "first_seen": "2026-12-16T19:30+00:00"
-  },
-  {
-   "id": "35dcdb45ceda",
-   "title": "Integrum ESG Acquires Sustainable Investing Research Provider Ethical Screening",
-   "link": "https://www.esgtoday.com/integrum-esg-acquires-sustainable-investing-research-provider-ethical-screening/?utm_source=rss&utm_medium=rss&utm_campaign=integrum-esg-acquires-sustainable-investing-research-provider-ethical-screening",
-   "source": "ESG Today",
-   "region": "international",
-   "tags": [],
-   "summary": "ESG investing data-focused software provider Integrum ESG announced today the acquisition of sustainability-focused investing research",
-   "image": "https://www.esgtoday.com/wp-content/uploads/2026/12/Ethical-Screening.jpg",
-   "image_checked": false,
-   "published": "2026-12-16T11:14+00:00",
-   "first_seen": "2026-12-16T19:30+00:00"
-  },
-  {
-   "id": "e7422d044486",
-   "title": "EU Commission Launches Circular Economy Act",
-   "link": "https://www.esgtoday.com/eu-commission-launches-circular-economy-act/?utm_source=rss&utm_medium=rss&utm_campaign=eu-commission-launches-circular-economy-act",
-   "source": "ESG Today",
-   "region": "international",
-   "tags": [
-    "Supply chain & procurement"
-   ],
-   "summary": "The European Commission announced the release of its long-awaited Circular Economy Act (CEA), with the",
-   "image": "https://www.esgtoday.com/wp-content/uploads/2026/12/EU-Circular-economy.jpg",
-   "image_checked": false,
-   "published": "2026-12-16T10:43+00:00",
-   "first_seen": "2026-12-16T19:30+00:00"
-  },
-  {
-   "id": "d0044e8d99c0",
-   "title": "Sen. Warren Revives $2 Trillion ‘Buy Green’ and ‘Build Green’ Proposals",
-   "link": "https://insideclimatenews.org/news/16122026/sen-warren-clean-energy-proposals/",
-   "source": "Inside Climate News",
-   "region": "international",
-   "tags": [
-    "Policy",
-    "Buildings & energy"
-   ],
-   "summary": "As Democrats prepare to take control of Congress in the new year, some climate advocates on Capitol Hill are reviving a push for big direct federal investment in clean energy. Sen. Elizabeth Warren (D-Mass.), who will hold the No. 3 spot in the Senate…",
-   "image": "https://insideclimatenews.org/wp-content/uploads/2026/12/GettyImages-2296771949-1024x683.jpg",
-   "image_checked": 2,
-   "published": "2026-12-16T10:00+00:00",
-   "first_seen": "2026-12-16T19:30+00:00"
-  },
-  {
-   "id": "fff97962e1c7",
-   "title": "Nearly 1,000 People Could Be at Risk if Lake Purdy Dam Fails. Many Didn’t Know.",
-   "link": "https://insideclimatenews.org/news/16122026/lake-purdy-dam-breach-resident-risk/",
-   "source": "Inside Climate News",
-   "region": "international",
-   "tags": [],
-   "summary": "The Dam Next Door: Third in a partnership with WBHM and Birmingham Watch about structural stability and safety issues at the Lake Purdy Dam in Shelby County, Alabama. Read part one and part two of the series. Matt Scalici spent much of his teenage years…",
-   "image": "https://insideclimatenews.org/wp-content/uploads/2026/12/MattScalici_12-14-2026_002-1024x682.jpg",
-   "image_checked": 2,
-   "published": "2026-12-16T09:55+00:00",
-   "first_seen": "2026-12-16T19:30+00:00"
-  },
-  {
-   "id": "e48645a7e1a4",
-   "title": "The Loophole Fueling Overfishing and Crew Abuse at Sea",
-   "link": "https://insideclimatenews.org/news/16122026/loophole-fuels-overfishing-and-crew-abuse-issues/",
-   "source": "Inside Climate News",
-   "region": "international",
-   "tags": [
-    "Climate & nature"
-   ],
-   "summary": "Inside a beachfront Pacific Island resort, teams of global bureaucrats haggled this month over tuna quotas and wildlife protections. A world away from the large, rusted open-ocean fishing boats they were discussing, they were surrounded instead by calm…",
-   "image": "https://insideclimatenews.org/wp-content/uploads/2026/12/GettyImages-2226281143-1024x683.jpg",
-   "image_checked": 2,
-   "published": "2026-12-16T09:50+00:00",
-   "first_seen": "2026-12-16T19:30+00:00"
-  },
-  {
-   "id": "4e1ad4a9c47c",
-   "title": "Tim Coles, promotor del concepto de créditos de biodiversidad: “Es un mercado emergente, pero ahí es donde Chile lleva la delantera”",
-   "link": "https://www.paiscircular.cl/biodiversidad/tim-coles-creador-del-concepto-de-creditos-de-biodiversidad-chile-tiene-una-oportunidad-fantastica/",
-   "source": "País Circular (Chile)",
-   "region": "latam",
-   "tags": [
-    "Finance",
-    "Climate & nature"
-   ],
-   "summary": "En el marco de su visita a Chile, el experto británico, Dr. Tim Coles, compartió experiencia internacional para fortalecer el financiamiento de la conservación de la biodiversidad en el país. El promotor del concepto de créditos de biodiversidad, en…",
-   "image": "https://www.paiscircular.cl/wp-content/uploads/2026/12/holll222.jpg",
-   "image_checked": false,
-   "published": "2026-12-16T09:00+00:00",
-   "first_seen": "2026-12-16T19:30+00:00"
-  },
-  {
-   "id": "9086c3914860",
-   "title": "Canada’s climate leadership is a myth — Canada is the worst G7 climate laggard",
-   "link": "https://www.nationalobserver.com/2026/12/14/analysis/canadas-climate-leadership-myth-canada-worst-g7-climate-laggard",
-   "source": "Canada's National Observer",
-   "region": "canada",
-   "tags": [],
-   "summary": "Climate change is driven by cumulative emissions. These charts show how Canada and it’s G7 peers rank on reining them in.",
-   "image": "",
-   "image_checked": 2,
-   "published": "2026-12-16T08:55+00:00",
-   "first_seen": "2026-12-16T19:30+00:00"
-  },
-  {
-   "id": "4d60795bd0e0",
-   "title": "Cybersecurity faces daunting challenges",
-   "link": "https://www.nationalobserver.com/2026/12/15/opinion/cybersecurity-challenges-ai",
-   "source": "Canada's National Observer",
-   "region": "canada",
-   "tags": [],
-   "summary": "The cybersecurity model that has served us well until now is, quite simply, no longer sustainable. Something new is emerging. Brace yourselves. Cyber disruptions have grown in scale, volume and importance.",
-   "image": "",
-   "image_checked": 2,
-   "published": "2026-12-16T08:55+00:00",
-   "first_seen": "2026-12-16T19:30+00:00"
-  },
-  {
-   "id": "302350d44a94",
-   "title": "Scientists call for ‘independent’ assessment of CarbonRun project",
-   "link": "https://www.nationalobserver.com/2026/12/15/news/scientists-independent-assessment-carbon-project",
-   "source": "Canada's National Observer",
-   "region": "canada",
-   "tags": [],
-   "summary": "Scientists at the Université du Québec à Trois-Rivières (UQTR) and the Fondation Rivières are calling for a thorough environmental assessment of a carbon sequestration project proposed by CarbonRun, a company that wants to dissolve up to 45,000 tonnes of…",
-   "image": "",
-   "image_checked": 2,
-   "published": "2026-12-16T08:55+00:00",
-   "first_seen": "2026-12-16T19:30+00:00"
-  },
-  {
-   "id": "0271b6f50c1c",
-   "title": "Can small modular reactors overcome setbacks and revive nuclear power?",
-   "link": "https://www.canarymedia.com/articles/nuclear/small-modular-reactors-nuclear-ge-vernova-hitachi-darlington-ontario",
-   "source": "Canary Media",
-   "region": "international",
-   "tags": [
-    "Buildings & energy"
-   ],
-   "summary": "America’s nuclear power industry has a problem: Its output has barely budged in decades. Small modular reactors could boost uptake of the carbon-free energy source, which proponents say is crucial for deep decarbonization . They argue that SMRs are cheaper…",
-   "image": "https://img.canarymedia.com/content/uploads/darlington-rendering.jpg?auto=compress%2Cformat&crop=focalpoint&fit=crop&fp-x=0.5&fp-y=0.5&h=630&q=82&w=1200&s=db2228e4f427ab88963ec5a6ac8dd1d1",
-   "image_checked": 2,
-   "published": "2026-12-16T08:30+00:00",
-   "first_seen": "2026-12-16T19:30+00:00"
-  },
-  {
-   "id": "6c81c87fd57a",
-   "title": "What Iceland’s embrace of geothermal energy can teach the US",
-   "link": "https://www.canarymedia.com/articles/geothermal/iceland-geothermal-energy-lessons",
-   "source": "Canary Media",
-   "region": "international",
-   "tags": [
-    "Buildings & energy",
-    "Finance"
-   ],
-   "summary": "Proof of the heat trapped in the Icelandic earth is everywhere you go in the Nordic country. Wisps of steam rise constantly from fissures in the volcanic rock around the capital city of Reykjavík. Tourists and locals alike soak in pools naturally warmed by…",
-   "image": "https://img.canarymedia.com/content/uploads/Iceland-SteamPlumes.jpeg?auto=compress%2Cformat&crop=focalpoint&fit=crop&fp-x=0.5&fp-y=0.5&h=630&q=82&w=1200&s=55d467900d2b0c11347e6d050cc23ba8",
-   "image_checked": 2,
-   "published": "2026-12-16T08:30+00:00",
-   "first_seen": "2026-12-16T19:30+00:00"
-  },
-  {
-   "id": "fe2a2dec434f",
-   "title": "Ley REP: ¿Estamos generando los incentivos correctos?",
-   "link": "https://www.paiscircular.cl/opinion/ley-rep-estamos-generando-los-incentivos-correctos/",
-   "source": "País Circular (Chile)",
-   "region": "latam",
-   "tags": [
-    "Policy"
-   ],
-   "summary": "\"Transcurridos casi cuatro años desde el inicio de las obligaciones REP para neumáticos, aún no se encuentran disponibles públicamente ni los datos completos y actualizados de las líneas base declaradas por los sistemas de gestión, ni el listado de las…",
-   "image": "https://www.paiscircular.cl/wp-content/uploads/2026/01/nfu.jpg",
-   "image_checked": 2,
-   "published": "2026-12-15T23:04+00:00",
-   "first_seen": "2026-12-16T04:24+00:00"
-  },
-  {
-   "id": "09a04094b5ae",
-   "title": "Canada’s top 10 weather stories of 2026",
-   "link": "https://www.canada.ca/en/environment-climate-change/news/2026/12/canadas-top-10-weather-stories-of-2026.html",
-   "source": "Environment and Climate Change Canada",
-   "region": "canada",
-   "tags": [],
-   "summary": "Throughout 2026, Environment and Climate Change Canada meteorologists worked around the clock to issue timely forecasts and alerts, helping Canadians prepare and stay safe during severe weather.",
-   "image": "https://www.canada.ca/en/environment-climate-change/news/2026/12/canadas-top-10-weather-stories-of-2026.html",
-   "image_checked": 2,
-   "published": "2026-12-15T18:40+00:00",
-   "first_seen": "2026-12-16T04:24+00:00"
-  },
-  {
-   "id": "88e4dac26779",
-   "title": "Government’s Algoma clean steel investment will help build Canada’s competitiveness",
-   "link": "https://cleanenergycanada.org/governments-algoma-clean-steel-investment-will-help-build-canadas-competitiveness/",
-   "source": "Clean Energy Canada",
-   "region": "canada",
-   "tags": [
-    "Policy",
-    "Finance"
-   ],
-   "summary": "TORONTO — Jana Elbrecht, senior policy advisor at Clean Energy Canada, made the following statement in response to Minister Mélanie Joly’s announcement of an investment in Algoma Steel: “Expanding low-carbon steel production in Sault Ste. Marie is a win for…",
-   "image": "https://cleanenergycanada.org/wp-content/uploads/2026/12/niloy-tanvirul-EtSdOze5wO0-unsplash-1-1200x630.jpg",
-   "image_checked": 2,
-   "published": "2026-12-15T18:05+00:00",
-   "first_seen": "2026-12-16T04:24+00:00"
   }
  ]
 }
