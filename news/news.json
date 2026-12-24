@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T16:50+00:00",
+ "updated": "2026-12-24T16:53+00:00",
  "sources_ok": [
   "The Narwhal",
   "Corporate Knights",
@@ -83,6 +83,21 @@
   ]
  },
  "items": [
+  {
+   "id": "d2d27de8905b",
+   "title": "Nuestro querido Mapocho está enfermo y no lo supimos cuidar a tiempo",
+   "link": "https://www.paiscircular.cl/opinion/nuestro-querido-mapocho-esta-enfermo-y-no-lo-supimos-cuidar-a-tiempo/",
+   "source": "País Circular (Chile)",
+   "region": "latam",
+   "tags": [
+    "Policy"
+   ],
+   "summary": "\"Sería cómodo quedarnos en apuntar con el dedo a la minera. Tendrá que responder por lo que le corresponda, y para eso están la autoridad y los tribunales. Pero también tenemos que mirarnos a nosotros mismos, porque los estándares los ponemos nosotros. Chile…",
+   "image": "https://www.paiscircular.cl/wp-content/uploads/2026/12/mapocho.jpg",
+   "image_checked": 2,
+   "published": "2026-12-24T16:52+00:00",
+   "first_seen": "2026-12-24T16:53+00:00"
+  },
   {
    "id": "e9dd6fbe4aa7",
    "title": "We nearly lost the ‘anti-famine’ kingnut tree. A quest to save it — and ourselves",
