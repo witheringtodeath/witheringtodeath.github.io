@@ -1,39 +1,36 @@
 {
- "updated": "2026-12-25T16:40+00:00",
+ "updated": "2026-12-25T16:50+00:00",
  "sources_ok": [
   "The Narwhal",
   "Corporate Knights",
   "Electric Autonomy Canada",
   "Canada's National Observer",
   "Canadian Climate Institute",
+  "Clean Energy Canada",
   "Global News",
   "Environment and Climate Change Canada",
   "ESG Today",
   "Carbon Brief",
   "Inside Climate News",
   "Canary Media",
+  "UN News",
   "ESG Dive",
   "Supply Chain Dive",
   "El País América Futura",
+  "País Circular (Chile)",
   "CIPER Chile"
  ],
  "sources_failed": [
   "The Energy Mix",
   "CBC News",
-  "Clean Energy Canada",
-  "UN News",
   "Carbon Herald",
-  "Noticias ONU",
-  "País Circular (Chile)"
+  "Noticias ONU"
  ],
  "sources_errors": {
-  "The Energy Mix": "not well-formed (invalid token): line 1, column 119",
+  "The Energy Mix": "Remote end closed connection without response",
   "CBC News": "The read operation timed out",
-  "Clean Energy Canada": "HTTP Error 415: Unsupported Media Type",
-  "UN News": "not well-formed (invalid token): line 1, column 0",
-  "Carbon Herald": "not well-formed (invalid token): line 1, column 119",
-  "Noticias ONU": "not well-formed (invalid token): line 1, column 0",
-  "País Circular (Chile)": "HTTP Error 415: Unsupported Media Type"
+  "Carbon Herald": "Remote end closed connection without response",
+  "Noticias ONU": "not well-formed (invalid token): line 1, column 0"
  },
  "topics": [
   "Reporting & standards",
@@ -1750,21 +1747,6 @@
    "image": "https://img.canarymedia.com/content/uploads/Solar-panels-and-cows-Hinesburg-Vermont_GettyImages-451565276.jpg?auto=compress%2Cformat&crop=focalpoint&fit=crop&fp-x=0.5&fp-y=0.5&h=630&q=82&w=1200&s=09d8259eb4dd0679ab648205992b8379",
    "image_checked": 2,
    "published": "2026-12-18T17:00+00:00",
-   "first_seen": "2026-12-19T15:03+00:00"
-  },
-  {
-   "id": "a2829bfb38a4",
-   "title": "The 10 biggest US clean energy stories of 2026",
-   "link": "https://www.canarymedia.com/articles/clean-energy/biggest-us-clean-energy-stories-2026",
-   "source": "Canary Media",
-   "region": "international",
-   "tags": [
-    "Buildings & energy"
-   ],
-   "summary": "This analysis and news roundup come from the Canary Media Weekly newsletter. Sign up to get it every Friday. Phew. We’ve nearly made it through a year that started with a war and ended with the passage of America’s most consequential energy permitting reform…",
-   "image": "https://img.canarymedia.com/content/uploads/SunZia-turbine-and-transmission-tower_AP26086266459835.jpg?auto=compress%2Cformat&crop=focalpoint&fit=crop&fp-x=0.5&fp-y=0.5&h=630&q=82&w=1200&s=ac065f34d7a58d385c19f07037c22d6e",
-   "image_checked": 2,
-   "published": "2026-12-18T16:42+00:00",
    "first_seen": "2026-12-19T15:03+00:00"
   }
  ]
