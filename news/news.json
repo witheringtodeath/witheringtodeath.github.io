@@ -1,12 +1,11 @@
 {
- "updated": "2026-12-26T15:53+00:00",
+ "updated": "2026-12-26T15:56+00:00",
  "sources_ok": [
   "The Narwhal",
   "Corporate Knights",
   "Electric Autonomy Canada",
   "Canada's National Observer",
   "Canadian Climate Institute",
-  "Clean Energy Canada",
   "Global News",
   "Environment and Climate Change Canada",
   "ESG Today",
@@ -17,20 +16,23 @@
   "Supply Chain Dive",
   "Noticias ONU",
   "El País América Futura",
-  "País Circular (Chile)",
   "CIPER Chile"
  ],
  "sources_failed": [
   "The Energy Mix",
   "CBC News",
+  "Clean Energy Canada",
   "UN News",
-  "Carbon Herald"
+  "Carbon Herald",
+  "País Circular (Chile)"
  ],
  "sources_errors": {
-  "The Energy Mix": "Remote end closed connection without response",
+  "The Energy Mix": "not well-formed (invalid token): line 1, column 119",
   "CBC News": "The read operation timed out",
+  "Clean Energy Canada": "HTTP Error 415: Unsupported Media Type",
   "UN News": "not well-formed (invalid token): line 1, column 0",
-  "Carbon Herald": "Remote end closed connection without response"
+  "Carbon Herald": "not well-formed (invalid token): line 1, column 119",
+  "País Circular (Chile)": "HTTP Error 415: Unsupported Media Type"
  },
  "topics": [
   "Reporting & standards",
@@ -388,7 +390,7 @@
   },
   {
    "id": "18efb15a330c",
-   "title": "CSR teams focused on business integration as budgets stay flat for 2027",
+   "title": "CSR teams focused on business integration as budgets stay flat for 2027: ACCP",
    "link": "https://www.esgdive.com/news/csr-teams-focused-on-business-integration-as-budgets-stay-flat-for-2027-ac/886732/",
    "source": "ESG Dive",
    "region": "international",
