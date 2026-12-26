@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T16:53+00:00",
+ "updated": "2026-12-26T15:45+00:00",
  "sources_ok": [
   "The Narwhal",
   "Corporate Knights",
@@ -15,6 +15,7 @@
   "Canary Media",
   "ESG Dive",
   "Supply Chain Dive",
+  "Noticias ONU",
   "El País América Futura",
   "País Circular (Chile)",
   "CIPER Chile"
@@ -23,15 +24,13 @@
   "The Energy Mix",
   "CBC News",
   "UN News",
-  "Carbon Herald",
-  "Noticias ONU"
+  "Carbon Herald"
  ],
  "sources_errors": {
   "The Energy Mix": "Remote end closed connection without response",
   "CBC News": "The read operation timed out",
   "UN News": "not well-formed (invalid token): line 1, column 0",
-  "Carbon Herald": "Remote end closed connection without response",
-  "Noticias ONU": "not well-formed (invalid token): line 1, column 0"
+  "Carbon Herald": "Remote end closed connection without response"
  },
  "topics": [
   "Reporting & standards",
@@ -44,23 +43,16 @@
   "Transport & cities"
  ],
  "top": {
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "ids": [
-   "1802d63fd824",
-   "d52b2c693842",
-   "2c8a212d3676",
-   "dc463c406189",
-   "a0d2df287fda"
+   "39d08a4d2dc0",
+   "5eee1b2070b9",
+   "b0c7f91daf87",
+   "a823072e439d",
+   "e6d36b58b826"
   ]
  },
  "top_history": {
-  "2026-12-22": [
-   "3b109f8c5cb9",
-   "36472ecadbf4",
-   "e0622b6658a2",
-   "5f56b2078fad",
-   "d10d979fe79e"
-  ],
   "2026-12-23": [
    "cfb5b9307a18",
    "5afc6bea70b6",
@@ -81,9 +73,45 @@
    "2c8a212d3676",
    "dc463c406189",
    "a0d2df287fda"
+  ],
+  "2026-12-26": [
+   "39d08a4d2dc0",
+   "5eee1b2070b9",
+   "b0c7f91daf87",
+   "a823072e439d",
+   "e6d36b58b826"
   ]
  },
  "items": [
+  {
+   "id": "5eee1b2070b9",
+   "title": "Florida Is at War with Mosquitoes. Beekeepers Are Worried.",
+   "link": "https://insideclimatenews.org/news/26122026/florida-dengue-fever-control-efforts-affecting-honeybees/",
+   "source": "Inside Climate News",
+   "region": "international",
+   "tags": [],
+   "summary": "A helicopter buzzed over Kayla Mabesoone’s house in the coastal community of Hudson in west central Florida, spraying a fine mist of pesticides over her acre of land and flying just over her backyard beehive. Honeybees traveling home for the night, she said…",
+   "image": "https://insideclimatenews.org/wp-content/uploads/2026/12/3_TampaBayBeeKeepers-1024x683.jpg",
+   "image_checked": 2,
+   "published": "2026-12-26T10:00+00:00",
+   "first_seen": "2026-12-26T15:45+00:00"
+  },
+  {
+   "id": "39d08a4d2dc0",
+   "title": "Local Leaders Are Cheering Chesapeake Pollution Grades. Scientists Say It’s Not So Simple",
+   "link": "https://insideclimatenews.org/news/26122026/local-leaders-are-cheering-chesapeake-pollution-grades-scientists-say-its-not-so-simple/",
+   "source": "Inside Climate News",
+   "region": "international",
+   "tags": [
+    "Policy",
+    "Climate & nature"
+   ],
+   "summary": "Virginia Gov. Abigail Spanberger’s recent election as chair of the Chesapeake Bay Program’s executive council has prompted fresh questions about whether the program’s governance, policies and progress indicators are adequate for attaining cleanup successes…",
+   "image": "https://insideclimatenews.org/wp-content/uploads/2026/12/GettyImages-2169273356-1024x683.jpg",
+   "image_checked": 2,
+   "published": "2026-12-26T09:55+00:00",
+   "first_seen": "2026-12-26T15:45+00:00"
+  },
   {
    "id": "2c8a212d3676",
    "title": "Crisis advocate urges Canada to test German disaster-volunteer plan",
@@ -360,7 +388,7 @@
   },
   {
    "id": "18efb15a330c",
-   "title": "CSR teams focused on business integration as budgets stay flat for 2027",
+   "title": "CSR teams focused on business integration as budgets stay flat for 2027: ACCP",
    "link": "https://www.esgdive.com/news/csr-teams-focused-on-business-integration-as-budgets-stay-flat-for-2027-ac/886732/",
    "source": "ESG Dive",
    "region": "international",
@@ -1625,130 +1653,6 @@
    "image_checked": 2,
    "published": "2026-12-19T16:10+00:00",
    "first_seen": "2026-12-20T15:18+00:00"
-  },
-  {
-   "id": "c2ae54786607",
-   "title": "Alabama’s Attorney General Is the State’s Utility Ratepayer Advocate—but the State Hasn’t Delivered Required Funding for 13 Years",
-   "link": "https://insideclimatenews.org/news/19122026/alabama-attorney-general-utility-advocate-funding/",
-   "source": "Inside Climate News",
-   "region": "international",
-   "tags": [
-    "Buildings & energy",
-    "Finance"
-   ],
-   "summary": "Wired for Profit: Eighth in a series about Alabama Power’s influence over electric rates, renewable energy, pollution and politics in the Yellowhammer State. Earlier this year, the Alabama attorney general’s office spent $44,231 to hire an expert witness to…",
-   "image": "https://insideclimatenews.org/wp-content/uploads/2026/12/GettyImages-564100435-1024x683.jpg",
-   "image_checked": 2,
-   "published": "2026-12-19T10:00+00:00",
-   "first_seen": "2026-12-19T15:03+00:00"
-  },
-  {
-   "id": "c18e1467e3ef",
-   "title": "Casino Monticello y fin de semana en Mostazal: qué hacer",
-   "link": "https://www.paiscircular.cl/tendencias/casino-monticello-y-fin-de-semana-en-mostazal-que-hacer/",
-   "source": "País Circular (Chile)",
-   "region": "latam",
-   "tags": [],
-   "summary": "Cómo armar dos días en Mostazal: ruta desde Santiago, peajes, alojamiento, restoranes del Paseo Monticello y precios estimados por persona.",
-   "image": "https://www.paiscircular.cl/wp-content/uploads/2026/12/casino-monticello-fin-de-semana-mostazal.jpg",
-   "image_checked": 2,
-   "published": "2026-12-19T09:57+00:00",
-   "first_seen": "2026-12-19T15:03+00:00"
-  },
-  {
-   "id": "f5fac5a1ab1d",
-   "title": "New changes to energy objectives must not undermine B.C.’s affordable electricity advantage",
-   "link": "https://cleanenergycanada.org/new-changes-to-energy-objectives-must-not-undermine-b-c-s-affordable-electricity-advantage/",
-   "source": "Clean Energy Canada",
-   "region": "canada",
-   "tags": [
-    "Buildings & energy",
-    "Policy"
-   ],
-   "summary": "VANCOUVER — Evan Pivnick, associate director of public affairs at Clean Energy Canada, made the following statement in response to the B.C. government’s announcement of amendments to the province’s energy objectives: “In the face of rapidly growing demand for…",
-   "image": "https://cleanenergycanada.org/wp-content/uploads/2026/12/brian-zhu-zZBulm31f-E-unsplash-1200x630.jpg",
-   "image_checked": 2,
-   "published": "2026-12-18T22:23+00:00",
-   "first_seen": "2026-12-19T15:03+00:00"
-  },
-  {
-   "id": "ec35c19c979e",
-   "title": "Divided Arizona Utility Regulators Pass Major Rate Increase Requested by Arizona Public Service",
-   "link": "https://insideclimatenews.org/news/18122026/arizona-utility-major-rate-increase/",
-   "source": "Inside Climate News",
-   "region": "international",
-   "tags": [
-    "Buildings & energy",
-    "Policy"
-   ],
-   "summary": "PHOENIX—The Arizona Corporation Commission voted Thursday to allow Arizona Public Service to raise the rates it charges its roughly 1.4 million customers and granted the utility the ability to annually raise rates without as much input from the public.…",
-   "image": "https://insideclimatenews.org/wp-content/uploads/2026/12/GettyImages-1546717672.jpg",
-   "image_checked": 2,
-   "published": "2026-12-18T22:11+00:00",
-   "first_seen": "2026-12-19T15:03+00:00"
-  },
-  {
-   "id": "aa66b4eaa552",
-   "title": "Commercial Deep-Sea Mining Moves One Step Closer to Reality",
-   "link": "https://insideclimatenews.org/news/18122026/noaa-approves-commercial-deep-sea-mining-plan/",
-   "source": "Inside Climate News",
-   "region": "international",
-   "tags": [
-    "Policy",
-    "Climate & nature"
-   ],
-   "summary": "The Trump administration has cleared a first-of-its-kind hurdle to scour the Pacific Ocean seabed for increasingly coveted, metal-rich rocks. The National Oceanic and Atmospheric Administration certified a deep-sea mining exploration and recovery plan by The…",
-   "image": "https://insideclimatenews.org/wp-content/uploads/2026/12/GettyImages-1234090760-1024x683.jpg",
-   "image_checked": 2,
-   "published": "2026-12-18T20:11+00:00",
-   "first_seen": "2026-12-19T15:03+00:00"
-  },
-  {
-   "id": "273b3a29bf63",
-   "title": "Congreso Futuro 2027 presenta su programación con 130 expositores de 20 países y una nueva plataforma de participación ciudadana",
-   "link": "https://www.paiscircular.cl/empresa-e-innovacion/congreso-futuro-2027-presenta-su-programacion-con-130-expositores-de-20-paises-y-una-nueva-plataforma-de-participacion-ciudadana/",
-   "source": "País Circular (Chile)",
-   "region": "latam",
-   "tags": [
-    "Policy",
-    "Transport & cities"
-   ],
-   "summary": "Bajo el lema \"El desafío de ser humanos\", la decimosexta edición del encuentro se realizará entre el 11 y el 16 de enero en Estación Mapocho y en todas las regiones del país, con actividades completamente gratuitas. El Premio Nobel de Física 2020, Reinhard…",
-   "image": "https://www.paiscircular.cl/wp-content/uploads/2026/12/congresofuturo22.jpg",
-   "image_checked": false,
-   "published": "2026-12-18T19:56+00:00",
-   "first_seen": "2026-12-19T15:03+00:00"
-  },
-  {
-   "id": "1c61a4db8a97",
-   "title": "Dow quietly dumped a likely cancer-causing toxin into Mississippi River",
-   "link": "https://corporateknights.com/health/dow-quietly-dumped-a-likely-cancer-causing-toxin-into-mississippi-river/",
-   "source": "Corporate Knights",
-   "region": "canada",
-   "tags": [
-    "Climate & nature"
-   ],
-   "summary": "The chemical — used in making plastics — was released upstream of where about a million Louisianans get their drinking water",
-   "image": "https://corporateknights.com/wp-content/uploads/2026/12/Infographic_Drinking_Water_Miles.png",
-   "image_checked": false,
-   "published": "2026-12-18T18:47+00:00",
-   "first_seen": "2026-12-19T15:03+00:00"
-  },
-  {
-   "id": "04f38e6ffa50",
-   "title": "In major reversal, Farm Bill restores funding for farmers to go solar",
-   "link": "https://www.canarymedia.com/articles/food-and-farms/farm-bill-restores-rural-energy-for-america-program",
-   "source": "Canary Media",
-   "region": "international",
-   "tags": [
-    "Policy",
-    "Finance"
-   ],
-   "summary": "On Friday, the Senate passed the Farm Bill, a sweeping piece of legislation that governs crop insurance, ethanol regulations, food assistance, and more. The version now heading to President Donald Trump's desk also includes an important piece of relief for…",
-   "image": "https://img.canarymedia.com/content/uploads/Solar-panels-and-cows-Hinesburg-Vermont_GettyImages-451565276.jpg?auto=compress%2Cformat&crop=focalpoint&fit=crop&fp-x=0.5&fp-y=0.5&h=630&q=82&w=1200&s=09d8259eb4dd0679ab648205992b8379",
-   "image_checked": 2,
-   "published": "2026-12-18T17:00+00:00",
-   "first_seen": "2026-12-19T15:03+00:00"
   }
  ]
 }
