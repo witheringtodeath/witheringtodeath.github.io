@@ -1,11 +1,12 @@
 {
- "updated": "2026-12-26T15:56+00:00",
+ "updated": "2026-12-27T16:20+00:00",
  "sources_ok": [
   "The Narwhal",
   "Corporate Knights",
   "Electric Autonomy Canada",
   "Canada's National Observer",
   "Canadian Climate Institute",
+  "Clean Energy Canada",
   "Global News",
   "Environment and Climate Change Canada",
   "ESG Today",
@@ -14,25 +15,23 @@
   "Canary Media",
   "ESG Dive",
   "Supply Chain Dive",
-  "Noticias ONU",
   "El País América Futura",
+  "País Circular (Chile)",
   "CIPER Chile"
  ],
  "sources_failed": [
   "The Energy Mix",
   "CBC News",
-  "Clean Energy Canada",
   "UN News",
   "Carbon Herald",
-  "País Circular (Chile)"
+  "Noticias ONU"
  ],
  "sources_errors": {
-  "The Energy Mix": "not well-formed (invalid token): line 1, column 119",
+  "The Energy Mix": "Remote end closed connection without response",
   "CBC News": "The read operation timed out",
-  "Clean Energy Canada": "HTTP Error 415: Unsupported Media Type",
   "UN News": "not well-formed (invalid token): line 1, column 0",
-  "Carbon Herald": "not well-formed (invalid token): line 1, column 119",
-  "País Circular (Chile)": "HTTP Error 415: Unsupported Media Type"
+  "Carbon Herald": "Remote end closed connection without response",
+  "Noticias ONU": "not well-formed (invalid token): line 1, column 0"
  },
  "topics": [
   "Reporting & standards",
@@ -45,23 +44,16 @@
   "Transport & cities"
  ],
  "top": {
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "ids": [
-   "39d08a4d2dc0",
-   "5eee1b2070b9",
-   "b0c7f91daf87",
-   "a823072e439d",
-   "e6d36b58b826"
+   "3b109f8c5cb9",
+   "b76a683dd654",
+   "ff8084ade3f5",
+   "c60cca60c0ed",
+   "36472ecadbf4"
   ]
  },
  "top_history": {
-  "2026-12-23": [
-   "cfb5b9307a18",
-   "5afc6bea70b6",
-   "ff5793b54d3e",
-   "dbde374e2104",
-   "b8ef6f388d70"
-  ],
   "2026-12-24": [
    "3bcb53ff88fb",
    "baf931d47f81",
@@ -82,9 +74,70 @@
    "b0c7f91daf87",
    "a823072e439d",
    "e6d36b58b826"
+  ],
+  "2026-12-27": [
+   "3b109f8c5cb9",
+   "b76a683dd654",
+   "ff8084ade3f5",
+   "c60cca60c0ed",
+   "36472ecadbf4"
   ]
  },
  "items": [
+  {
+   "id": "65724760e27e",
+   "title": "Gold Mines Ran Through It: Restoring Montana’s Ninemile Creek",
+   "link": "https://insideclimatenews.org/news/27122026/montana-ninemile-creek-restoration/",
+   "source": "Inside Climate News",
+   "region": "international",
+   "tags": [],
+   "summary": "MISSOULA, Mont.—The recent history of Montana’s Ninemile Valley is, as with so many other places in the West, one of extraction. In the late 19th century, settlers discovered gold in northwestern Montana, deposited in the remains of the prehistoric Lake…",
+   "image": "https://insideclimatenews.org/wp-content/uploads/2026/12/Bolster_Ninemile_Creek_061-1024x683.jpg",
+   "image_checked": 2,
+   "published": "2026-12-27T10:00+00:00",
+   "first_seen": "2026-12-27T16:20+00:00"
+  },
+  {
+   "id": "1a2d2743079c",
+   "title": "China Can Now Produce Much More of the World’s Most Potent Greenhouse Gas",
+   "link": "https://insideclimatenews.org/news/27122026/china-sulfur-hexafluoride-production/",
+   "source": "Inside Climate News",
+   "region": "international",
+   "tags": [
+    "Finance"
+   ],
+   "summary": "Read this article in Chinese 阅读本文中文版. Near the banks of the Yellow River in China’s Inner Mongolia, a chemical plant recently began operations that could alter Earth’s atmospheric chemistry for the next 1,000 years. Located in an industrial park on the…",
+   "image": "https://insideclimatenews.org/wp-content/uploads/2026/12/wayback-snapshot.jpg",
+   "image_checked": 2,
+   "published": "2026-12-27T09:55+00:00",
+   "first_seen": "2026-12-27T16:20+00:00"
+  },
+  {
+   "id": "25cbbeed3a91",
+   "title": "中国大幅扩产全球最强效温室气体",
+   "link": "https://insideclimatenews.org/news/27122026/%e4%b8%ad%e5%9b%bd%e5%a4%a7%e5%b9%85%e6%89%a9%e4%ba%a7%e5%85%a8%e7%90%83%e6%9c%80%e5%bc%ba%e6%95%88%e6%b8%a9%e5%ae%a4%e6%b0%94%e4%bd%93/",
+   "source": "Inside Climate News",
+   "region": "international",
+   "tags": [],
+   "summary": "Read this article in English. 在中国内蒙古的黄河岸边，一座化工厂最近刚刚投产。这里生产的气体一旦进入大气，就会改变地球大气的化学组成，影响长达千年。 9月投产这座新工厂位于呼和浩特郊外的一处工业园区，主要产品之一是六氟化硫（SF₆）。这种合成气体是高压电气设备的绝缘介质，在半导体芯片制造中的应用也越来越多。然而，六氟化硫是全球最强效的温室气体。按相同重量计算，它滞留热量的能力是二氧化碳的24,300倍，而且可在大气中存留约一千年。…",
+   "image": "https://insideclimatenews.org/wp-content/uploads/2026/12/wayback-snapshot-ch.jpg",
+   "image_checked": 2,
+   "published": "2026-12-27T09:50+00:00",
+   "first_seen": "2026-12-27T16:20+00:00"
+  },
+  {
+   "id": "ac3a4476d46b",
+   "title": "Números reciclados, identidades expuestas",
+   "link": "https://www.ciperchile.cl/2026/12/26/numero-reciclados-identidades-expuestas/?utm_source=rss&utm_medium=rss&utm_campaign=numero-reciclados-identidades-expuestas",
+   "source": "CIPER Chile",
+   "region": "latam",
+   "tags": [],
+   "summary": "La entrada Números reciclados, identidades expuestas se publicó primero en CIPER Chile .",
+   "image": "https://www.ciperchile.cl/2026/12/26/numero-reciclados-identidades-expuestas/?utm_source=rss&utm_medium=rss&utm_campaign=numero-reciclados-identidades-expuestas",
+   "image_checked": 2,
+   "published": "2026-12-27T01:42+00:00",
+   "first_seen": "2026-12-27T16:20+00:00"
+  },
   {
    "id": "5eee1b2070b9",
    "title": "Florida Is at War with Mosquitoes. Beekeepers Are Worried.",
@@ -1594,67 +1647,6 @@
    "image_checked": 2,
    "published": "2026-12-21T08:00+00:00",
    "first_seen": "2026-12-21T19:11+00:00"
-  },
-  {
-   "id": "2aff3bea0f97",
-   "title": "ESG Today: Week in Review",
-   "link": "https://www.esgtoday.com/esg-today-week-in-review-288/?utm_source=rss&utm_medium=rss&utm_campaign=esg-today-week-in-review-288",
-   "source": "ESG Today",
-   "region": "international",
-   "tags": [
-    "Finance"
-   ],
-   "summary": "This week in ESG news: Goldman Sachs hits $750 billion sustainable finance goal 4 years",
-   "image": "https://www.esgtoday.com/wp-content/uploads/2026/11/Wind-Austria-1.jpg",
-   "image_checked": false,
-   "published": "2026-12-20T10:18+00:00",
-   "first_seen": "2026-12-20T15:18+00:00"
-  },
-  {
-   "id": "d93cd6250c1e",
-   "title": "The Federal Government Has the Power to Rescue Animals From Abuse. Why Do Officials Rarely Use It?",
-   "link": "https://insideclimatenews.org/news/20122026/federal-regulators-fail-to-enforce-animal-welfare-act/",
-   "source": "Inside Climate News",
-   "region": "international",
-   "tags": [
-    "Policy"
-   ],
-   "summary": "It was just after midnight and 5-year-old Havok was dying. The young beluga whale showed signs of distress for several hours in his tank at a Connecticut aquarium: rolling more than 40 times, flipping upside down and floating motionless on his back, according…",
-   "image": "https://insideclimatenews.org/wp-content/uploads/2026/12/GettyImages-1233947204-1024x682.jpg",
-   "image_checked": 2,
-   "published": "2026-12-20T10:00+00:00",
-   "first_seen": "2026-12-20T15:18+00:00"
-  },
-  {
-   "id": "3ea2d010137c",
-   "title": "Texas Companies Report ‘Significant Reductions’ in Unpermitted Air Pollution",
-   "link": "https://insideclimatenews.org/news/20122026/texas-unpermitted-air-pollution-decline/",
-   "source": "Inside Climate News",
-   "region": "international",
-   "tags": [
-    "Climate & nature",
-    "Buildings & energy"
-   ],
-   "summary": "Oil and gas companies and other industrial plant operators in Texas reported far fewer instances of unpermitted pollution emissions caused by equipment malfunctions or system failures from fiscal year 2023 to 2025, according to a report released this month by…",
-   "image": "https://insideclimatenews.org/wp-content/uploads/2026/12/GettyImages-1930880500.jpg",
-   "image_checked": 2,
-   "published": "2026-12-20T09:55+00:00",
-   "first_seen": "2026-12-20T15:18+00:00"
-  },
-  {
-   "id": "d2075363f541",
-   "title": "Por 10 días corridos: Segundo Tribunal Ambiental autorizó paralización de faenas de Anglo American",
-   "link": "https://www.paiscircular.cl/agua/por-10-dias-corridos-segundo-tribunal-ambiental-autorizo-paralizacion-de-faenas-de-anglo-american/",
-   "source": "País Circular (Chile)",
-   "region": "latam",
-   "tags": [
-    "Policy"
-   ],
-   "summary": "El Segundo Tribunal Ambiental autorizó, por un plazo de 10 días corridos, la medida de detención de funcionamiento de las instalaciones de la faena minera Los Bronces, de Anglo American, incluyendo actividades de extracción y procesos metalúrgicos para la…",
-   "image": "https://www.paiscircular.cl/wp-content/uploads/2026/12/anglo.jpg",
-   "image_checked": 2,
-   "published": "2026-12-19T16:10+00:00",
-   "first_seen": "2026-12-20T15:18+00:00"
   }
  ]
 }
