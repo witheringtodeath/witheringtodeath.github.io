@@ -1,0 +1,23 @@
+3D INSTRUMENTS IN THE NECK VIEW
+===============================
+Both are licensed Creative Commons Attribution 4.0 International (CC BY 4.0).
+Licence   https://creativecommons.org/licenses/by/4.0/
+Full text https://creativecommons.org/licenses/by/4.0/legalcode
+
+GUITAR
+  Title   Guitar (LTD Mirage Deluxe 87)
+  Author  Maho_Itz, https://sketchfab.com/Maho_Itz
+  Source  https://sketchfab.com/3d-models/guitar-ltd-mirage-deluxe-87-410c5939c29c4a57a5c44988de50d844
+  Changes Textures re-encoded, stored tangents removed, coordinates quantised,
+          turned and scaled to a 25.5 inch scale length.
+
+BASS
+  Title   Custom-made Bass Guitar
+  Author  serefatilla, https://sketchfab.com/serefatilla
+  Source  https://sketchfab.com/3d-models/custom-made-bass-guitar-54b2e94353d843eb8daba50b62edd78f
+  Changes Geometry simplified from 819,904 to 213,164 triangles, textures
+          re-encoded, stored tangents removed, coordinates quantised, turned
+          and scaled to a 34 inch scale length.
+
+The authors do not endorse SongCSI. The credit is also shown beside the
+instrument in the app.

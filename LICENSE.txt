@@ -1,7 +1,7 @@
 Copyright © 2026 witheringtodeath_. All rights reserved.
 
 This repository holds the source of witheringtodeath.github.io and of the work
-published from it — Song CSI, MScSM Co-op Radar, Savings Tracker, Sustainability
+published from it — SongCSI, MScSM Co-op Radar, Savings Tracker, Sustainability
 Brief and SSM1030 Final Prep ("the Projects"), together with their text, images,
 icons and artwork.
 
@@ -27,7 +27,7 @@ YOU MAY NOT, WITHOUT WRITTEN PERMISSION
   - Sell, licence, rent, sublicense or bundle the Projects, or charge anyone for
     access to them.
   - Remove or alter any notice of authorship, copyright or origin.
-  - Use the names Song CSI, MScSM Co-op Radar, Savings Tracker, Sustainability
+  - Use the names SongCSI, MScSM Co-op Radar, Savings Tracker, Sustainability
     Brief or SSM1030 Final Prep, the icons, the artwork, or the handle
     witheringtodeath_, to identify anything you make.
 
@@ -44,7 +44,7 @@ author be liable for any claim, damages or other liability, whether in an action
 of contract, tort or otherwise, arising from, out of or in connection with the
 Projects or their use.
 
-Song CSI analyses audio files that you already have. You are responsible for
+SongCSI analyses audio files that you already have. You are responsible for
 having the right to use any recording you open with it.
 
 
@@ -57,7 +57,7 @@ listed, with their full licence texts, in THIRD-PARTY-NOTICES.md.
 
 NOT AFFILIATED
 
-Song CSI is an independent project and is not affiliated with, endorsed by or
+SongCSI is an independent project and is not affiliated with, endorsed by or
 connected to CBS or the CSI television series. All other names, marks and
 trademarks belong to their owners.
 

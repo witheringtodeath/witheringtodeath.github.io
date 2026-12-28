@@ -1,0 +1,25 @@
+GUITAR RECORDINGS SONGCSI LEARNED FROM
+======================================
+No recording is included in SongCSI. These two sets were used to teach and to
+test the small decision trees in engine/gtr (clean.npz, marks.npz) and the rules
+that choose strings and frets for the tab. The authors do not endorse SongCSI.
+
+GuitarSet, version 1.1.0
+Authors   Qingyang Xi, Rachel M. Bittner, Johan Pauwels, Xuzhou Ye and
+          Juan Pablo Bello
+Paper     GuitarSet: A Dataset for Guitar Transcription (ISMIR 2018)
+Source    https://doi.org/10.5281/zenodo.3371780
+Copy used https://huggingface.co/datasets/jhartquist/guitarset
+Changes   resampled; some of it played through a simulated amplifier
+
+Guitar-TECHS
+Authors   Hegel Pedroza and others
+Paper     Guitar-TECHS: An Electric Guitar Dataset Covering Techniques, Musical
+          Excerpts, Chords and Scales Using a Diverse Array of Hardware
+          (ICASSP 2025)
+Source    https://zenodo.org/records/14963133
+Changes   single notes, palm mutes and bends cut out and put together as new
+          parts, some of them played through a simulated amplifier
+
+Licence   Creative Commons Attribution 4.0 International, for both
+          https://creativecommons.org/licenses/by/4.0/

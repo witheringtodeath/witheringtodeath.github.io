@@ -5,7 +5,7 @@ people. Those stay under their own licences, which the LICENSE in this repositor
 does not affect. This file lists them and reproduces their licence texts, as those
 licences require.
 
-Full texts are in `assets/licenses/`. The Song CSI applications also ship them:
+Full texts are in `assets/licenses/`. The SongCSI applications also ship them:
 **File → Open-Source Licences**.
 
 ---
@@ -14,7 +14,7 @@ Full texts are in `assets/licenses/`. The Song CSI applications also ship them:
 
 ### Typefaces — SIL Open Font License 1.1
 
-Served by this site as web fonts, and bundled in the Song CSI applications.
+Served by this site as web fonts, bundled in the SongCSI applications, or both.
 
 | Typeface | Copyright |
 |---|---|
@@ -24,12 +24,14 @@ Served by this site as web fonts, and bundled in the Song CSI applications.
 | Geist Mono | © 2023 Vercel, Inc. — github.com/vercel/geist-font |
 | Gochi Hand | © 2011 Huerta Tipográfica — github.com/huertatipografica/Gochi-Hand |
 | Rubik | © 2015 The Rubik Project Authors — github.com/googlefonts/rubik |
+| Doto | © 2024 The Doto Project Authors — github.com/oliverlalan/Doto |
+| Michroma | © 2011 The Michroma Project Authors — github.com/googlefonts/Michroma-font |
 
 Licence text: `assets/licenses/Fonts-OFL-1.1.txt`
 
 ---
 
-## Song CSI
+## SongCSI
 
 ### Demucs — MIT
 
@@ -47,17 +49,50 @@ Licence text: `assets/licenses/Beat-This-MIT.txt`
 
 ### BTC (Bi-directional Transformer for Chord recognition) — MIT
 
-Names the chords, sevenths included.
+Names the chords, with sus, dim, aug and sevenths.
 Park et al., ISMIR 2019 — github.com/jayg996/BTC-ISMIR19
 Copyright (c) 2019 Jonggwon Park
 Licence text: `assets/licenses/BTC-MIT.txt`
 
 ### Basic Pitch — Apache License 2.0
 
-Writes out the notes the guitars and bass play.
+Hears the notes in the guitar and bass tracks.
 Spotify — github.com/spotify/basic-pitch
 Copyright 2022 Spotify AB
 Licence text: `assets/licenses/Basic-Pitch-Apache-2.0.txt`
+
+### Guitar note model — MIT
+
+Hears the chords and solos in the guitar track.
+Xavier Riley, Drew Edwards, Zixun Guo and Simon Dixon, Centre for Digital Music,
+Queen Mary University of London — github.com/xavriley/hf_midi_transcription
+Licence text: `assets/licenses/Guitar-note-model-MIT.txt`
+
+### 3D guitar and bass — CC BY 4.0
+
+Shown in the Neck view, and in the pictures of it on this site.
+
+- **Guitar (LTD Mirage Deluxe 87)** by Maho_Itz —
+  https://sketchfab.com/3d-models/guitar-ltd-mirage-deluxe-87-410c5939c29c4a57a5c44988de50d844
+- **Custom-made Bass Guitar** by serefatilla —
+  https://sketchfab.com/3d-models/custom-made-bass-guitar-54b2e94353d843eb8daba50b62edd78f
+
+Both were adapted: textures re-encoded, geometry simplified or quantised, turned
+and scaled. The authors do not endorse SongCSI.
+Details: `assets/licenses/3D-instruments-CC-BY-4.0.txt`
+
+### Guitar recordings used for teaching and testing — CC BY 4.0
+
+No recording is included in SongCSI. GuitarSet (Xi, Bittner, Pauwels, Ye and
+Bello, ISMIR 2018) and Guitar-TECHS (Pedroza and others, ICASSP 2025) were used
+to teach and test its own small models. The authors do not endorse SongCSI.
+Details: `assets/licenses/Guitar-recordings-CC-BY-4.0.txt`
+
+### three.js — MIT
+
+Draws the guitar and the bass in the Neck view.
+Copyright © 2010–2023 three.js authors — threejs.org
+Licence text: `assets/licenses/three.js-MIT.txt`
 
 ### Electron — MIT
 
@@ -66,8 +101,8 @@ electronjs.org
 Copyright (c) Electron contributors; Copyright (c) 2013–2020 GitHub Inc.
 Licence text: `assets/licenses/Electron-MIT.txt`
 
-The models are downloaded once, on first use, from their publishers. They are not
-redistributed by this repository.
+The listening models are not kept in this repository. BTC comes with the app; the
+others are downloaded once, on first use, from their publishers.
 
 ---
 

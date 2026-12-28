@@ -2,13 +2,12 @@
 
 Projects by witheringtodeath_.
 
-- **Song CSI**: a Mac app that finds the beat, the key and every chord in a song, writes out tabs for guitar, bass, piano and drums, and splits it into every instrument so you can play along. See `song-csi/`.
+- **SongCSI**: a Mac and Windows app that finds the beat, the key and every chord in a song, writes out tabs for guitar, bass, piano and drums, shows them on the neck, and splits it into every instrument so you can play along. See `song-csi/`.
 - **MScSM Co-op Radar**: a board of paid sustainability internships and co-ops in the GTA and remote in Canada, for the May–August 2027 work term. See `coop-radar/`.
 - **Sustainability Brief**: daily sustainability news, Canada and International, updated every morning by a GitHub Action (`.github/workflows/daily-news.yml` runs `scripts/build_news.py`, which reads the feeds in `news/sources.json`). See `news/`.
-- **SSM1030 Final Prep**: practice for the SSM1030 Environmental Science final: multiple choice, fill-ins, short answers with marking points, flashcards and a timed mock exam, coached by the hand-drawn mascot. Progress saves in the browser and it works offline once loaded. See `ssm1030/`. Coded with Claude (Anthropic).
 - **UTM Building Savings Tracker**: do the energy savings from re-tuning UTM's 12 buildings persist? The NetLogo model, ported to run in the browser, with the Excel tracker and data files to download. See `savings-tracker/`. Model and guide by Nicolas Vargas Gonzalez (Lawson Climate Institute, Campus as a Living Lab); web version coded with Claude (Anthropic).
 
-Song CSI is an independent project and isn't affiliated with CBS or the CSI television series.
+SongCSI is an independent project and isn't affiliated with CBS or the CSI television series.
 
 ---
 
@@ -18,10 +17,10 @@ Song CSI is an independent project and isn't affiliated with CBS or the CSI tele
 2. **Create a repository** named exactly `<your-username>.github.io` (for example `witheringtodeath.github.io`). Make it **Public** and tick **Add a README file**.
 3. **Upload the site.** In the repository click **Add file → Upload files**, drag in everything from this folder (`index.html`, `404.html`, `README.md` and the `assets`, `song-csi` and `coop-radar` folders), then click **Commit changes**.
 4. **Turn on Pages.** Go to **Settings → Pages**. Under *Build and deployment* choose **Deploy from a branch**, branch **main**, folder **/ (root)**, then **Save**. After a minute or two the site is live at `https://<your-username>.github.io`.
-5. **Attach the Mac app.** The app is too big to live in the repository (GitHub's limit is 100 MB per file), so it goes in a release:
+5. **Attach the apps.** They are too big to live in the repository (GitHub's limit is 100 MB per file), so they go in a release:
    - Click **Releases → Create a new release** (on the repository's main page, right-hand side).
-   - Tag: `v2.3`. Title: `Song CSI 2.3`.
-   - Drag in **`Song-CSI-mac-arm64.zip`**. Keep that exact file name: the site's Download buttons always point to the newest release's `Song-CSI-mac-arm64.zip`.
+   - Tag: `v2.8.0`. Title: `SongCSI 2.8: See it on the neck, and tabs you can play`.
+   - Drag in **`SongCSI-mac-arm64.zip`**, **`SongCSI-Setup-win-x64.exe`** and **`SongCSI-win-x64.zip`**. Keep those names: the site's Download buttons always point to these files in the newest release.
    - Click **Publish release**.
 
 That's it. Share `https://<your-username>.github.io`.
@@ -32,9 +31,8 @@ The Download buttons work out the repository from the address. If you publish un
 
 ### Updating
 
-- **New Song CSI version:** create a new release and attach the new `Song-CSI-mac-arm64.zip`. Also update the version line in `song-csi/index.html`.
+- **New SongCSI version:** create a new release and attach the three new files. Also update the version line in `song-csi/index.html`.
 - **New Co-op Radar list:** replace `coop-radar/index.html` with a new snapshot of the board.
-- **SSM1030 Final Prep:** replace `ssm1030/index.html` with a new build. If the change doesn't show on a phone that added it to the home screen, bump `CACHE` in `ssm1030/sw.js` (for example `ssm1030-v2`).
 - **Savings Tracker:** the page reads its guide from the Info tab of `savings-tracker/UTM_Savings_Tracker.nlogox`, and reads `buildings.csv`, `weather.csv` and `measured-rates.csv` from the same folder, like the NetLogo model. To update, upload the new files to `savings-tracker/`.
 
 ### If a Mac says the app is damaged
@@ -42,12 +40,12 @@ The Download buttons work out the repository from the address. If you publish un
 That message comes from the download quarantine on unsigned apps. In Terminal:
 
 ```
-xattr -dr com.apple.quarantine "/Applications/Song CSI.app"
+xattr -dr com.apple.quarantine "/Applications/SongCSI.app"
 ```
 
 ## Credits
 
-Song CSI runs these open-source projects on the user's Mac: Demucs (Meta AI Research, MIT), Beat This! (JKU Linz, MIT), BTC chord recognition (Park et al., MIT), Basic Pitch (Spotify, Apache 2.0) and Electron (MIT). Typefaces: Archivo and IBM Plex Mono (SIL Open Font License). Mascot drawn by witheringtodeath_.
+SongCSI runs these open-source projects on the user's computer: Demucs (Meta AI Research, MIT), Beat This! (JKU Linz, MIT), BTC chord recognition (Park et al., MIT), Basic Pitch (Spotify, Apache 2.0), the guitar note model by Riley and colleagues (MIT), three.js (MIT) and Electron (MIT). The 3D guitar is by Maho_Itz and the bass by serefatilla (CC BY 4.0, adapted). Everything is listed in `THIRD-PARTY-NOTICES.md`. Typefaces: SIL Open Font License. Mascot drawn by witheringtodeath_.
 
 ## Sustainability Brief: how the daily update works
 

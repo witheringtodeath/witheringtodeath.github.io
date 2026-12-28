@@ -1,0 +1,37 @@
+GUITAR NOTE MODEL
+=================
+Downloaded once, on first set-up, from
+https://huggingface.co/xavriley/midi-transcription-models  (guitar-gaps.pth)
+
+Authors   Xavier Riley, Drew Edwards, Zixun Guo and Simon Dixon,
+          Centre for Digital Music, Queen Mary University of London
+Papers    High Resolution Guitar Transcription via Domain Adaptation (2024)
+          GAPS: A Large and Diverse Classical Guitar Dataset and Benchmark
+          Transcription Model (2024)
+Licence   MIT, as stated on the model's page and in its code repository,
+          https://github.com/xavriley/hf_midi_transcription
+
+It is a fine-tuned version of the piano transcription network by Qiuqiang Kong
+et al., "High-resolution Piano Transcription with Pedals by Regressing Onset
+and Offset Times". The network code in SongCSI (engine/gtr/model.py) is a
+compact, inference-only rewrite of that network.
+
+MIT License
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of
+this software and associated documentation files (the "Software"), to deal in
+the Software without restriction, including without limitation the rights to
+use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies
+of the Software, and to permit persons to whom the Software is furnished to do
+so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

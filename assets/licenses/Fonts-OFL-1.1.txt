@@ -9,6 +9,10 @@ Each one keeps its own copyright notice:
     Copyright (c) 2017 IBM Corp. (https://github.com/IBM/plex)
   Instrument Serif
     Copyright (c) 2022 The Instrument Serif Project Authors (https://github.com/Instrument/instrument-serif)
+  Doto
+    Copyright 2024 The Doto Project Authors (https://github.com/oliverlalan/Doto)
+  Michroma
+    Copyright 2011 The Michroma Project Authors (https://github.com/googlefonts/Michroma-font)
   Geist Mono
     Copyright (c) 2023 Vercel, Inc. (https://github.com/vercel/geist-font)
   Gochi Hand
