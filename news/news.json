@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T20:10+00:00",
+ "updated": "2026-12-28T20:18+00:00",
  "sources_ok": [
   "The Narwhal",
   "Corporate Knights",
@@ -15,6 +15,7 @@
   "Canary Media",
   "ESG Dive",
   "Supply Chain Dive",
+  "Noticias ONU",
   "El País América Futura",
   "País Circular (Chile)",
   "CIPER Chile"
@@ -23,15 +24,13 @@
   "The Energy Mix",
   "CBC News",
   "UN News",
-  "Carbon Herald",
-  "Noticias ONU"
+  "Carbon Herald"
  ],
  "sources_errors": {
   "The Energy Mix": "Remote end closed connection without response",
   "CBC News": "The read operation timed out",
   "UN News": "not well-formed (invalid token): line 1, column 0",
-  "Carbon Herald": "Remote end closed connection without response",
-  "Noticias ONU": "not well-formed (invalid token): line 1, column 0"
+  "Carbon Herald": "Remote end closed connection without response"
  },
  "topics": [
   "Reporting & standards",
@@ -636,7 +635,7 @@
   },
   {
    "id": "18efb15a330c",
-   "title": "CSR teams focused on business integration as budgets stay flat for 2027: ACCP",
+   "title": "CSR teams focused on business integration as budgets stay flat for 2027",
    "link": "https://www.esgdive.com/news/csr-teams-focused-on-business-integration-as-budgets-stay-flat-for-2027-ac/886732/",
    "source": "ESG Dive",
    "region": "international",
