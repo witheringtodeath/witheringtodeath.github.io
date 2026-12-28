@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T16:41+00:00",
+ "updated": "2026-12-28T04:03+00:00",
  "sources_ok": [
   "The Narwhal",
   "Corporate Knights",
@@ -13,6 +13,7 @@
   "Carbon Brief",
   "Inside Climate News",
   "Canary Media",
+  "UN News",
   "ESG Dive",
   "Supply Chain Dive",
   "El País América Futura",
@@ -22,14 +23,12 @@
  "sources_failed": [
   "The Energy Mix",
   "CBC News",
-  "UN News",
   "Carbon Herald",
   "Noticias ONU"
  ],
  "sources_errors": {
   "The Energy Mix": "Remote end closed connection without response",
   "CBC News": "The read operation timed out",
-  "UN News": "not well-formed (invalid token): line 1, column 0",
   "Carbon Herald": "Remote end closed connection without response",
   "Noticias ONU": "not well-formed (invalid token): line 1, column 0"
  },
@@ -654,7 +653,7 @@
   },
   {
    "id": "9f575db03d0e",
-   "title": "What to read, watch, and play this holiday if you’re into clean energy",
+   "title": "What to read, watch, and play this holiday season if you’re into clean energy",
    "link": "https://www.canarymedia.com/articles/culture/clean-energy-books-movies-games-recommendations",
    "source": "Canary Media",
    "region": "international",
