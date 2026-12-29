@@ -2,8 +2,8 @@ Copyright © 2026 witheringtodeath_. All rights reserved.
 
 This repository holds the source of witheringtodeath.github.io and of the work
 published from it — SongCSI, MScSM Co-op Radar, Savings Tracker, Sustainability
-Brief and SSM1030 Final Prep ("the Projects"), together with their text, images,
-icons and artwork.
+Brief, SSM1030 Final Prep and Maloca Tracker ("the Projects"), together with
+their text, images, icons and artwork.
 
 The Projects are published free of charge. They are not public domain and they
 are not open source. Being able to read or download something here is not
@@ -28,7 +28,7 @@ YOU MAY NOT, WITHOUT WRITTEN PERMISSION
     access to them.
   - Remove or alter any notice of authorship, copyright or origin.
   - Use the names SongCSI, MScSM Co-op Radar, Savings Tracker, Sustainability
-    Brief or SSM1030 Final Prep, the icons, the artwork, or the handle
+    Brief, SSM1030 Final Prep or Maloca Tracker, the icons, the artwork, or the handle
     witheringtodeath_, to identify anything you make.
 
 No licence is granted by implication, estoppel or otherwise. If you want to do

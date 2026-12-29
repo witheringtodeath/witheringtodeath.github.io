@@ -140,5 +140,32 @@ textbook text or exam content are reproduced.
 
 ---
 
+## Maloca Tracker
+
+### "A New Town" (music) — CC0 1.0, public domain
+
+Plays when the app opens.
+The Cynic Project (cynicmusic) — opengameart.org/content/a-new-town-rpg-theme, cynicmusic.com, pixelsphere.org
+
+### Shantell Sans — SIL Open Font License 1.1
+
+The typeface in the app and in the animation on its page.
+Copyright 2022 The Shantell Sans Project Authors — github.com/arrowtype/shantell-sans
+Licence text: `assets/licenses/Fonts-OFL-1.1.txt`
+
+### fflate — MIT
+
+Reads and writes the Excel files.
+Copyright (c) Arjun Barrett — github.com/101arrowz/fflate
+
+### Electron — MIT
+
+The application framework.
+Licence text: `assets/licenses/Electron-MIT.txt`
+
+The app ships the licence texts too: **Help → Open-source licences**.
+
+---
+
 If anything here is attributed wrongly or is missing, open an issue and it will
 be fixed.
