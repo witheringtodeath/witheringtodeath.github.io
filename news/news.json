@@ -1,11 +1,12 @@
 {
- "updated": "2026-12-28T20:24+00:00",
+ "updated": "2026-12-29T03:53+00:00",
  "sources_ok": [
   "The Narwhal",
   "Corporate Knights",
   "Electric Autonomy Canada",
   "Canada's National Observer",
   "Canadian Climate Institute",
+  "Clean Energy Canada",
   "Global News",
   "Environment and Climate Change Canada",
   "ESG Today",
@@ -14,25 +15,23 @@
   "Canary Media",
   "ESG Dive",
   "Supply Chain Dive",
-  "Noticias ONU",
   "El País América Futura",
+  "País Circular (Chile)",
   "CIPER Chile"
  ],
  "sources_failed": [
   "The Energy Mix",
   "CBC News",
-  "Clean Energy Canada",
   "UN News",
   "Carbon Herald",
-  "País Circular (Chile)"
+  "Noticias ONU"
  ],
  "sources_errors": {
   "The Energy Mix": "Remote end closed connection without response",
   "CBC News": "The read operation timed out",
-  "Clean Energy Canada": "HTTP Error 415: Unsupported Media Type",
   "UN News": "not well-formed (invalid token): line 1, column 0",
   "Carbon Herald": "Remote end closed connection without response",
-  "País Circular (Chile)": "HTTP Error 415: Unsupported Media Type"
+  "Noticias ONU": "not well-formed (invalid token): line 1, column 0"
  },
  "topics": [
   "Reporting & standards",
@@ -85,6 +84,21 @@
   ]
  },
  "items": [
+  {
+   "id": "a95beda2d730",
+   "title": "Volcán recibe reconocimiento de Sodimac por su compromiso con la reducción de emisiones",
+   "link": "https://www.paiscircular.cl/empresa-e-innovacion/volcan-recibe-reconocimiento-de-sodimac-por-su-compromiso-con-la-reduccion-de-emisiones/",
+   "source": "País Circular (Chile)",
+   "region": "latam",
+   "tags": [
+    "Supply chain & procurement"
+   ],
+   "summary": "La compañía chilena, líder en soluciones constructivas sostenibles, fue distinguida en la categoría Acción Climática 2026 del Programa Proveedores Sodimac por el Clima, iniciativa respaldada por HuellaChile. El reconocimiento destaca su trabajo en gestión…",
+   "image": "https://www.paiscircular.cl/wp-content/uploads/2026/12/Volcan_reconocimiento-Sodimac-1.jpg",
+   "image_checked": 2,
+   "published": "2026-12-28T20:40+00:00",
+   "first_seen": "2026-12-29T03:53+00:00"
+  },
   {
    "id": "5bf569ef00ac",
    "title": "Lo que el Mapocho nos enseña sobre anticiparnos",
@@ -1288,98 +1302,6 @@
    "image": "https://img.canarymedia.com/content/uploads/GettyImages-2196458477-copy.jpeg?auto=compress%2Cformat&crop=focalpoint&fit=crop&fp-x=0.5&fp-y=0.5&h=630&q=82&w=1200&s=f6b704e452a99ece5e681c53f8c6ca02",
    "image_checked": 2,
    "published": "2026-12-22T08:30+00:00",
-   "first_seen": "2026-12-22T16:57+00:00"
-  },
-  {
-   "id": "fdee2f77a68e",
-   "title": "La visión de Andrés Bulnes sobre la concentración de gestores y la presión en las comisiones de la industria de fondos",
-   "link": "https://www.paiscircular.cl/tendencias/la-vision-de-andres-bulnes-sobre-la-concentracion-de-gestores-y-la-presion-en-las-comisiones-de-la-industria-de-fondos/",
-   "source": "País Circular (Chile)",
-   "region": "latam",
-   "tags": [
-    "Finance"
-   ],
-   "summary": "Andrés Bulnes, de LarrainVial, analiza la concentración de gestores, la presión sobre las comisiones y cómo elegir gestor en la industria de fondos.",
-   "image": "https://www.paiscircular.cl/wp-content/uploads/2026/12/andres-bulnes-industria-de-fondos.jpg",
-   "image_checked": 2,
-   "published": "2026-12-22T00:34+00:00",
-   "first_seen": "2026-12-22T16:57+00:00"
-  },
-  {
-   "id": "4d3bdcbcacc2",
-   "title": "Trump Administration Cites BAAJA to Dismiss Washington Tribe’s Burial Grounds Lawsuit",
-   "link": "https://insideclimatenews.org/news/21122026/administration-cites-baaja-to-dismiss-washington-tribes-lawsuit/",
-   "source": "Inside Climate News",
-   "region": "international",
-   "tags": [
-    "Policy"
-   ],
-   "summary": "The Department of Justice last week invoked the recently passed Bipartisan American Affordability and Jobs Act and its changes to the permitting process to defend the federal government in a lawsuit from the Lummi Nation over the desecration of ancestral…",
-   "image": "https://insideclimatenews.org/wp-content/uploads/2026/12/Permitting_Bill_Protest_Section106Coaltion.jpg",
-   "image_checked": 2,
-   "published": "2026-12-22T00:11+00:00",
-   "first_seen": "2026-12-22T16:57+00:00"
-  },
-  {
-   "id": "490f14975c2b",
-   "title": "CDE pide medidas cautelares contra Anglo American por contaminación del Mapocho; Quiroz defiende «bencinazo» e insiste en que la economía crecerá 3,3% en 2027, y gobierno presenta proyecto de bono por hijo",
-   "link": "https://www.ciperchile.cl/2026/12/21/cde-pide-medidas-cautelares-contra-anglo-american-por-contaminacion-del-mapocho-quiroz-defiende-bencinazo-e-insiste-en-que-la-economia-crecera-33-en-2027-y-gobierno-presenta-proyecto-de/?utm_source=rss&utm_medium=rss&utm_campaign=cde-pide-medidas-cautelares-contra-anglo-american-por-contaminacion-del-mapocho-quiroz-defiende-bencinazo-e-insiste-en-que-la-economia-crecera-33-en-2027-y-gobierno-presenta-proyecto-de",
-   "source": "CIPER Chile",
-   "region": "latam",
-   "tags": [
-    "Policy",
-    "Finance"
-   ],
-   "summary": "La entrada CDE pide medidas cautelares contra Anglo American por contaminación del Mapocho; Quiroz defiende «bencinazo» e insiste en que la economía crecerá 3,3% en 2027, y gobierno presenta proyecto de bono por hijo se publicó primero en CIPER Chile .",
-   "image": "https://www.ciperchile.cl/2026/12/21/cde-pide-medidas-cautelares-contra-anglo-american-por-contaminacion-del-mapocho-quiroz-defiende-bencinazo-e-insiste-en-que-la-economia-crecera-33-en-2027-y-gobierno-presenta-proyecto-de/?utm_source=rss&utm_medium=rss&utm_campaign=cde-pide-medidas-cautelares-contra-anglo-american-por-contaminacion-del-mapocho-quiroz-defiende-bencinazo-e-insiste-en-que-la-economia-crecera-33-en-2027-y-gobierno-presenta-proyecto-de",
-   "image_checked": 2,
-   "published": "2026-12-21T23:11+00:00",
-   "first_seen": "2026-12-22T16:57+00:00"
-  },
-  {
-   "id": "4365f97f55d1",
-   "title": "Trump DOE reinstates $189M award for clean cement startup",
-   "link": "https://www.canarymedia.com/articles/clean-industry/trump-doe-reinstates-brimstone-climate-award",
-   "source": "Canary Media",
-   "region": "international",
-   "tags": [
-    "Policy",
-    "Buildings & energy"
-   ],
-   "summary": "The Trump administration has reinstated a $189 million grant to the clean cement startup Brimstone — about 1.5 years after the Department of Energy began gutting billions of dollars in federal awards for industrial decarbonization projects. On Monday…",
-   "image": "https://img.canarymedia.com/content/uploads/Brimstone_Cement.jpg?auto=compress%2Cformat&crop=focalpoint&fit=crop&fp-x=0.5&fp-y=0.5&h=630&q=82&w=1200&s=bb9157fa4270a5328e18d4bae0d643ef",
-   "image_checked": 2,
-   "published": "2026-12-21T23:00+00:00",
-   "first_seen": "2026-12-22T16:57+00:00"
-  },
-  {
-   "id": "db1bf5e2a46c",
-   "title": "Feds put up $1 billion for clean public transit",
-   "link": "https://www.nationalobserver.com/2026/12/21/news/feds-funding-emissions-public-transit",
-   "source": "Canada's National Observer",
-   "region": "canada",
-   "tags": [
-    "Transport & cities"
-   ],
-   "summary": "Even with a $1 billion boost, the plan to support the spread of zero-emissions buses still has barriers to overcome.",
-   "image": "",
-   "image_checked": 2,
-   "published": "2026-12-21T22:43+00:00",
-   "first_seen": "2026-12-22T16:57+00:00"
-  },
-  {
-   "id": "73fdf5109d34",
-   "title": "Data Centers Are Coming to a Drought-Prone Texas County. How Much Water Will They Need?",
-   "link": "https://insideclimatenews.org/news/21122026/data-centers-are-coming-to-a-drought-prone-texas-county-how-much-water-will-they-need/",
-   "source": "Inside Climate News",
-   "region": "international",
-   "tags": [
-    "Climate & nature"
-   ],
-   "summary": "This story was supported by the Pulitzer Center. CALDWELL COUNTY — It’s hard for Claudia Hollern to understand how four data centers could all be coming to her county. Data centers need water. And water is often in short supply in Caldwell County, where…",
-   "image": "https://insideclimatenews.org/wp-content/uploads/2026/12/20261029-Caldwell-Data-Centers-Pt-2-32-full.webp",
-   "image_checked": 2,
-   "published": "2026-12-21T21:43+00:00",
    "first_seen": "2026-12-22T16:57+00:00"
   }
  ]
