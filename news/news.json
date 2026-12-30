@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T17:35+00:00",
+ "updated": "2026-12-30T19:42+00:00",
  "sources_ok": [
   "The Narwhal",
   "Corporate Knights",
@@ -13,7 +13,6 @@
   "Carbon Brief",
   "Inside Climate News",
   "Canary Media",
-  "UN News",
   "ESG Dive",
   "Supply Chain Dive",
   "El País América Futura",
@@ -23,12 +22,14 @@
  "sources_failed": [
   "The Energy Mix",
   "CBC News",
+  "UN News",
   "Carbon Herald",
   "Noticias ONU"
  ],
  "sources_errors": {
   "The Energy Mix": "Remote end closed connection without response",
   "CBC News": "The read operation timed out",
+  "UN News": "not well-formed (invalid token): line 1, column 0",
   "Carbon Herald": "Remote end closed connection without response",
   "Noticias ONU": "not well-formed (invalid token): line 1, column 0"
  },
@@ -43,23 +44,16 @@
   "Transport & cities"
  ],
  "top": {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "ids": [
-   "8021968819a7",
-   "0483dbb420ff",
-   "dc2069ed6049",
-   "a95beda2d730",
-   "b5406eaec6ef"
+   "87025ddfe87e",
+   "e317088adf43",
+   "d11df9207557",
+   "48f6273b045f",
+   "3a895756970f"
   ]
  },
  "top_history": {
-  "2026-12-26": [
-   "39d08a4d2dc0",
-   "5eee1b2070b9",
-   "b0c7f91daf87",
-   "a823072e439d",
-   "e6d36b58b826"
-  ],
   "2026-12-27": [
    "3b109f8c5cb9",
    "b76a683dd654",
@@ -80,9 +74,232 @@
    "dc2069ed6049",
    "a95beda2d730",
    "b5406eaec6ef"
+  ],
+  "2026-12-30": [
+   "87025ddfe87e",
+   "e317088adf43",
+   "d11df9207557",
+   "48f6273b045f",
+   "3a895756970f"
   ]
  },
  "items": [
+  {
+   "id": "48f6273b045f",
+   "title": "It may sound like a cliche, but these gifts really are meaningful",
+   "link": "https://www.nationalobserver.com/2026/12/23/opinion/charities-donations-gifts-cuba-environment-forests",
+   "source": "Canada's National Observer",
+   "region": "canada",
+   "tags": [
+    "Policy"
+   ],
+   "summary": "Now that most of our provincial governments are focused on economic development at the expense of the environment, it is more important than ever to donate to those in the trenches, still fighting for improvement",
+   "image": "",
+   "image_checked": 2,
+   "published": "2026-12-30T16:08+00:00",
+   "first_seen": "2026-12-30T19:42+00:00"
+  },
+  {
+   "id": "87025ddfe87e",
+   "title": "Canadian clean tech sells savings, energy security to US",
+   "link": "https://www.nationalobserver.com/2026/12/28/analysis/canadian-clean-tech-sells-savings-energy-security-us",
+   "source": "Canada's National Observer",
+   "region": "canada",
+   "tags": [
+    "Buildings & energy",
+    "Policy"
+   ],
+   "summary": "Clean tech firms are courting US customers and investors with a pitch on savings and energy security. It's a strategy shaped by shifting US climate policy, a lingering trade war and a thin supply of growth capital at home.",
+   "image": "",
+   "image_checked": 2,
+   "published": "2026-12-30T14:02+00:00",
+   "first_seen": "2026-12-30T19:42+00:00"
+  },
+  {
+   "id": "fbae01ab8070",
+   "title": "The Environmental Consequences of Desalination in Corpus Christi",
+   "link": "https://insideclimatenews.org/news/30122026/the-environmental-consequences-of-desalination-in-corpus-christi/",
+   "source": "Inside Climate News",
+   "region": "international",
+   "tags": [],
+   "summary": "PORT ARANSAS, Texas—The looming dusk calls small crowds and fishermen to Roberts Point Park, the northernmost end of a barrier island that makes a thin ribbon guarding the delicate bay systems and mainland of Texas from the sea at its east. As children chase…",
+   "image": "https://insideclimatenews.org/wp-content/uploads/2026/12/Roberts-Point-Park.jpg",
+   "image_checked": 2,
+   "published": "2026-12-30T10:30+00:00",
+   "first_seen": "2026-12-30T19:42+00:00"
+  },
+  {
+   "id": "3a895756970f",
+   "title": "How BAAJA Weakens State and Tribal Water Protection Powers",
+   "link": "https://insideclimatenews.org/news/30122026/bipartisan-american-affordability-weakens-water-protection/",
+   "source": "Inside Climate News",
+   "region": "international",
+   "tags": [
+    "Climate & nature",
+    "Policy"
+   ],
+   "summary": "The recently passed permitting reform bill includes changes to the Clean Water Act that could weaken states’ and tribes’ authority to modify or deny federally permitted projects and delay the adoption of new water quality recommendations. The Bipartisan…",
+   "image": "https://insideclimatenews.org/wp-content/uploads/2026/12/GettyImages-1402161409-1024x683.jpg",
+   "image_checked": 2,
+   "published": "2026-12-30T09:55+00:00",
+   "first_seen": "2026-12-30T19:42+00:00"
+  },
+  {
+   "id": "929ad1f62707",
+   "title": "La contaminación del Mapocho pone a prueba al Estado chileno",
+   "link": "https://elpais.com/america-futura/2026-12-30/la-contaminacion-del-mapocho-pone-a-prueba-al-estado-chileno.html",
+   "source": "El País América Futura",
+   "region": "latam",
+   "tags": [
+    "Climate & nature"
+   ],
+   "summary": "Mientras las autoridades aseguran que el agua potable de la red es segura, los habitantes de Santiago hacen otras preguntas válidas. ¿Puedo comprar una lechuga en el mercado?",
+   "image": "https://imagenes.elpais.com/resizer/v2/NCQXDH6PEFN7BH7I323AKKYJKQ.jpg?auth=6e4492db80e6be8707796a07111e66c46b04ba8d3e8fe8c240773105bf8606ad",
+   "image_checked": false,
+   "published": "2026-12-30T09:30+00:00",
+   "first_seen": "2026-12-30T19:42+00:00"
+  },
+  {
+   "id": "e317088adf43",
+   "title": "RIP: The clean energy companies that bit the dust in 2026",
+   "link": "https://www.canarymedia.com/articles/clean-energy/clean-energy-companies-bankrupt-out-of-business-2026",
+   "source": "Canary Media",
+   "region": "international",
+   "tags": [
+    "Buildings & energy",
+    "Finance"
+   ],
+   "summary": "At the end of every year, I don my cloak, grab my scythe, and write a eulogy for the shuttered or bankrupt cleantech companies that were too early, too late, too little, or too wrong. Not all have vanished entirely. Some sold their projects, patents, or…",
+   "image": "https://img.canarymedia.com/content/uploads/GettyImages-2268737342.jpeg?auto=compress%2Cformat&crop=focalpoint&fit=crop&fp-x=0.5&fp-y=0.5&h=630&q=82&w=1200&s=c24acc380a136056ccf67e20d6111ff5",
+   "image_checked": 2,
+   "published": "2026-12-30T09:00+00:00",
+   "first_seen": "2026-12-30T19:42+00:00"
+  },
+  {
+   "id": "d11df9207557",
+   "title": "Directiva (UE) 2024/825 contra el greenwashing: Las certificaciones cobran protagonismo frente a las nuevas exigencias ambientales",
+   "link": "https://www.paiscircular.cl/medio-ambiente/directiva-ue-2024-825-contra-el-greenwashing-por-que-importan-las-certificciones-en-chile/",
+   "source": "País Circular (Chile)",
+   "region": "latam",
+   "tags": [
+    "Reporting & standards",
+    "Policy"
+   ],
+   "summary": "Desde el 27 de septiembre se aplica en toda la Unión Europea la Directiva (UE) 2024/825, que endurece las reglas sobre alegaciones ambientales, sellos de sostenibilidad y afirmaciones de neutralidad climática, entre otros. En Chile, un proyecto de ley contra…",
+   "image": "https://www.paiscircular.cl/wp-content/uploads/2026/12/fuentes1-1-1.jpg",
+   "image_checked": false,
+   "published": "2026-12-30T09:00+00:00",
+   "first_seen": "2026-12-30T19:42+00:00"
+  },
+  {
+   "id": "5ca116eb79d4",
+   "title": "The world’s EV leaders and laggards — in charts",
+   "link": "https://www.nationalobserver.com/2026/12/21/analysis/worlds-ev-leaders-laggards-charts",
+   "source": "Canada's National Observer",
+   "region": "canada",
+   "tags": [
+    "Buildings & energy",
+    "Transport & cities"
+   ],
+   "summary": "As the world shifts to cleaner all-electric cars, the gap between the leaders and laggards is widening quickly. Here’s a look at who’s sprinting ahead and who, like Canada, is falling behind.",
+   "image": "",
+   "image_checked": 2,
+   "published": "2026-12-30T08:55+00:00",
+   "first_seen": "2026-12-30T19:42+00:00"
+  },
+  {
+   "id": "22d760b6e06c",
+   "title": "Vancouver’s Mayor Pete Fry eyes tricky collaborations, AI challenges",
+   "link": "https://www.nationalobserver.com/2026/12/23/news/vancouvers-mayor-pete-fry-eyes-tricky-collaborations-ai-challenges",
+   "source": "Canada's National Observer",
+   "region": "canada",
+   "tags": [
+    "Policy",
+    "Transport & cities"
+   ],
+   "summary": "Six weeks ago, Pete Fry won Vancouver’s mayorship on a platform of progressive politics and climate action. Barely a week later, British Columbians elected a Conservative provincial government — the first in nearly 100 years. Speaking to Canada’s National…",
+   "image": "",
+   "image_checked": 2,
+   "published": "2026-12-30T08:55+00:00",
+   "first_seen": "2026-12-30T19:42+00:00"
+  },
+  {
+   "id": "42761a3fe076",
+   "title": "An interview with Vancouver’s Mayor Pete Fry on climate, AI and BC's new Conservative government",
+   "link": "https://www.nationalobserver.com/2026/12/23/news/interview-vancouvers-mayor-pete-fry-climate-ai-bcs-new-conservative-government",
+   "source": "Canada's National Observer",
+   "region": "canada",
+   "tags": [
+    "Policy",
+    "Transport & cities"
+   ],
+   "summary": "After his first few weeks on the job, Pete Fry had plenty to say about AI, Google Maps and collaborating with other cities. But above all, he talked about how he plans to advance his climate-friendly platform under BC’s new, pro-industry government.",
+   "image": "",
+   "image_checked": 2,
+   "published": "2026-12-30T08:55+00:00",
+   "first_seen": "2026-12-30T19:42+00:00"
+  },
+  {
+   "id": "1a316dc1239a",
+   "title": "Climate diplomacy was badly bruised in 2026 – but 2027 can be better",
+   "link": "https://www.nationalobserver.com/2026/12/23/analysis/climate-diplomacy-was-badly-bruised-2026-2027-can-be-better",
+   "source": "Canada's National Observer",
+   "region": "canada",
+   "tags": [
+    "Policy"
+   ],
+   "summary": "The next wave of climate cooperation involves climate clubs willing to act more ambitiously than international agreements require.",
+   "image": "",
+   "image_checked": 2,
+   "published": "2026-12-30T08:55+00:00",
+   "first_seen": "2026-12-30T19:42+00:00"
+  },
+  {
+   "id": "beacf557741e",
+   "title": "Where the US stands on clean energy, in 10 charts",
+   "link": "https://www.canarymedia.com/articles/clean-energy/10-charts-us-energy-transition",
+   "source": "Canary Media",
+   "region": "international",
+   "tags": [
+    "Buildings & energy",
+    "Transport & cities"
+   ],
+   "summary": "Here at Canary Media, we think a chart is worth a thousand words. So we decided to spare you from reading 10,000 words on America’s energy transition, and instead rounded up 10 of our best charts from this past year. Our data covers the highest highs, like…",
+   "image": "https://img.canarymedia.com/content/uploads/Top-charts-2026.jpg?auto=compress%2Cformat&crop=focalpoint&fit=crop&fp-x=0.5&fp-y=0.5&h=630&q=82&w=1200&s=a84acc3aa29d2594dc03c2075dbbc6c6",
+   "image_checked": 2,
+   "published": "2026-12-30T08:30+00:00",
+   "first_seen": "2026-12-30T19:42+00:00"
+  },
+  {
+   "id": "d84ac16734fc",
+   "title": "Superintendencia establece que contaminación del río Mapocho en 2025 también provino de Anglo American",
+   "link": "https://www.ciperchile.cl/2026/12/29/superintendencia-establece-que-contaminacion-del-rio-mapocho-en-2025-tambien-provino-de-anglo-american/?utm_source=rss&utm_medium=rss&utm_campaign=superintendencia-establece-que-contaminacion-del-rio-mapocho-en-2025-tambien-provino-de-anglo-american",
+   "source": "CIPER Chile",
+   "region": "latam",
+   "tags": [
+    "Climate & nature"
+   ],
+   "summary": "La entrada Superintendencia establece que contaminación del río Mapocho en 2025 también provino de Anglo American se publicó primero en CIPER Chile .",
+   "image": "https://www.ciperchile.cl/wp-content/uploads/AA-WEB.png",
+   "image_checked": 2,
+   "published": "2026-12-29T21:39+00:00",
+   "first_seen": "2026-12-30T19:42+00:00"
+  },
+  {
+   "id": "6493846619bb",
+   "title": "Storm whips B.C. coast with winds in excess of 100 km/h as another approaches",
+   "link": "https://globalnews.ca/news/12209118/bc-storm-warning-january-29/",
+   "source": "Global News",
+   "region": "canada",
+   "tags": [
+    "Climate & nature"
+   ],
+   "summary": "The forecaster says the storm surge will produce large waves, and in combination with the king tides will bring moderate to significant flooding on B.C.'s south coast.",
+   "image": "https://globalnews.ca/wp-content/uploads/2026/12/a57639f076f7f0eb3c69e9765508e9961b41faa8c8cb47181d0ace7c76f67a7b_55ecbb.jpg?quality=65&strip=all",
+   "image_checked": false,
+   "published": "2026-12-29T18:25+00:00",
+   "first_seen": "2026-12-30T19:42+00:00"
+  },
   {
    "id": "8021968819a7",
    "title": "California Conditionally Approves Producer Responsibility Plan for Packaging Waste",
@@ -99,6 +316,19 @@
    "first_seen": "2026-12-29T17:23+00:00"
   },
   {
+   "id": "281b4b3a4671",
+   "title": "More than 3,200 without power as weather warnings expand across the Maritimes",
+   "link": "https://www.nationalobserver.com/2026/12/29/news/more-3200-without-power-weather-warnings-expand-across-maritimes",
+   "source": "Canada's National Observer",
+   "region": "canada",
+   "tags": [],
+   "summary": "Environment Canada has issued yellow-level rainfall warnings for much of New Brunswick and all of Nova Scotia.",
+   "image": "",
+   "image_checked": 2,
+   "published": "2026-12-29T11:36+00:00",
+   "first_seen": "2026-12-30T19:42+00:00"
+  },
+  {
    "id": "972e038594e1",
    "title": "Environment Canada says an 'intense' Pacific storm is tracking toward Haida Gwaii",
    "link": "https://www.nationalobserver.com/2026/12/29/news/environment-canada-says-intense-pacific-storm-tracking-toward-haida-gwaii",
@@ -107,7 +337,7 @@
    "tags": [
     "Climate & nature"
    ],
-   "summary": "",
+   "summary": "The second major storm in a matter of days to hit the archipelago.",
    "image": "",
    "image_checked": 2,
    "published": "2026-12-29T11:15+00:00",
@@ -783,358 +1013,6 @@
    "image_checked": 2,
    "published": "2026-12-23T22:59+00:00",
    "first_seen": "2026-12-24T16:37+00:00"
-  },
-  {
-   "id": "391a153379b9",
-   "title": "A Mining Company Wanted a Law Passed. Its Private Foundation Helped Drum Up Support.",
-   "link": "https://insideclimatenews.org/news/23122026/a-mining-company-wanted-a-law-passed-its-private-foundation-helped-drum-up-support/",
-   "source": "Inside Climate News",
-   "region": "international",
-   "tags": [
-    "Policy"
-   ],
-   "summary": "This story is a partnership between Inside Climate News and the Billings Gazette. A mining firm’s private foundation in Montana pushed tirelessly this year to generate local support for the Crow Revenue Act, a federal land-swap bill designed to benefit the…",
-   "image": "https://insideclimatenews.org/wp-content/uploads/2026/12/072625_Bolster_Roundup_142-1024x683.jpg",
-   "image_checked": 2,
-   "published": "2026-12-23T19:00+00:00",
-   "first_seen": "2026-12-24T16:37+00:00"
-  },
-  {
-   "id": "fd14fc32dd08",
-   "title": "My year-end gratitude list for California’s clean energy wins",
-   "link": "https://www.canarymedia.com/articles/clean-energy/california-clean-energy-wins",
-   "source": "Canary Media",
-   "region": "international",
-   "tags": [
-    "Buildings & energy",
-    "Transport & cities"
-   ],
-   "summary": "This is California Wire , a weekly newsletter from Jeff St. John on the state’s clean energy transition. Subscribe to get it weekly via Substack. Welcome to the last California Wire for 2026! I’m sure you’re looking forward to spending time with family and…",
-   "image": "https://img.canarymedia.com/content/uploads/16-x-9-2.jpg?auto=compress%2Cformat&crop=focalpoint&fit=crop&fp-x=0.5&fp-y=0.5&h=630&q=82&w=1200&s=653dd5fab9ffd7eed062aa43ee76150c",
-   "image_checked": 2,
-   "published": "2026-12-23T18:00+00:00",
-   "first_seen": "2026-12-24T16:37+00:00"
-  },
-  {
-   "id": "18efb15a330c",
-   "title": "CSR teams focused on business integration as budgets stay flat for 2027",
-   "link": "https://www.esgdive.com/news/csr-teams-focused-on-business-integration-as-budgets-stay-flat-for-2027-ac/886732/",
-   "source": "ESG Dive",
-   "region": "international",
-   "tags": [],
-   "summary": "As corporate social responsibility programs become more integrated within the overall business, their position in companies has solidified, the Association of Corporate Citizenship Professionals said.",
-   "image": "https://imgproxy.divecdn.com/9ApX3x4UwsEcV8ELnBSgkQnOexDmirY_jUghP2RpnwQ/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMTQ5ODQ5NjQxLmpwZw==.webp",
-   "image_checked": false,
-   "published": "2026-12-23T16:46+00:00",
-   "first_seen": "2026-12-23T16:51+00:00"
-  },
-  {
-   "id": "8d46a51f361e",
-   "title": "5 state AI laws to watch in 2027",
-   "link": "https://www.esgdive.com/news/5-state-ai-laws-to-watch-in-2027/886701/",
-   "source": "ESG Dive",
-   "region": "international",
-   "tags": [
-    "Policy"
-   ],
-   "summary": "Legislatures passed 255 AI-related measures across 41 states in 2026, according to a Computer & Communications Industry Association analysis.",
-   "image": "https://imgproxy.divecdn.com/rt8eJ2imk40vw37nCTs9Aj6mHTAxdN4_UIgMzx8x0HQ/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xMDU4NDcwNzI2LmpwZw==.webp",
-   "image_checked": false,
-   "published": "2026-12-23T15:29+00:00",
-   "first_seen": "2026-12-23T16:44+00:00"
-  },
-  {
-   "id": "01489d6d0ffd",
-   "title": "SMA confirma que investiga a Anglo American por contaminación de agua con arsénico y manganeso en 2025",
-   "link": "https://www.ciperchile.cl/2026/12/23/sma-confirma-que-investiga-a-anglo-american-por-contaminacion-de-agua-con-arsenico-y-manganeso-en-2025/?utm_source=rss&utm_medium=rss&utm_campaign=sma-confirma-que-investiga-a-anglo-american-por-contaminacion-de-agua-con-arsenico-y-manganeso-en-2025",
-   "source": "CIPER Chile",
-   "region": "latam",
-   "tags": [
-    "Climate & nature"
-   ],
-   "summary": "La entrada SMA confirma que investiga a Anglo American por contaminación de agua con arsénico y manganeso en 2025 se publicó primero en CIPER Chile .",
-   "image": "https://www.ciperchile.cl/wp-content/uploads/SMA_v3.png",
-   "image_checked": 2,
-   "published": "2026-12-23T14:17+00:00",
-   "first_seen": "2026-12-23T16:44+00:00"
-  },
-  {
-   "id": "f18ab3abd0b2",
-   "title": "O Christmas tree, how sustainable are your branches?",
-   "link": "https://corporateknights.com/natural-capital/o-christmas-tree-how-sustainable-are-your-branches/",
-   "source": "Corporate Knights",
-   "region": "canada",
-   "tags": [],
-   "summary": "Christmas tree farming has a reputation for heavy pesticide use, but some growers are working to reduce their environmental footprint",
-   "image": "https://corporateknights.com/wp-content/uploads/2026/12/Christmas-tree-sale.png",
-   "image_checked": 2,
-   "published": "2026-12-23T13:04+00:00",
-   "first_seen": "2026-12-23T16:44+00:00"
-  },
-  {
-   "id": "cfb5b9307a18",
-   "title": "Fill ’er up: Alberta might want oil and gas royalties in product, not cash",
-   "link": "https://thenarwhal.ca/alberta-oil-and-gas-royalties-in-kind/?utm_source=rss",
-   "source": "The Narwhal",
-   "region": "canada",
-   "tags": [
-    "Buildings & energy"
-   ],
-   "summary": "Companies aren’t thrilled at the idea of paying bills in fossil fuels instead of money. Here’s what that means and how it could force more production",
-   "image": "https://thenarwhal.ca/wp-content/uploads/2026/12/Edmonton-Refinery-Row-The-Narwhal-13-_-WEB-1400x1024.jpg",
-   "image_checked": false,
-   "published": "2026-12-23T13:00+00:00",
-   "first_seen": "2026-12-23T16:44+00:00"
-  },
-  {
-   "id": "5afc6bea70b6",
-   "title": "India Releases “Adaptation First” Climate Finance Taxonomy Framework",
-   "link": "https://www.esgtoday.com/india-releases-adaptation-first-climate-finance-taxonomy-framework/?utm_source=rss&utm_medium=rss&utm_campaign=india-releases-adaptation-first-climate-finance-taxonomy-framework",
-   "source": "ESG Today",
-   "region": "international",
-   "tags": [
-    "Finance",
-    "Reporting & standards"
-   ],
-   "summary": "India’s Ministry of Finance announced the release of its finalized framework for its upcoming Climate",
-   "image": "https://www.esgtoday.com/wp-content/uploads/2026/12/India-ministry-of-finance.jpg",
-   "image_checked": false,
-   "published": "2026-12-23T12:55+00:00",
-   "first_seen": "2026-12-23T16:44+00:00"
-  },
-  {
-   "id": "ff5793b54d3e",
-   "title": "DHL to Purchase Over 600 Million Liters of Sustainable Aviation Fuel in Expanded Deal with SAF One",
-   "link": "https://www.esgtoday.com/dhl-to-purchase-over-600-million-liters-of-sustainable-aviation-fuel-in-expanded-deal-with-saf-one/?utm_source=rss&utm_medium=rss&utm_campaign=dhl-to-purchase-over-600-million-liters-of-sustainable-aviation-fuel-in-expanded-deal-with-saf-one",
-   "source": "ESG Today",
-   "region": "international",
-   "tags": [
-    "Transport & cities",
-    "Supply chain & procurement"
-   ],
-   "summary": "International express service provider DHL Express announced an expanded agreement with Dubai-based sustainable aviation fuel",
-   "image": "https://www.esgtoday.com/wp-content/uploads/2026/12/DHL-plane6.jpg",
-   "image_checked": false,
-   "published": "2026-12-23T10:50+00:00",
-   "first_seen": "2026-12-23T16:44+00:00"
-  },
-  {
-   "id": "321ac4747045",
-   "title": "The Year in Climate: The Planet Kept Warming. The UN Stalled. Voters Revolted.",
-   "link": "https://insideclimatenews.org/news/23122026/2026-year-in-climate/",
-   "source": "Inside Climate News",
-   "region": "international",
-   "tags": [
-    "Climate & nature"
-   ],
-   "summary": "There is a saying, often repeated in climate debates: When you’re in a hole, stop digging. In 2026, the hole got frighteningly deep. The planet crossed a threshold for average temperature that scientists have long warned would trigger a cascade of worsening…",
-   "image": "https://insideclimatenews.org/wp-content/uploads/2026/12/GettyImages-2283878007.jpg",
-   "image_checked": 2,
-   "published": "2026-12-23T10:00+00:00",
-   "first_seen": "2026-12-23T16:44+00:00"
-  },
-  {
-   "id": "dbde374e2104",
-   "title": "Plastic Recycling’s False Promise Swamps Developing Countries With Waste",
-   "link": "https://insideclimatenews.org/news/23122026/guatemala-plastic-recycling-false-promise/",
-   "source": "Inside Climate News",
-   "region": "international",
-   "tags": [
-    "Supply chain & procurement"
-   ],
-   "summary": "Prisoners of Plastic: Third in a series about the health and environmental harms of open burning of plastic in low-resource countries like Guatemala. This story was supported by the Pulitzer Center. JALAPA, Guatemala—Néstor Rodriguez has big plans for…",
-   "image": "https://insideclimatenews.org/wp-content/uploads/2026/12/Guatemala-Plastic-Waste-0828.jpg",
-   "image_checked": 2,
-   "published": "2026-12-23T09:55+00:00",
-   "first_seen": "2026-12-23T16:44+00:00"
-  },
-  {
-   "id": "997d0318a088",
-   "title": "Making New York City’s Clean Energy Transition Affordable for All",
-   "link": "https://insideclimatenews.org/news/23122026/making-new-york-citys-clean-energy-transition-affordable-for-all/",
-   "source": "Inside Climate News",
-   "region": "international",
-   "tags": [
-    "Buildings & energy",
-    "Transport & cities"
-   ],
-   "summary": "New Yorkers pay some of the highest electricity prices in the country. As climate change intensifies cooling needs and winter brings increased demand for heating, many households struggle to afford the energy required to keep their homes at safe temperatures.…",
-   "image": "https://insideclimatenews.org/wp-content/uploads/2026/12/GettyImages-2236988518-1024x683.jpg",
-   "image_checked": 2,
-   "published": "2026-12-23T09:45+00:00",
-   "first_seen": "2026-12-23T16:44+00:00"
-  },
-  {
-   "id": "19a8b8154a2e",
-   "title": "Entre Aceros AZA, Puerto Ventanas y Seacape: Alianza industrial y portuaria impulsa exportación de más de 31 mil toneladas de acero verde chileno a Perú",
-   "link": "https://www.paiscircular.cl/empresa-e-innovacion/entre-aceros-aza-puerto-ventanas-y-seacape-alianza-industrial-y-portuaria-impulsa-exportacion-de-mas-de-31-mil-toneladas-de-acero-verde-chileno-a-peru/",
-   "source": "País Circular (Chile)",
-   "region": "latam",
-   "tags": [
-    "Buildings & energy"
-   ],
-   "summary": "El embarque, producido por Aceros AZA a partir de chatarra ferrosa reciclada y energía eléctrica 100% renovable, demuestra la capacidad de la industria nacional para crecer, invertir en estándares logísticos y competir en mercados exigentes. “Estamos…",
-   "image": "https://www.paiscircular.cl/wp-content/uploads/2026/12/aza.jpg",
-   "image_checked": false,
-   "published": "2026-12-23T09:00+00:00",
-   "first_seen": "2026-12-23T16:44+00:00"
-  },
-  {
-   "id": "b8ef6f388d70",
-   "title": "Giant Nova Scotia wind project rises to challenge old power order",
-   "link": "https://www.nationalobserver.com/2026/12/18/analysis/giant-nova-scotia-wind-project-rises-challenge-old-power-order",
-   "source": "Canada's National Observer",
-   "region": "canada",
-   "tags": [
-    "Buildings & energy",
-    "Policy"
-   ],
-   "summary": "Deep in Nova Scotia’s historic forestry heartland, 33 turbines will soon stretch into the sky. But the near 150-megawatt Mersey River wind farm is about more than renewable energy: it could end the provincial utility’s power monopoly and help reinvent the…",
-   "image": "",
-   "image_checked": 2,
-   "published": "2026-12-23T08:55+00:00",
-   "first_seen": "2026-12-23T16:44+00:00"
-  },
-  {
-   "id": "960fbb0e976e",
-   "title": "The path to net-zero is electric. It's time to build",
-   "link": "https://www.nationalobserver.com/2026/12/22/opinion/net-zero-electric-grid-federal",
-   "source": "Canada's National Observer",
-   "region": "canada",
-   "tags": [
-    "Buildings & energy"
-   ],
-   "summary": "We must not fall victim to the fallacy that a nation must choose between economic growth and climate action. We can generate prosperity and maintain affordability, while cutting emissions to net-zero by 2050.",
-   "image": "",
-   "image_checked": 2,
-   "published": "2026-12-23T08:55+00:00",
-   "first_seen": "2026-12-23T16:44+00:00"
-  },
-  {
-   "id": "1006b75621ea",
-   "title": "Five North Carolina towns get federal grant for clean energy microgrids",
-   "link": "https://www.canarymedia.com/articles/clean-energy/five-north-carolina-towns-microgrids",
-   "source": "Canary Media",
-   "region": "international",
-   "tags": [
-    "Buildings & energy",
-    "Policy"
-   ],
-   "summary": "When it comes to household electricity, the people of Farmville, North Carolina, are especially plagued by the two major problems confronting so many across the country: cost and reliability. The town of about 4,600 runs its own grid. But it buys all of its…",
-   "image": "https://img.canarymedia.com/content/uploads/FV1.jpg?auto=compress%2Cformat&crop=focalpoint&fit=crop&fp-x=0.5&fp-y=0.5&h=630&q=82&w=1200&s=4314aaa7f31dbd7ccf30068fccc24177",
-   "image_checked": 2,
-   "published": "2026-12-23T08:30+00:00",
-   "first_seen": "2026-12-23T16:44+00:00"
-  },
-  {
-   "id": "9f575db03d0e",
-   "title": "What to read, watch, and play this holiday season if you’re into clean energy",
-   "link": "https://www.canarymedia.com/articles/culture/clean-energy-books-movies-games-recommendations",
-   "source": "Canary Media",
-   "region": "international",
-   "tags": [
-    "Buildings & energy"
-   ],
-   "summary": "2026 is finally coming to a close. For lots of us, that means a holiday break — and a bit more free time than usual. If you’re anything like the Canary Media team (aka a clean energy nerd), you might be in search of something decarbonization-related to sink…",
-   "image": "https://img.canarymedia.com/content/uploads/Reading-list.jpg?auto=compress%2Cformat&crop=focalpoint&fit=crop&fp-x=0.5&fp-y=0.5&h=630&q=82&w=1200&s=ccfa8f3e84a50d0c37b6abcb8ac1c0b5",
-   "image_checked": 2,
-   "published": "2026-12-23T08:30+00:00",
-   "first_seen": "2026-12-23T16:44+00:00"
-  },
-  {
-   "id": "e2c39e87a45c",
-   "title": "Ministro Campos confirma riego con agua contaminada del Mapocho; fiscalía prepara citación a CEO mundial de Anglo American, y Congreso despacha a ley reforma al mercado de capitales",
-   "link": "https://www.ciperchile.cl/2026/12/22/radar-22-12-2026/?utm_source=rss&utm_medium=rss&utm_campaign=radar-22-12-2026",
-   "source": "CIPER Chile",
-   "region": "latam",
-   "tags": [
-    "Policy",
-    "Finance"
-   ],
-   "summary": "La entrada Ministro Campos confirma riego con agua contaminada del Mapocho; fiscalía prepara citación a CEO mundial de Anglo American, y Congreso despacha a ley reforma al mercado de capitales se publicó primero en CIPER Chile .",
-   "image": "https://www.ciperchile.cl/2026/12/22/radar-22-12-2026/?utm_source=rss&utm_medium=rss&utm_campaign=radar-22-12-2026",
-   "image_checked": 2,
-   "published": "2026-12-22T23:01+00:00",
-   "first_seen": "2026-12-23T16:44+00:00"
-  },
-  {
-   "id": "ceb0fdd4d9e9",
-   "title": "Perry Ellis revamps sourcing compliance, risk management through AI",
-   "link": "https://www.supplychaindive.com/news/perry-ellis-revamps-sourcing-compliance-risk-management-through-ai/877268/",
-   "source": "Supply Chain Dive",
-   "region": "international",
-   "tags": [
-    "Supply chain & procurement",
-    "Policy"
-   ],
-   "summary": "The apparel brand tapped Inspectorio to centralize data on environmental sustainability, regulatory compliance and product traceability.",
-   "image": "",
-   "image_checked": 2,
-   "published": "2026-12-22T20:52+00:00",
-   "first_seen": "2026-12-23T16:44+00:00"
-  },
-  {
-   "id": "ff8084ade3f5",
-   "title": "What climate change resolve looks like",
-   "link": "https://climateinstitute.ca/what-climate-change-resolve-looks-like/",
-   "source": "Canadian Climate Institute",
-   "region": "canada",
-   "tags": [
-    "Buildings & energy"
-   ],
-   "summary": "When it comes to Canada's “triple double” on electricity, electrification, and energy efficiency, 2027 needs to be about delivery.",
-   "image": "https://climateinstitute.ca/wp-content/uploads/2026/12/Climate-change-resolve.png",
-   "image_checked": 2,
-   "published": "2026-12-22T19:59+00:00",
-   "first_seen": "2026-12-23T16:44+00:00"
-  },
-  {
-   "id": "c60cca60c0ed",
-   "title": "Canada’s new major-projects law makes a fast lane for bad strategy",
-   "link": "https://corporateknights.com/perspectives/guest-comment/canadas-new-major-projects-law-makes-a-fast-lane-for-bad-strategy/",
-   "source": "Corporate Knights",
-   "region": "canada",
-   "tags": [
-    "Policy",
-    "Buildings & energy"
-   ],
-   "summary": "OPINION | Bill C-39 weakens environmental review, sidelines Indigenous consent and favours oil and gas as the world electrifies",
-   "image": "https://corporateknights.com/wp-content/uploads/2026/12/Mark-Carney.png",
-   "image_checked": 2,
-   "published": "2026-12-22T18:27+00:00",
-   "first_seen": "2026-12-23T16:44+00:00"
-  },
-  {
-   "id": "a79a4ae98029",
-   "title": "Los Lagos da un salto decisivo hacia la economía circular con Centro Tecnológico de más de $17.600 millones",
-   "link": "https://www.paiscircular.cl/economia-circular/los-lagos-da-un-salto-decisivo-hacia-la-economia-circular-con-centro-tecnologico-de-mas-de-17-600-millones/",
-   "source": "País Circular (Chile)",
-   "region": "latam",
-   "tags": [
-    "Supply chain & procurement",
-    "Policy"
-   ],
-   "summary": "La iniciativa, impulsada por el Gobierno Regional de Los Lagos y Corfo, con el liderazgo de la Universidad San Sebastián y la participación de instituciones académicas, empresas, gremios y la Municipalidad de Puerto Montt, busca posicionar a la región como un…",
-   "image": "https://www.paiscircular.cl/wp-content/uploads/2026/12/loslagos.jpg",
-   "image_checked": false,
-   "published": "2026-12-22T17:58+00:00",
-   "first_seen": "2026-12-23T16:44+00:00"
-  },
-  {
-   "id": "8383a13c3bea",
-   "title": "Amazon inks agreements to support new nuclear development at Pennsylvania facility",
-   "link": "https://www.esgdive.com/news/amazon-vistra-x-energy-agreement-ppa-new-nuclear-development-beaver-valley-pa/886592/",
-   "source": "ESG Dive",
-   "region": "international",
-   "tags": [
-    "Buildings & energy",
-    "Policy"
-   ],
-   "summary": "The tech giant signed a joint agreement with utility company Vistra and nuclear developer X-energy to add 960-MW of advanced reactors to a Pennsylvania facility. Amazon also inked a PPA with the utility for existing nuclear capacity.",
-   "image": "https://imgproxy.divecdn.com/j0lD7kzZkAwu88l-aruC2Z-ryi_Jnbmv7EPYa6vOPV8/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9CZWF2ZXJfVmFsbGV5X051Y2xlYXJfUG93ZXJfUGxhbnRfWXdmVm42Uy5qcGc=.webp",
-   "image_checked": false,
-   "published": "2026-12-22T17:48+00:00",
-   "first_seen": "2026-12-23T16:44+00:00"
   }
  ]
 }
