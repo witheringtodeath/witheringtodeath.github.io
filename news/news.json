@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T19:42+00:00",
+ "updated": "2026-12-31T17:20+00:00",
  "sources_ok": [
   "The Narwhal",
   "Corporate Knights",
@@ -44,23 +44,16 @@
   "Transport & cities"
  ],
  "top": {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "ids": [
-   "87025ddfe87e",
-   "e317088adf43",
-   "d11df9207557",
-   "48f6273b045f",
-   "3a895756970f"
+   "2a471449e13a",
+   "32311c1da056",
+   "c40614a7fcc4",
+   "c498140619f3",
+   "fdcc21f063e3"
   ]
  },
  "top_history": {
-  "2026-12-27": [
-   "3b109f8c5cb9",
-   "b76a683dd654",
-   "ff8084ade3f5",
-   "c60cca60c0ed",
-   "36472ecadbf4"
-  ],
   "2026-12-28": [
    "a45f43b9c8e7",
    "01f11c8f420b",
@@ -81,9 +74,138 @@
    "d11df9207557",
    "48f6273b045f",
    "3a895756970f"
+  ],
+  "2026-12-31": [
+   "2a471449e13a",
+   "32311c1da056",
+   "c40614a7fcc4",
+   "c498140619f3",
+   "fdcc21f063e3"
   ]
  },
  "items": [
+  {
+   "id": "c498140619f3",
+   "title": "Most wind and flood warnings lifted for BC coast, although marine alerts remain",
+   "link": "https://www.nationalobserver.com/2026/12/31/news/most-wind-flood-warnings-lifted-bc-coast-although-marine-alerts-remain",
+   "source": "Canada's National Observer",
+   "region": "canada",
+   "tags": [
+    "Buildings & energy",
+    "Climate & nature"
+   ],
+   "summary": "",
+   "image": "",
+   "image_checked": 2,
+   "published": "2026-12-31T11:19+00:00",
+   "first_seen": "2026-12-31T17:20+00:00"
+  },
+  {
+   "id": "2ce911bb45ce",
+   "title": "Alberta NDP leader Naheed Nenshi looks to balance oil and environment heading into election year",
+   "link": "https://www.nationalobserver.com/2026/12/31/news/alberta-ndp-leader-naheed-nenshi-looks-balance-oil-environment-heading-election",
+   "source": "Canada's National Observer",
+   "region": "canada",
+   "tags": [
+    "Buildings & energy",
+    "Policy"
+   ],
+   "summary": "",
+   "image": "",
+   "image_checked": 2,
+   "published": "2026-12-31T11:08+00:00",
+   "first_seen": "2026-12-31T17:20+00:00"
+  },
+  {
+   "id": "2a471449e13a",
+   "title": "Is Canada ready for what’s coming?",
+   "link": "https://www.nationalobserver.com/2026/12/30/opinion/canada-ready-whats-coming",
+   "source": "Canada's National Observer",
+   "region": "canada",
+   "tags": [
+    "Buildings & energy"
+   ],
+   "summary": "For the first time in human history, around 2020, while the world was engulfed in a pandemic, renewable energy became cheaper than any fossil fuel, including coal.",
+   "image": "",
+   "image_checked": 2,
+   "published": "2026-12-31T10:50+00:00",
+   "first_seen": "2026-12-31T17:20+00:00"
+  },
+  {
+   "id": "0d3bdd210649",
+   "title": "The Caviar Industry’s Criminal Underbelly",
+   "link": "https://insideclimatenews.org/news/31122026/sturgeon-population-threatened-by-illegal-caviar/",
+   "source": "Inside Climate News",
+   "region": "international",
+   "tags": [],
+   "summary": "At first, nothing seemed amiss when researchers from Romania’s state environmental protection agency approved permits to catch endangered sturgeons in a bid to aid conservation studies last year. But the permits weren’t about pursuing scientific research at…",
+   "image": "https://insideclimatenews.org/wp-content/uploads/2026/12/GettyImages-2250398493-1024x683.jpg",
+   "image_checked": 2,
+   "published": "2026-12-31T10:00+00:00",
+   "first_seen": "2026-12-31T17:20+00:00"
+  },
+  {
+   "id": "25f57e62af54",
+   "title": "Sanda Ojiambo: “Un empleo debería ser una vía para salir de la pobreza, no la garantía de seguir atrapado en ella”",
+   "link": "https://elpais.com/america-futura/2026-12-31/sanda-ojiambo-un-empleo-deberia-ser-una-via-para-salir-de-la-pobreza-no-la-garantia-de-seguir-atrapado-en-ella.html",
+   "source": "El País América Futura",
+   "region": "latam",
+   "tags": [
+    "Transport & cities"
+   ],
+   "summary": "La secretaria general adjunta de la ONU insta a las empresas a una mayor participación en el desarrollo sostenible de la región",
+   "image": "https://imagenes.elpais.com/resizer/v2/TWO5MSJEDJFZDGJD3CVCU4GJMI.jpg?auth=8b678e2dc128feeaada3f0b5ea5f1494d47286d68dab5e3c4149a4a977358466",
+   "image_checked": false,
+   "published": "2026-12-31T09:30+00:00",
+   "first_seen": "2026-12-31T17:20+00:00"
+  },
+  {
+   "id": "32311c1da056",
+   "title": "Puro Viento: el sueño textil circular de dos hermanas de Punta Arenas",
+   "link": "https://www.paiscircular.cl/economia-circular/puro-viento/",
+   "source": "País Circular (Chile)",
+   "region": "latam",
+   "tags": [
+    "Supply chain & procurement",
+    "Finance"
+   ],
+   "summary": "Las diseñadoras gráficas Alejandra y Rossanna Venegas fundaron esta empresa magallánica en 2009 a partir del reciclaje de gráfica publicitaria, pero desde 2020 el enfoque mutó a la confección de productos hechos con material textil que recogen de varias…",
+   "image": "https://www.paiscircular.cl/wp-content/uploads/2026/12/Captura-de-pantalla-2026-12-30-101841.png",
+   "image_checked": false,
+   "published": "2026-12-31T09:00+00:00",
+   "first_seen": "2026-12-31T17:20+00:00"
+  },
+  {
+   "id": "c40614a7fcc4",
+   "title": "Quiz: How closely did you follow clean energy news in 2026?",
+   "link": "https://www.canarymedia.com/articles/clean-energy/quiz-how-well-do-you-remember-2026s-top-clean-energy-news",
+   "source": "Canary Media",
+   "region": "international",
+   "tags": [
+    "Buildings & energy",
+    "Policy"
+   ],
+   "summary": "From offshore wind buybacks to a once-in-a-generation permitting law, a lot happened in the U.S. on clean energy this year. Take this quiz to see just how much you can recall.…",
+   "image": "https://img.canarymedia.com/content/uploads/Quiz-2.jpg?auto=compress%2Cformat&crop=focalpoint&fit=crop&fp-x=0.5&fp-y=0.5&h=630&q=82&w=1200&s=c5145ee310c3e82b6f69d9238000331e",
+   "image_checked": 2,
+   "published": "2026-12-31T08:30+00:00",
+   "first_seen": "2026-12-31T17:20+00:00"
+  },
+  {
+   "id": "fdcc21f063e3",
+   "title": "Deloitte, Credibl Partner on Sustainability Reporting and Data Solution in Japan",
+   "link": "https://www.esgtoday.com/deloitte-credibl-partner-on-sustainability-reporting-and-data-solution-in-japan/?utm_source=rss&utm_medium=rss&utm_campaign=deloitte-credibl-partner-on-sustainability-reporting-and-data-solution-in-japan",
+   "source": "ESG Today",
+   "region": "international",
+   "tags": [
+    "Reporting & standards"
+   ],
+   "summary": "Global professional services firm Deloitte announced a new alliance between its Japanese audit and assurance",
+   "image": "https://www.esgtoday.com/wp-content/uploads/2026/12/Deloitte-Japan.jpg",
+   "image_checked": false,
+   "published": "2026-12-30T21:47+00:00",
+   "first_seen": "2026-12-31T17:20+00:00"
+  },
   {
    "id": "48f6273b045f",
    "title": "It may sound like a cliche, but these gifts really are meaningful",
@@ -402,22 +524,6 @@
    "image": "https://www.paiscircular.cl/wp-content/uploads/2026/12/Foro-internacional-de-justicia-ambiental-06073-1.jpg",
    "image_checked": false,
    "published": "2026-12-29T09:00+00:00",
-   "first_seen": "2026-12-29T17:23+00:00"
-  },
-  {
-   "id": "0483dbb420ff",
-   "title": "Alberta NDP leader Naheed Nenshi looks to balance oil and environment heading into election year",
-   "link": "https://www.nationalobserver.com/2026/12/22/news/alberta-ndp-leader-naheed-nenshi-looks-balance-oil-environment-heading-election",
-   "source": "Canada's National Observer",
-   "region": "canada",
-   "tags": [
-    "Buildings & energy",
-    "Policy"
-   ],
-   "summary": "Naheed Nenshi wants Albertans to see themselves in the NDP platform, which means leaving climate out of it.",
-   "image": "",
-   "image_checked": 2,
-   "published": "2026-12-29T08:55+00:00",
    "first_seen": "2026-12-29T17:23+00:00"
   },
   {
@@ -846,173 +952,6 @@
    "image_checked": 2,
    "published": "2026-12-24T19:57+00:00",
    "first_seen": "2026-12-25T16:40+00:00"
-  },
-  {
-   "id": "a823072e439d",
-   "title": "Medio ambiente: la contradicción vital del gobierno",
-   "link": "https://www.ciperchile.cl/2026/12/24/medio-ambiente-la-contradiccion-vital-del-gobierno/?utm_source=rss&utm_medium=rss&utm_campaign=medio-ambiente-la-contradiccion-vital-del-gobierno",
-   "source": "CIPER Chile",
-   "region": "latam",
-   "tags": [
-    "Policy"
-   ],
-   "summary": "La entrada Medio ambiente: la contradicción vital del gobierno se publicó primero en CIPER Chile .",
-   "image": "https://www.ciperchile.cl/2026/12/24/medio-ambiente-la-contradiccion-vital-del-gobierno/?utm_source=rss&utm_medium=rss&utm_campaign=medio-ambiente-la-contradiccion-vital-del-gobierno",
-   "image_checked": 2,
-   "published": "2026-12-24T17:18+00:00",
-   "first_seen": "2026-12-25T16:40+00:00"
-  },
-  {
-   "id": "d2d27de8905b",
-   "title": "Nuestro querido Mapocho está enfermo y no lo supimos cuidar a tiempo",
-   "link": "https://www.paiscircular.cl/opinion/nuestro-querido-mapocho-esta-enfermo-y-no-lo-supimos-cuidar-a-tiempo/",
-   "source": "País Circular (Chile)",
-   "region": "latam",
-   "tags": [
-    "Policy"
-   ],
-   "summary": "\"Sería cómodo quedarnos en apuntar con el dedo a la minera. Tendrá que responder por lo que le corresponda, y para eso están la autoridad y los tribunales. Pero también tenemos que mirarnos a nosotros mismos, porque los estándares los ponemos nosotros. Chile…",
-   "image": "https://www.paiscircular.cl/wp-content/uploads/2026/12/mapocho.jpg",
-   "image_checked": 2,
-   "published": "2026-12-24T16:52+00:00",
-   "first_seen": "2026-12-24T16:53+00:00"
-  },
-  {
-   "id": "e9dd6fbe4aa7",
-   "title": "We nearly lost the ‘anti-famine’ kingnut tree. A quest to save it — and ourselves",
-   "link": "https://thenarwhal.ca/diana-bereseford-kroeger-kingnut-tree/?utm_source=rss",
-   "source": "The Narwhal",
-   "region": "canada",
-   "tags": [],
-   "summary": "Botanist Diana Beresford-Kroeger is growing a shellbark hickory in Ontario, an effort to revitalize a tree that once fed people across the continent",
-   "image": "https://thenarwhal.ca/wp-content/uploads/2026/12/NAT-Kingnuts-Parkinson-1400x933.jpg",
-   "image_checked": false,
-   "published": "2026-12-24T14:00+00:00",
-   "first_seen": "2026-12-24T16:37+00:00"
-  },
-  {
-   "id": "6dbcc8c1ddd1",
-   "title": "Ministerio del Medio Ambiente inicia proceso de revisión de decretos para Neumáticos y Envases y Embalajes",
-   "link": "https://www.paiscircular.cl/economia-circular/ministerio-del-medio-ambiente-inicia-proceso-de-revision-de-decretos-para-neumaticos-y-envases-y-embalajes/",
-   "source": "País Circular (Chile)",
-   "region": "latam",
-   "tags": [
-    "Policy"
-   ],
-   "summary": "Con la publicación en el Diario Oficial, que se concretó esta jornada, comienza formalmente la etapa de evaluación de los decretos para los productos prioritarios Neumáticos y Envases y Embalajes, según lo establece la Ley REP.",
-   "image": "https://www.paiscircular.cl/wp-content/uploads/2026/12/leyrep.jpg",
-   "image_checked": 2,
-   "published": "2026-12-24T13:00+00:00",
-   "first_seen": "2026-12-24T16:37+00:00"
-  },
-  {
-   "id": "678a2013f835",
-   "title": "Hurricanes in Hawai‘i Trigger First Payouts From Novel Coral Reef Insurance",
-   "link": "https://insideclimatenews.org/news/24122026/hawaii-hurricanes-coral-reef-insurance-payouts/",
-   "source": "Inside Climate News",
-   "region": "international",
-   "tags": [
-    "Climate & nature",
-    "Finance"
-   ],
-   "summary": "Five days after Hurricane Lala unleashed torrential rains and fierce winds across Hawai‘i in August, triggering catastrophic flooding and mass power outages across the state, Julia Rose snorkeled offshore Hawai‘i Island to assess a more hidden trail of…",
-   "image": "https://insideclimatenews.org/wp-content/uploads/2026/12/i-cdvnJGb-X3.jpg",
-   "image_checked": 2,
-   "published": "2026-12-24T10:00+00:00",
-   "first_seen": "2026-12-24T16:37+00:00"
-  },
-  {
-   "id": "96e7406ddf89",
-   "title": "In North Carolina, Millions in Future Environmental Grants Could Be Redirected to Public Schools",
-   "link": "https://insideclimatenews.org/news/24122026/north-carolina-smithfield-agreement-settlement/",
-   "source": "Inside Climate News",
-   "region": "international",
-   "tags": [
-    "Policy",
-    "Finance"
-   ],
-   "summary": "A protracted legal dispute over who can receive funding from a historic agreement between the state of North Carolina and Smithfield Foods has tentatively been resolved, releasing more than $11 million in grant money for environmental projects. Originally…",
-   "image": "https://insideclimatenews.org/wp-content/uploads/2026/12/GettyImages-688007740-1024x683.jpg",
-   "image_checked": 2,
-   "published": "2026-12-24T09:55+00:00",
-   "first_seen": "2026-12-24T16:37+00:00"
-  },
-  {
-   "id": "3bcb53ff88fb",
-   "title": "Francisca Angerstein, Gerente de Sustentabilidad de Tetra Pak Chile y Uruguay: “La gran traba para reciclar envases de cartón para líquidos es la recolección”",
-   "link": "https://www.paiscircular.cl/economia-circular/francisca-angerstein-gerente-de-sustentabilidad-de-tetra-pak-chile-y-uruguay-la-gran-traba-para-reciclar-envases-de-carton-para-liquidos-es-la-recoleccion/",
-   "source": "País Circular (Chile)",
-   "region": "latam",
-   "tags": [
-    "Supply chain & procurement"
-   ],
-   "summary": "Un diagnóstico elaborado por Tetra Pak, Kyklos y Cempre identificó que, por sobre la capacidad de valorización, la recuperación y recolección figuran como las principales brechas para el reciclaje de cartones para líquidos en el país. Asimismo, el estudió…",
-   "image": "https://www.paiscircular.cl/wp-content/uploads/2026/12/tetra-pak-01-1.jpg",
-   "image_checked": false,
-   "published": "2026-12-24T09:00+00:00",
-   "first_seen": "2026-12-24T16:37+00:00"
-  },
-  {
-   "id": "019856af593c",
-   "title": "Alberta introduces oilsands wastewater rules days after First Nation court challenge",
-   "link": "https://www.nationalobserver.com/2026/12/23/news/alberta-oilsands-wastewater-rules-first-nation-court",
-   "source": "Canada's National Observer",
-   "region": "canada",
-   "tags": [
-    "Policy",
-    "Climate & nature"
-   ],
-   "summary": "Less than a week after a First Nation downstream from the oilsands filed a court challenge against Suncor’s exemption from an environmental review for its treat-and-release plans, the Alberta government has introduced regulations for treating and releasing…",
-   "image": "",
-   "image_checked": 2,
-   "published": "2026-12-24T08:55+00:00",
-   "first_seen": "2026-12-24T16:37+00:00"
-  },
-  {
-   "id": "e6d36b58b826",
-   "title": "Zooming in on marine heat on Vancouver Island’s north coast",
-   "link": "https://www.nationalobserver.com/2026/12/23/news/marine-heat-vancouver-island-north-coast",
-   "source": "Canada's National Observer",
-   "region": "canada",
-   "tags": [
-    "Climate & nature"
-   ],
-   "summary": "How do marine heatwaves affect life in BC’s crucial inlets and fjords? Researchers are working to find out.",
-   "image": "",
-   "image_checked": 2,
-   "published": "2026-12-24T08:55+00:00",
-   "first_seen": "2026-12-24T16:37+00:00"
-  },
-  {
-   "id": "baf931d47f81",
-   "title": "Canary Media’s most-read stories of 2026",
-   "link": "https://www.canarymedia.com/articles/most-read-stories-2026",
-   "source": "Canary Media",
-   "region": "international",
-   "tags": [
-    "Buildings & energy"
-   ],
-   "summary": "Canary Media published hundreds of stories this year, but readers like you loved 10 of them more than the rest. From balcony solar updates to charts, charts, and more charts, here are our most-read stories of 2026. 10. Balcony solar is taking state…",
-   "image": "https://img.canarymedia.com/content/uploads/Top-10-articles.jpg?auto=compress%2Cformat&crop=focalpoint&fit=crop&fp-x=0.5&fp-y=0.5&h=630&q=82&w=1200&s=42fad94ae87bdd9b9a967f1559e52ba8",
-   "image_checked": 2,
-   "published": "2026-12-24T08:30+00:00",
-   "first_seen": "2026-12-24T16:37+00:00"
-  },
-  {
-   "id": "b0c7f91daf87",
-   "title": "Ottawa reopens Zero Emission Transit Fund with up to $1 billion on tap",
-   "link": "https://electricautonomy.ca/policy-regulations/ev-rebates-incentives-funding/2026-12-23/zero-emission-transit-fund-1-billion/",
-   "source": "Electric Autonomy Canada",
-   "region": "canada",
-   "tags": [
-    "Finance",
-    "Transport & cities"
-   ],
-   "summary": "Agencies have until March 15 to apply, with large projects facing Buy Canadian rules and funding capped at $250 million per project",
-   "image": "https://cms.electricautonomy.ca/wp-content/uploads/2026/12/TTC-electric-bus.jpg",
-   "image_checked": 2,
-   "published": "2026-12-23T22:59+00:00",
-   "first_seen": "2026-12-24T16:37+00:00"
   }
  ]
 }
