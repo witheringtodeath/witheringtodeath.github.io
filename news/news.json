@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T17:33+00:00",
+ "updated": "2027-01-01T17:35+00:00",
  "sources_ok": [
   "The Narwhal",
   "Corporate Knights",
@@ -44,23 +44,16 @@
   "Transport & cities"
  ],
  "top": {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "ids": [
-   "2a471449e13a",
-   "32311c1da056",
-   "c40614a7fcc4",
-   "c498140619f3",
-   "fdcc21f063e3"
+   "674a4eda4597",
+   "293732bd2627",
+   "2ce911bb45ce",
+   "6493846619bb",
+   "25f57e62af54"
   ]
  },
  "top_history": {
-  "2026-12-28": [
-   "a45f43b9c8e7",
-   "01f11c8f420b",
-   "0c2962a947a1",
-   "e94fd2e57697",
-   "eb7c7bd63860"
-  ],
   "2026-12-29": [
    "8021968819a7",
    "0483dbb420ff",
@@ -81,9 +74,47 @@
    "c40614a7fcc4",
    "c498140619f3",
    "fdcc21f063e3"
+  ],
+  "2027-01-01": [
+   "674a4eda4597",
+   "293732bd2627",
+   "2ce911bb45ce",
+   "6493846619bb",
+   "25f57e62af54"
   ]
  },
  "items": [
+  {
+   "id": "293732bd2627",
+   "title": "House Democrats Map Out Bipartisan Climate Agenda for 2027",
+   "link": "https://insideclimatenews.org/news/01012027/house-democrats-2027-bipartisan-climate-agenda/",
+   "source": "Inside Climate News",
+   "region": "international",
+   "tags": [
+    "Policy"
+   ],
+   "summary": "Although Democrats will take control of Congress in January with commanding majorities—in the House, their largest in 30 years—climate action leaders in the Capitol are largely setting their sights on environmental legislation that can gain Republican…",
+   "image": "https://insideclimatenews.org/wp-content/uploads/2026/12/GettyImages-2304901122.jpg",
+   "image_checked": 2,
+   "published": "2027-01-01T10:00+00:00",
+   "first_seen": "2027-01-01T17:35+00:00"
+  },
+  {
+   "id": "674a4eda4597",
+   "title": "Analysis: EVs, data centres and summer heat lifts UK electricity use again in 2026",
+   "link": "https://www.carbonbrief.org/analysis-evs-data-centres-and-summer-heat-lifts-uk-electricity-use-again-in-2026",
+   "source": "Carbon Brief",
+   "region": "international",
+   "tags": [
+    "Buildings & energy",
+    "Transport & cities"
+   ],
+   "summary": "UK electricity demand rose for the third year in a row in 2026, after electric vehicle (EV) use surged, data…",
+   "image": "https://www.carbonbrief.org/wp-content/uploads/2026/12/ev-electricity-deman-2500x1539.png",
+   "image_checked": false,
+   "published": "2027-01-01T06:00+00:00",
+   "first_seen": "2027-01-01T17:35+00:00"
+  },
   {
    "id": "c498140619f3",
    "title": "Most wind and flood warnings lifted for BC coast, although marine alerts remain",
@@ -876,82 +907,6 @@
    "image_checked": 2,
    "published": "2026-12-26T09:30+00:00",
    "first_seen": "2026-12-28T20:10+00:00"
-  },
-  {
-   "id": "2c8a212d3676",
-   "title": "Crisis advocate urges Canada to test German disaster-volunteer plan",
-   "link": "https://globalnews.ca/news/12206839/canada-crisis-response-volunteer/",
-   "source": "Global News",
-   "region": "canada",
-   "tags": [
-    "Policy"
-   ],
-   "summary": "Eva Cohen is at the forefront of efforts to change how Canadians respond to a world where Ottawa says climate change and geopolitical instability present growing risks to safety.",
-   "image": "https://globalnews.ca/wp-content/uploads/2026/12/CP177500561-e1798215484637.jpg?quality=65&strip=all",
-   "image_checked": false,
-   "published": "2026-12-25T16:20+00:00",
-   "first_seen": "2026-12-25T16:40+00:00"
-  },
-  {
-   "id": "1802d63fd824",
-   "title": "Christmas morning sees storms for parts of Canada",
-   "link": "https://globalnews.ca/news/12206782/christmas-day-weather-2026/",
-   "source": "Global News",
-   "region": "canada",
-   "tags": [
-    "Climate & nature",
-    "Buildings & energy"
-   ],
-   "summary": "For some Canadians, it is shaping up to be a stormy Christmas Morning with Environment Canada issuing high wind and rainfall warnings with some snow.",
-   "image": "https://globalnews.ca/wp-content/uploads/2026/12/CP177498509-e1798204695925.jpg?quality=65&strip=all",
-   "image_checked": false,
-   "published": "2026-12-25T13:18+00:00",
-   "first_seen": "2026-12-25T16:40+00:00"
-  },
-  {
-   "id": "dc463c406189",
-   "title": "Rare Earths Versus Reindeer",
-   "link": "https://insideclimatenews.org/news/25122026/rare-earths-versus-reindeer/",
-   "source": "Inside Climate News",
-   "region": "international",
-   "tags": [],
-   "summary": "The throaty grunts and clicking hooves of hundreds of reindeer mingled with the voices of humans herding them in the Northern Sámi language. Powerful males with stately antlers walked in front of a few dozen members of the Gabna and Laevas Sámi communities…",
-   "image": "https://insideclimatenews.org/wp-content/uploads/2026/12/renbrottning_Haraldsson-1024x654.jpg",
-   "image_checked": 2,
-   "published": "2026-12-25T10:00+00:00",
-   "first_seen": "2026-12-25T16:40+00:00"
-  },
-  {
-   "id": "d52b2c693842",
-   "title": "Una escuela vacía en el corazón de Vaca Muerta por altas emisiones de metano",
-   "link": "https://elpais.com/america-futura/2026-12-25/una-escuela-vacia-en-el-corazon-de-vaca-muerta-por-altas-emisiones-de-metano.html",
-   "source": "El País América Futura",
-   "region": "latam",
-   "tags": [
-    "Buildings & energy",
-    "Transport & cities"
-   ],
-   "summary": "Ocho niños de la patagonia argentina recorren 100 kilómetros diarios desde que su escuela cerró por las fugas de metano en tanques de YPF, la petrolera de mayoría estatal. La empresa cuestiona los datos; la provincia no tiene los suyos",
-   "image": "https://imagenes.elpais.com/resizer/v2/UX4YLWVF3VFVDMZEFGRUN456AI.jpg?auth=1d82845cba6041a2baebc67dd39ce2c3b98c2190098cdd4946dcbb1098aec40c",
-   "image_checked": false,
-   "published": "2026-12-25T09:30+00:00",
-   "first_seen": "2026-12-25T16:40+00:00"
-  },
-  {
-   "id": "a0d2df287fda",
-   "title": "Canada’s EV market rebounded in 2026 with big changes to government policy",
-   "link": "https://electricautonomy.ca/policy-regulations/2026-12-24/2026-in-review/",
-   "source": "Electric Autonomy Canada",
-   "region": "canada",
-   "tags": [
-    "Policy",
-    "Transport & cities"
-   ],
-   "summary": "A look back at a year of successes and setbacks in EV sales, policy, manufacturing and commercial fleets around the country",
-   "image": "https://cms.electricautonomy.ca/wp-content/uploads/2026/12/Mark_Carney_in_Calgary_after_Canada–Alberta_energy_agreement_May_15_2026.jpg",
-   "image_checked": 2,
-   "published": "2026-12-24T19:57+00:00",
-   "first_seen": "2026-12-25T16:40+00:00"
   }
  ]
 }
